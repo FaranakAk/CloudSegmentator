@@ -1,0 +1,10 @@
+{
+  "schema": "cloudsegmentator.torch_allowlist/2",
+  "status": "PENDING_REVIEW",
+  "model": "total_mr",
+  "entries": [],
+  "stack": {"torch": null, "numpy": null},
+  "reviewed_by": null,
+  "review_date": null,
+  "notes": "Placeholder (decision N9 open). Entries are explicit reviewed pairs {\"pickled_name\": <name used in the checkpoint pickle>, \"object\": <canonical module.qualname of the allowed object>}; they differ for numpy aliases (numpy.core.* pickled under numpy 1.x vs numpy._core.* objects under numpy 2.x). The final allowlist must be derived inside the pinned totalseg_mr image with `ts_mr_restricted_launcher.py inspect` (restricted meta-device loads, no inference; output stays PENDING_REVIEW) and reviewed entry by entry. `run` refuses any allowlist whose status is not REVIEWED, that lacks reviewed_by/review_date, whose recorded torch/numpy versions differ from the installed ones, or whose entries are not genuine (object, pickled_name) aliases."
+}

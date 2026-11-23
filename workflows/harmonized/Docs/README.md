@@ -85,6 +85,7 @@ each paired SR is in a +50 block.
    - MOOSE: [`models/moose/inputs.moose.json`](../../models/moose/inputs.moose.json) (all 10 `clin_ct_*` models)
    - TotalSegmentator: [`models/totalseg/inputs.totalseg.json`](../../models/totalseg/inputs.totalseg.json) (`total` task)
    - TotalSegmentator lung vessels: [`models/totalseg/inputs.totalseg_lung_vessels.json`](../../models/totalseg/inputs.totalseg_lung_vessels.json) (`lung_vessels` task)
+   - TotalSegmentator MRI (`total_mr`, **internal validation only**, not published; see [`models/totalseg_mr/README.md`](../../models/totalseg_mr/README.md)): [`models/totalseg_mr/inputs.totalseg_mr.internal_validation.json`](../../models/totalseg_mr/inputs.totalseg_mr.internal_validation.json)
 
    The presets fetch the notebooks from `ImagingDataCommons/CloudSegmentator` / `main`
    (`gitRepo` / `gitBranch` — override them to run a fork or a dev branch) and use the

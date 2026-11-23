@@ -1,0 +1,24 @@
+{
+  "Segmentator.yamlListOfSeriesInstanceUIDs": "this.SeriesInstanceUIDs",
+
+  "Segmentator.modelName": "total_mr",
+  "Segmentator.inferenceDocker": "<SEGMENTATOR_REGISTRY>/cloudsegmentator-inference-totalseg-mr@sha256:<digest>",
+  "Segmentator.outputConversionDocker": "imagingdatacommons/cloudsegmentator-output-conversion@sha256:c3f0ffa716776df66cecb56e6534d88a223a8fe09bf8297e2ac84cfc7b609a14",
+  "Segmentator.inferenceNotebookPath": "workflows/models/totalseg_mr/Notebooks/inference.ipynb",
+  "Segmentator.snomedMappingPath": "",
+  "Segmentator.inferenceParamsYaml": "",
+
+  "Segmentator.gitRepo": "ImagingDataCommons/CloudSegmentator",
+  "Segmentator.gitBranch": "<full commit SHA>",
+
+  "Segmentator.runRadiomics": false,
+  "Segmentator.runStructuredReport": false,
+  "Segmentator.segmentationType": "binary",
+  "Segmentator.segmentationCompression": "none",
+
+  "Segmentator.checkpointGcsPath": "",
+  "Segmentator.dicomSegBucketUri": "",
+  "Segmentator.dicomStoreImportUri": "",
+
+  "Segmentator.inferenceRAM": 26
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "cloudsegmentator.torch_allowlist/2",
+  "status": "REVIEWED",
+  "model": "total_mr",
+  "entries": [
+    {
+      "object": "numpy._core.multiarray.scalar",
+      "pickled_name": "numpy.core.multiarray.scalar"
+    },
+    {
+      "object": "numpy.dtype",
+      "pickled_name": "numpy.dtype"
+    },
+    {
+      "object": "numpy.dtypes.Float64DType",
+      "pickled_name": "numpy.dtypes.Float64DType"
+    },
+    {
+      "object": "numpy.dtypes.Float32DType",
+      "pickled_name": "numpy.dtypes.Float32DType"
+    }
+  ],
+  "stack": {
+    "torch": "2.14.0+cu130",
+    "numpy": "2.5.3"
+  },
+  "checkpoints": {
+    "nnunet/results/Dataset850_TotalSegMRI_part1_organs_1088subj/nnUNetTrainer_2000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth": "8577a4c22b5cc43e9ccc5fa6203451ee4b22f54000bf16cfc1c5625439861129",
+    "nnunet/results/Dataset851_TotalSegMRI_part2_muscles_1088subj/nnUNetTrainer_2000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth": "87d29b95c7e0db6cc402d773e58c24386ab1c40bc6d4923cd8144795bfebb2a0"
+  },
+  "reviewed_by": "researcher (primary reviewer): N9 technical approval as instructed for Stage 1B-3; no personal signature recorded",
+  "review_date": "2026-11-20",
+  "review": {
+    "decision": "N9 technically approved",
+    "scope": "technical",
+    "authorized_by_role": "researcher (primary reviewer)",
+    "authorization_record": "cloudsegmentator_validation/integration_planning/stage1b3/N9_REVIEW_RECORD.md",
+    "maintainer_consultation": "not stated in the authorization",
+    "approved_entries": "exactly the four NumPy (object, pickled_name) pairs of the proposal; no other globals",
+    "alias_pairs": [
+      {
+        "pickled_name": "numpy.core.multiarray.scalar",
+        "object": "numpy._core.multiarray.scalar",
+        "reason": "checkpoint pickled under numpy 1.x; same object under numpy 2.x"
+      }
+    ],
+    "restrictions": "valid only for the checkpoints listed in \"checkpoints\" (enforced by the launcher) and the torch/numpy versions in \"stack\" (enforced by the launcher)"
+  },
+  "derived_from": {
+    "proposal": "cloudsegmentator_validation/integration_planning/stage1b_image_build/tests/B/allowlist_proposal.json",
+    "proposal_sha256": "268dfbfcf96bd72e9b02a2a3f14b6279fdc282e3aa40b8a4b24141bd65fde423",
+    "derived_in_image": "sha256:f3b6bda4e9be3b358962c8777d81a15c2366162983801f10ba7c1c8bf0ff2791 (preliminary B, Stage 1B-2b)",
+    "method": "ts_mr_restricted_launcher.py inspect (meta-device, weights_only=True); PROPOSAL ONLY - every entry needs explicit review (N9)"
+  }
+}

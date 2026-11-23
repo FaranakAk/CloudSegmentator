@@ -34,3 +34,12 @@ submission_*.csv
 paper/out/
 paper/example-case/ct/
 paper/example-case/seg_sr/
+
+# workflows/models/totalseg_mr: SNOMED mappings (provisional candidates or approved) are supplied to the image
+# build from outside the repository and must never be committed (decision N5).
+workflows/models/totalseg_mr/snomed_mappings/
+# T3 variant wheel (Stage 1B-2b): built locally from the pinned commit, recorded by SHA-256, never committed.
+workflows/models/totalseg_mr/t3_wheels/*.whl
+workflows/models/totalseg_mr/t3_wheels/*.provenance.json
+# Shared MRI-layer wheel (decision D-T3-U = U2): hash-pinned at build, never committed.
+workflows/models/totalseg_mr/shared_wheels/*.whl

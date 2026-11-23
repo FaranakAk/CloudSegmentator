@@ -1,0 +1,89 @@
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+# (BuildKit Dockerfile frontend pinned by digest: verified 2026-11-20 as the index of docker/dockerfile:1.)
+# ============================================================================
+# cloudsegmentator-inference-totalseg-mr, T3 variant A'  --  INTERNAL VALIDATION ONLY
+# ----------------------------------------------------------------------------
+# Controlled engine-build variant for CS-RC test T3 (Stage 1B): the FINAL MRI image B with ONE change --
+# the TotalSegmentator package replaced by commit c59be95b839252dd993e1e32ff3369168d9f4eab, installed from a
+# wheel whose build provenance (t3_wheels/<wheel>.provenance.json) is verified here, with --no-deps --no-index.
+# Every other distribution, the CUDA runtime, weights, allowlist and launcher stay byte-identical to B.
+# Since decision D-T3-U = U2, B already carries uharfbuzz==0.56.0, so c59be95b's requirements are satisfied
+# and `pip check` must succeed completely (any reported problem fails the build). Never published; never used for
+# delivery. Source provenance (GIT_HASH, GIT_SOURCE_STATE, SOURCE_TREE_SHA256) is inherited from B's labels and
+# kept in B's build record inside A''s record.
+#
+# Base identity (local-only builds supported):
+#   MR_REF       how Docker finds B: a registry reference `<repo>@sha256:<manifest digest>` or, for a local-only
+#                build, a local tag of B;
+#   MR_IMAGE_ID  B's image ID (config digest, `docker inspect -f '{{.Id}}' <B>`), recorded in A''s build record.
+# The build checks that its base is a FINAL variant-B image (reviewed allowlist installed) unless
+# T3_INSPECTION_BUILD=1 (Stage 1B-2b inspection only; such an A' is refused by the evaluator for T3). After the
+# build, lineage is verified outside the image: A''s layers must extend B's layers exactly and A''s record must
+# carry B's image ID and image_build hash (integration_planning/stage1b0_prefreeze/tools/verify_t3_lineage.py).
+#
+# Build (from this directory; needs approval -- Stage 1B-3):
+#   docker build -f Dockerfile.t3_c59be95b --build-arg MR_REF=<B ref> --build-arg MR_IMAGE_ID=sha256:<B image id> \
+#     --build-arg ENGINE_WHEEL=<file in t3_wheels/> --build-arg ENGINE_WHEEL_SHA256=<sha256> -t <local tag> .
+# ============================================================================
+# Deliberately no defaults.
+ARG MR_REF
+FROM ${MR_REF}
+
+ARG MR_REF
+ARG MR_IMAGE_ID
+ARG ENGINE_WHEEL
+ARG ENGINE_WHEEL_SHA256
+ARG ENGINE_COMMIT=c59be95b839252dd993e1e32ff3369168d9f4eab
+ARG ENGINE_REPOSITORY=https://github.com/wasserth/TotalSegmentator
+ARG T3_INSPECTION_BUILD=0
+LABEL IMAGE_PURPOSE="internal-validation-only-T3-variant" ENGINE_COMMIT="${ENGINE_COMMIT}" \
+      MR_BASE_IMAGE_ID="${MR_IMAGE_ID}" ENGINE_WHEEL_SHA256="${ENGINE_WHEEL_SHA256}" \
+      PATH_TO_DOCKERFILE="workflows/models/totalseg_mr/Dockerfile.t3_c59be95b"
+
+COPY t3_wheels/ /tmp/t3_wheels/
+RUN set -eu; \
+    echo "${MR_IMAGE_ID}" | grep -Eq '^sha256:[0-9a-f]{64}$'; \
+    echo "${ENGINE_WHEEL_SHA256}" | grep -Eq '^[0-9a-f]{64}$'; \
+    echo "${ENGINE_WHEEL_SHA256}  /tmp/t3_wheels/${ENGINE_WHEEL}" | sha256sum -c -; \
+    test -f "/tmp/t3_wheels/${ENGINE_WHEEL}.provenance.json"; \
+    python3 -m pip freeze --exclude TotalSegmentator | sort > /opt/totalseg_mr/t3_freeze_before.txt; \
+    python3 -m pip install --no-deps --no-index --force-reinstall "/tmp/t3_wheels/${ENGINE_WHEEL}"; \
+    python3 -m pip freeze --exclude TotalSegmentator | sort > /opt/totalseg_mr/t3_freeze_after.txt; \
+    cmp /opt/totalseg_mr/t3_freeze_before.txt /opt/totalseg_mr/t3_freeze_after.txt; \
+    if python3 -m pip check > /opt/totalseg_mr/t3_pip_check.txt 2>&1; then pip_ok=1; else pip_ok=0; fi; \
+    cat /opt/totalseg_mr/t3_pip_check.txt; \
+    if [ "$pip_ok" != 1 ]; then echo "pip check failed: every requirement must be satisfied"; exit 1; fi; \
+    cp "/tmp/t3_wheels/${ENGINE_WHEEL}.provenance.json" /opt/totalseg_mr/t3_wheel_provenance.json
+
+# Verified engine identity and base-image checks; the record replaces B's image_build.json (B's record and its
+# SHA-256 are kept inside A''s record).
+RUN python3 - <<PY
+import hashlib, importlib.util, json, re
+spec = importlib.util.spec_from_file_location('L', '/opt/totalseg_mr/ts_mr_restricted_launcher.py')
+L = importlib.util.module_from_spec(spec); spec.loader.exec_module(L)
+p = '/opt/totalseg_mr/image_build.json'
+b_raw = open(p, 'rb').read(); b = json.loads(b_raw)
+assert b.get('variant') == 'B', f"base image is not variant B: {b.get('variant')!r}"
+inspection = '${T3_INSPECTION_BUILD}' == '1'
+assert inspection or (b.get('reviewed_allowlist') and b.get('allowlist_sha256')), 'base B is not the final (post-N9) image'
+prov_raw = open('/opt/totalseg_mr/t3_wheel_provenance.json', 'rb').read(); prov = json.loads(prov_raw)
+assert prov.get('schema') == 'cloudsegmentator.engine_wheel_provenance/1', prov.get('schema')
+assert prov.get('commit') == '${ENGINE_COMMIT}' and re.fullmatch(r'[0-9a-f]{40}', prov['commit']), prov.get('commit')
+assert prov.get('repository') == '${ENGINE_REPOSITORY}', prov.get('repository')
+assert prov.get('wheel') == '${ENGINE_WHEEL}' and prov.get('wheel_sha256') == '${ENGINE_WHEEL_SHA256}', 'wheel mismatch'
+sw = L.software_fingerprint()
+assert sw['engine']['package_files_sha256'] == prov.get('package_files_sha256'), 'installed package differs from the built wheel'
+assert sw['distributions_sha256_excluding_engine'] == b.get('distributions_sha256_excluding_engine'), 'dependencies differ from B'
+a = dict(b, variant='A_prime', t3_inspection_build=inspection,
+         base={'image_ref': '${MR_REF}', 'image_id': '${MR_IMAGE_ID}',
+               'image_build_sha256': hashlib.sha256(b_raw).hexdigest(), 'image_build': b},
+         engine={'source': 'git-wheel', 'repository': prov['repository'], 'commit': prov['commit'],
+                 'wheel': prov['wheel'], 'wheel_sha256': prov['wheel_sha256'],
+                 'wheel_provenance_sha256': hashlib.sha256(prov_raw).hexdigest(),
+                 'package_files_sha256': prov['package_files_sha256'], 'verified': True,
+                 'installed_with': 'pip --no-deps --no-index'},
+         pip_check=open('/opt/totalseg_mr/t3_pip_check.txt').read().strip())
+json.dump(a, open(p, 'w'), indent=2, sort_keys=True)
+print(open(p).read())
+PY
+RUN rm -rf /tmp/t3_wheels
