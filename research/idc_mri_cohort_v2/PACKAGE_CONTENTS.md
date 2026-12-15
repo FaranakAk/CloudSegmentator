@@ -9,7 +9,15 @@ These files are not study records:
 - `tools/`;
 - `environment/README.md` and `environment/conversion_requirements.txt`.
 
-`docs/` holds the communication report, the evaluation handoff and the figures, supplied separately. In `docs/Scientific_report.md` one sentence was changed: Google Drive links to the final records were replaced with links to the same files in this repository.
+`docs/` holds the communication report, the evaluation handoff and the figures, supplied separately. They were edited for publication; no result, record or scientific decision changed:
+- `docs/Scientific_report.md`:
+  - Google Drive links to the final records were replaced with links to the same files in this repository;
+  - training-source provenance is described as collection-level (documented or inferred correspondence), not confirmed series-level training exposure;
+  - section 9 states the package's actual verification status;
+  - section 10 (use of AI assistance) was added.
+- `docs/Evaluation_handoff.md`: one sentence on the meaning of the provenance groups was added.
+
+The study records in `cohort_design_v2/` were not edited. Where they say "training-source collection" or `ts_source_collection`, this means collection-level correspondence only (see the README).
 
 ## Omitted, with consequences
 

@@ -11,3 +11,30 @@ cohort_design_v2/05_cohort_selection/visual_qc/ai_review_batches/packages/
 cohort_design_v2/02A_population_inventory/idc_mri_population.parquet
 cohort_design_v2/02B1b_anatomical_classification/idc_mri_anatomical_classification_provisional.parquet
 cohort_design_v2/03_integrated_characterization/idc_mri_integrated_characterization.parquet
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+# Model weights and checkpoints (none belong in this package)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.pkl
+*.npz
+*.tar.gz
+nnUNet_results/
+nnUNet_raw/
+nnUNet_preprocessed/
+weights/
+models/
+.totalsegmentator/
+# Logs and local environment files
+*.log
+.env

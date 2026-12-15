@@ -6,11 +6,13 @@
 
 **Status:** Cohort locked; segmentation evaluation has not started.
 
+*Revised on 15 December 2026 for the public repository package. The wording on training-source provenance was made precise, an AI-use statement was added, and section 9 was updated to the package's actual verification status. No result, record or decision changed.*
+
 ## Executive summary
 
 We established a reproducible, acquisition-diverse cohort of MRI examinations from the NCI Imaging Data Commons (IDC) for comparing TotalSegmentator MRI, MRSegmentator, VIBESegmentator and IMPACT-Seg. The study will assess inter-model agreement, available uncertainty measures and technical performance rather than accuracy against a reference segmentation. The selection process was informed by model training characteristics, the full IDC MRI inventory, anatomical and acquisition metadata, and practical input compatibility. The design and randomized selection were frozen before retrieval; technical and anatomical quality control (QC) was completed before any segmentation inference.
 
-The final cohort comprises **44 collection-scoped patient identifiers, 64 MRI volumes, 20 same-study axial T1/T2 pairs and 22 IDC collections**. Abdomen and non-prostate pelvis each contribute 22 patients and 32 volumes. Within every acquisition category, half of the patients come from identified TotalSegmentator MRI training-source collections and half from other collections. Each anatomical region contributes 10 axial T1/T2 pairs and 12 independent non-axial acquisitions. This deliberately balanced design provides acquisition diversity but is not a proportional sample of the entire IDC population.
+The final cohort comprises **44 collection-scoped patient identifiers, 64 MRI volumes, 20 same-study axial T1/T2 pairs and 22 IDC collections**. Abdomen and non-prostate pelvis each contribute 22 patients and 32 volumes. Within every acquisition category, half of the patients come from IDC collections with a documented or inferred correspondence to TotalSegmentator MRI training sources (“source collections”) and half from other collections. This is collection-level provenance: it does not confirm that any selected series was used in training, nor that any other series is training-independent. Each anatomical region contributes 10 axial T1/T2 pairs and 12 independent non-axial acquisitions. This deliberately balanced design provides acquisition diversity but is not a proportional sample of the entire IDC population.
 
 Three findings are especially relevant to the subsequent segmentation study. First, documented overlap between IDC and model training datasets cannot be resolved to exact DICOM series using the released metadata. Second, anatomical and geometry metadata alone are insufficient: one technically incomplete volume and five anatomically mismatched volumes were replaced under the predefined order. Third, the geometry of IMPACT-Seg's internal grid is estimated to omit part of 24 final volumes (37.5%), with the largest loss approximately 16%. This requires an explicit spatial-domain strategy during evaluation.
 
@@ -18,7 +20,7 @@ The final lock is `idc-mri-cohort-C-lock-1`. All 64 active volumes passed automa
 
 ## 1. Scientific objective and workflow
 
-The objective was to select a manageable collection of real IDC MRI images that permits a meaningful comparison of four general-purpose segmentation systems. The intended analyses include model-to-model agreement on harmonized anatomical labels; differences in agreement between acquisition types, anatomical regions and training-source provenance groups; within-patient T1/T2 comparisons; and technical feasibility, failures and uncertainty. We do not have expert reference masks for this cohort and therefore cannot establish which model is anatomically most accurate.
+The objective was to select a manageable collection of real IDC MRI images that permits a meaningful comparison of four general-purpose segmentation systems. The intended analyses include model-to-model agreement on harmonized anatomical labels; differences in agreement between acquisition types, anatomical regions and collection-level training-source provenance groups; within-patient T1/T2 comparisons; and technical feasibility, failures and uncertainty. We do not have expert reference masks for this cohort and therefore cannot establish which model is anatomically most accurate.
 
 The workflow was deliberately staged: (1) characterize models and training datasets; (2) inventory IDC MRI; (3) infer anatomy with explicit uncertainty; (4) characterize relevant image types, geometry and acquisitions; (5) design and freeze a patient-level sampling procedure; (6) retrieve, reconstruct and QC the selected images; (7) replace only cases that fail predefined criteria; and (8) lock the final evaluation inputs. Population-wide metadata characterization was stopped when it was sufficient for selection. Remaining questions about actual image content were handled on selected cases rather than through a separate exhaustive validation study.
 
@@ -28,7 +30,7 @@ We examined the primary model publications, released repositories, checkpoint co
 
 | Model | Pinned implementation and checkpoint | Main relevance to the cohort |
 |---|---|---|
-| TotalSegmentator MRI | 2.18.0; `total_mr`, tasks 850/851; v2.5.0-weights, one fold | Broad MRI anatomical and acquisition scope; documented IDC training exposure |
+| TotalSegmentator MRI | 2.18.0; `total_mr`, tasks 850/851; v2.5.0-weights, one fold | Broad MRI anatomical and acquisition scope; IDC-sourced images documented in its training data, traceable only to collection level |
 | MRSegmentator | 2.0.0; v1.2.0 weights, five folds | Torso model; Dixon and abdominal MRI prominent in training; sagittal imaging is a documented concern |
 | VIBESegmentator | Model ID 100; TPTBox 1.1.0; three folds | Torso model; cohort Dixon, additional contrasts and spine imaging; some labels extend to compartment boundaries |
 | IMPACT-Seg | KonfAI 1.9.0; `fine-3d`, five folds | Head/neck and torso scope; mixed CT/MRI training, including a subset of TotalSegmentator MRI; fold-disagreement output |
@@ -39,7 +41,7 @@ The implementations accept single-channel 3D inputs and use computational reorie
 
 The released TotalSegmentator MRI v2 dataset metadata identify 127 IDC-sourced MRI images: 111 in training and 16 in test. The accompanying paper reports 116 IDC images, a discrepancy retained in the evidence record. Linking the released IMPACT-Seg split files to the TotalSegmentator metadata identifies 95 IDC-sourced images among 374 reused TotalSegmentator MRI training volumes; each occurs in the training partition of at least four of its five folds. Eighty-four of these 95 were also in the TotalSegmentator training partition and 11 in its test partition. The union of the two documented IDC-linked training image-ID sets is therefore 122 dataset image IDs (111 + 95 − 84), not necessarily 122 distinct DICOM series or a bound on all possible training overlap.
 
-Eighteen source collections were identified in IDC v25 (15 documented, three inferred collection correspondences). Their exact training-series UIDs could not be established from the released files reviewed. We therefore retained the collections, rather than excluding all their images, and used collection provenance as a sampling characteristic. A case outside these collections is not proven training-independent. No IDC MRI training overlap was documented for MRSegmentator or VIBESegmentator in the material reviewed; absence of documentation does not establish absence of overlap. The newer TotalSegmentator v3 dataset is not used for the pinned comparison.
+Eighteen source collections were identified in IDC v25 (15 documented, three inferred collection correspondences). Their exact training-series UIDs could not be established from the released files reviewed. We therefore retained the collections, rather than excluding all their images, and used collection provenance as a sampling characteristic. A case from these collections is not confirmed to have been used in training, and a case outside them is not proven training-independent. No IDC MRI training overlap was documented for MRSegmentator or VIBESegmentator in the material reviewed; absence of documentation does not establish absence of overlap. The newer TotalSegmentator v3 dataset is not used for the pinned comparison.
 
 The models also share annotation and training lineage. TotalSegmentator MRI used MRSegmentator drafts for some structures; MRSegmentator and VIBESegmentator used TotalSegmentator-derived labels in their development; IMPACT-Seg reused TotalSegmentator MRI labels and model-generated labels. Agreement may reflect shared annotation conventions or correlated errors. It must not be interpreted as independent confirmation of anatomical accuracy.
 
@@ -85,7 +87,7 @@ The remaining metadata investigations were combined rather than creating separat
 
 Targeted DICOMweb metadata retrieval for 270 series (140 failing series with instance-position inspection and 130 other series) clarified consequential failure patterns without pixel downloads. Among 60 sampled series with repeated positions, 41 separated into regular volumes and 14 more separated with remaining spacing or missing-slice issues. All 20 sampled orientation-only failures appeared to be regular volumes within small rounding differences. Among 30 sampled irregular-spacing cases, 23 had gaps that were multiples of slice spacing, suggesting missing slices. These are purposive sample findings, not population estimates. In eay131, 516 of 901 primary-domain series had irregular spacing. We prioritized single-volume candidates and did not need multi-volume splitting in the final cohort.
 
-| Working population | Human series | Patient IDs | Conventional regular-volume candidate patient IDs | Of these, outside identified training-source collections |
+| Working population | Human series | Patient IDs | Conventional regular-volume candidate patient IDs | Of these, outside the 18 source collections |
 |---|---:|---:|---:|---:|
 | Abdomen | 3,893 | 247 | 213 | 45 |
 | Non-prostate pelvis | 2,888 | 207 | 188 | 134 |
@@ -95,7 +97,7 @@ Targeted DICOMweb metadata retrieval for 270 series (140 failing series with ins
 
 “Regular-volume candidate” includes presumed recoverable orientation-rounding cases. These are not confirmed usable images before selected-case QC. Patient counts overlap across regions.
 
-![Figure 2. Candidate availability and training-source provenance.](figures/02_candidate_availability.png){width=6.4in}
+![Figure 2. Candidate availability and collection-level training-source provenance.](figures/02_candidate_availability.png){width=6.4in}
 
 The abdomen and non-prostate pelvis supported substantial patient diversity and relevant common labels. Chest imaging offered only four technically promising patient IDs, with much of the candidate series count attributable to one sarcoma patient. Dedicated prostate imaging and spine imaging were deferred because of restricted fields of view and limited or non-equivalent common labels. Non-prostate pelvic MRI is important despite the lack of model labels for uterus, cervix, ovaries and rectum: meaningful comparisons remain possible for shared structures such as bladder, pelvic bones and selected muscles. Dedicated breast, brain and extremity imaging were outside the chosen initial common-domain comparison.
 
@@ -162,7 +164,7 @@ Five other volumes failed anatomical region eligibility. No eligible same-patien
 
 ## 7. Final locked cohort
 
-| Region and acquisition | Patients | Volumes | Source / other patients |
+| Region and acquisition | Patients | Volumes | Source-collection / other-collection patients |
 |---|---:|---:|---:|
 | Abdomen, axial T1/T2 pair | 10 | 20 | 5 / 5 |
 | Abdomen, coronal T1 | 6 | 6 | 3 / 3 |
@@ -174,7 +176,7 @@ Five other volumes failed anatomical region eligibility. No eligible same-patien
 
 ![Figure 4. Locked cohort allocation; counts are MRI volumes.](figures/04_final_allocation.png){width=6.4in}
 
-The cohort has 44 distinct collection-scoped patient identifiers, 44 distinct studies, 64 distinct SeriesInstanceUIDs and pixel hashes, and 20 same-study T1/T2 pairs. It contains 22 collections; tcga_blca contributes five patients and cmb_crc four, with the remainder contributing at most three each. The 22 source-collection and 22 other-collection patients each contribute 32 volumes. [S9, S10]
+The cohort has 44 distinct collection-scoped patient identifiers, 44 distinct studies, 64 distinct SeriesInstanceUIDs and pixel hashes, and 20 same-study T1/T2 pairs. It contains 22 collections; tcga_blca contributes five patients and cmb_crc four, with the remainder contributing at most three each. The 22 source-collection and 22 other-collection patients each contribute 32 volumes. These groups differ in collection-level provenance only, not in confirmed series-level training exposure. [S9, S10]
 
 | Acquisition characteristic | Abdomen (32 volumes) | Pelvis (32 volumes) |
 |---|---:|---:|
@@ -203,9 +205,26 @@ The final visual screening recorded abdomen only in 28 volumes, pelvis only in 2
 
 The lock record is `idc-mri-cohort-C-lock-1` (IDC v25, Design C). It was created at 2026-12-15 04:30:33 UTC (14 December local time). Only the 64 rows of `cohort_lock_manifest.csv` define evaluation data. The six rejected and superseded series are retained separately for provenance and must not be processed as evaluation cases. The manifest includes UIDs, pixel hashes, NIfTI hashes, per-series DICOM hashes and source-license information. The lock SHA-256 is `66d7a24027030da5ca2c21c210dcd6f0418d103973ac474dc5b8733fab2336dd`. The local Step 5 checkpoint is `878735b840797db721d447a56e3f0f5b33e6f91e` as reported by the local execution records. [S9, S10]
 
-For this report, the lock JSON and five supplied locked record files were rehashed against the lock. The final manifest and technical/visual QC tables were checked for active counts, allocations, uniqueness, acceptance and reader compatibility. The DICOM/NIfTI bytes, local Git objects and model-reader executions were not independently rerun here; the relevant claims rely on the recorded local checks. No evaluation segmentation has been generated. The cohort development phase is closed; the next work is a prespecified agreement and uncertainty evaluation against the lock.
+For this report, the lock JSON and five supplied locked record files were rehashed against the lock. The final manifest and technical/visual QC tables were checked for active counts, allocations, uniqueness, acceptance and reader compatibility. No evaluation segmentation has been generated. The cohort development phase is closed; the next work is a prespecified agreement and uncertainty evaluation against the lock.
 
-For collaborator review, the recommended GitHub research package should expose scripts, configuration, pinned environment specifications, evidence, intermediate summary tables, the frozen frame or deterministic regeneration steps, selection seed, ranked draw/replacement records, final lock and source attribution. Distinguish exact replay of recorded human/AI-assisted QC decisions from re-performing subjective visual review. Do not describe a new AI review as guaranteed to produce the same decisions. Provide a minimal route to retrieve the locked inputs and a separate full route to regenerate the selection. A clean-environment reproduction test and publication/license review are still required before the repository package can be advertised as independently runnable.
+The scripts, configuration, pinned environment specifications, evidence, intermediate summary tables, frozen sampling frame, selection seed, draw and replacement records, final lock and source attribution are published as a research package in a dedicated branch of the CloudSegmentator repository fork. The package README gives a minimal route to retrieve and verify the locked inputs and a separate route to regenerate the selection. On the study machine, with the study's existing environments, the following checks passed for the package:
+- the lock, locked records and freeze manifest;
+- the 64 DICOM series hashes and 64 NIfTI hashes of the locked volumes, against the study's own retrieved and converted files;
+- byte-identical regeneration of the five intermediate tables that lead to the sampling frame;
+- an exact replay of the draw and both replacement rounds, ending in the lock.
+
+**Not yet tested:**
+- installation from the pinned specifications on a fresh machine;
+- retrieval and conversion in a fresh environment;
+- the model-reader checks outside the study environments.
+
+The package distinguishes exact replay of the recorded QC decisions from re-performing the subjective visual review. A new AI-assisted or human review may reach different decisions.
+
+## 10. Use of AI assistance
+
+AI tools assisted this work: Claude (Anthropic) and ChatGPT (OpenAI). They helped with implementation (scripts, checks and packaging), scientific review of designs and records, documentation, the blinded metadata interpretation audit, and the visual QC screening of montages.
+
+AI screening was used as structured screening, not as expert anatomical validation. Neither the audit nor the visual screening is expert radiological review. The researcher directed the work and reviewed AI output, made and approved every scientific decision (including all QC acceptances and rejections), and takes responsibility for this contribution.
 
 ## Source and evidence map
 
