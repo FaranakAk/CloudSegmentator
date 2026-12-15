@@ -1,0 +1,16 @@
+field_pair,relation,n_series,pct_of_all_series,pct_of_comparable,n_collections
+BodyPartExamined vs StudyDescription,same groups,63815,49.93,94.87,52
+BodyPartExamined vs StudyDescription,not comparable,60532,47.37,,50
+BodyPartExamined vs StudyDescription,partial overlap,1791,1.4,2.66,17
+BodyPartExamined vs StudyDescription,no overlap,1118,0.87,1.66,13
+BodyPartExamined vs StudyDescription,different but adjacent or nested,542,0.42,0.81,14
+BodyPartExamined vs SeriesDescription,not comparable,123328,96.5,,71
+BodyPartExamined vs SeriesDescription,same groups,4109,3.22,91.92,35
+BodyPartExamined vs SeriesDescription,different but adjacent or nested,264,0.21,5.91,15
+BodyPartExamined vs SeriesDescription,partial overlap,52,0.04,1.16,6
+BodyPartExamined vs SeriesDescription,no overlap,45,0.04,1.01,8
+StudyDescription vs SeriesDescription,not comparable,123600,96.72,,71
+StudyDescription vs SeriesDescription,same groups,3884,3.04,92.52,33
+StudyDescription vs SeriesDescription,different but adjacent or nested,165,0.13,3.93,18
+StudyDescription vs SeriesDescription,partial overlap,102,0.08,2.43,11
+StudyDescription vs SeriesDescription,no overlap,47,0.04,1.12,6

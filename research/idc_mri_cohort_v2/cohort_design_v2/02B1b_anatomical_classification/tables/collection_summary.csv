@@ -1,0 +1,73 @@
+collection_id,n_series,n_patient_ids,object_type,pct_inferred,region_combinations,evidence_types,n_override,n_unresolved
+ispy2,29723,719,human,100.0,breast (29723),collection_protocol (20332); tag_only (9348); series_text_corroborated (43),24,0
+prostatex,18321,346,human,100.0,pelvis (18321),tag_and_study_agree (18294); series_text_corroborated (27),0,0
+acrin_6698,16534,385,human,100.0,breast (16534),collection_protocol (14370); tag_only (2164),578,0
+acrin_contralateral_breast_mr,10183,984,human,100.0,breast (10183),tag_and_study_agree (7762); series_text_corroborated (1250); tag_only (1171),0,0
+advanced_mri_breast_lesions,6712,632,human,100.0,breast (6712),tag_and_study_agree (6712),0,0
+ispy1,6464,222,human,100.0,breast (6464),tag_and_study_agree (5229); series_text_corroborated (1014); tag_only (221),13,0
+ea1141,5627,500,human,100.0,breast (5626); chest (1),tag_and_study_agree (2640); study_text_only (2465); series_text_corroborated (305); tag_only (167); collection_protocol (49),299,0
+duke_breast_cancer_mri,5034,922,human,100.0,breast (5034),tag_and_study_agree (4999); tag_only (25); series_text_corroborated (10),0,0
+upenn_gbm,3680,630,human,100.0,head (3680),study_text_only (2265); tag_and_study_partial (792); tag_and_study_agree (495); collection_protocol (86); series_text_corroborated (31),10,0
+prostate_mri_us_biopsy,3057,842,human,100.0,pelvis (3057),tag_and_study_agree (1798); series_text_corroborated (955); study_text_only (255); tag_only (27); collection_protocol (22),80,0
+qin_sarcoma,2168,15,human,100.0,lower_limb (1547); breast (288); upper_limb (237); chest (96),tag_only (2168),505,0
+tcga_brca,1858,137,human,100.0,breast (1858),study_text_only (1526); constant_tag_only (270); series_text_corroborated (39); series_text_only (23),0,0
+breast_mri_nact_pilot,1846,64,human,100.0,breast (1846),tag_and_study_agree (1812); series_text_corroborated (30); tag_only (4),0,0
+eay131,1100,104,human,83.6,abdomen (579); pelvis (206); <none> (180); lower_limb (36); spine (36); upper_limb (24),study_text_only (376); tag_and_study_agree (306); none (180); series_text_corroborated (124); tag_only (75),20,180
+cptac_ucec,1056,36,human,98.0,pelvis (1014); <none> (21); abdomen (21),tag_and_study_agree (950); study_text_only (77); none (21); series_text_corroborated (6); series_text_over_context (2),2,21
+pdmr_texture_analysis,1028,175,mouse,99.8,abdomen (1026); <none> (2),constant_tag_only (1026); none (2),0,2
+tcga_kirc,914,62,human,87.9,abdomen (758); <none> (111); pelvis (39); abdomen; pelvis (6),study_text_only (635); none (111); constant_tag_only (79); series_text_corroborated (64); series_text_only (13),39,111
+tcga_lihc,910,40,human,99.9,abdomen (906); pelvis (3); <none> (1),study_text_only (808); constant_tag_only (51); series_text_corroborated (47); series_text_over_context (3); none (1),3,1
+remind,670,114,human,100.0,head (670),collection_protocol (670),0,0
+icdc_glioma,650,57,canine,98.3,head (549); spine (89); <none> (11); neck (1),study_text_only (514); series_text_corroborated (108); series_text_over_context (17); none (11),90,11
+qin_breast_dce_mri,632,10,human,100.0,breast (632),tag_and_study_agree (632),0,0
+cc_tumor_heterogeneity,523,23,human,100.0,pelvis (523),tag_only (466); tag_and_study_agree (57),0,0
+cmb_mml,511,30,human,91.8,spine (424); <none> (42); head (15); pelvis; lower_limb (13); upper_limb (10); pelvis (7),tag_and_study_agree (234); series_text_corroborated (118); study_text_only (108); none (42); series_text_over_context (7),8,42
+cmb_crc,489,15,human,99.8,abdomen (343); pelvis (105); spine (37); head (3); <none> (1),tag_and_study_agree (349); study_text_only (87); series_text_corroborated (32); tag_and_study_partial (20); none (1),0,1
+tcga_cesc,488,54,human,100.0,pelvis (488),study_text_only (487); series_text_corroborated (1),0,0
+vestibular_schwannoma_mc_rc,487,160,human,100.0,head (487),study_text_only (195); collection_protocol (104); tag_and_study_agree (95); tag_only (47); series_text_only (31),0,0
+vestibular_schwannoma_seg,484,242,human,100.0,head (484),collection_protocol (308); study_text_only (172); tag_only (4),0,0
+cmb_brca,379,19,human,88.7,breast (141); abdomen (88); spine (85); <none> (43); head (13); pelvis (9),tag_and_study_agree (230); study_text_only (65); none (43); series_text_corroborated (34); tag_only (7),1,43
+prostate_diagnosis,368,92,human,100.0,pelvis (368),tag_and_study_agree (368),0,0
+cptac_pda,365,17,human,100.0,abdomen (365),tag_and_study_agree (268); study_text_only (45); series_text_corroborated (32); tag_only (20),0,0
+gbm_dsc_mri_dro,364,3,synthetic,0.0,<none> (364),none (364),0,0
+prostate_fused_mri_pathology,324,28,human,100.0,pelvis (324),tag_and_study_agree (316); series_text_corroborated (8),0,0
+qin_breast,316,41,human,100.0,breast (316),tag_and_study_agree (315); series_text_corroborated (1),0,0
+cmb_lca,288,26,human,100.0,abdomen (159); spine (73); head (21); head; neck (14); pelvis (11); pelvis; lower_limb (10),tag_and_study_agree (193); study_text_only (48); series_text_corroborated (43); tag_and_study_partial (4),0,0
+tcga_blca,287,20,human,91.6,pelvis (246); <none> (24); abdomen (17),study_text_only (233); none (24); constant_tag_only (15); series_text_corroborated (14); series_text_over_context (1),8,24
+mouse_astrocytoma,286,48,mouse,100.0,head (286),tag_and_study_agree (220); tag_only (66),0,0
+tcga_kirp,260,17,human,85.4,abdomen (197); <none> (38); pelvis (25),study_text_only (208); none (38); series_text_corroborated (13); series_text_over_context (1),26,38
+cptac_ccrcc,254,14,human,100.0,abdomen (232); pelvis (22),tag_and_study_agree (88); study_text_only (86); tag_only (45); series_text_corroborated (30); series_text_over_context (5),5,0
+pdmr_521955_158_r4,244,20,mouse,100.0,abdomen (244),constant_tag_only (244),0,0
+qin_breast_02,235,13,human,100.0,breast (235),collection_protocol (235),0,0
+mouse_mammary,205,32,mouse,100.0,abdomen (205),constant_tag_only (205),145,0
+soft_tissue_sarcoma,204,51,human,100.0,limb_unspecified (112); lower_limb (64); pelvis; lower_limb (12); pelvis (8); upper_limb (4); chest (2),constant_tag_only (102); study_text_only (90); series_text_corroborated (10); series_text_only (2),12,0
+pdmr_425362_245_t,190,20,mouse,96.8,abdomen (184); <none> (6),constant_tag_only (184); none (6),0,6
+prostate_mri,182,26,human,100.0,pelvis (182),tag_and_study_agree (182),0,0
+tcga_prad,174,10,human,100.0,pelvis (145); abdomen (29),study_text_only (112); series_text_corroborated (33); series_text_over_context (29),29,0
+pdmr_833975_119_r,160,20,mouse,96.2,abdomen (154); <none> (6),constant_tag_only (154); none (6),0,6
+qin_prostate_repeatability,150,15,human,100.0,pelvis (150),tag_and_study_agree (150),0,0
+pdmr_292921_168_r,142,20,mouse,100.0,abdomen (142),constant_tag_only (142),0,0
+cptac_sar,135,11,human,88.1,lower_limb (63); pelvis (38); upper_limb (18); <none> (16),study_text_only (106); none (16); tag_and_study_agree (13),0,16
+pdmr_bl0293_f563,131,19,mouse,18.3,<none> (107); abdomen (24),none (107); constant_tag_only (24),0,107
+tcga_ucec,108,8,human,100.0,pelvis (69); abdomen (33); lower_limb (6),study_text_only (72); series_text_over_context (22); series_text_corroborated (14),35,0
+varepop_apollo,108,4,human,100.0,abdomen (42); spine (41); upper_limb (10); lower_limb (7); pelvis; lower_limb (6); pelvis (2),tag_and_study_agree (51); study_text_only (41); series_text_corroborated (14); series_text_over_context (2),2,0
+pdmr_997537_175_t,104,24,mouse,100.0,abdomen (104),constant_tag_only (104),0,0
+cmb_pca,101,7,human,100.0,pelvis (56); spine (45),tag_and_study_agree (71); series_text_corroborated (30),0,0
+cptac_cm,78,1,human,100.0,head (78),study_text_only (62); tag_and_study_agree (16),0,0
+acrin_nsclc_fdg_pet,70,5,human,62.9,head (44); <none> (26),study_text_only (35); none (26); tag_and_study_agree (9),0,26
+prostate_3t,64,64,human,100.0,pelvis (64),tag_and_study_agree (64),0,0
+covid_19_ny_sbu,48,4,human,100.0,abdomen (48),tag_and_study_agree (31); series_text_corroborated (9); tag_and_study_partial (8),0,0
+mri_dir,48,9,physical_phantom; synthetic,0.0,<none> (48),none (48),0,0
+rider_phantom_mri,45,10,physical_phantom,0.0,<none> (45),none (45),0,0
+rider_breast_mri,40,5,human,100.0,breast (40),tag_only (40),0,0
+tcga_kich,40,3,human,100.0,abdomen (40),study_text_only (40),0,0
+tcga_read,27,1,human,0.0,<none> (27),none (27),0,27
+nlm_visible_human_project,24,2,human_cadaver,79.2,lower_limb (8); <none> (5); chest (5); neck (3); pelvis (3),series_text_only (19); none (5),0,5
+tcga_ov,23,1,human,21.7,<none> (18); abdomen (5),none (18); series_text_corroborated (5),5,18
+tcga_sarc,20,2,human,100.0,spine (11); lower_limb (9),series_text_corroborated (11); tag_and_study_agree (9),0,0
+cptac_luad,19,2,human,100.0,head (13); spine (6),study_text_only (13); tag_and_study_agree (6),0,0
+cmb_gec,14,1,human,100.0,abdomen (14),tag_only (14),0,0
+cmb_ov,11,1,human,100.0,pelvis (11),study_text_only (11),0,0
+pseudo_phi_dicom_data,10,6,human,100.0,abdomen (4); abdomen; pelvis (4); pelvis (2),series_text_corroborated (8); tag_and_study_partial (2),0,0
+cmb_aml,3,1,human,100.0,head (3),series_text_corroborated (3),0,0
+cmb_mel,1,1,human,100.0,head (1),tag_and_study_agree (1),0,0

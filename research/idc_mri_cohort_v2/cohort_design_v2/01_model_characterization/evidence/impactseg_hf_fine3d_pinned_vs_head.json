@@ -1,0 +1,104 @@
+{
+  "queried_at_utc": "2026-12-11T18:57:05.545041+00:00",
+  "repo": "HCedric/IMPACTSeg",
+  "subfolder": "fine-3d",
+  "rev_a": "21c630b7987c70fac1bd5dd4613f5b3bab56a3d8",
+  "rev_b": "aa935610be8f836e43534da1ec287dfebdd15bdc",
+  "head_sha": "aa935610be8f836e43534da1ec287dfebdd15bdc",
+  "n_files": {
+    "21c630b7987c70fac1bd5dd4613f5b3bab56a3d8": 14,
+    "aa935610be8f836e43534da1ec287dfebdd15bdc": 14
+  },
+  "differences": [
+    {
+      "path": "fine-3d/app.json",
+      "21c630b7987c70fac1bd5dd4613f5b3bab56a3d8": {
+        "oid": "be5fb0ebd582150696804f80f6d0bdc3bbcfb7e5",
+        "lfs_sha256": null,
+        "size": 11885
+      },
+      "aa935610be8f836e43534da1ec287dfebdd15bdc": {
+        "oid": "128227ac2b7e206309858cfc8640c5e4ff014895",
+        "lfs_sha256": null,
+        "size": 11879
+      }
+    }
+  ],
+  "commit_history": [
+    {
+      "id": "aa935610be8f836e43534da1ec287dfebdd15bdc",
+      "date": "2026-12-11T09:02:45.000Z",
+      "title": "Name each app's output after the group its Prediction.yml writes (#3)"
+    },
+    {
+      "id": "21c630b7987c70fac1bd5dd4613f5b3bab56a3d8",
+      "date": "2026-12-02T09:08:49.000Z",
+      "title": "Each app carries its extension's source; coarse becomes coarse-3d (#2)"
+    },
+    {
+      "id": "df0864c82e18a905f50421a4629a8d52bbb7d2d3",
+      "date": "2026-11-30T09:37:16.000Z",
+      "title": "Coarse v2: new 3D weights in the coarse app, new coarse-2.5d app; remove coarsev2/"
+    },
+    {
+      "id": "86138779ce10498ff0b3999de5367924e0663f73",
+      "date": "2026-11-27T12:45:30.000Z",
+      "title": "Delete coarsev2/splits"
+    },
+    {
+      "id": "e839a9e8da4df28fd6e573b02f6adb7f6cf5ed65",
+      "date": "2026-11-27T12:44:26.000Z",
+      "title": "Add coarse v2 models (2.5D and 3D, body-region loss) with README on inference post-processing"
+    },
+    {
+      "id": "41db6a7a3921f12e7f0f298bebabc3e35982f1b9",
+      "date": "2026-11-26T15:04:40.000Z",
+      "title": "Enable IMPACT-Seg uncertainty on KonfAI 1.9.0"
+    },
+    {
+      "id": "26d3c8d0d7f0541a6493d38413db6936cf92f3f3",
+      "date": "2026-11-25T09:01:35.000Z",
+      "title": "Update README.md"
+    },
+    {
+      "id": "a8a95b55050bb7fa217958718022d565b3f2fe2e",
+      "date": "2026-11-25T08:57:22.000Z",
+      "title": "Update README.md"
+    },
+    {
+      "id": "0c3aa26e1b8b5149ae117480048881263a5112ae",
+      "date": "2026-11-24T20:53:04.000Z",
+      "title": "Run the networks as KonfAI apps: fine-3d, fine-2.5d and coarse"
+    },
+    {
+      "id": "095bf409e3fd3e2fb353bed0c75755756f27b562",
+      "date": "2026-11-24T15:50:16.000Z",
+      "title": "Model card: run the networks as KonfAI apps"
+    },
+    {
+      "id": "01132a3cb96784f88fb06996a839092cd9eb4d5c",
+      "date": "2026-11-18T16:17:05.000Z",
+      "title": "Model card: authors, external clinical CBCT, timings, registration, video"
+    },
+    {
+      "id": "bac0d5997a7cc42e03b8909d0dabccb4339a1662",
+      "date": "2026-11-18T16:17:03.000Z",
+      "title": "Add video poster"
+    },
+    {
+      "id": "21bb489657b2fe0525fbc1ed052d35ac342ef489",
+      "date": "2026-11-18T16:17:02.000Z",
+      "title": "Add IMPACT-Seg video"
+    },
+    {
+      "id": "29d3b67337fdc2db35d7bbd7251e89c511b7378d",
+      "date": "2026-10-22T15:36:28.000Z",
+      "title": "IMPACT-Seg pretrained models: 2.5D and 3D (five folds each) and coarse"
+    },
+    {
+      "id": "e4d4fce9291588032983a8bf48fd0b46a2dcf472",
+      "date": "2026-10-22T15:36:14.000Z",
+      "title": "initial commit"
+    }
+  ]
+}

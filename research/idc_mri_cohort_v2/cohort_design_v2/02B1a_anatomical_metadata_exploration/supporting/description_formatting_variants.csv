@@ -1,0 +1,638 @@
+field,normalised_text,n_variants,n_series,variants
+StudyDescription,mri pelvis,8,207,MRI_Pelvis | MRI Pelvis | *MRI - PELVIS | MRI PELVIS | mri_pelvis | MRI_PELVIS ] | MRI-Pelvis | MRI-PELVIS
+StudyDescription,mri abdomen,6,819,MRI_Abdomen | MRI Abdomen | *MRI - ABDOMEN | MRI_ABDOMEN | mri_abdomen | MRI ABDOMEN
+StudyDescription,mrm 6667,6,401,MRM 6667 | MRM/6667 | MRM-6667 | MRM-6667- | MRM - 6667 | MRM  6667
+StudyDescription,mri brain,6,60,MRI_Brain | MRI_brain | MRI_BRAIN | mri_brain | MRI BRAIN | MRI Brain
+StudyDescription,mri breast,5,253,*MRI - BREAST | MRI_BREAST | MRI BREAST | MRI^BREAST | MRI_Breast
+StudyDescription,mri t spine,5,119,MRI_T_Spine | MRI T Spine | MRI_t_spine | MRI_T_spine | MRI_T_spine.
+StudyDescription,contrabreast left,5,103,CONTRABREAST (LEFT) | CONTRABREAST  LEFT | CONTRABREAST LEFT | CONTRABREAST  (LEFT) | contrabreast (LEFT)
+StudyDescription,breast right,4,49,Breast-Right | Breast  Right | BREAST RIGHT | BREAST-RIGHT
+StudyDescription,mri breast bilateral w wo,3,2524,MRI BREAST BILATERAL W/WO | MRI BREAST BILATERAL W & WO | MRI BREAST BILATERAL W/ & WO
+StudyDescription,mri breast bilateral,3,131,"MRI BREAST, BILATERAL | MRI BREAST BILATERAL | MRI Breast Bilateral"
+StudyDescription,mri l spine,3,117,MRI_L_Spine | MRI L Spine | MRI_L_spine
+StudyDescription,rt breast,3,83,RT BREAST | RT  BREAST | RT-BREAST
+StudyDescription,mri pelvis w wo contrast,3,74,MRI_Pelvis_W_WO_Contrast | MRI_PELVIS_W_WO_CONTRAST | MRI PELVIS W WO CONTRAST
+StudyDescription,breast left,3,68,Breast-Left | BREAST LEFT | BREAST-LEFT
+StudyDescription,lt breast,3,56,LT BREAST | LT. BREAST | LT.  BREAST
+StudyDescription,mri abdomen w w o contrast,3,42,"MRI ABDOMEN W&W/O CONTRAST | MRI_Abdomen_w__w_o_Contrast | MRI Abdomen W, W/O Contrast"
+StudyDescription,contra breast left,3,35,CONTRA BREAST (LEFT) | CONTRA BREAST LEFT | CONTRA BREAST(LEFT)
+StudyDescription,breast lesion evaluation,3,29,BREAST^LESION EVALUATION | BREAST^lesion evaluation | breast^lesion evaluation
+StudyDescription,mri lumbar spine,3,23,MRI _LUMBAR_SPINE | mri_lumbar_spine | MRI_Lumbar_spine
+StudyDescription,mr breast wo w cont 6657,3,18,MR BREAST WO/W CONT #6657 | MR BREAST WO/W CONT-6657 | MR BREAST WO/W CONT#6657
+StudyDescription,t7of7 mri iams,3,8,_t7of7_MRI IAMS | _t7of7  MRI IAMS | _t7of7 MRI IAMS
+StudyDescription,orthro sarcoma newest sarcoma hip,2,1444,Orthro-Sarcoma^Newest Sarcoma Hip | Orthro/Sarcoma^Newest Sarcoma Hip
+StudyDescription,mri breast bilateral w w o,2,1005,MRI BREAST BILATERAL W + W/O | MRI BREAST BILATERAL W & W/O
+StudyDescription,breast acrin study,2,609,BREAST^ACRIN STUDY | BREAST ACRIN STUDY
+StudyDescription,mr breast bilat w and w o cont dr,2,390,MR BREAST BILAT W AND W/O CONT-DR | MR BREAST BILAT W AND W-O CONT -DR
+StudyDescription,orthro sarcoma bone tumor,2,389,Orthro-Sarcoma^Bone tumor | Orthro/Sarcoma^Bone tumor
+StudyDescription,breast routine dynamics,2,372,BREAST^ROUTINE DYNAMICS | BREAST^ROUTINE_DYNAMICS
+StudyDescription,mri prostate with and without contrast,2,364,MRI PROSTATE WITH AND WITHOUT CONTRAST | MRI Prostate With and Without Contrast
+StudyDescription,brain brain tumor,2,302,BRAIN^BRAIN TUMOR | BRAIN BRAIN TUMOR
+StudyDescription,breast routine,2,298,BREAST^ROUTINE | BREAST ROUTINE
+StudyDescription,brain brain,2,288,BRAIN^BRAIN | BRAIN BRAIN
+StudyDescription,mri abd wo w,2,263,MRI Abd wo&w | MRI Abd wo+w
+StudyDescription,breast bil tumor ax,2,234,Breast^Bil tumor ax | Breast Bil tumor ax
+StudyDescription,breast lesion,2,234,BREAST^LESION | BREAST LESION
+StudyDescription,acrin6667 research,2,187,ACRIN6667-RESEARCH | ACRIN6667 RESEARCH
+StudyDescription,brain,2,166,BRAIN | brain
+StudyDescription,orthro sarcoma sarcoma hip,2,164,Orthro-Sarcoma^Sarcoma Hip | Orthro/Sarcoma^Sarcoma Hip
+StudyDescription,breast breast mass,2,151,BREAST- BREAST MASS | BREAST^BREAST MASS
+StudyDescription,breast general,2,109,BREAST^GENERAL | breast^general
+StudyDescription,mri abdomen w wo contrast,2,95,MRI_ABDOMEN_W_WO_CONTRAST | MRI ABDOMEN W+WO CONTRAST
+StudyDescription,body breast,2,89,BODY^BREAST | BODY/ BREAST
+StudyDescription,mri breast w w o contrast bilat birad,2,89,MRI Breast w w o Contrast bilat (Birad) | MRI Breast w/w/o Contrast bilat (Birad)
+StudyDescription,mr pelvis with and without contrast,2,88,MR PELVIS WITH AND WITHOUT CONTRAST | MR_PELVIS_WITH_AND_WITHOUT_CONTRAST
+StudyDescription,left breast,2,78,LEFT BREAST | LEFT   BREAST
+StudyDescription,mri spine,2,51,MRI_spine | MRI Spine
+StudyDescription,mri abdomen wwo contrast,2,49,MRI Abdomen WWO Contrast | MRI_ABDOMEN_WWO_CONTRAST
+StudyDescription,mri c spine,2,48,MRI_C_Spine | MRI C Spine
+StudyDescription,mri breast bilateral with and without contrast,2,46,MRI BREAST BILATERAL WITH AND WITHOUT CONTRAST | MRI BREAST BILATERAL - WITH AND WITHOUT CONTRAST
+StudyDescription,mri tspine,2,46,MRI_tspine | MRI_TSpine
+StudyDescription,mr pelvis outside imaging,2,44,"MR PELVIS, OUTSIDE IMAGING | MR PELVIS OUTSIDE IMAGING"
+StudyDescription,mri pelvis wo w,2,44,MRI PELVIS wo&w | MRI PELVIS WO/W
+StudyDescription,mri abdomen with and without contrast,2,42,MRI_ABDOMEN_WITH_AND_WITHOUT_CONTRAST | MRI ABDOMEN WITH AND WITHOUT CONTRAST
+StudyDescription,pelvis pelvis,2,40,PELVIS^PELVIS | PELVIS_PELVIS
+StudyDescription,rt breast study,2,39,RT BREAST STUDY | RT Breast Study
+StudyDescription,acrin 6667 research,2,37,ACRIN 6667 RESEARCH | ACRIN 6667-RESEARCH
+StudyDescription,mri cspine,2,37,MRI_CSpine | MRI_cspine
+StudyDescription,mr breast lt,2,31,MR_BREAST-LT | MR_BREAST-lT
+StudyDescription,mri breast bilateral wo then w contrast,2,31,MRI Breast Bilateral wo then w Contrast | MRI BREAST BILATERAL WO THEN W CONTRAST
+StudyDescription,body breast study left,2,30,BODY/BREAST STUDY LEFT | BODY/BREAST STUDY/LEFT
+StudyDescription,head brain,2,29,HEAD^BRAIN | HEAD^ BRAIN
+StudyDescription,mri rt breast,2,28,MRI RT. BREAST | MRI  RT. BREAST
+StudyDescription,pro bd pelvis w,2,25,PRO/BD Pelvis w | /PRO/BD Pelvis w
+StudyDescription,mri abdomen wo w contrast,2,23,MRI_ABDOMEN_WO_W_CONTRAST | MRI_Abdomen_wo_w_contrast
+StudyDescription,t2of3 mri iams,2,23,_t2of3  MRI IAMS | _t2of3 MRI IAMS
+StudyDescription,6667 contra lateral,2,20,6667 CONTRA LATERAL | 6667 CONTRA-LATERAL
+StudyDescription,mri lt breast,2,18,MRI LT BREAST | MRI LT. BREAST
+StudyDescription,breast research,2,17,breast research | BREAST RESEARCH
+StudyDescription,mri brain w w o contrast,2,15,"MRI, BRAIN W&W/O CONTRAST | MRI_Brain_w__w_o_Contrast"
+StudyDescription,mri thoracic spine with and without contrast,2,15,MRI THORACIC SPINE WITH AND WITHOUT CONTRAST | MRI_THORACIC_SPINE_WITH_AND_WITHOUT_CONTRAST
+StudyDescription,mr abd outside imaging,2,13,"MR ABD, OUTSIDE IMAGING | MR ABD OUTSIDE IMAGING"
+StudyDescription,t6of6 mri iams,2,12,_t6of6  MRI IAMS | _t6of6_MRI IAMS
+StudyDescription,bd pro pelvis w,2,10,BD/PRO Pelvis w | /BD/PRO Pelvis w
+StudyDescription,mr breast wo w cont 6667,2,10,MR BREAST WO/W CONT #6667 | MR BREAST WO/W CONT 6667
+StudyDescription,spine thoracic,2,10,SPINE^THORACIC | Spine_Thoracic
+StudyDescription,t2of3 mri head,2,10,_t2of3  MRI Head | _t2of3  MRI HEAD
+StudyDescription,3607 6657 rt breast wo w cont,2,8,3607 - 6657 RT BREAST WO/W CONT | 3607 6657 RT BREAST WO/W CONT
+StudyDescription,3607 mr breast wo w cont bold,2,8,3607 MR BREAST WO/W CONT & BOLD | 3607 MR BREAST WO/W CONT/BOLD
+StudyDescription,t8of8 mri iams,2,7,_t8of8_MRI IAMS | _t8of8  MRI IAMS
+StudyDescription,mr lt breast wo w cont 6667,2,6,MR LT BREAST WO/W CONT 6667 | MR LT BREAST WO/W CONT/6667
+StudyDescription,t1of6 external images for pacs,2,6,_t1of6  External Images for PACS | _t1of6 External Images for PACS
+StudyDescription,t5of5 mri iams,2,5,_t5of5  MRI IAMS | _t5of5_MRI IAMS
+StudyDescription,b mri thigh c left,2,4,B  MRI THIGH C- LEFT | B MRI THIGH C+- LEFT
+StudyDescription,mr rt breast wo w cont 6667,2,4,MR RT BREAST WO/W CONT 6667 | MR RT BREAST WO/W CONT/6667
+StudyDescription,mri rt thigh,2,4,MRI RT THIGH | MRI-RT THIGH
+StudyDescription,outside film review abdominal mri,2,3,OUTSIDE FILM REVIEW-ABDOMINAL MRI | OUTSIDE FILM REVIEW_ABDOMINAL MRI
+StudyDescription,t8of8 mri head,2,3,_t8of8_MRI HEAD | _t8of8  MRI Head
+StudyDescription,t1of6 mri iams,2,2,_t1of6  MRI IAMS | _t1of6 MRI IAMS
+StudyDescription,t4of5 mri head,2,2,_t4of5  MRI Head | _t4of5 MRI Head
+SeriesDescription,ax t1,9,823,ax t1 | Ax T1 | AX T1 | AX_T1 | Ax_T1 | AX  T1 | _AX_T1 | ax/ t1
+SeriesDescription,3 plane loc,9,178,3 plane loc | 3-PLANE LOC | 3 PLANE LOC | 3_PLANE_LOC | 3 Plane Loc. | 3-Plane Loc | 3_plane_loc | 3-Plane loc
+SeriesDescription,ax spgr,7,46,Ax spgr | ax spgr | AX SPGR | ax  spgr | (Ax SPGR) | Ax/spgr | Ax_SPGR
+SeriesDescription,ax t2 frfse,6,56,AX T2 FRFSE | Ax T2 frFSE | Ax T2 FRFSE | AX T2  frfse | Ax T2 FrFSE | Ax_T2_FRFSE
+SeriesDescription,ax t1 pre,6,20,AX T1 PRE | ax t1 pre | Ax T1 Pre | Ax T1 PRE | AX_T1_PRE | Ax T1  PRE
+SeriesDescription,ax t1 fs post,6,14,AX T1 FS POST | AX T1 FS Post | Ax T1 FS POST | Ax T1 FS Post | Ax T1 Fs Post | Ax_T1_FS_POST
+SeriesDescription,t2 tse sag,5,405,t2_tse_sag | T2 TSE sag | T2_TSE_SAG | T2 TSE SAG | T2_tse_SAG
+SeriesDescription,ax stir,5,140,AX STIR | AX  STIR | Ax STIR | AX_STIR | ax STIR
+SeriesDescription,ax t2,5,126,AX T2 | Ax T2 | AX_T2 | ax t2 | ax_t2
+SeriesDescription,cor loc,5,80,cor loc | COR  LOC | COR LOC | COR_LOC | Cor LOC
+SeriesDescription,3 plane localizer,5,77,3-PLANE LOCALIZER | 3 PLANE LOCALIZER | 3 plane localizer | 3-Plane Localizer | 3-plane Localizer
+SeriesDescription,cor ssfse,5,43,cor ssfse | COR SSFSE | COR_SSFSE | Cor ssfse | Cor_SSFSE
+SeriesDescription,sag 3d spgr post gad 2,5,39,SAG 3D SPGR POST GAD #2 | SAG 3D SPGR POST GAD 2 | SAG 3D SPGR POST GAD # 2 | SAG 3D SPGR POST GAD  #2 | SAG 3D SPGR POST GAD -#2
+SeriesDescription,post contrast t1 fl3d tra,5,29,POST contrast T1 FL3D TRA | post contrast T1 FL3D TRA | Post contrast T1 FL3D TRA | pOST contrast T1 FL3D TRA | post  contrast T1 FL3D TRA
+SeriesDescription,sag t1 fs post,5,13,SAG T1 FS POST | SAG T1 FS Post | SAG_T1_FS_POST | Sag T1 FS POST | Sag T1 FS Post
+SeriesDescription,localizer bh,5,10,localizer_BH | LOCALIZER BH | LOCALIZER- BH | LOCALIZER-BH | localizer BH
+SeriesDescription,ax lava pre,5,9,Ax LAVA /pre | Ax LAVA PRE | AX LAVA  PRE | Ax Lava PRE | Ax_LAVA_PRE
+SeriesDescription,combined mip,5,9,COMBINED MIP | combined mip | Combined MIP | combined MIP | combined Mip
+SeriesDescription,sag t2,4,99,SAG T2 | Sag T2 | SAG_T2 | sag_t2
+SeriesDescription,cor t2,4,84,COR T2 | Cor T2 | COR_T2 | cor_t2
+SeriesDescription,sag t1,4,69,SAG T1 | Sag T1 | SAG_T1 | _SAG_T1
+SeriesDescription,ax t2 fs,4,41,AX T2 FS | AX_T2_FS | Ax T2 FS | Ax_T2_FS
+SeriesDescription,sag stir,4,40,SAG STIR | Sag STIR | SAG_STIR | Sag Stir
+SeriesDescription,sag 3d spgr post gad 1,4,31,SAG 3D SPGR POST GAD #1 | SAG 3D SPGR POST GAD 1 | SAG 3D SPGR POST GAD  #1 | SAG 3D SPGR POST GAD # 1
+SeriesDescription,asset cal,4,29,ASSET CAL | Asset cal | ASSET cal | asset cal
+SeriesDescription,ax vibrant pre,4,29,AX VIBRANT PRE | AX VIBRANT-Pre | Ax Vibrant PRE | Ax VIBRANT PRE
+SeriesDescription,ispy2 dynamics,4,22,ISPY2: DYNAMICS | ISPY2: dynamics | ISPY2: Dynamics | ISPY2: DYNAMICS.
+SeriesDescription,sag reformat,4,17,SAG REFORMAT | sag reformat | Sag Reformat | Sag reformat
+SeriesDescription,sag t1 fse,4,17,Sag T1 FSE | SAG  T1 FSE | SAG T1 FSE | Sag_T1_FSE
+SeriesDescription,ax in out phase,4,14,AX IN/OUT PHASE | AX_IN_OUT_PHASE | AX IN OUT PHASE | ax in/out phase
+SeriesDescription,stir cor,4,13,STIR COR | STIR_COR | STIR Cor | stir cor
+SeriesDescription,3 plane loc bh,4,9,3 plane Loc BH | 3_plane_Loc_BH | 3 PLANE LOC-BH | 3_PLANE_LOC_BH
+SeriesDescription,t2 ax,4,9,T2 AX | T2_AX | T2 Ax | T2_Ax
+SeriesDescription,ax t1 fs,4,8,AX T1 FS | AX_T1_FS | AX_T1_fs | Ax_T1_FS
+SeriesDescription,water ax lava flex pre,4,7,WATER: Ax LAVA-Flex PRE | WATER: Ax LAVA-Flex pre | WATER_Ax_LAVA_Flex_PRE | WATER_Ax_LAVA_Flex_PRE_
+SeriesDescription,inphase ax lava flex pre,4,6,InPhase: Ax LAVA-Flex PRE | InPhase: Ax LAVA-Flex pre | InPhase_Ax_LAVA_Flex_PRE | InPhase_Ax_LAVA_Flex_PRE_
+SeriesDescription,outphase ax lava flex pre,4,6,OutPhase: Ax LAVA-Flex PRE | OutPhase: Ax LAVA-Flex pre | OutPhase_Ax_LAVA_Flex_PRE | OutPhase_Ax_LAVA_Flex_PRE_
+SeriesDescription,ax 2d fiesta,4,5,AX 2D FIESTA | AX_2D_FIESTA | Ax 2D FIESTA | Ax_2D_FIESTA
+SeriesDescription,ax 2d fiesta fatsat,4,5,Ax 2D FIESTA FATSAT | AX  2D FIESTA FatSat | AX 2D FIESTA FatSat | Ax_2D_FIESTA_FatSat
+SeriesDescription,cor t2 haste bh,4,5,COR T2 HASTE (BH) | COR T2 HASTE BH | COR_T2_haste_bh | cor_t2_haste_bh
+SeriesDescription,localizer fb,4,4,LOCALIZER FB | LOCALIZER-FB | localizer FB | localizer_FB
+SeriesDescription,t2 cor iams,4,4,_T2_COR IAMS | _T2_Cor IAMs | _T2_Cor Iams | _T2_cor iams
+SeriesDescription,ax sen vibrant f c,3,801,AX Sen Vibrant+f +C | AX Sen Vibrant +F+C | AX Sen Vibrant +F+c
+SeriesDescription,registered ax sen vibrant f c,3,801,Registered AX Sen Vibrant+f +C | Registered AX Sen Vibrant +F+C | Registered AX Sen Vibrant +F+c
+SeriesDescription,localizer,3,499,localizer | Localizer | LOCALIZER
+SeriesDescription,t2 tse tra,3,460,t2_tse_tra | T2_tse_tra | t2_tse__tra_
+SeriesDescription,t2 tse cor,3,387,t2_tse_cor | T2 TSE cor | t2_tse cor
+SeriesDescription,loc,3,107,LOC | loc | Loc
+SeriesDescription,asset calibration,3,69,ASSET CALIBRATION | ASSET calibration | (ASSET calibration)
+SeriesDescription,apparent diffusion coefficient mm2 s,3,68,Apparent Diffusion Coefficient (mm2/s) | Apparent_Diffusion_Coefficient_mm2_s_ | Apparent Diffusion Coefficient (mm²/s)
+SeriesDescription,axial t1,3,51,AXIAL T1 | Axial T1 | axial T1
+SeriesDescription,sag fse t2,3,48,SAG FSE T2 | Sag FSE T2 | SAG  FSE T2
+SeriesDescription,ax fse t1,3,36,AX FSE T1 | ax FSE T1 | ax fse t1
+SeriesDescription,rt breast,3,36,Rt BREAST | RT BREAST | Rt Breast
+SeriesDescription,sag t2 frfse,3,34,SAG T2 FRFSE | Sag T2 frFSE | Sag T2 FRFSE
+SeriesDescription,t1 tse tra,3,34,t1_tse_tra | T1_Tse_TRA | t1_tse_tra_
+SeriesDescription,ispy2 3 plane loc,3,29,ISPY2: 3 plane loc | ISPY2: 3 PLANE LOC | ISPY2: 3 Plane Loc
+SeriesDescription,ax t1 c,3,26,ax t1 +c | AX T1+C | Ax T1 +C
+SeriesDescription,ax fse t2,3,23,AX FSE T2 | ax FSE T2 | ax fse t2
+SeriesDescription,sub 1,3,22,SUB 1 | sub 1 | SUB_1
+SeriesDescription,sub 2,3,22,SUB 2 | sub 2 | SUB_2
+SeriesDescription,sub 3,3,22,SUB 3 | sub 3 | SUB_3
+SeriesDescription,3 pl t2 fgre s,3,20,3-pl T2* FGRE S | 3_pl_T2_FGRE_S | 3 pl T2* FGRE S
+SeriesDescription,lava pre,3,20,lava pre | Lava pre | (lava pre)
+SeriesDescription,ax t1 post processed captk,3,19,AX T1 POST: Processed_CaPTk | AX T1  POST : Processed_CaPTk | Ax T1 Post: Processed_CaPTk
+SeriesDescription,t1 right breast post delay,3,18,T1 right breast post delay | T1 right breast post  delay | T1 right breast post DELAY
+SeriesDescription,ispy2 2 3 plane scout,3,17,ISPY2: #2_3 Plane Scout | ISPY2: #2-3 Plane Scout | ISPY2: #2 -3 Plane Scout
+SeriesDescription,stir sag,3,17,STIR SAG | stir sag | STIR_SAG
+SeriesDescription,cor t1,3,16,COR T1 | COR_T1 | Cor T1
+SeriesDescription,t1 ax,3,14,T1 AX | T1 Ax | T1_AX
+SeriesDescription,t1 sag fs post,3,14,T1 SAG FS POST | T1 SAG fs post | T1 SAG FS Post
+SeriesDescription,mip,3,13,MIP | MIP. | mip
+SeriesDescription,sub,3,13,SUB | sub | SUB_
+SeriesDescription,3dfse,3,11,3DFSE | 3dFSE | 3dfse
+SeriesDescription,ax vibrant post,3,11,Ax Vibrant POST | Ax Vibrant Post | Ax Vibrant post
+SeriesDescription,sag left post gad 1,3,9,SAG  LEFT  POST GAD #1 | SAG LEFT POST GAD #1 | SAG  LEFT POST GAD #1
+SeriesDescription,sag left post gad 2,3,9,SAG  LEFT  POST GAD #2 | SAG  LEFT POST GAD #2 | SAG LEFT POST GAD #2
+SeriesDescription,cor mpr,3,8,COR MPR | COR_MPR | COR/MPR
+SeriesDescription,mip ax,3,8,MIP ax | MIP AX | mip ax
+SeriesDescription,sag t2 fs,3,8,SAG T2 FS | SAG_T2_FS | Sag T2 FS
+SeriesDescription,slope bilat,3,8,SLOPE BILAT | SLOPE_bilat | slope bilat
+SeriesDescription,t2 ax fs,3,8,T2 AX FS | T2 Ax FS | T2_AX_FS
+SeriesDescription,3d spgr pre,3,7,3D SPGR  PRE | 3D SPGR PRE | 3d SPGR PRE
+SeriesDescription,bilateral sub mip,3,7,Bilateral Sub MIP | Bilateral  Sub MIP | Bilateral SUB MIP
+SeriesDescription,cor t2 ssfse bh,3,7,Cor T2 SSFSE BH | Cor_T2_SSFSE_BH | COR_T2_SSFSE_BH
+SeriesDescription,ispy2 dynamic,3,7,ISPY2: DYNAMIC | ISPY2: Dynamic | ISPY2: dynamic
+SeriesDescription,ax dwi,3,6,AX DWI | Ax DWI | AX_DWI
+SeriesDescription,axial t1 research,3,6,Axial T1 - RESEARCH | AXIAL  T1- RESEARCH | AXIAL T1 - RESEARCH
+SeriesDescription,cor t2 ssfse bh asset,3,6,Cor T2 SSFSE BH ASSET | COR T2 SSFSE BH ASSET | COR_T2_SSFSE_BH_ASSET
+SeriesDescription,diffusion,3,6,(diffusion) | DIFFUSION | diffusion
+SeriesDescription,slope left 1,3,6,SLOPE_LEFT 1 | SLOPE LEFT #1 | SLOPE LEFT 1
+SeriesDescription,t1 axial,3,6,T1 AXIAL | T1 Axial | _T1_axial
+SeriesDescription,asset calib,3,5,ASSET Calib | ASSET CALIB. | asset calib
+SeriesDescription,ax t1 upper,3,5,AX T1 UPPER | Ax T1 UPPER | Ax T1 upper
+SeriesDescription,lt sag fse t2 fs,3,5,LT SAG FSE T2 FS | LT Sag FSE T2 FS | Lt  Sag FSE T2 -fs
+SeriesDescription,slope left 2,3,5,SLOPE LEFT #2 | SLOPE_LEFT 2 | SLOPE LEFT 2
+SeriesDescription,1 min,3,4,1 min | 1 MIN | 1 MIN.
+SeriesDescription,ax frfse t2 perp,3,4,AX frFSE T2 PERP | AX  frFSE T2 PERP | AX_frFSE_T2_PERP
+SeriesDescription,ax lava,3,4,AX LAVA | Ax LAVA | ax lava
+SeriesDescription,ax spgr pelvis,3,4,Ax spgr pelvis | (Ax spgr pelvis) | Ax spgr/pelvis
+SeriesDescription,ax vibe pre,3,4,AX_VIBE_PRE | AX VIBE PRE | AX VIBE_Pre
+SeriesDescription,cor ssfse bh,3,4,Cor SSFSE BH | COR SSFSE  BH | cor ssfse-BH
+SeriesDescription,cor t1 fse,3,4,COR T1 FSE | COR  T1 FSE | Cor_T1_FSE
+SeriesDescription,in out phase ax,3,4,IN OUT PHASE AX | IN_OUT_PHASE_AX | In_out_Phase_Ax
+SeriesDescription,sag right post 1,3,4,SAG RIGHT POST #1 | SAG RIGHT POST # 1 | SAG RIGHT POST 1
+SeriesDescription,sag right post 2,3,4,SAG RIGHT POST #2 | SAG RIGHT POST # 2 | SAG RIGHT POST 2
+SeriesDescription,3 plane loc pelvis,3,3,3 plane loc PELVIS | 3 plane loc pelvis | 3-Plane Loc**Pelvis**
+SeriesDescription,6 min gad sub rt breast,3,3,6 MIN  GAD SUB RT BREAST | 6 MIN GAD SUB RT  BREAST | 6 MIN GAD SUB RT BREAST
+SeriesDescription,ax diffusion adc,3,3,AX DIFFUSION_ADC | AX Diffusion _ADC | AX_DIFFUSION_ADC
+SeriesDescription,ax lava post,3,3,Ax LAVA /pOST | Ax LAVA POST | Ax Lava POST
+SeriesDescription,ax lava post 5 min,3,3,Ax LAVA POST 5 MIN | Ax_LAVA_POST_5_MIN | Ax_LAVA_POST_5_min
+SeriesDescription,ax ssfse bh,3,3,AX SSFSE BH | Ax SSFSE BH | Ax_SSFSE_BH
+SeriesDescription,ax t2 fs bh,3,3,AX T2 FS BH | AX_T2_FS_BH | ax_t2_fs_bh
+SeriesDescription,ax t2 haste,3,3,AX T2 HASTE | AX_T2_HASTE | ax_t2_haste
+SeriesDescription,b 800,3,3,B_800 | b-800 | b=800
+SeriesDescription,cor 2d fiesta,3,3,COR_2D_FIESTA | Cor 2D FIESTA | Cor_2D_FIESTA
+SeriesDescription,cor t1 fs c,3,3,COR T1 FS +C | COR_T1_FS+C | Cor T1 fs +C
+SeriesDescription,cor t1 pelvis,3,3,COR_T1_PELVIS | Cor T1 PELVIS | Cor T1 pelvis
+SeriesDescription,rt ir spgr sag c,3,3,RT IR-SPGR SAG +C | RT IR-SPGR SAG+C | RT IR-SPGR SAG+c
+SeriesDescription,water cor lava flex,3,3,WATER: COR LAVA-Flex | WATER_Cor_LAVA_FLEX | WATER_Cor_LAVA_Flex
+SeriesDescription,ispy2 water t2fseidealarc bp,2,739,ISPY2: WATER:T2fseidealarc_BP | ISPY2: Water:T2fseidealarc_BP
+SeriesDescription,ax t2 fse,2,635,Ax T2 FSE | AX T2 FSE
+SeriesDescription,ispy2 ax t2 fse bilateral pre,2,513,ISPY2: AX T2 FSE BILATERAL PRE | ISPY2: Ax T2 FSE BILATERAL PRE
+SeriesDescription,ispy2 ph1 ax dyn mp 326 2 4 62 no delay,2,504,ISPY2: Ph1/Ax dyn mp 326 2.4 62 NO DELAY | ISPY2: Ph1/AX DYN MP 326 2.4 62 NO DELAY
+SeriesDescription,ispy2 ph2 ax dyn mp 326 2 4 62 no delay,2,504,ISPY2: Ph2/Ax dyn mp 326 2.4 62 NO DELAY | ISPY2: Ph2/AX DYN MP 326 2.4 62 NO DELAY
+SeriesDescription,ispy2 ph3 ax dyn mp 326 2 4 62 no delay,2,504,ISPY2: Ph3/Ax dyn mp 326 2.4 62 NO DELAY | ISPY2: Ph3/AX DYN MP 326 2.4 62 NO DELAY
+SeriesDescription,ispy2 ph4 ax dyn mp 326 2 4 62 no delay,2,504,ISPY2: Ph4/Ax dyn mp 326 2.4 62 NO DELAY | ISPY2: Ph4/AX DYN MP 326 2.4 62 NO DELAY
+SeriesDescription,ispy2 ax dyn mp 326 2 4 62 no delay,2,503,ISPY2: Ax dyn mp 326 2.4 62 NO DELAY | ISPY2: AX DYN MP 326 2.4 62 NO DELAY
+SeriesDescription,ispy2 ph5 ax dyn mp 326 2 4 62 no delay,2,496,ISPY2: Ph5/Ax dyn mp 326 2.4 62 NO DELAY | ISPY2: Ph5/AX DYN MP 326 2.4 62 NO DELAY
+SeriesDescription,ispy2 fat t2fseidealarc bp,2,360,ISPY2: Fat:T2fseidealarc_BP | ISPY2: FAT:T2fseidealarc_BP
+SeriesDescription,t1 axial processed captk,2,339,t1 axial: Processed_CaPTk | T1 AXIAL: Processed_CaPTk
+SeriesDescription,average,2,316,Average | AVERAGE
+SeriesDescription,ax dyn pre,2,293,ax dyn pre | *AX DYN  PRE
+SeriesDescription,acrin 6657 fl3d t1 sag ca,2,218,ACRIN_6657/FL3D_T1_SAG_CA_ | ACRIN_6657/FL3D_T1_SAG_CA
+SeriesDescription,ispy2 water ideal,2,196,ISPY2: WATER:IDEAL | ISPY2: WATER: IDEAL
+SeriesDescription,ispy2 inphase product ideal t2fse asset no np,2,195,ISPY2: InPhase: product:(IDEAL) T2FSE+ASSET no NP | ISPY2: InPhase:product:(IDEAL) T2FSE+ASSET no NP
+SeriesDescription,ispy2 water product ideal t2fse asset no np,2,195,ISPY2: WATER: product:(IDEAL) T2FSE+ASSET no NP | ISPY2: WATER:product:(IDEAL) T2FSE+ASSET no NP
+SeriesDescription,ispy2 fat ideal,2,194,ISPY2: FAT:IDEAL | ISPY2: FAT: IDEAL
+SeriesDescription,ispy2 fat product ideal t2fse asset no np,2,192,ISPY2: FAT: product:(IDEAL) T2FSE+ASSET no NP | ISPY2: FAT:product:(IDEAL) T2FSE+ASSET no NP
+SeriesDescription,ispy2 ax vibrant series,2,163,ISPY2: AX VIBRANT-SERIES | ISPY2: AX VIBRANT-Series
+SeriesDescription,ispy2 ph1 ax vibrant series,2,163,ISPY2: Ph1/AX VIBRANT-SERIES | ISPY2: Ph1/AX VIBRANT-Series
+SeriesDescription,ispy2 ph2 ax vibrant series,2,163,ISPY2: Ph2/AX VIBRANT-SERIES | ISPY2: Ph2/AX VIBRANT-Series
+SeriesDescription,ispy2 ph3 ax vibrant series,2,163,ISPY2: Ph3/AX VIBRANT-SERIES | ISPY2: Ph3/AX VIBRANT-Series
+SeriesDescription,ispy2 ph5 ax vibrant series,2,163,ISPY2: Ph5/AX VIBRANT-SERIES | ISPY2: Ph5/AX VIBRANT-Series
+SeriesDescription,ispy2 ph6 ax vibrant series,2,163,ISPY2: Ph6/AX VIBRANT-SERIES | ISPY2: Ph6/AX VIBRANT-Series
+SeriesDescription,ispy2 ph7 ax vibrant series,2,163,ISPY2: Ph7/AX VIBRANT-SERIES | ISPY2: Ph7/AX VIBRANT-Series
+SeriesDescription,ispy2 ph4 ax vibrant series,2,162,ISPY2: Ph4/AX VIBRANT-SERIES | ISPY2: Ph4/AX VIBRANT-Series
+SeriesDescription,acrin 6698 ax t2 dwi bilateral pre b 800,2,133,ACRIN-6698: Ax T2 DWI BILATERAL PRE b-800 | ACRIN-6698: AX T2 DWI BILATERAL PRE B-800
+SeriesDescription,breast nci 6667 dyn,2,130,Breast     NCI-6667 dyn | Breast     NCI-6667 DYN
+SeriesDescription,ax vibrant multiphase,2,117,Ax Vibrant MultiPhase | Ax Vibrant MULTIPHASE
+SeriesDescription,ispy2 ax vibrant,2,97,ISPY2: AX VIBRANT | ISPY2: Ax Vibrant
+SeriesDescription,ispy2 t2w spair,2,94,ISPY2: T2W_SPAIR | ISPY2: T2W SPAIR
+SeriesDescription,lt ir spgr sag,2,91,LT IR-SPGR SAG | LT IR-SPGR-SAG
+SeriesDescription,ispy2 scout,2,90,ISPY2: SCOUT | ISPY2: Scout
+SeriesDescription,ispy2 t2w spair dc,2,86,ISPY2: T2W SPAIR DC | ISPY2: T2W_SPAIR DC
+SeriesDescription,survey,2,85,SURVEY | Survey
+SeriesDescription,lt ir spgr sag pe1,2,81,LT IR-SPGR SAG: PE1 | LT IR-SPGR-SAG: PE1
+SeriesDescription,lt ir spgr sag ser,2,81,LT IR-SPGR SAG: SER | LT IR-SPGR-SAG: SER
+SeriesDescription,sagittal 2dfse with fat supp,2,77,Sagittal-2DFSE with fat/supp. | Sagittal-2DFSE with fat/supp?
+SeriesDescription,ax t2 processed captk,2,75,AX T2 : Processed_CaPTk | ax t2 : Processed_CaPTk
+SeriesDescription,sag t2 left,2,75,SAG T2 LEFT | SAG T2  LEFT
+SeriesDescription,sag fse t2 fat sat,2,68,SAG FSE T2 FAT SAT | SAG FSE T2-FAT SAT
+SeriesDescription,t2 spc rst axial prostate,2,68,t2_spc_rst_axial_Prostate | t2_spc_rst_axial _Prostate
+SeriesDescription,dynamic,2,67,dynamic | DYNAMIC
+SeriesDescription,sag loc,2,63,SAG LOC | sag loc
+SeriesDescription,stir ax,2,61,STIR AX | stir ax
+SeriesDescription,ax t1 pre processed captk,2,60,AX T1 PRE : Processed_CaPTk | Ax T1 Pre : Processed_CaPTk
+SeriesDescription,ispy2 fse ir t2alternate,2,60,ISPY2: FSE IR T2alternate | ISPY2: FSE-IR/T2alternate
+SeriesDescription,nci 6667 dy,2,60,NCI-6667 dy | NCI-6667 DY
+SeriesDescription,snci 6667 dy,2,53,SNCI-6667 dy | SNCI-6667 DY
+SeriesDescription,t1 right breast post,2,53,T1 right breast post | T1 right breast  post
+SeriesDescription,fl2d1,2,52,fl2d1 | *fl2d1
+SeriesDescription,penn lesion1 t2 tse11 sag,2,50,Penn-Lesion1/T2-TSE11-SAG | Penn-Lesion1/T2_TSE11_SAG
+SeriesDescription,axial t2,2,48,AXIAL T2 | Axial T2
+SeriesDescription,ispy2 384 256 100sec dyn 3dfgre,2,45,ISPY2: 384/256_100sec_Dyn.3Dfgre | ISPY2: 384//256_100sec_Dyn.3Dfgre
+SeriesDescription,ax 3d fs post dynamic,2,44,AX  3D  FS  POST DYNAMIC | AX 3D FS POST DYNAMIC-
+SeriesDescription,6657 breastset2fssag1b,2,43,#6657 BreasTSET2FSSAG1B | #6657 BreasTSET2FSSAG1b
+SeriesDescription,sag t1 pre,2,42,SAG T1 (PRE) | SAG T1 PRE
+SeriesDescription,t1 fl3d tra dynaviews spair 1 1,2,40,t1_fl3d_tra_dynaVIEWS_spair_1+1 | t1_fl3d_tra_dynaVIEWS_ SPAIR 1+1
+SeriesDescription,apparent diffusion coefficient mm s,2,36,Apparent Diffusion Coefficient (mm?/s) | Apparent_Diffusion_Coefficient_mm_s_
+SeriesDescription,ax flair processed captk,2,36,AX FLAIR: Processed_CaPTk | AX  FLAIR : Processed_CaPTk
+SeriesDescription,axial t2 fat sat,2,35,AXIAL T2 FAT SAT | Axial T2 fat sat
+SeriesDescription,3d spgr post,2,33,3D SPGR POST | 3D SPGR  POST
+SeriesDescription,bilat ax post gad,2,33,BILAT AX  POST GAD | BILAT AX POST GAD
+SeriesDescription,lt sag t1,2,32,LT Sag T1 | LT SAG T1
+SeriesDescription,3plane loc,2,30,3Plane Loc | 3Plane_Loc
+SeriesDescription,pre contrast t1 fl3d tra,2,29,pre contrast T1 FL3D TRA | PRE contrast T1 FL3D TRA
+SeriesDescription,sag diffusion,2,29,sag diffusion | Sag diffusion
+SeriesDescription,sag diffusion adc,2,29,sag diffusion_ADC | Sag diffusion_ADC
+SeriesDescription,sag right post gad,2,29,SAG RIGHT POST GAD | SAG  RIGHT  POST GAD
+SeriesDescription,t1 tse sag,2,29,t1_tse_sag | T1_Tse_SAG
+SeriesDescription,bilat ax pre gad,2,28,BILAT AX PRE GAD | BILAT AX  PRE GAD
+SeriesDescription,sag t1 right pre gad,2,28,SAG T1  RIGHT PRE GAD | SAG T1 RIGHT PRE GAD
+SeriesDescription,scout,2,28,SCOUT | scout
+SeriesDescription,axial localizer,2,27,AXIAL LOCALIZER | axial localizer
+SeriesDescription,lt breast,2,27,Lt Breast | LT BREAST
+SeriesDescription,sag t1 left pre gad,2,27,SAG T1  LEFT PRE GAD | SAG T1 LEFT PRE GAD
+SeriesDescription,ispy2 fat t2f seidealarc bp,2,26,ISPY2: FAT:T2f seidealarc_BP | ISPY2: Fat:T2f seidealarc_BP
+SeriesDescription,rt sag t1,2,26,RT Sag T1 | RT SAG T1
+SeriesDescription,sag left post gad,2,26,SAG  LEFT  POST GAD | SAG  LEFT POST GAD
+SeriesDescription,ax t1 tse,2,25,ax t1 tse | AX T1 TSE
+SeriesDescription,axial t1 post,2,25,Axial T1 post | AXIAL T1 POST
+SeriesDescription,ispy2 fieldmap t2f seidealarc bp,2,25,ISPY2: FieldMap:T2f seidealarc_BP | ISPY2: Fieldmap:T2f seidealarc_BP
+SeriesDescription,ispy2 water t2f seidealarc bp,2,25,ISPY2: Water:T2f seidealarc_BP | ISPY2: WATER:T2f seidealarc_BP
+SeriesDescription,sag right post,2,25,SAG RIGHT POST | SAG  RIGHT  POST
+SeriesDescription,sagittal localizer,2,25,SAGITTAL  LOCALIZER | sagittal localizer
+SeriesDescription,3d,2,24,3D | 3D_
+SeriesDescription,exponential apparent diffusion coefficient,2,24,Exponential Apparent Diffusion Coefficient | Exponential_Apparent_Diffusion_Coefficient
+SeriesDescription,ax 3d t1 post,2,23,Ax 3D T1 POST | Ax 3D T1 Post
+SeriesDescription,ax 3d t1 pre,2,23,Ax 3D T1 PRE | Ax 3D T1 Pre
+SeriesDescription,bilat ax post,2,23,BILAT AX  POST | BILAT AX POST
+SeriesDescription,phase 2,2,23,PHASE 2 | phase 2
+SeriesDescription,t2 t2 3d drive ax,2,22,_T2_T2_3D_DRIVE AX | _T2_T2 3D DRIVE AX
+SeriesDescription,3 pl loc,2,21,3 PL LOC | 3-pl LOC
+SeriesDescription,axial 2d post fs opt,2,21,axial 2D post fs(opt) | AXIAL 2D POST(FS) OPT.
+SeriesDescription,cor t2 frfse,2,21,COR T2 FRFSE | Cor T2 FRFSE
+SeriesDescription,se2d1,2,21,*se2d1 | se2d1
+SeriesDescription,t1 sag,2,21,T1 SAG | T1 Sag
+SeriesDescription,tse2d1 13,2,21,*tse2d1_13 | tse2d1_13
+SeriesDescription,phase 1,2,20,PHASE 1 | phase 1
+SeriesDescription,phase 3,2,20,PHASE 3 | phase 3
+SeriesDescription,lava post,2,19,lava post | (lava post)
+SeriesDescription,t2 sag,2,19,T2 SAG | T2 Sag
+SeriesDescription,t2 tse tra spair,2,18,t2_tse_tra SPAIR | t2_tse_tra_spair
+SeriesDescription,sag reform,2,17,SAG REFORM | sag reform
+SeriesDescription,sag vibrant pre,2,17,Sag Vibrant Pre | SAG Vibrant Pre
+SeriesDescription,t2 t2 3d drive,2,17,_T2_T2_3D_DRIVE | _T2_T2 3D DRIVE
+SeriesDescription,ispy2 fieldmap t2fseidealarc bp,2,16,ISPY2: FieldMap:T2fseidealarc_BP | ISPY2: Fieldmap:T2fseidealarc_BP
+SeriesDescription,t1,2,16,T1 | t1
+SeriesDescription,axial bilat dwssfse tensor,2,15,Axial-Bilat/Dwssfse Tensor | Axial/Bilat/Dwssfse Tensor
+SeriesDescription,t2 fs sag,2,15,T2 FS SAG | T2_FS_SAG
+SeriesDescription,ax dwi b800,2,14,Ax DWI  b800 | Ax DWI B800
+SeriesDescription,ax t2 flair processed captk,2,14,AX T2 FLAIR : Processed_CaPTk | Ax T2 FLAIR : Processed_CaPTk
+SeriesDescription,ax vibe fs pre,2,14,AX VIBE FS PRE | AX  VIBE FS PRE
+SeriesDescription,axial flow sensitive,2,14,Axial flow sensitive | Axial Flow Sensitive
+SeriesDescription,1 min sub,2,13,1 MIN SUB | 1 MIN SUB-
+SeriesDescription,ispy2 water 2 t2fseidealarc bp,2,13,ISPY2: WATER:#2_T2fseidealarc_BP | ISPY2: Water:#2_T2fseidealarc_BP
+SeriesDescription,t1 vibe fs tra p2 320 bh acr,2,13,t1_vibe_fs_tra_p2_320_bh (acr) | t1_vibe_fs_tra_p2_320_bh (ACR)
+SeriesDescription,3plane loc ssfse,2,12,3Plane Loc SSFSE | 3Plane_Loc_ssfse
+SeriesDescription,ax 3d pre,2,12,ax 3d pre | ax 3D pre
+SeriesDescription,axial sub,2,12,AXIAL SUB | Axial SUB_
+SeriesDescription,dadc,2,12,dADC | dadc
+SeriesDescription,ep2d diff b0 100 400 800 adc,2,12,ep2d_diff_b0_100_400_800_ADC | ep2d_diff_b0_100_400_800__ADC
+SeriesDescription,sag t1 post,2,12,SAG T1 POST | SAG T1 Post
+SeriesDescription,subtraction,2,12,SUBTRACTION | subtraction
+SeriesDescription,vibrant,2,12,VIBRANT | vibrant
+SeriesDescription,adc,2,11,_ADC | ADC
+SeriesDescription,ax t2 flair,2,11,AX T2 FLAIR | Ax T2 Flair
+SeriesDescription,brava 1 min,2,11,brava  (1 Min.) | BRAVA--1 MIN
+SeriesDescription,lt ir spgr sag pre post,2,11,LT IR-SPGR SAG PRE/POST | LT IR-SPGR SAG PRE&POST
+SeriesDescription,acrin 6698 2 4bval 100 2 600 4 800 8 t2 2nex edwi,2,10,ACRIN-6698: #2_4bval_100/2_600/4_800/8_T2_2nex_eDWI_ | ACRIN-6698: #2-4bval_100/2_600/4_800/8_T2_2nex_eDWI_
+SeriesDescription,ax 3d fs sub,2,10,AX 3D FS SUB. | AX 3D FS SUB
+SeriesDescription,cor stir,2,10,COR STIR | COR_STIR
+SeriesDescription,cor t1 post,2,10,COR T1 POST | COR_T1_POST
+SeriesDescription,h2d1 154,2,10,*h2d1_154 | h2d1_154
+SeriesDescription,lava arc,2,10,lava arc | (lava arc)
+SeriesDescription,left subtraction,2,10,LEFT SUBTRACTION | left subtraction
+SeriesDescription,lt ir spgr sag pre post pe1,2,10,LT IR-SPGR SAG PRE/POST: PE1 | LT IR-SPGR SAG PRE&POST: PE1
+SeriesDescription,lt ir spgr sag pre post ser,2,10,LT IR-SPGR SAG PRE/POST: SER | LT IR-SPGR SAG PRE&POST: SER
+SeriesDescription,t1 left breast post delay,2,10,T1 left breast post delay | T1 left breast  post delay
+SeriesDescription,bilateral breast,2,9,Bilateral Breast | BILATERAL BREAST
+SeriesDescription,frfse breath hold,2,9,frfse breath hold | (frfse breath hold)
+SeriesDescription,ispy2 dynamic t1 fs,2,9,ISPY2: DYNAMIC T1 FS | ISPY2: dynamic T1 FS
+SeriesDescription,right 2 subtraction,2,9,RIGHT #2 SUBTRACTION | RIGHT #2 subtraction
+SeriesDescription,right subtraction,2,9,RIGHT SUBTRACTION | RIGHT  SUBTRACTION
+SeriesDescription,sag 3d,2,9,sag 3d | Sag 3D
+SeriesDescription,truefisp scout,2,9,Truefisp scout | TRUEFISP_SCOUT
+SeriesDescription,tse2d1rr3,2,9,*tse2d1rr3 | tse2d1rr3
+SeriesDescription,3d spgr lt post,2,8,3D SPGR LT POST | 3D SPGR LT  POST
+SeriesDescription,ax vibrant,2,8,Ax VIBRANT | AX VIBRANT
+SeriesDescription,axial vibe,2,8,AXIAL_VIBE | Axial Vibe
+SeriesDescription,cor t1 fs post,2,8,COR T1 FS POST | Cor T1 FS Post
+SeriesDescription,haste localizer,2,8,HASTE LOCALIZER | haste_localizer
+SeriesDescription,lava3d post,2,8,lava3d post | lava3d POST
+SeriesDescription,rt breast 3dfse,2,8,RT Breast-3DFSE | RT BREAST-3DFSE
+SeriesDescription,sag reform sub,2,8,SAG REFORM SUB | SAG REFORM Sub
+SeriesDescription,sub1,2,8,SUB1 | sub1
+SeriesDescription,t1 axial vibe fs pre,2,8,T1 AXIAL VIBE FS PRE | T1_AXIAL_VIBE_FS_PRE
+SeriesDescription,t1w post contrast t1w pre contrast,2,8,(T1W Post contrast - T1W pre-contrast) | (T1W Post contrast - T1W Pre-contrast)
+SeriesDescription,t2 haste axial,2,8,T2 HASTE AXIAL | T2_HASTE_AXIAL
+SeriesDescription,ax ssfse,2,7,ax ssfse | Ax_SSFSE
+SeriesDescription,ax true t1 fspgr fs,2,7,AX (TRUE) T1 FSPGR FS | AX_TRUE_T1_FSPGR_FS
+SeriesDescription,axial diffusion 1000,2,7,Axial diffusion 1000 | Axial Diffusion 1000
+SeriesDescription,axial diffusion 500,2,7,Axial diffusion 500 | Axial Diffusion 500
+SeriesDescription,bilateral mip,2,7,Bilateral MIP | Bilateral  MIP
+SeriesDescription,breast 3d fs pg,2,7,BREAST 3D FS PG | BREAST 3D FS pg
+SeriesDescription,calibration scan bh,2,7,Calibration Scan BH | Calibration scan BH
+SeriesDescription,dadc map,2,7,dADC Map | dADC MAP
+SeriesDescription,left subtraction 1,2,7,LEFT SUBTRACTION #1 | LEFT SUBTRACTION # 1
+SeriesDescription,left subtraction 2,2,7,LEFT SUBTRACTION #2 | LEFT SUBTRACTION # 2
+SeriesDescription,lt sag mpr,2,7,LT SAG MPR | lt sag mpr
+SeriesDescription,ph1 ax vibrant,2,7,Ph1/Ax VIBRANT | Ph1/AX VIBRANT
+SeriesDescription,rt sag mpr,2,7,RT SAG MPR | rt sag mpr
+SeriesDescription,sag right post gad 1,2,7,SAG RIGHT POST GAD #1 | SAG  RIGHT  POST GAD #1
+SeriesDescription,sag right post gad 2,2,7,SAG RIGHT POST GAD #2 | SAG  RIGHT  POST GAD #2
+SeriesDescription,sag t2 tse,2,7,SAG T2 TSE | Sag_T2_tse
+SeriesDescription,t1 fl3d tra gk v1 gad,2,7,t1_fl3d_tra_gk_v1_gad | t1_fl3d_tra_gk_v1_GAD
+SeriesDescription,ax faststir t2,2,6,Ax FASTSTIR T2 | Ax FastSTIR T2
+SeriesDescription,ax op,2,6,AX OP | AX_OP
+SeriesDescription,ax t2 ssfse bh asset,2,6,AX_T2_SSFSE_BH_ASSET | Ax T2 SSFSE BH ASSET
+SeriesDescription,cor t2 fs,2,6,COR T2 FS | COR_T2_FS
+SeriesDescription,dwi trans adc,2,6,DWI TRANS_ADC | DWI TRANS ADC
+SeriesDescription,dwi trans tracew,2,6,DWI TRANS_TRACEW | DWI TRANS TRACEW
+SeriesDescription,ep2d advdiff 3scan 4bval spair calc bval,2,6,ep2d-advdiff-3Scan-4bval_spair_CALC_BVAL | ep2d-advdiff-3Scan-4bval_spair__CALC_BVAL
+SeriesDescription,ep2d advdiff 3scan 4bval spair upper prostate adc,2,6,ep2d-advdiff-3Scan-4bval_spair Upper Prostate_ADC | ep2d-advdiff-3Scan-4bval_spair_Upper Prostate_ADC
+SeriesDescription,ep2d advdiff 3scan 4bval spair upper prostate calc bval,2,6,ep2d-advdiff-3Scan-4bval_spair Upper Prostate_CALC_BVAL | ep2d-advdiff-3Scan-4bval_spair_Upper Prostate_CALC_BVAL
+SeriesDescription,mip spin sub ce,2,6,MIP SPIN SUB CE | mip spin sub ce
+SeriesDescription,perfusion,2,6,PERFUSION | Perfusion
+SeriesDescription,rt breast mpr,2,6,RT BREAST MPR | rt breast mpr
+SeriesDescription,sag 3d dynamic,2,6,Sag 3D DYNAMIC | Sag 3D dynamic
+SeriesDescription,sub2,2,6,SUB2 | sub2
+SeriesDescription,sub3,2,6,SUB3 | sub3
+SeriesDescription,t1 fl2d cor p2 mbh,2,6,t1_fl2d_COR_p2_mbh | t1_fl2d_cor_p2_mbh
+SeriesDescription,t1 right breast non fat sat,2,6,T1 right breast non fat sat | T1 right breast  non fat sat
+SeriesDescription,t2,2,6,T2 | t2
+SeriesDescription,3d spgr rt pre,2,5,3D SPGR  RT PRE | 3D SPGR RT PRE
+SeriesDescription,ax flair,2,5,Ax Flair | AX FLAIR
+SeriesDescription,ax ip,2,5,AX IP | AX_IP
+SeriesDescription,ax lava xv bh pre,2,5,AX LAVA-XV BH PRE | AX_LAVA_XV_BH_PRE
+SeriesDescription,ax sen vibrant c f,2,5,AX Sen Vibrant +C+F | AX Sen Vibrant+c+F
+SeriesDescription,ax t2 blade,2,5,AX T2 BLADE | AX_T2_BLADE
+SeriesDescription,axial fse t2 fatsat research,2,5,Axial FSE/T2 Fatsat - RESEARCH | AXIAL  FSE T2 FATSAT - RESEARCH
+SeriesDescription,bilat breast mip collection,2,5,bilat breast<MIP Collection> | BILAT BREAST<MIP Collection>
+SeriesDescription,breast mip,2,5,BREAST MIP | breast mip
+SeriesDescription,cor frfse t2 para,2,5,COR frFSE T2 PARA | COR_frFSE_T2_PARA
+SeriesDescription,cor spgr,2,5,cor spgr | COR  spgr
+SeriesDescription,cor t2 haste,2,5,COR_T2_HASTE | COR T2 HASTE
+SeriesDescription,cor vibe,2,5,COR VIBE | COR_VIBE
+SeriesDescription,lt breast mpr,2,5,LT BREAST MPR | lt breast mpr
+SeriesDescription,mip 1,2,5,MIP #1 | MIP 1
+SeriesDescription,registered ax sen vibrant c f,2,5,Registered AX Sen Vibrant +C+F | Registered AX Sen Vibrant+c+F
+SeriesDescription,sag t1 hr left post,2,5,SAG T1 HR LEFT POST | SAG T1 HR LEFT  POST
+SeriesDescription,sag t2 fse,2,5,Sag T2 FSE | SAG_T2_FSE
+SeriesDescription,slope bilateral,2,5,SLOPE BILATERAL | SLOPE_BILATERAL
+SeriesDescription,survey bh,2,5,SURVEY BH | SURVEY_BH
+SeriesDescription,t2 axial,2,5,T2 AXIAL | T2 Axial
+SeriesDescription,t2 haste cor,2,5,T2 HASTE COR | T2_HASTE_COR
+SeriesDescription,t2 t2 3d drive cor,2,5,_T2_T2_3D_DRIVE_COR | _T2_T2 3D DRIVE COR
+SeriesDescription,t2 tse cor thick slab ir acr,2,5,t2_tse_COR_thick_slab IR (acr) | t2_tse_COR_thick_slab IR (ACR)
+SeriesDescription,1 min sub gad rt breast,2,4,1 MIN SUB GAD RT BREAST | 1 min sub gad rt breast
+SeriesDescription,3d spgr fat sat post 1,2,4,3D SPGR FAT/SAT POST#1 | 3D SPGR FAT/SAT POST #1
+SeriesDescription,3d spgr fat sat post 2,2,4,3D SPGR FAT/SAT POST#2 | 3D SPGR FAT/SAT POST #2
+SeriesDescription,ax mpr,2,4,AX_MPR | AX MPR
+SeriesDescription,ax t1 lower,2,4,AX T1 LOWER | Ax T1 LOWER
+SeriesDescription,ax t2 fs rtr propeller,2,4,Ax T2 FS RTr PROPELLER | AX_T2_FS_RTr_PROPELLER
+SeriesDescription,ax true t1 fspgr,2,4,AX (TRUE) T1 FSPGR | AX_TRUE_T1_FSPGR
+SeriesDescription,breast dyn 3d 512,2,4,Breast     DYN/3D/512 | Breast     *DYN 3D 512
+SeriesDescription,cor dynamic c,2,4,cor dynamic +c | COR dynamic +c
+SeriesDescription,fl3d sag interviews g rt,2,4,fl3d_sag_interVIEWS G RT | fl3d_sag_interVIEWS  G RT
+SeriesDescription,in out phase axial,2,4,IN-OUT_Phase_Axial | IN/OUT PHASE AXIAL
+SeriesDescription,lava,2,4,(lava) | lava
+SeriesDescription,lt 3mm breast mpr thick range,2,4,LT 3MM BREAST<MPR Thick Range> | lt 3mm breast<MPR Thick Range>
+SeriesDescription,pel ax t2,2,4,Pel_Ax_T2 | PEL Ax T2
+SeriesDescription,ph1 sag lava xv bh c,2,4,Ph1/SAG LAVA-XV BH +C | Ph1_SAG_LAVA_XV_BH_C
+SeriesDescription,ph2 sag lava xv bh c,2,4,Ph2/SAG LAVA-XV BH +C | Ph2_SAG_LAVA_XV_BH_C
+SeriesDescription,ph3 sag lava xv bh c,2,4,Ph3/SAG LAVA-XV BH +C | Ph3_SAG_LAVA_XV_BH_C
+SeriesDescription,rt 3mm breast mpr thick range,2,4,RT 3MM BREAST<MPR Thick Range> | rt 3mm breast<MPR Thick Range>
+SeriesDescription,sag frfse t2,2,4,SAG frFSE T2 | SAG_frFSE_T2
+SeriesDescription,sag lava xv bh c,2,4,SAG LAVA-XV BH +C | SAG_LAVA_XV_BH_C
+SeriesDescription,sin phase,2,4,sIN PHASE | sIN_PHASE
+SeriesDescription,slope left,2,4,SLOPE LEFT | SLOPE_left
+SeriesDescription,slope lt,2,4,SLOPE LT | slope lt
+SeriesDescription,slope right,2,4,SLOPE RIGHT | SLOPE_RIGHT
+SeriesDescription,slope right 1,2,4,SLOPE RIGHT #1 | SLOPE_RIGHT 1
+SeriesDescription,slope right 2,2,4,SLOPE RIGHT #2 | SLOPE_RIGHT 2
+SeriesDescription,slope rt 1,2,4,SLOPE RT 1 | slope rt 1
+SeriesDescription,slope rt 2,2,4,SLOPE RT 2 | slope rt 2
+SeriesDescription,ssfse ax fb,2,4,SSFSE AX -FB | SSFSE AX FB
+SeriesDescription,t1 axial locator right,2,4,T1-axial-locator Right | T1-axial-locator-RIGHT
+SeriesDescription,t1 vibe qfs cor p2 bh fil,2,4,t1_vibe_qfs_COR_p2_bh_FIL | t1_vibe_qfs_cor_p2_bh_FIL
+SeriesDescription,1 min gad sub rt radial,2,3,1 MIN GAD SUB RT RADIAL | 1 MIN GAD SUB  RT RADIAL
+SeriesDescription,2 min gad sub rt breast,2,3,2 MIN GAD SUB RT BREAST | 2  MIN GAD SUB RT BREAST
+SeriesDescription,3 plane loc ssfse,2,3,3 plane loc SSFSE | 3 Plane Loc SSFSE
+SeriesDescription,7 min,2,3,7 min | 7 MIN
+SeriesDescription,ax 3d sub,2,3,AX 3D SUB | AX 3D SUB.
+SeriesDescription,ax dualecho fspgr bh asset,2,3,Ax Dualecho FSPGR BH Asset | Ax_Dualecho_FSPGR_BH_Asset
+SeriesDescription,ax frfse resp trig,2,3,ax frfse resp trig | ax_frfse_resp_trig
+SeriesDescription,ax fsfiesta,2,3,Ax_FSFIESTA | ax fsfiesta
+SeriesDescription,ax in phase,2,3,ax in PHASE | AX IN PHASE
+SeriesDescription,ax rt fse,2,3,ax rt fse | ax rt FSE
+SeriesDescription,ax t1 asset,2,3,Ax  t1 asset | Ax T1 ASSET
+SeriesDescription,ax t1 fse,2,3,Ax_T1_FSE | AX T1 FSE
+SeriesDescription,ax t2 frfse lower,2,3,Ax T2 FRFSE LOWER | Ax T2 frFSE LOWER
+SeriesDescription,ax t2 frfse upper,2,3,Ax T2 FRFSE UPPER | Ax T2 frFSE UPPER
+SeriesDescription,ax t2 propeller,2,3,Ax T2 PROPELLER | AX T2 PROPELLER
+SeriesDescription,ax t2 ssfse bh,2,3,Ax T2 SSFSE BH | Ax_T2_SSFSE_BH
+SeriesDescription,ax vibrant no fat sat,2,3,Ax Vibrant no fat sat | Ax VIBRANT  no fat sat
+SeriesDescription,axial ip op,2,3,Axial IP/OP | axial IP/OP
+SeriesDescription,cor fse stir,2,3,Cor_FSE_STIR | COR FSE STIR
+SeriesDescription,cor ssfse arc,2,3,Cor_SSFSE_ARC | Cor SSFSE ARC
+SeriesDescription,cor t2 fse,2,3,Cor T2 FSE | COR T2 FSE
+SeriesDescription,cor t2 haste mbh,2,3,COR T2 HASTE MBH | COR_T2_HASTE_MBH
+SeriesDescription,cor vibe fs post,2,3,COR VIBE FS POST | COR_VIBE_FS_POST
+SeriesDescription,dynamic 3dfgre right,2,3,Dynamic-3dfgre RIGHT | Dynamic-3dfgre-right
+SeriesDescription,dynamic 3dfgre right pe1,2,3,Dynamic-3dfgre RIGHT: PE1 | Dynamic-3dfgre-right: PE1
+SeriesDescription,dynamic 3dfgre right ser,2,3,Dynamic-3dfgre RIGHT: SER | Dynamic-3dfgre-right: SER
+SeriesDescription,fat ax lava flex pre,2,3,FAT: Ax LAVA-Flex pre | FAT_Ax_LAVA_Flex_PRE_
+SeriesDescription,fl3d sag interviews g lt,2,3,fl3d_sag_interVIEWS G LT | fl3d_sag_interVIEWS g LT
+SeriesDescription,fsfiesta 2da,2,3,fsfiesta 2da | fsfiesta 2da)
+SeriesDescription,ii aaspine scout,2,3,II_AAspine_scout | II_AASpine_Scout
+SeriesDescription,ii aaspine scout mpr sag,2,3,II_AAspine_scout_MPR_sag | II_AASpine_Scout_MPR_sag
+SeriesDescription,ii aaspine scout mpr tra,2,3,II_AAspine_scout_MPR_tra | II_AASpine_Scout_MPR_tra
+SeriesDescription,ispy2 12ml omni ethrive hr,2,3,ISPY2: 12ml omni eTHRIVE_HR | ISPY2: 12ML OMNI eTHRIVE_HR
+SeriesDescription,ispy2 scout ispy2 post meno,2,3,ISPY2: SCOUT ISPY2 Post Meno | ISPY2: SCOUT ISPY2 post meno
+SeriesDescription,left sag fse fs,2,3,LEFT  SAG FSE FS | LEFT SAG FSE FS
+SeriesDescription,left sub 1,2,3,LEFT SUB # 1 | LEFT SUB #1
+SeriesDescription,lt sag mpr thick range,2,3,LT SAG<MPR Thick Range> | lt sag<MPR Thick Range>
+SeriesDescription,new haste coronal bh acr,2,3,NEW HASTE CORONAL BH (acr) | NEW HASTE CORONAL BH (ACR)
+SeriesDescription,pel ax t1,2,3,Pel_Ax_T1 | PEL Ax T1
+SeriesDescription,rage fs dorsal c,2,3,RAGE FS DORSAL +C | RAGE FS DORSAL+C
+SeriesDescription,rage fs sag c,2,3,RAGE FS SAG +C | RAGE FS SAG+C
+SeriesDescription,rage fs trans c,2,3,RAGE FS TRANS +C | RAGE FS TRANS+C
+SeriesDescription,right sag fse fs,2,3,RIGHT SAG FSE FS | RIGHT  SAG FSE FS
+SeriesDescription,rt sag fse t2 fs,2,3,RT Sag FSE T2 FS | Rt  Sag FSE T2 -fs
+SeriesDescription,rt sag mpr thick range,2,3,RT SAG<MPR Thick Range> | rt sag<MPR Thick Range>
+SeriesDescription,sag dwi 700b,2,3,SAG DWI 700B | SAG_DWI_700B
+SeriesDescription,sag left pg 1,2,3,SAG  LEFT  PG #1 | SAG  LEFT  Pg #1
+SeriesDescription,sag reformat sub,2,3,SAG REFORMAT SUB | sag reformat sub
+SeriesDescription,sag t1 c,2,3,SAG T1+C | Sag T1 +C
+SeriesDescription,sag t1 hr left post 1,2,3,SAG T1 HR LEFT  POST 1 | SAG T1 HR LEFT POST 1
+SeriesDescription,sag t1 se,2,3,SAG T1 SE | Sag T1 SE
+SeriesDescription,slope left post 2,2,3,SLOPE_LEFT POST 2 | SLOPE_left post 2
+SeriesDescription,sout of phase,2,3,sOUT_OF_PHASE | sout_of_phase
+SeriesDescription,sub 4,2,3,SUB 4 | SUB_4
+SeriesDescription,sub s11 s8 1,2,3,SUB_S11-S8_1 | SUB_S11_S8_1
+SeriesDescription,sub s12 s8 1,2,3,SUB_S12-S8_1 | SUB_S12_S8_1
+SeriesDescription,t1 fl2d in opp tra p2 mbh acr,2,3,t1_fl2d_in-opp_tra_p2_mbh (acr) | t1_fl2d_in-opp_tra_p2_mbh (ACR)
+SeriesDescription,t2 fse sagittal right,2,3,T2-FSE-Sagittal RIGHT | T2-FSE-Sagittal-RIGHT
+SeriesDescription,t2 haste tra p2 mbh 320,2,3,t2_haste__tra_p2_mbh_320 | t2_haste_tra_p2_mbh_320
+SeriesDescription,thrive cor post,2,3,THRIVE COR POST | THRIVE_COR_POST
+SeriesDescription,tse2d1 3,2,3,tse2d1_3 | *tse2d1_3
+SeriesDescription,1 min sub gad rt radial,2,2,1 MIN SUB GAD RT RADIAL | 1 min sub gad rt radial
+SeriesDescription,18838 9 73 18838 8 21,2,2,(18838/9/73)+(18838/8/21) | (18838/9/73)-(18838/8/21)
+SeriesDescription,2 min,2,2,2  min | 2 min
+SeriesDescription,3 plane loc fb,2,2,3-Plane Loc FB | 3_plane_Loc_FB
+SeriesDescription,3d mrcp rtr,2,2,3D MRCP RTr | 3D_MRCP_RTr
+SeriesDescription,3d spgr l,2,2,3D SPGR  L | 3D SPGR L
+SeriesDescription,6 min sub gad lt breast,2,2,6 MIN SUB GAD LT BREAST | 6 min sub gad  lt breast
+SeriesDescription,6 min sub gad rt breast,2,2,6 MIN SUB GAD RT BREAST | 6 min sub gad rt breast
+SeriesDescription,aorta mip,2,2,AORTA MIP | aorta mip
+SeriesDescription,art ax post t1 fs,2,2,(ART) AX POST T1 FS | (ART)AX POST T1 FS
+SeriesDescription,average dc,2,2,Average DC | Average_DC
+SeriesDescription,ax 2d dualecho,2,2,Ax 2D DualEcho | Ax_2D_DualEcho
+SeriesDescription,ax 3d cosmic,2,2,Ax  3D COSMIC | Ax 3D COSMIC
+SeriesDescription,ax fse t2 fatsat,2,2,AX FSE T2 - FatSat | Ax FSE T2-FatSat
+SeriesDescription,ax fspgr,2,2,AX FSPGR | Ax_FSPGR
+SeriesDescription,ax grass,2,2,*AX GRASS | AX GRASS
+SeriesDescription,ax ir,2,2,AX IR | Ax IR
+SeriesDescription,ax lava xv post,2,2,Ax_LAVA_XV_Post | ax lava xv post
+SeriesDescription,ax obl lava xv bh c 2 min,2,2,AX OBL LAVA-XV BH +C 2 MIN | AX_OBL_LAVA_XV_BH_C_2_MIN
+SeriesDescription,ax t1 bh post gad,2,2,Ax T1 BH POST GAD | Ax T1 BH post gad
+SeriesDescription,ax t1 fs post lower,2,2,AX T1 FS POST -LOWER | AX T1 FS POST LOWER
+SeriesDescription,ax t1 pelvis,2,2,Ax T1 PELVIS | Ax T1 pelvis
+SeriesDescription,ax t1 research,2,2,AX  T1 - RESEARCH | AX T1 - RESEARCH
+SeriesDescription,ax t2 frfse bh asset,2,2,AX T2 frFSE BH ASSET | Ax_T2_FRFSE_BH_ASSET
+SeriesDescription,ax t2 frfse fs,2,2,AX T2 FRFSE+FS | Ax_T2_FRFSE_fs
+SeriesDescription,ax t2 fse fs research,2,2,AX. T2 FSE  FS - RESEARCH | AX. T2 FSE FS - RESEARCH
+SeriesDescription,ax t2 gre,2,2,AX T2* GRE | Ax T2* GRE
+SeriesDescription,ax t2 haste bh,2,2,AX T2 HASTE BH | AX_T2_haste_bh
+SeriesDescription,ax t2 tser perpendicular,2,2,AX T2 TSER Perpendicular | Ax T2 TSER Perpendicular
+SeriesDescription,ax vibe,2,2,AX VIBE | ax_vibe
+SeriesDescription,ax vibe post,2,2,AX VIBE POST | ax_vibe_post
+SeriesDescription,axial fse t1 research,2,2,AXIAL FSE T1 - RESEARCH | Axial FSE/T1 - RESEARCH
+SeriesDescription,axial t1 pelvis,2,2,axial  T1 pelvis | axial  T1/pelvis
+SeriesDescription,axial t2 fse,2,2,AXIAL T2 FSE | Axial T2 FSE
+SeriesDescription,b 50,2,2,B_50 | b-50
+SeriesDescription,bh ax t2 ssfse arc,2,2,bh Ax T2 SSFSE  ARC | bh Ax T2 SSFSE ARC
+SeriesDescription,breast 3d fs gd,2,2,BREAST 3D FS  Gd | BREAST 3D FS GD
+SeriesDescription,care bolus,2,2,CARE BOLUS | Care_Bolus
+SeriesDescription,care bolus sag,2,2,Care_Bolus_sag | care_bolus_SAG
+SeriesDescription,combined mips,2,2,Combined MIPs | combined MIPs
+SeriesDescription,cor 3d mrcp,2,2,COR 3D MRCP | COR_3D_MRCP
+SeriesDescription,cor haste bh,2,2,COR HASTE BH | COR_HASTE_BH
+SeriesDescription,cor lava post,2,2,COR LAVA POST | Cor_LAVA_POST
+SeriesDescription,cor mpr pg,2,2,COR MPR PG | cor mpr pg
+SeriesDescription,cor stir pelvis,2,2,COR_STIR PELVIS | Cor Stir pelvis
+SeriesDescription,cor t1 bh post gad,2,2,COR T1 BH POST GAD | COR T1 BH post gad
+SeriesDescription,cor t1 fse bilat,2,2,COR T1 FSE BILAT | Cor_T1_FSE_BILAT
+SeriesDescription,cor t1 fse post,2,2,Cor T1 FSE Post | Cor T1 FSE post
+SeriesDescription,cor t1 pre,2,2,COR_T1_PRE | COR_T1_PRE_
+SeriesDescription,cor vibe post,2,2,COR VIBE POST | COR_VIBE_POST
+SeriesDescription,fl3d vibe post 15 flip axial,2,2,fl3d_vibe_POST 15 flip AXIAL | fl3d_vibe_post 15 flip AXIAL
+SeriesDescription,fl3d vibe post 15 flip axial sub,2,2,fl3d_vibe_POST 15 flip AXIAL_SUB | fl3d_vibe_post 15 flip AXIAL_SUB
+SeriesDescription,haste coronal,2,2,HASTE  CORONAL | HASTE CORONAL
+SeriesDescription,ispy2 14ml omni ethrive hr,2,2,ISPY2: 14ML OMNI eTHRIVE_HR | ISPY2: 14ml omni eTHRIVE_HR
+SeriesDescription,ispy2 dyn ethrive,2,2,ISPY2: dyn eTHRIVE | ISPY2: dyn_eTHRIVE
+SeriesDescription,ispy2 dyn ethrive hr,2,2,ISPY2: DYN  eTHRIVE_HR | ISPY2: DYN eTHRIVE_HR
+SeriesDescription,ispy2 scout ispy2 peri,2,2,ISPY2: SCOUT ISPY2  peri | ISPY2: SCOUT ISPY2 peri
+SeriesDescription,ispy2 scout ispy2 peri meno,2,2,ISPY2: SCOUT ISPY2 Peri Meno | ISPY2: SCOUT ISPY2 Peri-Meno
+SeriesDescription,ispy2 scout ispy2 post,2,2,ISPY2: SCOUT ISPY2 (POST) | ISPY2: SCOUT ISPY2 (post)
+SeriesDescription,ispy2 scout ispy2 post meno no hormones,2,2,ISPY2: SCOUT ISPY2 (post meno- no hormones) | ISPY2: SCOUT ISPY2 post meno. no hormones
+SeriesDescription,ispy2 scout ispy2 pre meno,2,2,ISPY2: SCOUT ISPY2 (pre meno) | ISPY2: SCOUT ISPY2 Pre Meno
+SeriesDescription,ispy2 scout ispy2 see sheet,2,2,ISPY2: SCOUT ISPY2 (See Sheet) | ISPY2: SCOUT ISPY2 see sheet
+SeriesDescription,ispy2 water repeat t2fseidealarc bp,2,2,ISPY2: WATER:repeat>T2fseidealarc_BP | ISPY2: Water:repeat>T2fseidealarc_BP
+SeriesDescription,left 3 plane loc,2,2,LEFT 3-PLANE LOC | Left 3-PLANE LOC
+SeriesDescription,left breast sub mpr,2,2,LEFT BREAST SUB MPR | left breast sub mpr
+SeriesDescription,left dynamic 3dfgre,2,2,LEFT - Dynamic-3dfgre | Left Dynamic-3dfgre
+SeriesDescription,left dynamic 3dfgre pe1,2,2,LEFT - Dynamic-3dfgre: PE1 | Left Dynamic-3dfgre: PE1
+SeriesDescription,left dynamic 3dfgre ser,2,2,LEFT - Dynamic-3dfgre: SER | Left Dynamic-3dfgre: SER
+SeriesDescription,localizer non bh,2,2,LOCALIZER_NON-BH | localizer NON BH
+SeriesDescription,lt breast mpr range,2,2,LT BREAST MPR Range | lt breast MPR Range
+SeriesDescription,lt breast sag,2,2,LT BREAST SAG | Lt Breast Sag
+SeriesDescription,lt ir spgr tra c,2,2,LT IR-SPGR TRA +C | LT IR-SPGR TRA+C
+SeriesDescription,mip images sw,2,2,mIP_Images(SW) | mIP_Images_SW_
+SeriesDescription,mp rage dorsal c,2,2,MP RAGE DORSAL + C | MP RAGE DORSAL +C
+SeriesDescription,mp rage trans c,2,2,MP RAGE TRANS + C | MP RAGE TRANS +C
+SeriesDescription,mpr axial,2,2,MPR AXIAL | mpr axial
+SeriesDescription,mrcp cor c 15,2,2,MRCP COR C+ +15 | MRCP COR C+ -15
+SeriesDescription,mrcp rotate,2,2,MRCP ROTATE | mrcp rotate
+SeriesDescription,phase1,2,2,PHASE1 | phase1
+SeriesDescription,post ax t1,2,2,POST Ax T1 | Post AX T1
+SeriesDescription,pre contrast left breast,2,2,PRE CONTRAST LEFT BREAST | Pre Contrast LEFT BREAST
+SeriesDescription,radial,2,2,RADIAL | radial
+SeriesDescription,rotate mrcp,2,2,ROTATE MRCP | rotate mrcp
+SeriesDescription,rt breast sag,2,2,RT BREAST SAG | Rt Breast Sag
+SeriesDescription,sag fse fs,2,2,SAG FSE FS | sag FSE FS
+SeriesDescription,sag left post 1,2,2,SAG  LEFT  POST #1 | SAG  LEFT  POST 1
+SeriesDescription,sag left post 2,2,2,SAG  LEFT  POST #2 | SAG  LEFT  POST 2
+SeriesDescription,sag mpr pg,2,2,SAG MPR PG | sag mpr pg
+SeriesDescription,sag pd,2,2,SAG PD | SAG_PD
+SeriesDescription,sag reformat raw data,2,2,SAG REFORMAT RAW DATA | sag reformat raw data
+SeriesDescription,sag t1 hr left post 2,2,2,SAG T1 HR LEFT  POST 2 | SAG T1 HR LEFT POST 2
+SeriesDescription,sag t2 pelvis,2,2,SAG_T2_PELVIS | Sag T2 PELVIS
+SeriesDescription,slope right post,2,2,SLOPE RIGHT POST | SLOPE_RIGHT POST
+SeriesDescription,slope s4 s6 1,2,2,SLOPE_S4_S6_1 | Slope_S4_S6_1
+SeriesDescription,sub pass2,2,2,SUB PASS2 | SUB_PASS2
+SeriesDescription,sub rt post 1,2,2,SUB RT POST #1 | SUB RT POST 1
+SeriesDescription,sub s10 s8 1,2,2,SUB_S10-S8_1 | SUB_S10_S8_1
+SeriesDescription,t1 ax fs vibe pre,2,2,T1 AX FS VIBE PRE | T1_AX_FS_VIBE_PRE
+SeriesDescription,t1 cor,2,2,T1 COR | T1 Cor
+SeriesDescription,t1 flash fs axial post,2,2,T1 FLASH FS AXIAL POST | T1_FLASH_FS_AXIAL_POST
+SeriesDescription,t1 sag post,2,2,T1 SAG POST | t1_SAG  POST
+SeriesDescription,t1 se cor,2,2,T1_SE_COR | t1_se_cor
+SeriesDescription,t1 vibe fs cor post bh,2,2,T1 VIBE FS COR  POST BH | T1 VIBE FS COR POST BH
+SeriesDescription,t1 vibe fs tra pre,2,2,T1 VIBE FS TRA_pre | t1_vibe_fs_tra_pre
+SeriesDescription,t1 vibe opp in tra p4 bh 320,2,2,t1_vibe_opp-in_tra_p4_bh_320 | t1_vibe_opp_in_tra_p4_bh_320
+SeriesDescription,t2 cor,2,2,T2  COR | T2_COR
+SeriesDescription,t2 cor mpr,2,2,_T2_COR MPR | _T2_Cor_MPR
+SeriesDescription,t2 fs sag left breast,2,2,T2 FS SAG LEFT BREAST | t2 fs sag left breast
+SeriesDescription,t2 haste tra 4mm mbh,2,2,t2 haste tra 4mm mbh | t2_haste_tra_4mm_mbh
+SeriesDescription,testbolus,2,2,TestBolus | testbolus
+SeriesDescription,thrive ax pre post x3,2,2,THRIVE AX PRE POST X3 | THRIVE AX PRE/POST X3
+SeriesDescription,thrive pre,2,2,THRIVE PRE | THRIVE_PRE
+SeriesDescription,trufi cor,2,2,TRUFI_COR | trufi__cor
+SeriesDescription,water cor lava flex post,2,2,WATER: Cor LAVA-Flex POST | WATER_Cor_LAVA_Flex_POST
+SeriesDescription,water ph1 ax lava flex multiphase,2,2,WATER: Ph1/Ax LAVA-Flex MULTIPHASE | WATER_Ph1_Ax_LAVA_Flex_Multiphase
+SeriesDescription,water ph2 ax lava flex multiphase,2,2,WATER: Ph2/Ax LAVA-Flex MULTIPHASE | WATER_Ph2_Ax_LAVA_Flex_Multiphase
+SeriesDescription,water ph3 ax lava flex multiphase,2,2,WATER: Ph3/Ax LAVA-Flex MULTIPHASE | WATER_Ph3_Ax_LAVA_Flex_Multiphase
+SeriesDescription,water ph4 ax lava flex multiphase,2,2,WATER: Ph4/Ax LAVA-Flex MULTIPHASE | WATER_Ph4_Ax_LAVA_Flex_Multiphase

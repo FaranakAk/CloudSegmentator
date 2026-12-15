@@ -1,0 +1,24 @@
+file,volume_code,pair_code,title
+images/MR066_acquired_1.jpg,MR066,,"MR066   axial slices as acquired, sheet 1 of 3   (all slices; spacing 7.0 mm)"
+images/MR066_acquired_2.jpg,MR066,,"MR066   axial slices as acquired, sheet 2 of 3   (all slices; spacing 7.0 mm)"
+images/MR066_acquired_3.jpg,MR066,,"MR066   axial slices as acquired, sheet 3 of 3   (all slices; spacing 7.0 mm)"
+images/MR066_cross.jpg,MR066,,MR066   reconstructed cross-sections (steps between slices are expected)
+images/MR067_acquired_1.jpg,MR067,,"MR067   axial slices as acquired, sheet 1 of 3   (all slices; spacing 7.0 mm)"
+images/MR067_acquired_2.jpg,MR067,,"MR067   axial slices as acquired, sheet 2 of 3   (all slices; spacing 7.0 mm)"
+images/MR067_acquired_3.jpg,MR067,,"MR067   axial slices as acquired, sheet 3 of 3   (all slices; spacing 7.0 mm)"
+images/MR067_cross.jpg,MR067,,MR067   reconstructed cross-sections (steps between slices are expected)
+images/MR068_acquired_1.jpg,MR068,,"MR068   axial slices as acquired, sheet 1 of 2   (24 of 107 slices; spacing 1.5 mm)"
+images/MR068_acquired_2.jpg,MR068,,"MR068   axial slices as acquired, sheet 2 of 2   (24 of 107 slices; spacing 1.5 mm)"
+images/MR068_cross.jpg,MR068,,MR068   reconstructed cross-sections (steps between slices are expected)
+images/MR069_acquired_1.jpg,MR069,,"MR069   axial slices as acquired, sheet 1 of 4   (all slices; spacing 3.0 mm)"
+images/MR069_acquired_2.jpg,MR069,,"MR069   axial slices as acquired, sheet 2 of 4   (all slices; spacing 3.0 mm)"
+images/MR069_acquired_3.jpg,MR069,,"MR069   axial slices as acquired, sheet 3 of 4   (all slices; spacing 3.0 mm)"
+images/MR069_acquired_4.jpg,MR069,,"MR069   axial slices as acquired, sheet 4 of 4   (all slices; spacing 3.0 mm)"
+images/MR069_cross.jpg,MR069,,MR069   reconstructed cross-sections (steps between slices are expected)
+images/MR070_acquired_1.jpg,MR070,,"MR070   sagittal slices as acquired, sheet 1 of 4   (all slices; spacing 4.0 mm)"
+images/MR070_acquired_2.jpg,MR070,,"MR070   sagittal slices as acquired, sheet 2 of 4   (all slices; spacing 4.0 mm)"
+images/MR070_acquired_3.jpg,MR070,,"MR070   sagittal slices as acquired, sheet 3 of 4   (all slices; spacing 4.0 mm)"
+images/MR070_acquired_4.jpg,MR070,,"MR070   sagittal slices as acquired, sheet 4 of 4   (all slices; spacing 4.0 mm)"
+images/MR070_cross.jpg,MR070,,MR070   reconstructed cross-sections (steps between slices are expected)
+images/PAIR21_matched.jpg,,PAIR21,"PAIR21   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR22_matched.jpg,,PAIR22,"PAIR22   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"

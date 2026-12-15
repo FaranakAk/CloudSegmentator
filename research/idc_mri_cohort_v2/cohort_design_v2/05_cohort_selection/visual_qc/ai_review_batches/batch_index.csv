@@ -1,0 +1,11 @@
+batch,kind,n_items,codes,n_sheets,package,package_bytes,package_sha256,response_template,expected_response_file
+VOL_B1,volumes,8,MR003 MR007 MR025 MR030 MR034 MR039 MR046 MR056,25,packages/VOL_B1.zip,7680817,63bd53146bb2ae9c5dd8ed06ff05e6d0f3b55a4e384b221155f19e4f4dcdfefd,templates/response_VOL_B1.csv,responses/response_VOL_B1.csv
+VOL_B2,volumes,8,MR005 MR008 MR024 MR041 MR045 MR047 MR062 MR065,26,packages/VOL_B2.zip,6824889,ae9b0bc9416ece7011c53dd7d1b01e932d5dc3a2b06c4612455457eb748584f7,templates/response_VOL_B2.csv,responses/response_VOL_B2.csv
+VOL_B3,volumes,8,MR018 MR019 MR031 MR033 MR053 MR055 MR061 MR063,25,packages/VOL_B3.zip,7599433,7f0d84b923e6d0612e3cb2ccbc3b3e4718fcfe5d3917fbd7000a3b386c985425,templates/response_VOL_B3.csv,responses/response_VOL_B3.csv
+VOL_B4,volumes,8,MR002 MR009 MR020 MR027 MR037 MR038 MR040 MR044,26,packages/VOL_B4.zip,7061790,c0825c97a7a284124b7e2dfaad5ac804f011a72246314af2de1c1d3b4872f82f,templates/response_VOL_B4.csv,responses/response_VOL_B4.csv
+VOL_B5,volumes,8,MR010 MR012 MR013 MR015 MR029 MR049 MR054 MR064,26,packages/VOL_B5.zip,7439403,60553b8c8f4bb873deb79bb5daae45cd57c475d6e6ba08571c1cabe7d6630aa6,templates/response_VOL_B5.csv,responses/response_VOL_B5.csv
+VOL_B6,volumes,8,MR001 MR017 MR026 MR032 MR035 MR050 MR051 MR060,25,packages/VOL_B6.zip,7135139,91852cf1856696d2973593044cefb7b0dd0cb3f8e9dee5ffa888b809dbcfc2e3,templates/response_VOL_B6.csv,responses/response_VOL_B6.csv
+VOL_B7,volumes,8,MR004 MR006 MR014 MR016 MR023 MR043 MR048 MR059,25,packages/VOL_B7.zip,6945894,8d3e62ecd07309e8f190b2ff962c4395e9b8211645e8394fdae164de053aebad,templates/response_VOL_B7.csv,responses/response_VOL_B7.csv
+VOL_B8,volumes,8,MR011 MR021 MR022 MR028 MR036 MR042 MR057 MR058,31,packages/VOL_B8.zip,9949490,999053912eba9a8e89c5e2d8f8f1a8903aa95550d5de63ce0f9ae506ed942de2,templates/response_VOL_B8.csv,responses/response_VOL_B8.csv
+PAIR_B1,pairs,10,PAIR03 PAIR05 PAIR07 PAIR10 PAIR12 PAIR13 PAIR14 PAIR16 PAIR17 PAIR19,10,packages/PAIR_B1.zip,3582091,06521ecd9fafa9b03553116a975f0e14321a42f72ac4c596019ce19341fa9458,templates/response_PAIR_B1.csv,responses/response_PAIR_B1.csv
+PAIR_B2,pairs,10,PAIR01 PAIR02 PAIR04 PAIR06 PAIR08 PAIR09 PAIR11 PAIR15 PAIR18 PAIR20,10,packages/PAIR_B2.zip,4034089,725b97a76ad2ea5a7cb74aa982363945d9b83814b31bdf0379f6a466e3e33fee,templates/response_PAIR_B2.csv,responses/response_PAIR_B2.csv

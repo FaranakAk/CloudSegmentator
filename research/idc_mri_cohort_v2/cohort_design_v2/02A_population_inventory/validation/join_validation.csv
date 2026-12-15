@@ -1,0 +1,26 @@
+check,observed,expected,pass,note
+no_column_name_collisions_across_joined_tables,0,0,True,excluding the SeriesInstanceUID join key
+index.SeriesInstanceUID unique,1043762,1043762,True,
+index.SeriesInstanceUID non-null,0,0,True,
+index MR rows unique on SeriesInstanceUID,127798,127798,True,
+mr_index.SeriesInstanceUID unique (join is at most 1:1),126107,126107,True,
+mr_index.SeriesInstanceUID non-null,0,0,True,
+mr_index rows without index series,0,0,True,informative; not required for a LEFT JOIN
+volume_geometry_index.SeriesInstanceUID unique (join is at most 1:1),326096,326096,True,
+volume_geometry_index.SeriesInstanceUID non-null,0,0,True,
+volume_geometry_index rows without index series,0,0,True,informative; not required for a LEFT JOIN
+contrast_index.SeriesInstanceUID unique (join is at most 1:1),66164,66164,True,
+contrast_index.SeriesInstanceUID non-null,0,0,True,
+contrast_index rows without index series,0,0,True,informative; not required for a LEFT JOIN
+population rows == index MR series,127798,127798,True,
+population SeriesInstanceUID unique (no duplication),127798,127798,True,
+MR series lost in join,0,0,True,
+non-MR or unknown series introduced by join,0,0,True,
+has_mr_index_record count == mr_index rows joining MR series,126107,126107,True,
+has_volume_geometry_record count == volume_geometry_index rows joining MR series,125219,125219,True,
+has_contrast_record count == contrast_index rows joining MR series,48532,48532,True,
+TS-MRI v2 source collections present in MR population,18,18,True,18 named collections; all 18 required to have MR series
+idc-index client.sql_query MR series count,127798,127798,True,
+raw idc_index.parquet MR series count,127798,127798,True,
+parquet round-trip rows,127798,127798,True,
+parquet round-trip schema equal,True,True,True,

@@ -1,0 +1,63 @@
+domain,geometry_status,volume_organization,reconstructability,n_series,n_studies,n_patient_ids,n_collections
+abdomen,pass,regular_single_volume,confirmed_regular_by_index,2338,280,222,19
+abdomen,fail,repeated_positions_multi_volume_suspected,possibly_splittable_unconfirmed,406,210,177,16
+abdomen,fail,irregular_spacing,uncertain_possible_missing_slices,357,75,74,9
+abdomen,fail,repeated_positions_multi_volume_suspected,likely_splittable_indicated_by_index,249,182,150,14
+abdomen,fail,several_orientations_or_stacks,unlikely_single_volume,183,125,100,15
+abdomen,fail,regular_positions_orientation_differs,likely_regular_after_tolerance,166,61,46,9
+abdomen,no_record,not_assessed,not_assessed,69,32,32,6
+abdomen,indeterminate,single_image,not_a_volume,53,32,28,8
+abdomen,fail,mixed_grid,unlikely_single_volume,51,24,24,5
+abdomen,fail,other_failure,uncertain_other,11,5,5,3
+abdomen,no_record,single_image,not_a_volume,10,9,9,6
+chest,pass,regular_single_volume,confirmed_regular_by_index,101,5,4,4
+chest,fail,irregular_spacing,uncertain_possible_missing_slices,5,2,2,1
+chest,fail,repeated_positions_multi_volume_suspected,likely_splittable_indicated_by_index,1,1,1,1
+chest,fail,several_orientations_or_stacks,unlikely_single_volume,1,1,1,1
+"pelvis, non-prostate",pass,regular_single_volume,confirmed_regular_by_index,1967,240,173,19
+"pelvis, non-prostate",fail,repeated_positions_multi_volume_suspected,possibly_splittable_unconfirmed,302,200,149,12
+"pelvis, non-prostate",fail,regular_positions_orientation_differs,likely_regular_after_tolerance,264,69,56,11
+"pelvis, non-prostate",fail,irregular_spacing,uncertain_possible_missing_slices,132,36,34,6
+"pelvis, non-prostate",fail,several_orientations_or_stacks,unlikely_single_volume,83,71,70,11
+"pelvis, non-prostate",fail,repeated_positions_multi_volume_suspected,likely_splittable_indicated_by_index,68,56,33,7
+"pelvis, non-prostate",fail,mixed_grid,unlikely_single_volume,45,15,15,6
+"pelvis, non-prostate",no_record,not_assessed,not_assessed,18,18,18,1
+"pelvis, non-prostate",indeterminate,single_image,not_a_volume,6,5,5,2
+"pelvis, non-prostate",fail,other_failure,uncertain_other,3,2,2,1
+"pelvis, prostate focus",pass,regular_single_volume,confirmed_regular_by_index,21569,1617,1414,11
+"pelvis, prostate focus",fail,repeated_positions_multi_volume_suspected,possibly_splittable_unconfirmed,625,436,420,7
+"pelvis, prostate focus",fail,repeated_positions_multi_volume_suspected,likely_splittable_indicated_by_index,173,171,156,7
+"pelvis, prostate focus",fail,regular_positions_orientation_differs,likely_regular_after_tolerance,110,43,30,4
+"pelvis, prostate focus",fail,several_orientations_or_stacks,unlikely_single_volume,42,40,40,4
+"pelvis, prostate focus",fail,irregular_spacing,uncertain_possible_missing_slices,16,15,15,2
+"pelvis, prostate focus",indeterminate,single_image,not_a_volume,1,1,1,1
+"pelvis, prostate only reported",pass,regular_single_volume,confirmed_regular_by_index,75,9,9,1
+"pelvis, prostate only reported",fail,repeated_positions_multi_volume_suspected,possibly_splittable_unconfirmed,28,9,9,1
+"pelvis, prostate only reported",fail,regular_positions_orientation_differs,likely_regular_after_tolerance,17,7,7,1
+"pelvis, prostate only reported",fail,repeated_positions_multi_volume_suspected,likely_splittable_indicated_by_index,7,7,7,1
+"pelvis, prostate only reported",fail,several_orientations_or_stacks,unlikely_single_volume,2,1,1,1
+spine,pass,regular_single_volume,confirmed_regular_by_index,493,94,46,10
+spine,fail,several_orientations_or_stacks,unlikely_single_volume,101,46,28,8
+spine,fail,regular_positions_orientation_differs,likely_regular_after_tolerance,92,23,14,6
+spine,fail,irregular_spacing,uncertain_possible_missing_slices,42,18,14,5
+spine,fail,repeated_positions_multi_volume_suspected,possibly_splittable_unconfirmed,13,12,8,3
+spine,fail,mixed_grid,unlikely_single_volume,9,4,4,3
+spine,fail,other_failure,uncertain_other,7,7,2,1
+spine,fail,repeated_positions_multi_volume_suspected,likely_splittable_indicated_by_index,3,3,1,1
+"unresolved, abdomen/pelvis/chest candidate",pass,regular_single_volume,confirmed_regular_by_index,222,25,25,9
+"unresolved, abdomen/pelvis/chest candidate",fail,irregular_spacing,uncertain_possible_missing_slices,72,10,10,3
+"unresolved, abdomen/pelvis/chest candidate",fail,repeated_positions_multi_volume_suspected,possibly_splittable_unconfirmed,27,13,13,4
+"unresolved, abdomen/pelvis/chest candidate",fail,repeated_positions_multi_volume_suspected,likely_splittable_indicated_by_index,17,14,14,7
+"unresolved, abdomen/pelvis/chest candidate",fail,regular_positions_orientation_differs,likely_regular_after_tolerance,8,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",fail,several_orientations_or_stacks,unlikely_single_volume,6,5,5,4
+"unresolved, abdomen/pelvis/chest candidate",fail,mixed_grid,unlikely_single_volume,5,3,3,2
+"unresolved, abdomen/pelvis/chest candidate",no_record,not_assessed,not_assessed,5,3,3,2
+"unresolved, abdomen/pelvis/chest candidate",indeterminate,single_image,not_a_volume,4,3,3,3
+"unresolved, abdomen/pelvis/chest candidate",fail,other_failure,uncertain_other,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",no_record,single_image,not_a_volume,1,1,1,1
+"unresolved, no region evidence",pass,regular_single_volume,confirmed_regular_by_index,88,13,9,5
+"unresolved, no region evidence",fail,irregular_spacing,uncertain_possible_missing_slices,45,8,5,2
+"unresolved, no region evidence",fail,repeated_positions_multi_volume_suspected,possibly_splittable_unconfirmed,11,6,4,3
+"unresolved, no region evidence",fail,repeated_positions_multi_volume_suspected,likely_splittable_indicated_by_index,9,4,4,4
+"unresolved, no region evidence",fail,several_orientations_or_stacks,unlikely_single_volume,4,4,4,4
+"unresolved, no region evidence",fail,regular_positions_orientation_differs,likely_regular_after_tolerance,1,1,1,1

@@ -1,0 +1,12 @@
+evidence_type,classification_status,n_series,n_studies,n_patient_ids,n_collections,pct_of_series
+tag_and_study_agree,inferred,55003,6272,4635,36,43.04
+collection_protocol,inferred,36176,3413,1228,9,28.31
+tag_only,inferred,16090,1541,642,20,12.59
+study_text_only,inferred,11200,3407,1446,30,8.76
+series_text_corroborated,inferred,4530,1987,1474,37,3.54
+constant_tag_only,inferred,2623,1178,402,13,2.05
+tag_and_study_partial,inferred,847,715,165,7,0.66
+none,unresolved,661,114,72,20,0.52
+none,not_applicable,457,64,22,3,0.36
+series_text_over_context,inferred,121,35,31,13,0.09
+series_text_only,inferred,90,49,43,6,0.07

@@ -1,0 +1,17 @@
+region_combination,n_series,n_studies,n_patient_ids,n_collections,pct_of_series
+breast,85632,8802,4644,15,67.01
+pelvis,25498,1927,1625,29,19.95
+head,6370,4359,1296,16,4.98
+abdomen,5963,1394,562,27,4.67
+lower_limb,1740,73,57,8,1.36
+spine,849,113,62,11,0.66
+<unresolved>,685,116,74,19,0.54
+<not_applicable>,457,64,22,3,0.36
+upper_limb,303,14,10,6,0.24
+limb_unspecified,112,56,51,1,0.09
+chest,110,7,6,5,0.09
+pelvis; lower_limb,45,11,11,5,0.04
+head; neck,14,1,1,1,0.01
+abdomen; pelvis,13,4,4,3,0.01
+neck,4,3,3,2,0.0
+neck; chest,3,1,1,1,0.0

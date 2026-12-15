@@ -1,0 +1,13 @@
+# Image data, environments and review packages stay local
+data/
+.venvs/
+*.zip
+*.nii
+*.nii.gz
+*.dcm
+cohort_design_v2/05_cohort_selection/visual_qc/images/
+cohort_design_v2/05_cohort_selection/visual_qc/ai_review_batches/packages/
+# Rebuilt by route 2 (hashes in PACKAGE_CONTENTS.md)
+cohort_design_v2/02A_population_inventory/idc_mri_population.parquet
+cohort_design_v2/02B1b_anatomical_classification/idc_mri_anatomical_classification_provisional.parquet
+cohort_design_v2/03_integrated_characterization/idc_mri_integrated_characterization.parquet

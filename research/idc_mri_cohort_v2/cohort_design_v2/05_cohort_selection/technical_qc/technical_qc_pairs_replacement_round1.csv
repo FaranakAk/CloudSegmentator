@@ -1,0 +1,2 @@
+pair_code,T1,T2,shared_extent,shared_mm,same_frame_of_reference,slice_spacing_T1_mm,slice_spacing_T2_mm,status,failures
+PAIR14,MR065,MR022,0.8826,238.3,True,10.0,10.0,pass,

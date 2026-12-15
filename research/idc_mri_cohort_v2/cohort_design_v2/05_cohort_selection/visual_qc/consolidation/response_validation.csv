@@ -1,0 +1,11 @@
+batch,rows_expected,rows_returned,response_sha256,columns differ,rows or codes differ,prefilled value changed,empty cell,invalid category,"sheet extension differs, normalized",inspected sheets differ
+VOL_B1,8,8,b302c0ba60dec7395d5ee72c6dc105bdeab8266e33904be7dfec2cd301025182,0,0,0,0,0,8,0
+VOL_B2,8,8,09fea54fa35055d9562b72d6bf6e857f6efbf1e5ffb0efb9fce7721800f4b80b,0,0,0,0,0,8,0
+VOL_B3,8,8,930fb7667a52a5f40b4807a64dcf36bdb53d471c715786e12eb2367bfb7c8524,0,0,0,0,0,0,0
+VOL_B4,8,8,b9b8aca271fc482a597d886bbe54813d088de4afc85a6c05730accf4cc73b881,0,0,0,0,0,0,0
+VOL_B5,8,8,34338424cf0f0aee62dc77549ff637a57a6b475ebb1bea8d665b8cb1da5a6c24,0,0,0,0,0,0,0
+VOL_B6,8,8,f227e587a688b1d27ea5b318775ef8ff13372a45bf3b685a7bce9562f25d2d44,0,0,0,0,0,0,0
+VOL_B7,8,8,65c1b910606ceddaebcbe9eb8ae9a4bd758632ec3286d9206d67309b4c739c55,0,0,0,0,0,0,0
+VOL_B8,8,8,d9b569d2dc5bb591f8cdaf6404ec055a0e4c942beec37d0b1e1107233f8b84ab,0,0,0,0,0,0,0
+PAIR_B1,10,10,d3cc9c1a2a1f1c471fa32e62c9e719182f86366ad942ffd72694935b1a9a8b30,0,0,0,0,0,0,0
+PAIR_B2,10,10,efeec664dc63503c12094c46f73a2aa28b14ef8a50ef08c0f100b25164fcb2af,0,0,0,0,0,0,0

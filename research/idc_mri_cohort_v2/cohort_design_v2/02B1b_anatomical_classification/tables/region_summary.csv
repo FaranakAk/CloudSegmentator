@@ -1,0 +1,11 @@
+region,n_series_any,n_series_only_this_region,n_studies_any,n_patient_ids_any,n_collections,n_series_human,n_series_animal,largest_collections,pct_of_all_series,pct_of_all_patient_ids,pct_of_region_in_largest_collection
+head,6384,6370,4360,1297,16,5549,835,upenn_gbm (3680); remind (670); icdc_glioma (549); vestibular_schwannoma_mc_rc (487); vestibular_schwannoma_seg (484),5.0,15.69,57.6
+neck,21,4,5,5,4,20,1,cmb_lca (14); eay131 (3); nlm_visible_human_project (3); icdc_glioma (1),0.02,0.06,66.7
+spine,849,849,113,62,11,760,89,cmb_mml (424); icdc_glioma (89); cmb_brca (85); cmb_lca (73); cmb_pca (45),0.66,0.75,49.9
+breast,85632,85632,8802,4644,15,85632,0,ispy2 (29723); acrin_6698 (16534); acrin_contralateral_breast_mr (10183); advanced_mri_breast_lesions (6712); ispy1 (6464),67.01,56.2,34.7
+chest,113,110,8,7,5,113,0,qin_sarcoma (96); eay131 (9); nlm_visible_human_project (5); soft_tissue_sarcoma (2); ea1141 (1),0.09,0.08,85.0
+abdomen,5976,5963,1394,562,27,3893,2083,pdmr_texture_analysis (1026); tcga_lihc (906); tcga_kirc (764); eay131 (582); cptac_pda (365),4.68,6.8,17.2
+pelvis,25556,25498,1940,1638,29,25556,0,prostatex (18321); prostate_mri_us_biopsy (3057); cptac_ucec (1014); cc_tumor_heterogeneity (523); tcga_cesc (488),20.0,19.82,71.7
+upper_limb,303,303,14,10,6,303,0,qin_sarcoma (237); eay131 (24); cptac_sar (18); cmb_mml (10); varepop_apollo (10),0.24,0.12,78.2
+lower_limb,1785,1740,83,67,10,1785,0,qin_sarcoma (1547); soft_tissue_sarcoma (76); cptac_sar (63); eay131 (40); cmb_mml (13),1.4,0.81,86.7
+limb_unspecified,112,112,56,51,1,112,0,soft_tissue_sarcoma (112),0.09,0.62,100.0

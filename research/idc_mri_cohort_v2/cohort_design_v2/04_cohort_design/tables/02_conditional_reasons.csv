@@ -1,0 +1,9 @@
+reason,n_series,n_studies,n_patient_ids,n_collections,n_patient_ids_without_primary_series
+region unresolved,154,21,21,8,10
+series spans abdomen and pelvis,7,2,2,2,0
+region from constant collection tag only,107,13,12,3,8
+hip or thigh focus,34,9,9,4,8
+pelvic examination in a prostate cancer collection,11,1,1,1,1
+weighting not T1 or T2,214,134,115,17,12
+plane unknown,75,35,20,5,1
+several Dixon components named in one regular volume,2,1,1,1,0

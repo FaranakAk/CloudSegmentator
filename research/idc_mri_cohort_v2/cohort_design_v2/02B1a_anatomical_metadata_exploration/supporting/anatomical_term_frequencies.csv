@@ -1,0 +1,29 @@
+term_concept,mention_group,BodyPartExamined_distinct_values,BodyPartExamined_series,StudyDescription_distinct_values,StudyDescription_series,SeriesDescription_distinct_values,SeriesDescription_series,pattern,note
+brain,head,1,266,79,4038,27,132,brain|cerebr|crani|\bgbm\b|\bk ?9 srs\b|temporal lobe,
+head,head,3,2273,58,1122,4,8,\b(aa)?head(?! coil)|\bskull\b(?! ?mid)|\bhd wow\b,'HEAD COIL' is excluded
+inner ear / IAC,head,3,18,85,236,12,44,\bi ?a ?c\b|\biams?\b|\biam s\b|\bear\b|trigeminal|optic ?canal|orbit,
+neck,neck,1,825,3,26,3,4,\bneck\b(?! spine)|headneck|thyroid|brachial ?plexus,
+spine,spine,6,1189,57,827,136,228,spine(?!cho)|spinal|\b[ctl] ?spi?n?e?\b|\blumbar|\bsacr|lumbosacr|\bcervical\b(?! cancer)|\bmyelo,'cervical' alone is ambiguous (spine or uterine cervix)
+breast,breast,1,47988,355,36572,373,2721,breas|brea\b|breat\b|breamr|bresast|greast|\bbre\b|\bbrst|\b(uni|bil)br\b|\bbr\b|mamm|\bmrm\b|\bmrmam\b|\bbrca\b,"includes misspellings and the abbreviations BR, BRST, MRM"
+axilla,chest,0,0,0,0,2,50,axill,
+chest / thorax,chest,1,328,12,81,9,13,\bchest|thorax|\bthoracic\b(?! spine)|\blungs?\b|cardiac|\bheart\b|mediast|thymus,'thoracic' alone is ambiguous (thorax or thoracic spine)
+esophagus,chest,0,0,0,0,0,0,o?esophag,
+abdomen,abdomen,2,3397,107,3964,87,127,\babd(?!uct)|abdom|abpel|brzusz|brzuch|retroperit|periton|chabd,
+liver / biliary,abdomen,1,1022,13,180,126,205,\bliver|hepat|mrcp|\bcholan|billiary|biliary|billary|portal vein|\bcbd\b|eovist,
+kidney / urinary,abdomen,1,1166,7,141,51,76,kidney|\brenals?\b|\bkid\b|adrenal|urogra,
+pancreas,abdomen,1,66,2,29,9,11,pancr|\bpanc\b,
+stomach / colon,abdomen,0,0,0,0,0,0,stomach|\bcolon\b|gastric|bowel|enterogr,
+pelvis,pelvis,2,3291,74,3436,118,168,pelv|\bpel\b|abpel|miednic|malyi taz|buttock|abdome inferior,
+prostate,pelvis,1,20717,23,22141,29,992,prosta,
+bladder,pelvis,1,268,2,36,6,6,(?<!gall)(?<!gall )bladder,
+rectum / anus,pelvis,1,27,3,23,12,12,rectum|rectal\b(?! coil)|\banal\b,
+uterus / cervix / ovary,pelvis,3,576,0,0,8,8,uterus(?! removed)|uterine|uteri\b|\bcervix|endometr|\bovar(y|ian|ies)|myometr|cervical cancer,
+shoulder,upper limb,1,170,2,12,0,0,shoulder|epaule|scapula,
+arm / hand,upper limb,1,72,6,54,0,0,\barms?\b|\bbras\b|humer|elbow|forearm|\bwrist|\bhand\b|upper ?(extrem|limb),
+hip,lower limb,1,17,10,1633,9,10,\bhips?\b|hanche,'hip' may lie in a pelvic field of view
+thigh / femur,lower limb,2,1109,25,100,10,10,thigh|cuisse|femur|femor|\bskull ?mid ?thigh,
+knee,lower limb,1,87,4,111,4,4,\bknees?\b|genou,
+lower leg / foot,lower limb,3,393,11,95,9,9,\blegs?\b|\bcalf\b|jambe|\btibi?a?\b|ankle|\bfoot\b|\bfeet\b|lower ?(extrem|limb)|lwr extr,
+extremity (unspecified),limb unspecified,1,531,6,12,0,0,(?<!upper )(?<!lower )(?<!lwr )extrem|\bextru 00c9mit|\blimb\b(?<!upper limb)(?<!lower limb)|os longs,
+whole body,whole body,1,40,3,64,0,0,whole ?body|total ?body|skull ?mid ?thigh|\bcadaver\b,
+phantom,phantom,1,409,32,372,0,0,phantom|\bdro\b,

@@ -1,0 +1,6 @@
+pattern,n_series,n_studies,n_patient_ids,collections,current_result,series_with_annotation,annotated_regions,median_LR_mm
+Polish abbreviation JB,37,2,2,cptac_ccrcc; cptac_pda,unresolved,6,abdomen,440.0
+"coded exam name he/ or pe/, constant tag only",23,2,2,tcga_kirc; tcga_lihc,abdomen,0,,360.0
+tag ABDOMENPELVIS and exam name give both regions,38,2,2,eay131,abdomen; pelvis,2,abdomen,405.9
+"BRAIN tag, MRI_Abdomen exam",19,1,1,cmb_brca,unresolved,0,,413.9
+"SHOULDER tag, cervical spine exam",1,1,1,cmb_crc,unresolved,0,,

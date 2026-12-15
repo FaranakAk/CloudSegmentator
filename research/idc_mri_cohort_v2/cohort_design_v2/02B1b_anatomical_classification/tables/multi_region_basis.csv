@@ -1,0 +1,8 @@
+inferred_regions,multi_region_basis,evidence_type,n_series,n_studies,n_patient_ids,n_collections,pct_of_series
+pelvis; lower_limb,junction_structure,tag_and_study_agree,27,4,4,3,0.02
+head; neck,explicitly_named,tag_and_study_agree,14,1,1,1,0.01
+abdomen; pelvis,explicitly_named,series_text_corroborated,13,4,4,3,0.01
+pelvis; lower_limb,junction_structure,series_text_corroborated,8,2,2,2,0.01
+pelvis; lower_limb,junction_structure,study_text_only,8,4,4,1,0.01
+neck; chest,junction_structure,tag_and_study_agree,3,1,1,1,0.0
+pelvis; lower_limb,explicitly_named,series_text_corroborated,2,1,1,1,0.0

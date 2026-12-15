@@ -1,0 +1,19 @@
+cap,basis,max_patients,max_other,max_abdomen_other,max_pelvis_source,max_per_region_equal_regions,max_per_region_and_half_other
+2,any primary series,43,18,13,15,21,18
+2,same-study axial T1+T2 pair,41,18,12,13,20,18
+3,any primary series,62,25,16,20,31,24
+3,same-study axial T1+T2 pair,57,24,14,17,28,24
+4,any primary series,78,31,18,24,39,30
+4,same-study axial T1+T2 pair,71,30,16,19,35,30
+5,any primary series,92,37,20,27,46,36
+5,same-study axial T1+T2 pair,84,35,18,21,42,34
+6,any primary series,106,43,22,29,53,42
+6,same-study axial T1+T2 pair,97,40,20,22,47,40
+8,any primary series,131,54,25,31,65,50
+8,same-study axial T1+T2 pair,119,48,22,24,55,44
+10,any primary series,153,62,27,33,76,54
+10,same-study axial T1+T2 pair,140,55,22,26,63,44
+20,any primary series,239,102,37,42,119,74
+20,same-study axial T1+T2 pair,197,82,22,29,93,44
+none,any primary series,356,170,45,42,175,84
+none,same-study axial T1+T2 pair,251,104,22,29,115,44

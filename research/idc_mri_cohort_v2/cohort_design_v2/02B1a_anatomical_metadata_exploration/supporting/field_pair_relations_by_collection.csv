@@ -1,0 +1,421 @@
+field_pair,collection_id,relation,n_series,pct_of_collection
+BodyPartExamined vs StudyDescription,acrin_6698,not comparable,16534,100.0
+BodyPartExamined vs StudyDescription,acrin_contralateral_breast_mr,not comparable,1601,15.72
+BodyPartExamined vs StudyDescription,acrin_contralateral_breast_mr,same groups,8582,84.28
+BodyPartExamined vs StudyDescription,acrin_nsclc_fdg_pet,not comparable,61,87.14
+BodyPartExamined vs StudyDescription,acrin_nsclc_fdg_pet,same groups,9,12.86
+BodyPartExamined vs StudyDescription,advanced_mri_breast_lesions,same groups,6712,100.0
+BodyPartExamined vs StudyDescription,breast_mri_nact_pilot,not comparable,9,0.49
+BodyPartExamined vs StudyDescription,breast_mri_nact_pilot,same groups,1837,99.51
+BodyPartExamined vs StudyDescription,cc_tumor_heterogeneity,not comparable,466,89.1
+BodyPartExamined vs StudyDescription,cc_tumor_heterogeneity,same groups,57,10.9
+BodyPartExamined vs StudyDescription,cmb_aml,same groups,3,100.0
+BodyPartExamined vs StudyDescription,cmb_brca,different but adjacent or nested,48,12.66
+BodyPartExamined vs StudyDescription,cmb_brca,no overlap,30,7.92
+BodyPartExamined vs StudyDescription,cmb_brca,not comparable,67,17.68
+BodyPartExamined vs StudyDescription,cmb_brca,same groups,234,61.74
+BodyPartExamined vs StudyDescription,cmb_crc,no overlap,1,0.2
+BodyPartExamined vs StudyDescription,cmb_crc,not comparable,91,18.61
+BodyPartExamined vs StudyDescription,cmb_crc,partial overlap,21,4.29
+BodyPartExamined vs StudyDescription,cmb_crc,same groups,376,76.89
+BodyPartExamined vs StudyDescription,cmb_gec,different but adjacent or nested,14,100.0
+BodyPartExamined vs StudyDescription,cmb_lca,different but adjacent or nested,10,3.47
+BodyPartExamined vs StudyDescription,cmb_lca,not comparable,57,19.79
+BodyPartExamined vs StudyDescription,cmb_lca,partial overlap,4,1.39
+BodyPartExamined vs StudyDescription,cmb_lca,same groups,217,75.35
+BodyPartExamined vs StudyDescription,cmb_mel,same groups,1,100.0
+BodyPartExamined vs StudyDescription,cmb_mml,different but adjacent or nested,18,3.52
+BodyPartExamined vs StudyDescription,cmb_mml,no overlap,27,5.28
+BodyPartExamined vs StudyDescription,cmb_mml,not comparable,127,24.85
+BodyPartExamined vs StudyDescription,cmb_mml,partial overlap,6,1.17
+BodyPartExamined vs StudyDescription,cmb_mml,same groups,333,65.17
+BodyPartExamined vs StudyDescription,cmb_ov,not comparable,11,100.0
+BodyPartExamined vs StudyDescription,cmb_pca,same groups,101,100.0
+BodyPartExamined vs StudyDescription,covid_19_ny_sbu,partial overlap,8,16.67
+BodyPartExamined vs StudyDescription,covid_19_ny_sbu,same groups,40,83.33
+BodyPartExamined vs StudyDescription,cptac_ccrcc,not comparable,141,55.51
+BodyPartExamined vs StudyDescription,cptac_ccrcc,same groups,113,44.49
+BodyPartExamined vs StudyDescription,cptac_cm,not comparable,62,79.49
+BodyPartExamined vs StudyDescription,cptac_cm,same groups,16,20.51
+BodyPartExamined vs StudyDescription,cptac_luad,not comparable,13,68.42
+BodyPartExamined vs StudyDescription,cptac_luad,same groups,6,31.58
+BodyPartExamined vs StudyDescription,cptac_pda,not comparable,65,17.81
+BodyPartExamined vs StudyDescription,cptac_pda,same groups,300,82.19
+BodyPartExamined vs StudyDescription,cptac_sar,different but adjacent or nested,8,5.93
+BodyPartExamined vs StudyDescription,cptac_sar,not comparable,122,90.37
+BodyPartExamined vs StudyDescription,cptac_sar,same groups,5,3.7
+BodyPartExamined vs StudyDescription,cptac_ucec,different but adjacent or nested,21,1.99
+BodyPartExamined vs StudyDescription,cptac_ucec,not comparable,84,7.95
+BodyPartExamined vs StudyDescription,cptac_ucec,same groups,951,90.06
+BodyPartExamined vs StudyDescription,duke_breast_cancer_mri,not comparable,25,0.5
+BodyPartExamined vs StudyDescription,duke_breast_cancer_mri,same groups,5009,99.5
+BodyPartExamined vs StudyDescription,ea1141,different but adjacent or nested,217,3.86
+BodyPartExamined vs StudyDescription,ea1141,no overlap,299,5.31
+BodyPartExamined vs StudyDescription,ea1141,not comparable,2338,41.55
+BodyPartExamined vs StudyDescription,ea1141,same groups,2773,49.28
+BodyPartExamined vs StudyDescription,eay131,different but adjacent or nested,4,0.36
+BodyPartExamined vs StudyDescription,eay131,no overlap,3,0.27
+BodyPartExamined vs StudyDescription,eay131,not comparable,676,61.45
+BodyPartExamined vs StudyDescription,eay131,partial overlap,37,3.36
+BodyPartExamined vs StudyDescription,eay131,same groups,380,34.55
+BodyPartExamined vs StudyDescription,gbm_dsc_mri_dro,partial overlap,360,98.9
+BodyPartExamined vs StudyDescription,gbm_dsc_mri_dro,same groups,4,1.1
+BodyPartExamined vs StudyDescription,icdc_glioma,no overlap,67,10.31
+BodyPartExamined vs StudyDescription,icdc_glioma,partial overlap,17,2.62
+BodyPartExamined vs StudyDescription,icdc_glioma,same groups,566,87.08
+BodyPartExamined vs StudyDescription,ispy1,no overlap,9,0.14
+BodyPartExamined vs StudyDescription,ispy1,not comparable,222,3.43
+BodyPartExamined vs StudyDescription,ispy1,same groups,6233,96.43
+BodyPartExamined vs StudyDescription,ispy2,not comparable,29723,100.0
+BodyPartExamined vs StudyDescription,mouse_astrocytoma,not comparable,66,23.08
+BodyPartExamined vs StudyDescription,mouse_astrocytoma,same groups,220,76.92
+BodyPartExamined vs StudyDescription,mouse_mammary,no overlap,145,70.73
+BodyPartExamined vs StudyDescription,mouse_mammary,not comparable,60,29.27
+BodyPartExamined vs StudyDescription,mri_dir,not comparable,48,100.0
+BodyPartExamined vs StudyDescription,nlm_visible_human_project,not comparable,12,50.0
+BodyPartExamined vs StudyDescription,nlm_visible_human_project,same groups,12,50.0
+BodyPartExamined vs StudyDescription,pdmr_292921_168_r,not comparable,142,100.0
+BodyPartExamined vs StudyDescription,pdmr_425362_245_t,not comparable,190,100.0
+BodyPartExamined vs StudyDescription,pdmr_521955_158_r4,not comparable,244,100.0
+BodyPartExamined vs StudyDescription,pdmr_833975_119_r,not comparable,160,100.0
+BodyPartExamined vs StudyDescription,pdmr_997537_175_t,not comparable,104,100.0
+BodyPartExamined vs StudyDescription,pdmr_bl0293_f563,not comparable,131,100.0
+BodyPartExamined vs StudyDescription,pdmr_texture_analysis,not comparable,1028,100.0
+BodyPartExamined vs StudyDescription,prostate_3t,same groups,64,100.0
+BodyPartExamined vs StudyDescription,prostate_diagnosis,same groups,368,100.0
+BodyPartExamined vs StudyDescription,prostate_fused_mri_pathology,same groups,324,100.0
+BodyPartExamined vs StudyDescription,prostate_mri,same groups,182,100.0
+BodyPartExamined vs StudyDescription,prostate_mri_us_biopsy,different but adjacent or nested,55,1.8
+BodyPartExamined vs StudyDescription,prostate_mri_us_biopsy,no overlap,3,0.1
+BodyPartExamined vs StudyDescription,prostate_mri_us_biopsy,not comparable,299,9.78
+BodyPartExamined vs StudyDescription,prostate_mri_us_biopsy,same groups,2700,88.32
+BodyPartExamined vs StudyDescription,prostatex,same groups,18321,100.0
+BodyPartExamined vs StudyDescription,pseudo_phi_dicom_data,partial overlap,8,80.0
+BodyPartExamined vs StudyDescription,pseudo_phi_dicom_data,same groups,2,20.0
+BodyPartExamined vs StudyDescription,qin_breast,same groups,316,100.0
+BodyPartExamined vs StudyDescription,qin_breast_02,not comparable,235,100.0
+BodyPartExamined vs StudyDescription,qin_breast_dce_mri,same groups,632,100.0
+BodyPartExamined vs StudyDescription,qin_prostate_repeatability,not comparable,80,53.33
+BodyPartExamined vs StudyDescription,qin_prostate_repeatability,same groups,70,46.67
+BodyPartExamined vs StudyDescription,qin_sarcoma,no overlap,505,23.29
+BodyPartExamined vs StudyDescription,qin_sarcoma,not comparable,455,20.99
+BodyPartExamined vs StudyDescription,qin_sarcoma,same groups,1208,55.72
+BodyPartExamined vs StudyDescription,remind,not comparable,670,100.0
+BodyPartExamined vs StudyDescription,rider_breast_mri,not comparable,40,100.0
+BodyPartExamined vs StudyDescription,rider_phantom_mri,not comparable,45,100.0
+BodyPartExamined vs StudyDescription,soft_tissue_sarcoma,different but adjacent or nested,74,36.27
+BodyPartExamined vs StudyDescription,soft_tissue_sarcoma,no overlap,14,6.86
+BodyPartExamined vs StudyDescription,soft_tissue_sarcoma,not comparable,104,50.98
+BodyPartExamined vs StudyDescription,soft_tissue_sarcoma,partial overlap,2,0.98
+BodyPartExamined vs StudyDescription,soft_tissue_sarcoma,same groups,10,4.9
+BodyPartExamined vs StudyDescription,tcga_blca,not comparable,34,11.85
+BodyPartExamined vs StudyDescription,tcga_blca,partial overlap,45,15.68
+BodyPartExamined vs StudyDescription,tcga_blca,same groups,208,72.47
+BodyPartExamined vs StudyDescription,tcga_brca,not comparable,293,15.77
+BodyPartExamined vs StudyDescription,tcga_brca,same groups,1565,84.23
+BodyPartExamined vs StudyDescription,tcga_cesc,partial overlap,312,63.93
+BodyPartExamined vs StudyDescription,tcga_cesc,same groups,176,36.07
+BodyPartExamined vs StudyDescription,tcga_kich,same groups,40,100.0
+BodyPartExamined vs StudyDescription,tcga_kirc,different but adjacent or nested,24,2.63
+BodyPartExamined vs StudyDescription,tcga_kirc,not comparable,128,14.0
+BodyPartExamined vs StudyDescription,tcga_kirc,partial overlap,105,11.49
+BodyPartExamined vs StudyDescription,tcga_kirc,same groups,657,71.88
+BodyPartExamined vs StudyDescription,tcga_kirp,different but adjacent or nested,26,10.0
+BodyPartExamined vs StudyDescription,tcga_kirp,not comparable,85,32.69
+BodyPartExamined vs StudyDescription,tcga_kirp,same groups,149,57.31
+BodyPartExamined vs StudyDescription,tcga_lihc,not comparable,52,5.71
+BodyPartExamined vs StudyDescription,tcga_lihc,same groups,858,94.29
+BodyPartExamined vs StudyDescription,tcga_ov,partial overlap,23,100.0
+BodyPartExamined vs StudyDescription,tcga_prad,same groups,174,100.0
+BodyPartExamined vs StudyDescription,tcga_read,partial overlap,27,100.0
+BodyPartExamined vs StudyDescription,tcga_sarc,no overlap,11,55.0
+BodyPartExamined vs StudyDescription,tcga_sarc,same groups,9,45.0
+BodyPartExamined vs StudyDescription,tcga_ucec,different but adjacent or nested,13,12.04
+BodyPartExamined vs StudyDescription,tcga_ucec,not comparable,43,39.81
+BodyPartExamined vs StudyDescription,tcga_ucec,same groups,52,48.15
+BodyPartExamined vs StudyDescription,upenn_gbm,no overlap,4,0.11
+BodyPartExamined vs StudyDescription,upenn_gbm,not comparable,2364,64.24
+BodyPartExamined vs StudyDescription,upenn_gbm,partial overlap,810,22.01
+BodyPartExamined vs StudyDescription,upenn_gbm,same groups,502,13.64
+BodyPartExamined vs StudyDescription,varepop_apollo,different but adjacent or nested,10,9.26
+BodyPartExamined vs StudyDescription,varepop_apollo,not comparable,50,46.3
+BodyPartExamined vs StudyDescription,varepop_apollo,partial overlap,5,4.63
+BodyPartExamined vs StudyDescription,varepop_apollo,same groups,43,39.81
+BodyPartExamined vs StudyDescription,vestibular_schwannoma_mc_rc,not comparable,391,80.29
+BodyPartExamined vs StudyDescription,vestibular_schwannoma_mc_rc,partial overlap,1,0.21
+BodyPartExamined vs StudyDescription,vestibular_schwannoma_mc_rc,same groups,95,19.51
+BodyPartExamined vs StudyDescription,vestibular_schwannoma_seg,not comparable,484,100.0
+BodyPartExamined vs SeriesDescription,acrin_6698,not comparable,16534,100.0
+BodyPartExamined vs SeriesDescription,acrin_contralateral_breast_mr,different but adjacent or nested,41,0.4
+BodyPartExamined vs SeriesDescription,acrin_contralateral_breast_mr,not comparable,8892,87.32
+BodyPartExamined vs SeriesDescription,acrin_contralateral_breast_mr,same groups,1250,12.28
+BodyPartExamined vs SeriesDescription,acrin_nsclc_fdg_pet,not comparable,70,100.0
+BodyPartExamined vs SeriesDescription,advanced_mri_breast_lesions,not comparable,6712,100.0
+BodyPartExamined vs SeriesDescription,breast_mri_nact_pilot,not comparable,1816,98.37
+BodyPartExamined vs SeriesDescription,breast_mri_nact_pilot,same groups,30,1.63
+BodyPartExamined vs SeriesDescription,cc_tumor_heterogeneity,not comparable,523,100.0
+BodyPartExamined vs SeriesDescription,cmb_aml,same groups,3,100.0
+BodyPartExamined vs SeriesDescription,cmb_brca,no overlap,1,0.26
+BodyPartExamined vs SeriesDescription,cmb_brca,not comparable,349,92.08
+BodyPartExamined vs SeriesDescription,cmb_brca,same groups,29,7.65
+BodyPartExamined vs SeriesDescription,cmb_crc,not comparable,461,94.27
+BodyPartExamined vs SeriesDescription,cmb_crc,same groups,28,5.73
+BodyPartExamined vs SeriesDescription,cmb_gec,not comparable,14,100.0
+BodyPartExamined vs SeriesDescription,cmb_lca,not comparable,254,88.19
+BodyPartExamined vs SeriesDescription,cmb_lca,partial overlap,1,0.35
+BodyPartExamined vs SeriesDescription,cmb_lca,same groups,33,11.46
+BodyPartExamined vs SeriesDescription,cmb_mel,not comparable,1,100.0
+BodyPartExamined vs SeriesDescription,cmb_mml,different but adjacent or nested,2,0.39
+BodyPartExamined vs SeriesDescription,cmb_mml,no overlap,7,1.37
+BodyPartExamined vs SeriesDescription,cmb_mml,not comparable,403,78.86
+BodyPartExamined vs SeriesDescription,cmb_mml,same groups,99,19.37
+BodyPartExamined vs SeriesDescription,cmb_ov,not comparable,11,100.0
+BodyPartExamined vs SeriesDescription,cmb_pca,not comparable,71,70.3
+BodyPartExamined vs SeriesDescription,cmb_pca,same groups,30,29.7
+BodyPartExamined vs SeriesDescription,covid_19_ny_sbu,not comparable,39,81.25
+BodyPartExamined vs SeriesDescription,covid_19_ny_sbu,same groups,9,18.75
+BodyPartExamined vs SeriesDescription,cptac_ccrcc,not comparable,229,90.16
+BodyPartExamined vs SeriesDescription,cptac_ccrcc,same groups,25,9.84
+BodyPartExamined vs SeriesDescription,cptac_cm,not comparable,78,100.0
+BodyPartExamined vs SeriesDescription,cptac_luad,not comparable,19,100.0
+BodyPartExamined vs SeriesDescription,cptac_pda,not comparable,333,91.23
+BodyPartExamined vs SeriesDescription,cptac_pda,same groups,32,8.77
+BodyPartExamined vs SeriesDescription,cptac_sar,not comparable,135,100.0
+BodyPartExamined vs SeriesDescription,cptac_ucec,not comparable,1055,99.91
+BodyPartExamined vs SeriesDescription,cptac_ucec,same groups,1,0.09
+BodyPartExamined vs SeriesDescription,duke_breast_cancer_mri,not comparable,5024,99.8
+BodyPartExamined vs SeriesDescription,duke_breast_cancer_mri,same groups,10,0.2
+BodyPartExamined vs SeriesDescription,ea1141,different but adjacent or nested,106,1.88
+BodyPartExamined vs SeriesDescription,ea1141,not comparable,5378,95.57
+BodyPartExamined vs SeriesDescription,ea1141,same groups,143,2.54
+BodyPartExamined vs SeriesDescription,eay131,different but adjacent or nested,7,0.64
+BodyPartExamined vs SeriesDescription,eay131,no overlap,2,0.18
+BodyPartExamined vs SeriesDescription,eay131,not comparable,1043,94.82
+BodyPartExamined vs SeriesDescription,eay131,partial overlap,14,1.27
+BodyPartExamined vs SeriesDescription,eay131,same groups,34,3.09
+BodyPartExamined vs SeriesDescription,gbm_dsc_mri_dro,not comparable,364,100.0
+BodyPartExamined vs SeriesDescription,icdc_glioma,different but adjacent or nested,1,0.15
+BodyPartExamined vs SeriesDescription,icdc_glioma,no overlap,25,3.85
+BodyPartExamined vs SeriesDescription,icdc_glioma,not comparable,525,80.77
+BodyPartExamined vs SeriesDescription,icdc_glioma,same groups,99,15.23
+BodyPartExamined vs SeriesDescription,ispy1,no overlap,4,0.06
+BodyPartExamined vs SeriesDescription,ispy1,not comparable,5446,84.25
+BodyPartExamined vs SeriesDescription,ispy1,partial overlap,9,0.14
+BodyPartExamined vs SeriesDescription,ispy1,same groups,1005,15.55
+BodyPartExamined vs SeriesDescription,ispy2,not comparable,29680,99.86
+BodyPartExamined vs SeriesDescription,ispy2,same groups,43,0.14
+BodyPartExamined vs SeriesDescription,mouse_astrocytoma,not comparable,286,100.0
+BodyPartExamined vs SeriesDescription,mouse_mammary,not comparable,205,100.0
+BodyPartExamined vs SeriesDescription,mri_dir,not comparable,48,100.0
+BodyPartExamined vs SeriesDescription,nlm_visible_human_project,different but adjacent or nested,19,79.17
+BodyPartExamined vs SeriesDescription,nlm_visible_human_project,not comparable,5,20.83
+BodyPartExamined vs SeriesDescription,pdmr_292921_168_r,not comparable,142,100.0
+BodyPartExamined vs SeriesDescription,pdmr_425362_245_t,not comparable,190,100.0
+BodyPartExamined vs SeriesDescription,pdmr_521955_158_r4,not comparable,244,100.0
+BodyPartExamined vs SeriesDescription,pdmr_833975_119_r,not comparable,160,100.0
+BodyPartExamined vs SeriesDescription,pdmr_997537_175_t,not comparable,104,100.0
+BodyPartExamined vs SeriesDescription,pdmr_bl0293_f563,not comparable,131,100.0
+BodyPartExamined vs SeriesDescription,pdmr_texture_analysis,not comparable,1028,100.0
+BodyPartExamined vs SeriesDescription,prostate_3t,not comparable,64,100.0
+BodyPartExamined vs SeriesDescription,prostate_diagnosis,not comparable,368,100.0
+BodyPartExamined vs SeriesDescription,prostate_fused_mri_pathology,not comparable,316,97.53
+BodyPartExamined vs SeriesDescription,prostate_fused_mri_pathology,same groups,8,2.47
+BodyPartExamined vs SeriesDescription,prostate_mri,not comparable,182,100.0
+BodyPartExamined vs SeriesDescription,prostate_mri_us_biopsy,different but adjacent or nested,9,0.29
+BodyPartExamined vs SeriesDescription,prostate_mri_us_biopsy,no overlap,1,0.03
+BodyPartExamined vs SeriesDescription,prostate_mri_us_biopsy,not comparable,2144,70.13
+BodyPartExamined vs SeriesDescription,prostate_mri_us_biopsy,same groups,903,29.54
+BodyPartExamined vs SeriesDescription,prostatex,not comparable,18294,99.85
+BodyPartExamined vs SeriesDescription,prostatex,same groups,27,0.15
+BodyPartExamined vs SeriesDescription,pseudo_phi_dicom_data,not comparable,2,20.0
+BodyPartExamined vs SeriesDescription,pseudo_phi_dicom_data,partial overlap,4,40.0
+BodyPartExamined vs SeriesDescription,pseudo_phi_dicom_data,same groups,4,40.0
+BodyPartExamined vs SeriesDescription,qin_breast,not comparable,315,99.68
+BodyPartExamined vs SeriesDescription,qin_breast,same groups,1,0.32
+BodyPartExamined vs SeriesDescription,qin_breast_02,not comparable,235,100.0
+BodyPartExamined vs SeriesDescription,qin_breast_dce_mri,not comparable,632,100.0
+BodyPartExamined vs SeriesDescription,qin_prostate_repeatability,not comparable,150,100.0
+BodyPartExamined vs SeriesDescription,qin_sarcoma,not comparable,2168,100.0
+BodyPartExamined vs SeriesDescription,remind,not comparable,670,100.0
+BodyPartExamined vs SeriesDescription,rider_breast_mri,not comparable,40,100.0
+BodyPartExamined vs SeriesDescription,rider_phantom_mri,not comparable,45,100.0
+BodyPartExamined vs SeriesDescription,soft_tissue_sarcoma,different but adjacent or nested,10,4.9
+BodyPartExamined vs SeriesDescription,soft_tissue_sarcoma,no overlap,2,0.98
+BodyPartExamined vs SeriesDescription,soft_tissue_sarcoma,not comparable,192,94.12
+BodyPartExamined vs SeriesDescription,tcga_blca,different but adjacent or nested,7,2.44
+BodyPartExamined vs SeriesDescription,tcga_blca,not comparable,273,95.12
+BodyPartExamined vs SeriesDescription,tcga_blca,same groups,7,2.44
+BodyPartExamined vs SeriesDescription,tcga_brca,not comparable,1796,96.66
+BodyPartExamined vs SeriesDescription,tcga_brca,same groups,62,3.34
+BodyPartExamined vs SeriesDescription,tcga_cesc,not comparable,487,99.8
+BodyPartExamined vs SeriesDescription,tcga_cesc,same groups,1,0.2
+BodyPartExamined vs SeriesDescription,tcga_kich,not comparable,40,100.0
+BodyPartExamined vs SeriesDescription,tcga_kirc,different but adjacent or nested,16,1.75
+BodyPartExamined vs SeriesDescription,tcga_kirc,not comparable,825,90.26
+BodyPartExamined vs SeriesDescription,tcga_kirc,partial overlap,6,0.66
+BodyPartExamined vs SeriesDescription,tcga_kirc,same groups,67,7.33
+BodyPartExamined vs SeriesDescription,tcga_kirp,different but adjacent or nested,3,1.15
+BodyPartExamined vs SeriesDescription,tcga_kirp,not comparable,248,95.38
+BodyPartExamined vs SeriesDescription,tcga_kirp,same groups,9,3.46
+BodyPartExamined vs SeriesDescription,tcga_lihc,different but adjacent or nested,3,0.33
+BodyPartExamined vs SeriesDescription,tcga_lihc,not comparable,860,94.51
+BodyPartExamined vs SeriesDescription,tcga_lihc,same groups,47,5.16
+BodyPartExamined vs SeriesDescription,tcga_ov,different but adjacent or nested,5,21.74
+BodyPartExamined vs SeriesDescription,tcga_ov,not comparable,18,78.26
+BodyPartExamined vs SeriesDescription,tcga_prad,different but adjacent or nested,29,16.67
+BodyPartExamined vs SeriesDescription,tcga_prad,not comparable,112,64.37
+BodyPartExamined vs SeriesDescription,tcga_prad,same groups,33,18.97
+BodyPartExamined vs SeriesDescription,tcga_read,not comparable,27,100.0
+BodyPartExamined vs SeriesDescription,tcga_sarc,not comparable,9,45.0
+BodyPartExamined vs SeriesDescription,tcga_sarc,same groups,11,55.0
+BodyPartExamined vs SeriesDescription,tcga_ucec,different but adjacent or nested,6,5.56
+BodyPartExamined vs SeriesDescription,tcga_ucec,not comparable,93,86.11
+BodyPartExamined vs SeriesDescription,tcga_ucec,same groups,9,8.33
+BodyPartExamined vs SeriesDescription,upenn_gbm,not comparable,3655,99.32
+BodyPartExamined vs SeriesDescription,upenn_gbm,partial overlap,18,0.49
+BodyPartExamined vs SeriesDescription,upenn_gbm,same groups,7,0.19
+BodyPartExamined vs SeriesDescription,varepop_apollo,no overlap,3,2.78
+BodyPartExamined vs SeriesDescription,varepop_apollo,not comparable,101,93.52
+BodyPartExamined vs SeriesDescription,varepop_apollo,same groups,4,3.7
+BodyPartExamined vs SeriesDescription,vestibular_schwannoma_mc_rc,not comparable,481,98.77
+BodyPartExamined vs SeriesDescription,vestibular_schwannoma_mc_rc,same groups,6,1.23
+BodyPartExamined vs SeriesDescription,vestibular_schwannoma_seg,not comparable,484,100.0
+StudyDescription vs SeriesDescription,acrin_6698,not comparable,16534,100.0
+StudyDescription vs SeriesDescription,acrin_contralateral_breast_mr,different but adjacent or nested,41,0.4
+StudyDescription vs SeriesDescription,acrin_contralateral_breast_mr,not comparable,9322,91.54
+StudyDescription vs SeriesDescription,acrin_contralateral_breast_mr,same groups,820,8.05
+StudyDescription vs SeriesDescription,acrin_nsclc_fdg_pet,not comparable,70,100.0
+StudyDescription vs SeriesDescription,advanced_mri_breast_lesions,not comparable,6712,100.0
+StudyDescription vs SeriesDescription,breast_mri_nact_pilot,not comparable,1821,98.65
+StudyDescription vs SeriesDescription,breast_mri_nact_pilot,same groups,25,1.35
+StudyDescription vs SeriesDescription,cc_tumor_heterogeneity,not comparable,523,100.0
+StudyDescription vs SeriesDescription,cmb_aml,same groups,3,100.0
+StudyDescription vs SeriesDescription,cmb_brca,different but adjacent or nested,13,3.43
+StudyDescription vs SeriesDescription,cmb_brca,not comparable,347,91.56
+StudyDescription vs SeriesDescription,cmb_brca,same groups,19,5.01
+StudyDescription vs SeriesDescription,cmb_crc,not comparable,457,93.46
+StudyDescription vs SeriesDescription,cmb_crc,partial overlap,1,0.2
+StudyDescription vs SeriesDescription,cmb_crc,same groups,31,6.34
+StudyDescription vs SeriesDescription,cmb_gec,not comparable,14,100.0
+StudyDescription vs SeriesDescription,cmb_lca,not comparable,245,85.07
+StudyDescription vs SeriesDescription,cmb_lca,partial overlap,1,0.35
+StudyDescription vs SeriesDescription,cmb_lca,same groups,42,14.58
+StudyDescription vs SeriesDescription,cmb_mel,not comparable,1,100.0
+StudyDescription vs SeriesDescription,cmb_mml,different but adjacent or nested,2,0.39
+StudyDescription vs SeriesDescription,cmb_mml,no overlap,12,2.35
+StudyDescription vs SeriesDescription,cmb_mml,not comparable,384,75.15
+StudyDescription vs SeriesDescription,cmb_mml,same groups,113,22.11
+StudyDescription vs SeriesDescription,cmb_ov,not comparable,11,100.0
+StudyDescription vs SeriesDescription,cmb_pca,not comparable,71,70.3
+StudyDescription vs SeriesDescription,cmb_pca,same groups,30,29.7
+StudyDescription vs SeriesDescription,covid_19_ny_sbu,not comparable,39,81.25
+StudyDescription vs SeriesDescription,covid_19_ny_sbu,same groups,9,18.75
+StudyDescription vs SeriesDescription,cptac_ccrcc,different but adjacent or nested,5,1.97
+StudyDescription vs SeriesDescription,cptac_ccrcc,not comparable,219,86.22
+StudyDescription vs SeriesDescription,cptac_ccrcc,same groups,30,11.81
+StudyDescription vs SeriesDescription,cptac_cm,not comparable,78,100.0
+StudyDescription vs SeriesDescription,cptac_luad,not comparable,19,100.0
+StudyDescription vs SeriesDescription,cptac_pda,not comparable,333,91.23
+StudyDescription vs SeriesDescription,cptac_pda,same groups,32,8.77
+StudyDescription vs SeriesDescription,cptac_sar,not comparable,135,100.0
+StudyDescription vs SeriesDescription,cptac_ucec,different but adjacent or nested,2,0.19
+StudyDescription vs SeriesDescription,cptac_ucec,not comparable,1048,99.24
+StudyDescription vs SeriesDescription,cptac_ucec,same groups,6,0.57
+StudyDescription vs SeriesDescription,duke_breast_cancer_mri,not comparable,5024,99.8
+StudyDescription vs SeriesDescription,duke_breast_cancer_mri,same groups,10,0.2
+StudyDescription vs SeriesDescription,ea1141,different but adjacent or nested,1,0.02
+StudyDescription vs SeriesDescription,ea1141,not comparable,5332,94.76
+StudyDescription vs SeriesDescription,ea1141,same groups,294,5.22
+StudyDescription vs SeriesDescription,eay131,different but adjacent or nested,17,1.55
+StudyDescription vs SeriesDescription,eay131,no overlap,2,0.18
+StudyDescription vs SeriesDescription,eay131,not comparable,960,87.27
+StudyDescription vs SeriesDescription,eay131,partial overlap,54,4.91
+StudyDescription vs SeriesDescription,eay131,same groups,67,6.09
+StudyDescription vs SeriesDescription,gbm_dsc_mri_dro,not comparable,364,100.0
+StudyDescription vs SeriesDescription,icdc_glioma,different but adjacent or nested,1,0.15
+StudyDescription vs SeriesDescription,icdc_glioma,no overlap,16,2.46
+StudyDescription vs SeriesDescription,icdc_glioma,not comparable,525,80.77
+StudyDescription vs SeriesDescription,icdc_glioma,partial overlap,6,0.92
+StudyDescription vs SeriesDescription,icdc_glioma,same groups,102,15.69
+StudyDescription vs SeriesDescription,ispy1,no overlap,4,0.06
+StudyDescription vs SeriesDescription,ispy1,not comparable,5456,84.41
+StudyDescription vs SeriesDescription,ispy1,partial overlap,9,0.14
+StudyDescription vs SeriesDescription,ispy1,same groups,995,15.39
+StudyDescription vs SeriesDescription,ispy2,not comparable,29723,100.0
+StudyDescription vs SeriesDescription,mouse_astrocytoma,not comparable,286,100.0
+StudyDescription vs SeriesDescription,mouse_mammary,not comparable,205,100.0
+StudyDescription vs SeriesDescription,mri_dir,not comparable,48,100.0
+StudyDescription vs SeriesDescription,nlm_visible_human_project,different but adjacent or nested,10,41.67
+StudyDescription vs SeriesDescription,nlm_visible_human_project,not comparable,14,58.33
+StudyDescription vs SeriesDescription,pdmr_292921_168_r,not comparable,142,100.0
+StudyDescription vs SeriesDescription,pdmr_425362_245_t,not comparable,190,100.0
+StudyDescription vs SeriesDescription,pdmr_521955_158_r4,not comparable,244,100.0
+StudyDescription vs SeriesDescription,pdmr_833975_119_r,not comparable,160,100.0
+StudyDescription vs SeriesDescription,pdmr_997537_175_t,not comparable,104,100.0
+StudyDescription vs SeriesDescription,pdmr_bl0293_f563,not comparable,131,100.0
+StudyDescription vs SeriesDescription,pdmr_texture_analysis,not comparable,1028,100.0
+StudyDescription vs SeriesDescription,prostate_3t,not comparable,64,100.0
+StudyDescription vs SeriesDescription,prostate_diagnosis,not comparable,368,100.0
+StudyDescription vs SeriesDescription,prostate_fused_mri_pathology,not comparable,316,97.53
+StudyDescription vs SeriesDescription,prostate_fused_mri_pathology,same groups,8,2.47
+StudyDescription vs SeriesDescription,prostate_mri,not comparable,182,100.0
+StudyDescription vs SeriesDescription,prostate_mri_us_biopsy,different but adjacent or nested,1,0.03
+StudyDescription vs SeriesDescription,prostate_mri_us_biopsy,not comparable,2102,68.76
+StudyDescription vs SeriesDescription,prostate_mri_us_biopsy,same groups,954,31.21
+StudyDescription vs SeriesDescription,prostatex,not comparable,18294,99.85
+StudyDescription vs SeriesDescription,prostatex,same groups,27,0.15
+StudyDescription vs SeriesDescription,pseudo_phi_dicom_data,not comparable,2,20.0
+StudyDescription vs SeriesDescription,pseudo_phi_dicom_data,partial overlap,2,20.0
+StudyDescription vs SeriesDescription,pseudo_phi_dicom_data,same groups,6,60.0
+StudyDescription vs SeriesDescription,qin_breast,not comparable,315,99.68
+StudyDescription vs SeriesDescription,qin_breast,same groups,1,0.32
+StudyDescription vs SeriesDescription,qin_breast_02,not comparable,235,100.0
+StudyDescription vs SeriesDescription,qin_breast_dce_mri,not comparable,632,100.0
+StudyDescription vs SeriesDescription,qin_prostate_repeatability,not comparable,150,100.0
+StudyDescription vs SeriesDescription,qin_sarcoma,not comparable,2168,100.0
+StudyDescription vs SeriesDescription,remind,not comparable,670,100.0
+StudyDescription vs SeriesDescription,rider_breast_mri,not comparable,40,100.0
+StudyDescription vs SeriesDescription,rider_phantom_mri,not comparable,45,100.0
+StudyDescription vs SeriesDescription,soft_tissue_sarcoma,different but adjacent or nested,2,0.98
+StudyDescription vs SeriesDescription,soft_tissue_sarcoma,not comparable,194,95.1
+StudyDescription vs SeriesDescription,soft_tissue_sarcoma,same groups,8,3.92
+StudyDescription vs SeriesDescription,tcga_blca,different but adjacent or nested,1,0.35
+StudyDescription vs SeriesDescription,tcga_blca,not comparable,272,94.77
+StudyDescription vs SeriesDescription,tcga_blca,partial overlap,12,4.18
+StudyDescription vs SeriesDescription,tcga_blca,same groups,2,0.7
+StudyDescription vs SeriesDescription,tcga_brca,not comparable,1819,97.9
+StudyDescription vs SeriesDescription,tcga_brca,same groups,39,2.1
+StudyDescription vs SeriesDescription,tcga_cesc,not comparable,487,99.8
+StudyDescription vs SeriesDescription,tcga_cesc,partial overlap,1,0.2
+StudyDescription vs SeriesDescription,tcga_kich,not comparable,40,100.0
+StudyDescription vs SeriesDescription,tcga_kirc,different but adjacent or nested,12,1.31
+StudyDescription vs SeriesDescription,tcga_kirc,not comparable,838,91.68
+StudyDescription vs SeriesDescription,tcga_kirc,partial overlap,10,1.09
+StudyDescription vs SeriesDescription,tcga_kirc,same groups,54,5.91
+StudyDescription vs SeriesDescription,tcga_kirp,different but adjacent or nested,1,0.38
+StudyDescription vs SeriesDescription,tcga_kirp,not comparable,246,94.62
+StudyDescription vs SeriesDescription,tcga_kirp,same groups,13,5.0
+StudyDescription vs SeriesDescription,tcga_lihc,different but adjacent or nested,3,0.33
+StudyDescription vs SeriesDescription,tcga_lihc,not comparable,860,94.51
+StudyDescription vs SeriesDescription,tcga_lihc,same groups,47,5.16
+StudyDescription vs SeriesDescription,tcga_ov,not comparable,18,78.26
+StudyDescription vs SeriesDescription,tcga_ov,partial overlap,5,21.74
+StudyDescription vs SeriesDescription,tcga_prad,different but adjacent or nested,29,16.67
+StudyDescription vs SeriesDescription,tcga_prad,not comparable,112,64.37
+StudyDescription vs SeriesDescription,tcga_prad,same groups,33,18.97
+StudyDescription vs SeriesDescription,tcga_read,not comparable,27,100.0
+StudyDescription vs SeriesDescription,tcga_sarc,no overlap,11,55.0
+StudyDescription vs SeriesDescription,tcga_sarc,not comparable,9,45.0
+StudyDescription vs SeriesDescription,tcga_ucec,different but adjacent or nested,22,20.37
+StudyDescription vs SeriesDescription,tcga_ucec,not comparable,72,66.67
+StudyDescription vs SeriesDescription,tcga_ucec,same groups,14,12.96
+StudyDescription vs SeriesDescription,upenn_gbm,not comparable,3649,99.16
+StudyDescription vs SeriesDescription,upenn_gbm,same groups,31,0.84
+StudyDescription vs SeriesDescription,varepop_apollo,different but adjacent or nested,2,1.85
+StudyDescription vs SeriesDescription,varepop_apollo,no overlap,2,1.85
+StudyDescription vs SeriesDescription,varepop_apollo,not comparable,92,85.19
+StudyDescription vs SeriesDescription,varepop_apollo,partial overlap,1,0.93
+StudyDescription vs SeriesDescription,varepop_apollo,same groups,11,10.19
+StudyDescription vs SeriesDescription,vestibular_schwannoma_mc_rc,not comparable,479,98.36
+StudyDescription vs SeriesDescription,vestibular_schwannoma_mc_rc,same groups,8,1.64
+StudyDescription vs SeriesDescription,vestibular_schwannoma_seg,not comparable,484,100.0

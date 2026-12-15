@@ -1,0 +1,56 @@
+# Decision rules in order of evaluation, unresolved outcomes, evidence types and geometry checks.
+version = "0.2-provisional"
+
+[decision]
+D00 = "Phantom or synthetic object: no region is inferred."
+D10 = "SeriesDescription names the region, and at least one other usable field is compatible."
+D11 = "SeriesDescription names the region; no other usable field names one."
+D12 = "SeriesDescription names the region; the other usable fields name only other regions. The series-level text is used and the conflict is recorded."
+D20 = "BodyPartExamined and StudyDescription name the same region set."
+D21 = "BodyPartExamined and StudyDescription overlap partly. Only the shared region is inferred; the others are listed as possible."
+D22 = "BodyPartExamined and StudyDescription differ only in detail (nesting rule). The specific region is used."
+D23 = "One field names a structure that spans two regions (junction) and the other names one of them. The junction regions are used."
+D30 = "Only BodyPartExamined is usable, and its value varies within the collection."
+D31 = "Only a collection-constant BodyPartExamined is available."
+D32 = "Only StudyDescription is usable, and it names one region or one junction structure."
+D40 = "No usable field evidence; the documented imaging protocol of the collection is used."
+
+[unresolved]
+U1_multi_region_study = "StudyDescription names several regions and nothing says which of them this series shows."
+U2_tag_study_conflict = "BodyPartExamined and StudyDescription name different regions and no rule settles it."
+U3_ambiguous_term = "The only evidence is an ambiguous term."
+U4_whole_body_station = "Whole-body exam; the station shown by this series is not named."
+U5_no_evidence = "No field names anatomy and no imaging protocol is documented."
+
+[caution]
+W_MIXED_STUDY = "The region comes from the tag or StudyDescription, but another series of the same study names a different region in its SeriesDescription. The exam may cover more regions than its name says."
+
+[evidence_type]
+series_text_corroborated = "D10"
+series_text_only = "D11"
+series_text_over_context = "D12"
+tag_and_study_agree = "D20, D22, D23"
+tag_and_study_partial = "D21"
+tag_only = "D30"
+constant_tag_only = "D31"
+study_text_only = "D32"
+collection_protocol = "D40"
+none = "D00 and all unresolved outcomes"
+
+# Plausibility limits for the approximate physical grid extent (mm). A-priori values chosen from
+# adult anatomy, not fitted to the data. Flags never change a region. Human series only.
+# max_* = larger than expected for one station of this region; min_* = smaller than expected.
+[geometry]
+applies_to = ["human"]
+thin_slab_si_mm = 20
+small_inplane_mm = 80
+very_large_mm = 600
+
+[geometry.region]
+head = { max_lr = 350, max_si = 350 }
+spine = { max_lr_axial = 300 }
+breast = { max_si = 350 }
+abdomen = { min_lr = 200 }
+chest = { min_lr = 200 }
+pelvis = { max_si = 450 }
+upper_limb = { max_lr = 500 }

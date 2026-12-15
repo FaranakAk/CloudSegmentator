@@ -1,0 +1,17 @@
+collection_rules,cases,same,detail_only,reviewer_fewer,reviewer_more,partial_overlap,different,reviewer_undetermined,reviewer_resolves,both_undetermined,disagreements,different_with_high_certainty
+K-TUMOUR-ORGAN-TAG,26,19,0,0,0,0,1,2,4,0,7,0
+K-GENERIC-TAG,9,7,0,0,0,0,0,2,0,0,2,0
+M-SARCOMA-PROTOCOL-NAME,7,5,0,0,1,0,0,1,0,0,2,0
+P-BRAIN-NAMED,5,4,0,0,0,0,1,0,0,0,1,0
+M-UPENN-SPINE-FOLDER,1,0,0,0,0,0,1,0,0,0,1,0
+P-BREAST-PROTOCOL,8,8,0,0,0,0,0,0,0,0,0,0
+M-TRIAL-TSPINE,6,6,0,0,0,0,0,0,0,0,0,0
+P-BREAST-NAMED,4,4,0,0,0,0,0,0,0,0,0,0
+P-SCHWANNOMA-HEAD,4,4,0,0,0,0,0,0,0,0,0,0
+M-BIOPSY-IMPORT-LABEL,2,2,0,0,0,0,0,0,0,0,0,0
+M-EA1141-TAG,2,2,0,0,0,0,0,0,0,0,0,0
+P-PROSTATE-PROTOCOL,2,2,0,0,0,0,0,0,0,0,0,0
+M-BIOPSY-TAG,1,1,0,0,0,0,0,0,0,0,0,0
+M-ISPY1-PELVIC-COIL,1,1,0,0,0,0,0,0,0,0,0,0
+M-ISPY1-PROTOCOL-FOLDER,1,1,0,0,0,0,0,0,0,0,0,0
+M-UPENN-CSPINE,1,1,0,0,0,0,0,0,0,0,0,0

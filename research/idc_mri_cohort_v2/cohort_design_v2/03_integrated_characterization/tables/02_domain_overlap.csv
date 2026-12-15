@@ -1,0 +1,7 @@
+domains,n_series,n_studies,n_patient_ids,n_collections
+abdomen,3880,306,247,19
+"pelvis, non-prostate",2875,293,204,19
+"unresolved, abdomen/pelvis/chest candidate",368,31,31,10
+"pelvis, prostate only reported",129,9,9,1
+chest,108,6,5,4
+"abdomen + pelvis, non-prostate",13,4,4,3

@@ -1,0 +1,190 @@
+domain,weighting,fatsat_group,contrast_state,dixon_component,n_series,n_studies,n_patient_ids,n_collections,largest_collection,pct_patients_in_largest
+abdomen,T2,unknown,unknown,,537,244,194,16,tcga_kirc,23.2
+abdomen,T1,yes,post,,330,136,114,16,eay131,23.7
+abdomen,T2,yes,unknown,,203,148,129,15,eay131,20.2
+abdomen,T1,no,unknown,in_and_opposed_in_one_series,199,178,149,12,tcga_kirc,24.8
+abdomen,T1,unknown,unknown,,193,102,82,11,tcga_kirc,32.9
+abdomen,T1,unknown,post,,182,67,64,10,tcga_kirc,37.5
+abdomen,T1,unknown,agent_recorded,,136,50,36,5,tcga_lihc,50.0
+abdomen,T1,yes,unknown,,102,71,61,9,tcga_kirc,34.4
+abdomen,T1,yes,pre,,97,87,64,12,tcga_lihc,32.8
+abdomen,unknown,unknown,unknown,,83,29,27,5,tcga_kirc,40.7
+abdomen,T2/T1,unknown,unknown,,82,62,54,10,tcga_kirc,20.4
+abdomen,T1,yes,agent_recorded,,66,26,20,5,tcga_lihc,55.0
+abdomen,T1,yes,post,water,59,18,17,9,cmb_crc,35.3
+abdomen,T1,no,unknown,opposed_phase,42,39,32,11,eay131,18.8
+abdomen,T1,yes,dynamic_or_mixed,,40,19,19,8,eay131,21.1
+abdomen,T1,no,unknown,in_phase,38,34,30,11,tcga_kirc,23.3
+abdomen,T2/T1,yes,unknown,,34,25,25,10,eay131,24.0
+abdomen,T1,unknown,pre,,33,27,27,8,tcga_kirc,44.4
+abdomen,T1,unknown,dynamic_or_mixed,,30,19,17,4,tcga_kirc,52.9
+abdomen,T1,yes,unknown,water,21,18,18,11,tcga_kirp,16.7
+abdomen,T1,unknown,post,unknown,20,9,7,4,cmb_crc,57.1
+abdomen,T2,unknown,post,,20,11,11,4,tcga_prad,63.6
+abdomen,T2/T1,yes,agent_recorded,,18,16,9,2,tcga_lihc,77.8
+abdomen,T1,no,unknown,fat,16,14,12,8,tcga_kirp,25.0
+abdomen,T1,yes,pre,water,15,13,12,7,cmb_crc,41.7
+abdomen,T1,no,pre,in_phase,13,12,11,6,cmb_crc,36.4
+abdomen,T1,no,pre,opposed_phase,12,11,10,5,cmb_crc,40.0
+abdomen,T1,no,post,in_phase,10,4,4,4,cptac_ccrcc,25.0
+abdomen,T1,unknown,unknown,several_in_one_series,9,6,6,3,covid_19_ny_sbu,66.7
+abdomen,T1,yes,post,unknown,9,3,1,1,cmb_brca,100.0
+abdomen,T1,no,post,fat,8,3,3,2,eay131,66.7
+abdomen,T1,unknown,pre,unknown,8,8,5,2,cmb_crc,80.0
+abdomen,T1,no,post,opposed_phase,7,3,3,3,cptac_ccrcc,33.3
+abdomen,T1,yes,dynamic_or_mixed,water,7,6,6,4,cmb_crc,33.3
+abdomen,T1,yes,unknown,unknown,7,7,2,2,cmb_brca,50.0
+abdomen,T2,yes,agent_recorded,,7,5,5,3,tcga_kirc,40.0
+abdomen,T2,unknown,agent_recorded,,6,4,4,2,tcga_kirc,50.0
+abdomen,T2/T1,unknown,post,,5,4,4,2,tcga_lihc,75.0
+abdomen,unknown,unknown,post,,5,5,4,2,cmb_crc,75.0
+abdomen,T1,no,pre,fat,3,2,2,2,cptac_ccrcc,50.0
+abdomen,T2*,unknown,unknown,,3,3,3,2,tcga_lihc,66.7
+abdomen,unknown,no,unknown,in_and_opposed_in_one_series,3,3,2,2,tcga_kirc,50.0
+abdomen,T1,no,dynamic_or_mixed,in_and_opposed_in_one_series,2,1,1,1,cptac_ccrcc,100.0
+abdomen,T1,yes,agent_recorded,water,2,2,2,2,cptac_pda,50.0
+abdomen,T2,yes,post,,2,2,2,2,eay131,50.0
+abdomen,unknown,yes,unknown,,2,2,2,2,cmb_crc,50.0
+abdomen,T1,no,agent_recorded,in_and_opposed_in_one_series,1,1,1,1,tcga_kirc,100.0
+abdomen,T1,no,agent_recorded,opposed_phase,1,1,1,1,tcga_kirc,100.0
+abdomen,T1,no,dynamic_or_mixed,fat,1,1,1,1,eay131,100.0
+abdomen,T1,no,post,in_and_opposed_in_one_series,1,1,1,1,cptac_pda,100.0
+abdomen,T1,unknown,unknown,unknown,1,1,1,1,cmb_lca,100.0
+abdomen,T2/T1,unknown,agent_recorded,,1,1,1,1,tcga_lihc,100.0
+chest,T1,unknown,post,,96,2,1,1,qin_sarcoma,100.0
+chest,T1,yes,unknown,water,3,1,1,1,eay131,100.0
+chest,T2,yes,unknown,,3,3,3,3,ea1141,33.3
+chest,T1,unknown,unknown,,2,2,2,2,eay131,50.0
+chest,T2,unknown,unknown,,1,1,1,1,eay131,100.0
+"pelvis, non-prostate",T2,unknown,unknown,,758,246,182,15,tcga_cesc,29.7
+"pelvis, non-prostate",T1,yes,post,,388,92,69,12,cptac_ucec,52.2
+"pelvis, non-prostate",T1,unknown,unknown,,333,195,166,19,tcga_cesc,32.5
+"pelvis, non-prostate",T1,unknown,post,,134,60,54,11,cptac_ucec,59.3
+"pelvis, non-prostate",T2,yes,unknown,,104,76,74,17,cptac_ucec,43.2
+"pelvis, non-prostate",T1,yes,unknown,,77,53,35,13,cc_tumor_heterogeneity,28.6
+"pelvis, non-prostate",T1,yes,post,water,66,58,39,5,cptac_ucec,66.7
+"pelvis, non-prostate",T1,unknown,agent_recorded,,46,17,15,4,tcga_blca,60.0
+"pelvis, non-prostate",T1,unknown,dynamic_or_mixed,,35,35,13,3,cc_tumor_heterogeneity,84.6
+"pelvis, non-prostate",T1,no,post,in_phase,26,26,26,1,cptac_ucec,100.0
+"pelvis, non-prostate",T1,no,post,opposed_phase,26,26,26,1,cptac_ucec,100.0
+"pelvis, non-prostate",T1,yes,pre,,19,13,13,6,cptac_ucec,30.8
+"pelvis, non-prostate",T1,unknown,pre,,13,8,8,4,eay131,50.0
+"pelvis, non-prostate",unknown,unknown,unknown,,12,6,6,2,tcga_blca,83.3
+"pelvis, non-prostate",T2,unknown,agent_recorded,,11,9,9,2,tcga_blca,88.9
+"pelvis, non-prostate",T2/T1,unknown,unknown,,11,9,9,4,cptac_ucec,44.4
+"pelvis, non-prostate",T1,yes,agent_recorded,,10,5,5,3,cptac_ucec,40.0
+"pelvis, non-prostate",PD,yes,unknown,,9,6,6,4,cmb_mml,33.3
+"pelvis, non-prostate",T1,no,unknown,in_and_opposed_in_one_series,7,7,7,3,eay131,71.4
+"pelvis, non-prostate",T1,yes,dynamic_or_mixed,water,6,6,2,1,cc_tumor_heterogeneity,100.0
+"pelvis, non-prostate",T1,yes,dynamic_or_mixed,,5,5,5,3,eay131,60.0
+"pelvis, non-prostate",PD,unknown,unknown,,4,1,1,1,tcga_ucec,100.0
+"pelvis, non-prostate",T1,no,unknown,in_phase,4,3,3,3,eay131,33.3
+"pelvis, non-prostate",T1,no,unknown,opposed_phase,3,2,2,2,eay131,50.0
+"pelvis, non-prostate",T1,yes,pre,water,3,3,3,2,cmb_crc,66.7
+"pelvis, non-prostate",T1,yes,unknown,water,3,2,2,2,eay131,50.0
+"pelvis, non-prostate",T2,unknown,post,,3,3,3,2,pseudo_phi_dicom_data,66.7
+"pelvis, non-prostate",T1,no,pre,in_phase,2,2,2,2,cmb_crc,50.0
+"pelvis, non-prostate",T1,no,pre,opposed_phase,2,2,2,2,cmb_crc,50.0
+"pelvis, non-prostate",T1,no,unknown,fat,2,1,1,1,tcga_kirp,100.0
+"pelvis, non-prostate",unknown,yes,unknown,,2,2,2,1,tcga_blca,100.0
+"pelvis, non-prostate",T1,no,agent_recorded,fat,1,1,1,1,tcga_kirp,100.0
+"pelvis, non-prostate",T1,no,post,fat,1,1,1,1,tcga_kirp,100.0
+"pelvis, non-prostate",T1,no,pre,fat,1,1,1,1,cmb_crc,100.0
+"pelvis, non-prostate",T1,yes,agent_recorded,water,1,1,1,1,tcga_kirp,100.0
+"pelvis, non-prostate",T2,no,unknown,in_and_opposed_in_one_series,1,1,1,1,eay131,100.0
+"pelvis, non-prostate",T2*,unknown,unknown,,1,1,1,1,cmb_brca,100.0
+"pelvis, prostate focus",T1,unknown,post,,14610,465,449,5,prostatex,71.3
+"pelvis, prostate focus",T2,unknown,unknown,,2647,1606,1415,11,prostate_mri_us_biopsy,59.2
+"pelvis, prostate focus",T1,unknown,dynamic_or_mixed,,873,50,50,3,prostate_mri,50.0
+"pelvis, prostate focus",ambiguous,unknown,unknown,,345,344,343,1,prostatex,100.0
+"pelvis, prostate focus",T1,unknown,unknown,,79,78,78,3,prostate_diagnosis,70.5
+"pelvis, prostate focus",T1,unknown,pre,,70,30,30,3,prostate_fused_mri_pathology,93.3
+"pelvis, prostate focus",T1,no,unknown,in_and_opposed_in_one_series,24,22,22,2,prostate_fused_mri_pathology,95.5
+"pelvis, prostate focus",T2,unknown,agent_recorded,,19,16,16,2,prostatex,75.0
+"pelvis, prostate focus",T1,yes,post,water,12,4,4,1,cmb_pca,100.0
+"pelvis, prostate focus",unknown,unknown,unknown,,10,10,10,1,prostate_mri_us_biopsy,100.0
+"pelvis, prostate focus",T1,yes,post,,7,7,7,1,prostate_fused_mri_pathology,100.0
+"pelvis, prostate focus",T1,yes,dynamic_or_mixed,,6,6,6,1,prostate_diagnosis,100.0
+"pelvis, prostate focus",T2,yes,unknown,,4,1,1,1,tcga_prad,100.0
+"pelvis, prostate focus",ambiguous,unknown,agent_recorded,,4,4,4,1,prostatex,100.0
+"pelvis, prostate focus",T1,yes,unknown,water,3,3,3,1,cmb_pca,100.0
+"pelvis, prostate focus",T1,no,unknown,in_phase,1,1,1,1,prostate_mri,100.0
+"pelvis, prostate focus",T1,yes,pre,water,1,1,1,1,cmb_pca,100.0
+"pelvis, prostate focus",T1,yes,unknown,,1,1,1,1,prostate_fused_mri_pathology,100.0
+"pelvis, prostate focus",T2,unknown,post,,1,1,1,1,prostate_3t,100.0
+"pelvis, prostate focus",T2/T1,unknown,agent_recorded,,1,1,1,1,prostatex,100.0
+"pelvis, prostate focus",ambiguous,unknown,pre,,1,1,1,1,prostatex,100.0
+"pelvis, prostate only reported",T2,unknown,unknown,,28,9,9,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,unknown,unknown,,9,9,9,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,unknown,dynamic_or_mixed,,7,7,7,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,unknown,post,,7,6,6,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,yes,unknown,,7,7,7,1,tcga_prad,100.0
+"pelvis, prostate only reported",unknown,yes,post,,7,7,7,1,tcga_prad,100.0
+"pelvis, prostate only reported",unknown,yes,pre,,7,7,7,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,yes,post,,6,6,6,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,unknown,post,,2,1,1,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,yes,unknown,,1,1,1,1,tcga_prad,100.0
+spine,T2,unknown,unknown,,227,94,45,9,cmb_mml,44.4
+spine,T1,unknown,unknown,,184,95,48,10,cmb_mml,43.8
+spine,T2,yes,unknown,,92,86,43,9,cmb_mml,41.9
+spine,T1,yes,post,,90,45,25,7,cmb_mml,40.0
+spine,T1,unknown,post,,27,16,12,7,cmb_mml,33.3
+spine,T1,unknown,pre,,13,11,7,5,cmb_brca,28.6
+spine,T1,no,unknown,in_and_opposed_in_one_series,3,3,1,1,cmb_brca,100.0
+spine,ambiguous,unknown,unknown,,3,2,2,1,cmb_brca,100.0
+spine,T1,unknown,agent_recorded,,2,1,1,1,tcga_sarc,100.0
+spine,T2,unknown,pre,,2,2,2,2,cmb_mml,50.0
+spine,PD,unknown,unknown,,1,1,1,1,varepop_apollo,100.0
+spine,T1,unknown,dynamic_or_mixed,,1,1,1,1,tcga_sarc,100.0
+spine,T1,unknown,post,unknown,1,1,1,1,cmb_mml,100.0
+spine,unknown,unknown,unknown,,1,1,1,1,cmb_mml,100.0
+"unresolved, abdomen/pelvis/chest candidate",T2,unknown,unknown,,54,20,20,9,eay131,30.0
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,post,,39,11,11,7,eay131,27.3
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,unknown,,23,12,12,6,tcga_kirc,50.0
+"unresolved, abdomen/pelvis/chest candidate",T2,yes,unknown,,19,12,12,6,tcga_kirc,33.3
+"unresolved, abdomen/pelvis/chest candidate",T1,no,unknown,in_and_opposed_in_one_series,16,14,14,6,tcga_kirc,42.9
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,unknown,,15,9,9,4,tcga_kirc,44.4
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,agent_recorded,,13,6,6,4,tcga_kirc,50.0
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,post,,11,5,5,4,tcga_kirc,40.0
+"unresolved, abdomen/pelvis/chest candidate",T1,no,agent_recorded,in_phase,7,6,6,1,cptac_ucec,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,no,agent_recorded,opposed_phase,7,6,6,1,cptac_ucec,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,no,unknown,in_phase,7,4,4,3,tcga_kirc,50.0
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,agent_recorded,water,7,6,6,1,cptac_ucec,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,no,unknown,opposed_phase,6,3,3,3,cmb_brca,33.3
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,unknown,water,6,3,3,2,eay131,66.7
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,pre,,5,3,3,3,cmb_brca,33.3
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,agent_recorded,,4,2,2,2,tcga_kirp,50.0
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,pre,,4,3,3,3,cmb_mml,33.3
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,unknown,unknown,,4,4,4,3,tcga_kirc,50.0
+"unresolved, abdomen/pelvis/chest candidate",T1,no,pre,in_phase,2,2,2,1,eay131,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,no,pre,opposed_phase,2,2,2,1,eay131,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,no,unknown,fat,2,2,2,2,cmb_brca,50.0
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,dynamic_or_mixed,,2,2,2,1,eay131,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,post,water,2,1,1,1,cmb_brca,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,yes,pre,water,2,2,2,1,eay131,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,unknown,several_in_one_series,1,1,1,1,cmb_brca,100.0
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,yes,unknown,,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",T1,unknown,unknown,,53,11,7,5,eay131,42.9
+"unresolved, no region evidence",T2,unknown,unknown,,23,13,9,5,eay131,44.4
+"unresolved, no region evidence",T2,yes,unknown,,11,8,6,4,eay131,33.3
+"unresolved, no region evidence",T1,unknown,post,,8,3,2,2,acrin_nsclc_fdg_pet,50.0
+"unresolved, no region evidence",T1,yes,agent_recorded,,6,2,2,2,cptac_sar,50.0
+"unresolved, no region evidence",T1,yes,unknown,,5,2,2,2,cptac_sar,50.0
+"unresolved, no region evidence",unknown,unknown,unknown,,5,3,2,1,eay131,100.0
+"unresolved, no region evidence",T1,unknown,agent_recorded,,3,1,1,1,tcga_kirp,100.0
+"unresolved, no region evidence",T1,unknown,pre,,2,1,1,1,tcga_kirp,100.0
+"unresolved, no region evidence",T1,yes,post,water,2,1,1,1,eay131,100.0
+"unresolved, no region evidence",unknown,unknown,dynamic_or_mixed,,2,2,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",PD,unknown,unknown,,1,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",PD,yes,unknown,,1,1,1,1,cptac_sar,100.0
+"unresolved, no region evidence",T1,no,pre,fat,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",T1,no,pre,in_phase,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",T1,no,pre,opposed_phase,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",T1,no,unknown,in_and_opposed_in_one_series,1,1,1,1,tcga_kirp,100.0
+"unresolved, no region evidence",T1,no,unknown,in_phase,1,1,1,1,tcga_kirp,100.0
+"unresolved, no region evidence",T1,no,unknown,opposed_phase,1,1,1,1,tcga_kirp,100.0
+"unresolved, no region evidence",T1,unknown,dynamic_or_mixed,,1,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",T1,yes,pre,water,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",T2/T1,unknown,unknown,,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",T2/T1,yes,unknown,,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",unknown,yes,unknown,,1,1,1,1,eay131,100.0

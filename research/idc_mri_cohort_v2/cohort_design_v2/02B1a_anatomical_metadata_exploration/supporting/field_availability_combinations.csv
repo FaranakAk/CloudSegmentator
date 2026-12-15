@@ -1,0 +1,16 @@
+basis,BodyPartExamined,StudyDescription,SeriesDescription,n_series,n_studies,n_patients,n_collections,pct_series
+non-empty value,True,True,True,83355,10453,6221,68,65.22
+non-empty value,False,True,True,42226,6389,2213,31,33.04
+non-empty value,True,True,False,1425,401,347,7,1.12
+non-empty value,True,False,True,523,64,58,10,0.41
+non-empty value,False,True,False,116,49,44,3,0.09
+non-empty value,True,False,False,78,8,8,4,0.06
+non-empty value,False,False,True,75,7,6,4,0.06
+explicit anatomical word,True,True,False,63348,7690,5275,55,49.57
+explicit anatomical word,False,False,False,36020,3503,1323,18,28.19
+explicit anatomical word,True,False,False,17542,2630,1045,33,13.73
+explicit anatomical word,False,True,False,6107,2867,961,22,4.78
+explicit anatomical word,True,True,True,3918,1839,1376,36,3.07
+explicit anatomical word,True,False,True,552,93,81,10,0.43
+explicit anatomical word,False,True,True,280,123,103,15,0.22
+explicit anatomical word,False,False,True,31,31,26,1,0.02

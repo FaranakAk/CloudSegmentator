@@ -1,0 +1,25 @@
+region,pair,basis,n_series_pairs,n_patients,n_collections,source,source_collections,other,other_collections,cap5_source,cap5_other,largest_collection
+abdomen,axial T1 + axial T2,"same patient, any study",2165,157,17,135,10,22,7,41,18,tcga_kirc 38
+abdomen,axial T1 + axial T2,"same patient, same date",1385,157,17,135,10,22,7,41,18,tcga_kirc 38
+abdomen,axial T1 + axial T2,same study,1385,157,17,135,10,22,7,41,18,tcga_kirc 38
+abdomen,axial T1 + axial T2,"same study, shared extent >= 80%",1291,148,17,126,10,22,7,41,18,tcga_kirc 35
+pelvis,axial T1 + axial T2,"same patient, any study",1087,150,17,35,10,115,7,25,25,tcga_cesc 53
+pelvis,axial T1 + axial T2,"same patient, same date",980,150,17,35,10,115,7,25,25,tcga_cesc 53
+pelvis,axial T1 + axial T2,same study,963,149,17,35,10,114,7,25,25,tcga_cesc 53
+pelvis,axial T1 + axial T2,"same study, shared extent >= 80%",806,115,15,29,9,86,6,21,22,tcga_cesc 33
+abdomen,coronal T1 + coronal T2,"same patient, any study",273,88,12,82,9,6,3,39,6,tcga_lihc 20
+abdomen,coronal T1 + coronal T2,"same patient, same date",184,87,12,81,9,6,3,39,6,tcga_lihc 19
+abdomen,coronal T1 + coronal T2,same study,184,87,12,81,9,6,3,39,6,tcga_lihc 19
+abdomen,coronal T1 + coronal T2,"same study, shared extent >= 80%",172,83,12,77,9,6,3,39,6,tcga_lihc 19
+pelvis,sagittal T1 + sagittal T2,"same patient, any study",226,78,10,19,4,59,6,11,22,cptac_ucec 36
+pelvis,sagittal T1 + sagittal T2,"same patient, same date",158,78,10,19,4,59,6,11,22,cptac_ucec 36
+pelvis,sagittal T1 + sagittal T2,same study,149,76,10,19,4,57,6,11,22,cptac_ucec 36
+pelvis,sagittal T1 + sagittal T2,"same study, shared extent >= 80%",140,73,10,19,4,54,6,11,21,cptac_ucec 34
+abdomen,axial T2 + coronal T2,"same patient, any study",659,139,15,125,10,14,5,41,13,tcga_kirc 36
+abdomen,axial T2 + coronal T2,"same patient, same date",394,139,15,125,10,14,5,41,13,tcga_kirc 36
+abdomen,axial T2 + coronal T2,same study,392,139,15,125,10,14,5,41,13,tcga_kirc 36
+abdomen,axial T2 + coronal T2,"same study, shared extent >= 80%",370,134,15,120,10,14,5,41,13,tcga_kirc 36
+pelvis,axial T2 + sagittal T2,"same patient, any study",406,140,14,26,7,114,7,14,25,tcga_cesc 53
+pelvis,axial T2 + sagittal T2,"same patient, same date",318,140,14,26,7,114,7,14,25,tcga_cesc 53
+pelvis,axial T2 + sagittal T2,same study,301,138,14,26,7,112,7,14,25,tcga_cesc 53
+pelvis,axial T2 + sagittal T2,"same study, shared extent >= 80%",215,108,13,24,7,84,6,14,21,tcga_cesc 35

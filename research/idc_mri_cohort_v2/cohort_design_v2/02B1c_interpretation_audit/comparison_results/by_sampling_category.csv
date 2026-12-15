@@ -1,0 +1,12 @@
+sampling_category,cases,same,detail_only,reviewer_fewer,reviewer_more,partial_overlap,different,reviewer_undetermined,reviewer_resolves,both_undetermined,disagreements,different_with_high_certainty
+unresolved,18,0,0,0,0,0,0,0,10,8,10,0
+rare region,34,31,0,0,0,0,0,3,0,0,3,0
+multi-region,8,5,0,1,0,0,0,2,0,0,3,0
+other collection correction,14,12,0,0,1,0,1,0,0,0,2,0
+non-prostate pelvis,14,13,0,0,0,0,0,1,0,0,1,0
+constant tag only,9,8,0,0,0,0,1,0,0,0,1,0
+abdomen,16,16,0,0,0,0,0,0,0,0,0,0
+collection protocol only,14,14,0,0,0,0,0,0,0,0,0,0
+apparently reliable,11,11,0,0,0,0,0,0,0,0,0,0
+TSPINE override,6,6,0,0,0,0,0,0,0,0,0,0
+series text over other fields,6,6,0,0,0,0,0,0,0,0,0,0

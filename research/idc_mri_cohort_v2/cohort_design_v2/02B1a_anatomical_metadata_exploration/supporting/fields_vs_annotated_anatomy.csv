@@ -1,0 +1,86 @@
+field,field_value_or_groups,annotated_anatomy_group,relation,n_series,collections,annotation_types,algorithm_types,pct_of_annotated_series
+BodyPartExamined,BREAST,breast,same groups,4673,ispy1 (1992); duke_breast_cancer_mri (932); ispy2 (859); breast_mri_nact_pilot (565),SEG,AUTOMATIC; AUTOMATIC; SEMIAUTOMATIC; MANUAL; SEMIAUTOMATIC,36.18
+BodyPartExamined,<missing>,breast,field has no anatomical word,3602,ispy2 (1825); acrin_6698 (1777),SEG,MANUAL; SEMIAUTOMATIC,27.89
+BodyPartExamined,<missing>,head,field has no anatomical word,1752,upenn_gbm (1262); vestibular_schwannoma_seg (480); mri_dir (8); eay131 (2),RTSTRUCT; RTSTRUCT+SEG; SEG,"AUTOMATIC; AUTOMATIC; AUTOMATIC,SEMIAUTOMATIC; AUTOMATIC; SEMIAUTOMATIC",13.56
+BodyPartExamined,PROSTATE,pelvis,same groups,812,prostate_mri_us_biopsy (370); prostatex (352); qin_prostate_repeatability (90),SEG,AUTOMATIC; AUTOMATIC; MANUAL; AUTOMATIC; MANUAL; SEMIAUTOMATIC; AUTOMATIC; SEMIAUTOMATIC; MANUAL; MANUAL; SEMIAUTOMATIC,6.29
+BodyPartExamined,PELVIS,pelvis,same groups,756,prostate_mri_us_biopsy (537); cptac_ucec (148); cc_tumor_heterogeneity (68); eay131 (3),RTSTRUCT; SEG,AUTOMATIC; MANUAL; SEMIAUTOMATIC; MANUAL; SEMIAUTOMATIC; SEMIAUTOMATIC,5.85
+BodyPartExamined,HEADNECK,head,partial overlap,575,upenn_gbm (575),SEG,"AUTOMATIC; AUTOMATIC; AUTOMATIC,SEMIAUTOMATIC; AUTOMATIC; SEMIAUTOMATIC",4.45
+BodyPartExamined,HEAD,head,same groups,240,upenn_gbm (240),SEG,"AUTOMATIC; AUTOMATIC; AUTOMATIC,SEMIAUTOMATIC",1.86
+BodyPartExamined,TSPINE,breast,no overlap,115,acrin_6698 (111); ispy2 (4),SEG,MANUAL; SEMIAUTOMATIC,0.89
+BodyPartExamined,<missing>,pelvis,field has no anatomical word,113,prostate_mri_us_biopsy (100); cptac_ucec (8); eay131 (5),RTSTRUCT; SEG,AUTOMATIC; MANUAL; SEMIAUTOMATIC; MANUAL; SEMIAUTOMATIC,0.87
+BodyPartExamined,BRAIN,head,same groups,75,upenn_gbm (71); vestibular_schwannoma_seg (4),RTSTRUCT; SEG,AUTOMATIC,0.58
+BodyPartExamined,LIVER,abdomen,same groups,71,tcga_lihc (65); cptac_ccrcc (4); eay131 (2),RTSTRUCT; SEG,AUTOMATIC; AUTOMATIC; SEMIAUTOMATIC,0.55
+BodyPartExamined,ABDOMEN,abdomen,same groups,42,eay131 (20); cptac_pda (15); cptac_ccrcc (6); cptac_ucec (1),RTSTRUCT; RTSTRUCT+SEG,AUTOMATIC,0.33
+BodyPartExamined,<missing>,abdomen,field has no anatomical word,39,eay131 (21); cptac_ccrcc (11); cptac_pda (7),RTSTRUCT; RTSTRUCT+SEG,AUTOMATIC,0.3
+BodyPartExamined,ABDOMEN,pelvis,different but adjacent or nested,9,prostate_mri_us_biopsy (9),SEG,AUTOMATIC; MANUAL; SEMIAUTOMATIC,0.07
+BodyPartExamined,OTHER,head,field has no anatomical word,8,upenn_gbm (8),SEG,AUTOMATIC,0.06
+BodyPartExamined,PANCREAS,abdomen,same groups,6,cptac_pda (6),RTSTRUCT,,0.05
+BodyPartExamined,UNKNOWN,head,field has no anatomical word,4,upenn_gbm (4),SEG,AUTOMATIC,0.03
+BodyPartExamined,CSPINE,head,no overlap,4,upenn_gbm (4),SEG,"AUTOMATIC; AUTOMATIC,SEMIAUTOMATIC",0.03
+BodyPartExamined,ABDOMENPELVIS,abdomen,partial overlap,2,eay131 (2),RTSTRUCT,,0.02
+BodyPartExamined,<missing>,spine + pelvis,field has no anatomical word,2,eay131 (2),RTSTRUCT,,0.02
+BodyPartExamined,<missing>,chest + abdomen,field has no anatomical word,2,eay131 (2),RTSTRUCT; RTSTRUCT+SEG,AUTOMATIC,0.02
+BodyPartExamined,<missing>,upper limb,field has no anatomical word,2,eay131 (2),RTSTRUCT,,0.02
+BodyPartExamined,<missing>,abdomen + pelvis,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,<missing>,chest + upper limb,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,<missing>,lower limb,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,<missing>,spine + abdomen,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,<missing>,chest,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,ABDOMEN,spine + abdomen,partial overlap,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,ABDOMEN,chest + abdomen,partial overlap,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,<missing>,spine,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,CHEST,spine,no overlap,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,LOWERLIMB,pelvis + lower limb,partial overlap,1,eay131 (1),RTSTRUCT+SEG,AUTOMATIC,0.01
+BodyPartExamined,SPINE,spine,same groups,1,eay131 (1),RTSTRUCT,,0.01
+BodyPartExamined,TSPINE,pelvis,no overlap,1,prostate_mri_us_biopsy (1),SEG,AUTOMATIC; MANUAL; SEMIAUTOMATIC,0.01
+BodyPartExamined,TSPINE,spine,same groups,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,<no anatomical word>,breast,field has no anatomical word,4979,ispy2 (2688); acrin_6698 (2213); ispy1 (69); duke_breast_cancer_mri (6),SEG,AUTOMATIC; MANUAL; SEMIAUTOMATIC,38.55
+StudyDescription,breast,breast,same groups,3408,ispy1 (1920); duke_breast_cancer_mri (926); breast_mri_nact_pilot (562),SEG,AUTOMATIC; AUTOMATIC; SEMIAUTOMATIC; MANUAL; SEMIAUTOMATIC,26.38
+StudyDescription,head,head,same groups,2109,upenn_gbm (2100); mri_dir (8); eay131 (1),RTSTRUCT; RTSTRUCT+SEG; SEG,"AUTOMATIC; AUTOMATIC; AUTOMATIC,SEMIAUTOMATIC; AUTOMATIC; SEMIAUTOMATIC",16.33
+StudyDescription,pelvis,pelvis,same groups,1568,prostate_mri_us_biopsy (1001); prostatex (352); cptac_ucec (156); qin_prostate_repeatability (42),RTSTRUCT; SEG,AUTOMATIC; AUTOMATIC; MANUAL; AUTOMATIC; MANUAL; SEMIAUTOMATIC; AUTOMATIC; SEMIAUTOMATIC; MANUAL; MANUAL; SEMIAUTOMATIC; SEMIAUTOMATIC,12.14
+StudyDescription,<no anatomical word>,head,field has no anatomical word,545,vestibular_schwannoma_seg (484); upenn_gbm (60); eay131 (1),RTSTRUCT; RTSTRUCT+SEG; SEG,"AUTOMATIC; AUTOMATIC; AUTOMATIC,SEMIAUTOMATIC",4.22
+StudyDescription,abdomen,abdomen,same groups,135,tcga_lihc (65); eay131 (32); cptac_pda (23); cptac_ccrcc (14),RTSTRUCT; RTSTRUCT+SEG; SEG,AUTOMATIC; AUTOMATIC; SEMIAUTOMATIC,1.05
+StudyDescription,<no anatomical word>,pelvis,field has no anatomical word,106,cc_tumor_heterogeneity (58); qin_prostate_repeatability (48),RTSTRUCT; SEG,MANUAL,0.82
+StudyDescription,abdomen,pelvis,different but adjacent or nested,16,prostate_mri_us_biopsy (16),SEG,MANUAL; SEMIAUTOMATIC,0.12
+StudyDescription,<no anatomical word>,abdomen,field has no anatomical word,13,eay131 (6); cptac_pda (5); cptac_ccrcc (2),RTSTRUCT; RTSTRUCT+SEG,AUTOMATIC,0.1
+StudyDescription,abdomen + pelvis,abdomen,partial overlap,7,eay131 (7),RTSTRUCT,,0.05
+StudyDescription,pelvis,abdomen,different but adjacent or nested,5,cptac_ccrcc (5),RTSTRUCT,,0.04
+StudyDescription,spine,head,no overlap,4,upenn_gbm (4),SEG,AUTOMATIC,0.03
+StudyDescription,neck,breast,no overlap,3,ispy1 (3),SEG,SEMIAUTOMATIC,0.02
+StudyDescription,spine + chest,spine,partial overlap,2,eay131 (2),RTSTRUCT,,0.02
+StudyDescription,abdomen,chest + abdomen,partial overlap,2,eay131 (2),RTSTRUCT; RTSTRUCT+SEG,AUTOMATIC,0.02
+StudyDescription,upper limb,upper limb,same groups,2,eay131 (2),RTSTRUCT,,0.02
+StudyDescription,abdomen + pelvis,abdomen + pelvis,same groups,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,<no anatomical word>,pelvis + lower limb,field has no anatomical word,1,eay131 (1),RTSTRUCT+SEG,AUTOMATIC,0.01
+StudyDescription,abdomen,spine + abdomen,partial overlap,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,<no anatomical word>,spine + pelvis,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,abdomen,chest,different but adjacent or nested,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,neck,spine,different but adjacent or nested,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,lower limb,pelvis,different but adjacent or nested,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,lower limb,lower limb,same groups,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,abdomen + pelvis,chest + abdomen,partial overlap,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,abdomen + pelvis,spine + abdomen,partial overlap,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,pelvis,spine + pelvis,partial overlap,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,spine,spine,same groups,1,eay131 (1),RTSTRUCT,,0.01
+StudyDescription,upper limb,chest + upper limb,partial overlap,1,eay131 (1),RTSTRUCT,,0.01
+SeriesDescription,<no anatomical word>,breast,field has no anatomical word,8145,ispy2 (2688); acrin_6698 (2213); ispy1 (1765); duke_breast_cancer_mri (932),SEG,AUTOMATIC; AUTOMATIC; SEMIAUTOMATIC; MANUAL; SEMIAUTOMATIC,63.06
+SeriesDescription,<no anatomical word>,head,field has no anatomical word,2635,upenn_gbm (2141); vestibular_schwannoma_seg (484); mri_dir (8); eay131 (2),RTSTRUCT; RTSTRUCT+SEG; SEG,"AUTOMATIC; AUTOMATIC; AUTOMATIC,SEMIAUTOMATIC; AUTOMATIC; SEMIAUTOMATIC",20.4
+SeriesDescription,pelvis,pelvis,same groups,925,prostate_mri_us_biopsy (925),SEG,AUTOMATIC; MANUAL; SEMIAUTOMATIC; AUTOMATIC; SEMIAUTOMATIC; MANUAL; SEMIAUTOMATIC,7.16
+SeriesDescription,<no anatomical word>,pelvis,field has no anatomical word,766,prostatex (352); cptac_ucec (156); prostate_mri_us_biopsy (92); qin_prostate_repeatability (90),RTSTRUCT; SEG,AUTOMATIC; AUTOMATIC; MANUAL; MANUAL; MANUAL; SEMIAUTOMATIC; SEMIAUTOMATIC,5.93
+SeriesDescription,breast,breast,same groups,242,ispy1 (224); breast_mri_nact_pilot (18),SEG,SEMIAUTOMATIC,1.87
+SeriesDescription,<no anatomical word>,abdomen,field has no anatomical word,150,tcga_lihc (63); eay131 (38); cptac_pda (27); cptac_ccrcc (21),RTSTRUCT; RTSTRUCT+SEG; SEG,AUTOMATIC; AUTOMATIC; SEMIAUTOMATIC,1.16
+SeriesDescription,head,head,same groups,23,upenn_gbm (23),SEG,"AUTOMATIC; AUTOMATIC; AUTOMATIC,SEMIAUTOMATIC; AUTOMATIC; SEMIAUTOMATIC",0.18
+SeriesDescription,abdomen,abdomen,same groups,10,eay131 (7); tcga_lihc (2); cptac_pda (1),RTSTRUCT; RTSTRUCT+SEG; SEG,AUTOMATIC,0.08
+SeriesDescription,<no anatomical word>,chest + abdomen,field has no anatomical word,3,eay131 (3),RTSTRUCT; RTSTRUCT+SEG,AUTOMATIC,0.02
+SeriesDescription,<no anatomical word>,spine,field has no anatomical word,3,eay131 (3),RTSTRUCT,,0.02
+SeriesDescription,pelvis,breast,no overlap,3,ispy1 (3),SEG,SEMIAUTOMATIC,0.02
+SeriesDescription,<no anatomical word>,spine + pelvis,field has no anatomical word,2,eay131 (2),RTSTRUCT,,0.02
+SeriesDescription,<no anatomical word>,upper limb,field has no anatomical word,2,eay131 (2),RTSTRUCT,,0.02
+SeriesDescription,<no anatomical word>,chest,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+SeriesDescription,<no anatomical word>,abdomen + pelvis,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+SeriesDescription,<no anatomical word>,chest + upper limb,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+SeriesDescription,<no anatomical word>,lower limb,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+SeriesDescription,<no anatomical word>,spine + abdomen,field has no anatomical word,1,eay131 (1),RTSTRUCT,,0.01
+SeriesDescription,<no anatomical word>,pelvis + lower limb,field has no anatomical word,1,eay131 (1),RTSTRUCT+SEG,AUTOMATIC,0.01
+SeriesDescription,abdomen,spine + abdomen,partial overlap,1,eay131 (1),RTSTRUCT,,0.01
+SeriesDescription,spine,spine,same groups,1,eay131 (1),RTSTRUCT,,0.01

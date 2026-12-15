@@ -1,0 +1,11 @@
+pair_code,T1,T2,sheets_provided,sheets_inspected,shared_structure_in_both,shared_structure,shift_between_T1_and_T2,suggestion,confidence,notes
+PAIR03,MR055,MR033,PAIR03_matched.jpg,,,,,,,
+PAIR05,MR017,MR041,PAIR05_matched.jpg,,,,,,,
+PAIR07,MR026,MR016,PAIR07_matched.jpg,,,,,,,
+PAIR10,MR015,MR032,PAIR10_matched.jpg,,,,,,,
+PAIR12,MR053,MR040,PAIR12_matched.jpg,,,,,,,
+PAIR13,MR027,MR034,PAIR13_matched.jpg,,,,,,,
+PAIR14,MR065,MR022,PAIR14_matched.jpg,,,,,,,
+PAIR16,MR062,MR057,PAIR16_matched.jpg,,,,,,,
+PAIR17,MR007,MR036,PAIR17_matched.jpg,,,,,,,
+PAIR19,MR064,MR023,PAIR19_matched.jpg,,,,,,,

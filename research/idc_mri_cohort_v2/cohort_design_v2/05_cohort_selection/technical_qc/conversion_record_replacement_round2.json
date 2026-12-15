@@ -1,0 +1,9 @@
+{
+ "pydicom": "3.0.2",
+ "SimpleITK": "2.5.7",
+ "nibabel": "5.4.2",
+ "numpy": "1.26.4",
+ "python": "3.12.10",
+ "identical_volumes": [],
+ "protocol_sha256": "ee8f54493189e6896efbfb68cbb5b65591adfebaa3d5fc4dbec2b2422859f1b3"
+}

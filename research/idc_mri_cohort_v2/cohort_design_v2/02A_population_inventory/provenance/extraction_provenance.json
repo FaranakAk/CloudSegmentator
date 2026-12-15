@@ -1,0 +1,88 @@
+{
+  "generated_utc": "2026-12-11T22:43:22+00:00",
+  "idc_version": "v25",
+  "packages": {
+    "idc-index": "0.13.7",
+    "idc-index-data": "25.1.1",
+    "duckdb": "1.5.6",
+    "pyarrow": "26.0.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "environment": ".venvs/cohortchar-idc25 (records: environment/cohortchar-idc25/)",
+  "access_path": "idc-index in-memory tables (as used by IDCClient.sql_query) registered in a DuckDB connection; Arrow output",
+  "idc_index_postprocessing_note": "IDCClient re-derives index.crdc_series_uuid from series_aws_url and casts series_size_MB to float after reading idc_index.parquet",
+  "source_files": {
+    "index": {
+      "path": "~\\projects\\idc_mri_segmentation\\.venvs\\cohortchar-idc25\\Lib\\site-packages\\idc_index_data\\idc_index.parquet",
+      "sha256": "de495d7ee3fe167e9bb802337553f3542415bdf8e617719da9261ea4aa32c59b"
+    },
+    "mr_index": {
+      "path": "~\\AppData\\Local\\IDC\\idc_index_data\\25.1.1\\mr_index.parquet",
+      "sha256": "b2ea84af4a9b6509d448cc905fdc3d99d8045eb23b0b814574179cc8d10bbc04"
+    },
+    "volume_geometry_index": {
+      "path": "~\\AppData\\Local\\IDC\\idc_index_data\\25.1.1\\volume_geometry_index.parquet",
+      "sha256": "65dc0db6103da1699af75babd98fb9fefa9303bfda586a4e1f127d40066fc0dd"
+    },
+    "contrast_index": {
+      "path": "~\\AppData\\Local\\IDC\\idc_index_data\\25.1.1\\contrast_index.parquet",
+      "sha256": "490cafdc162d638698d7ca41cc706ec8e60733ca9fd51a1fe9e2e00833c28372"
+    },
+    "collections_index": {
+      "path": "~\\projects\\idc_mri_segmentation\\.venvs\\cohortchar-idc25\\Lib\\site-packages\\idc_index_data\\collections_index.parquet",
+      "sha256": "01b758ae78c97bb4f3cd20d9123716d91c1c1a453b0583de03cb3657399362d6"
+    },
+    "analysis_results_index": {
+      "path": "~\\projects\\idc_mri_segmentation\\.venvs\\cohortchar-idc25\\Lib\\site-packages\\idc_index_data\\analysis_results_index.parquet",
+      "sha256": "5b78cc41adffe6aab5f6e44ebdfad255219d9fbb73533b6758c9dc5d42026f89"
+    }
+  },
+  "query_file": "queries/01_mri_population.sql",
+  "query_sha256": "9099e3b53c3e5e84e4e9c36e4eb2cb068c4e283727c3ea26f893687078122ce0",
+  "reference_file": "reference/ts_mri_v2_source_collections.csv",
+  "reference_sha256": "3a6add3f9cb0b8fd3c0d1a26799a630dcf8d3606cb75e9617e3ba2e7a68f6982",
+  "population_filter": "index.Modality = 'MR' only",
+  "side_table_stats": {
+    "mr_index": {
+      "rows": 126107,
+      "distinct_uid": 126107,
+      "null_uid": 0,
+      "rows_not_in_index": 0,
+      "rows_joining_MR_series": 126107,
+      "rows_joining_non_MR_series": 0
+    },
+    "volume_geometry_index": {
+      "rows": 326096,
+      "distinct_uid": 326096,
+      "null_uid": 0,
+      "rows_not_in_index": 0,
+      "rows_joining_MR_series": 125219,
+      "rows_joining_non_MR_series": 200877
+    },
+    "contrast_index": {
+      "rows": 66164,
+      "distinct_uid": 66164,
+      "null_uid": 0,
+      "rows_not_in_index": 0,
+      "rows_joining_MR_series": 48532,
+      "rows_joining_non_MR_series": 17632
+    }
+  },
+  "counts": {
+    "index_rows": 1043762,
+    "index_MR_series": 127798,
+    "index_null_Modality": 0,
+    "population_rows": 127798,
+    "population_columns": 73
+  },
+  "output": {
+    "file": "idc_mri_population.parquet",
+    "sha256": "329c2a2c1f0515ed0ff192225d51dfb81c3a23c159d7af8e10c536dbe8df410b",
+    "compression": "zstd",
+    "sort": "collection_id, PatientID, StudyInstanceUID, SeriesInstanceUID"
+  },
+  "all_checks_pass": true
+}

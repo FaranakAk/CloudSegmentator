@@ -1,0 +1,19 @@
+collection_id,ts_p2_s1_item,s1_citation_as_listed,mapping_basis,step1_source
+tcga_lihc,1,TCGA-LIHC (doi 10.7937/k9/tcia.2016.immqw8uq),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+soft_tissue_sarcoma,2,Vallieres et al. Phys Med Biol 2015 (doi 10.1088/0031-9155/60/14/5471),INFERENCE (journal article cited; TCIA collection inferred),01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+cptac_ccrcc,3,CPTAC-CCRCC (doi 10.7937/k9/tcia.2018.oblamn27),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+tcga_blca,4,TCGA-BLCA (doi 10.7937/k9/tcia.2016.8lng8xdr),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+tcga_kirp,5,garbled title; doi 10.7937/k9/tcia.2016.acwogbef,INFERENCE (DOI corresponds to TCGA-KIRP),01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+tcga_kirc,6,TCGA-KIRC (doi 10.7937/k9/tcia.2016.v6pbvtdr),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+acrin_nsclc_fdg_pet,7,ACRIN 6668 / NSCLC-FDG-PET (doi 10.7937/tcia.2019.30ilqfcl),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+cptac_sar,8,CPTAC-SAR (doi 10.7937/tcia.2019.9bt23r95),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+cptac_pda,10,CPTAC-PDA (doi 10.7937/k9/tcia.2018.sc20fo18),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+tcga_kich,12,TCGA-KICH (doi 10.7937/k9/tcia.2016.yu3rbczn),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+tcga_sarc,13,TCGA-SARC (doi 10.7937/k9/tcia.2016.cx6ylsux),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+cptac_luad,14,CPTAC-LUAD (doi 10.7937/k9/tcia.2018.pat12tbs),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+cptac_cm,15,CPTAC-CM (doi 10.7937/k9/tcia.2018.odu24gze),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+covid_19_ny_sbu,16,Stony Brook University COVID-19 Positive Cases (doi 10.7937/tcia.bbag-2923),INFERENCE (TCIA short name COVID-19-NY-SBU),01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+cmb_lca,17,CMB-LCA (doi 10.7937/3cx3-s132),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+cmb_mml,18,CMB-MML (doi 10.7937/szkb-sw39),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+cmb_crc,19,CMB-CRC (doi 10.7937/djg7-gz87),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2
+pseudo_phi_dicom_data,20,Pseudo-PHI-DICOM-Data (Rutherford et al. Sci Data 2021),DOCUMENTED,01_model_characterization/evidence/totalsegmentator_mri_findings.md §8.2

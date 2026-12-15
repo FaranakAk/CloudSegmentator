@@ -1,0 +1,7 @@
+sampling_row,other_collection,ts_source_collection
+abdomen pair axial,10,10
+abdomen T1 coronal,3,3
+abdomen T2 coronal,3,3
+pelvis pair axial,10,10
+pelvis T1 sagittal,3,3
+pelvis T2 sagittal,3,3

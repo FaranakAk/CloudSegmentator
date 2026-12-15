@@ -1,0 +1,368 @@
+domain,weighting,sequence_family,is_dixon_or_dual_echo,geometry_status,volume_organization,n_series,n_studies,n_patient_ids,n_collections
+abdomen,T1,GRE,False,pass,regular_single_volume,990,226,179,17
+abdomen,T2,single-shot TSE,False,pass,regular_single_volume,378,192,145,17
+abdomen,T1,GRE,True,pass,regular_single_volume,270,72,56,13
+abdomen,T1,GRE,True,fail,repeated_positions_multi_volume_suspected,220,184,155,13
+abdomen,T1,GRE,False,fail,irregular_spacing,205,57,56,6
+abdomen,T2,TSE,False,pass,regular_single_volume,196,134,105,16
+abdomen,T1,GRE,False,fail,repeated_positions_multi_volume_suspected,141,120,96,12
+abdomen,T2/T1,bSSFP,False,pass,regular_single_volume,107,79,68,13
+abdomen,T2,SE/TSE unspecified,False,pass,regular_single_volume,105,54,51,10
+abdomen,T1,GRE,False,fail,regular_positions_orientation_differs,102,41,27,5
+abdomen,diffusion,EPI,False,fail,repeated_positions_multi_volume_suspected,101,88,80,14
+abdomen,diffusion,EPI,False,pass,regular_single_volume,69,51,43,13
+abdomen,unknown,unknown,False,fail,repeated_positions_multi_volume_suspected,67,52,42,4
+abdomen,T2,single-shot TSE,False,fail,irregular_spacing,61,37,37,4
+abdomen,unknown,unknown,False,pass,regular_single_volume,58,15,14,4
+abdomen,unknown,GRE,False,fail,repeated_positions_multi_volume_suspected,53,39,35,9
+abdomen,T1,GRE,False,fail,several_orientations_or_stacks,50,38,25,6
+abdomen,T1,GRE,False,fail,mixed_grid,43,19,19,5
+abdomen,T2,single-shot TSE,False,fail,several_orientations_or_stacks,40,33,30,10
+abdomen,diffusion,SE/TSE unspecified,False,pass,regular_single_volume,38,13,10,5
+abdomen,T2,single-shot TSE,False,indeterminate,single_image,31,20,16,6
+abdomen,unknown,GRE,False,pass,regular_single_volume,31,29,29,7
+abdomen,unknown,GRE,False,fail,several_orientations_or_stacks,30,28,26,11
+abdomen,unknown,unknown,False,no_record,not_assessed,30,6,6,3
+abdomen,T1,GRE,True,fail,irregular_spacing,27,12,12,2
+abdomen,T2,SE/TSE unspecified,False,fail,several_orientations_or_stacks,21,17,13,8
+abdomen,diffusion,unknown,False,pass,regular_single_volume,21,16,13,6
+abdomen,T2,TSE,False,fail,irregular_spacing,20,17,17,2
+abdomen,T1,GRE,False,no_record,not_assessed,19,12,12,2
+abdomen,T2,single-shot TSE,False,fail,repeated_positions_multi_volume_suspected,17,17,17,6
+abdomen,unknown,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,17,17,13,5
+abdomen,T2,TSE,False,no_record,not_assessed,15,10,10,5
+abdomen,unknown,SE/TSE unspecified,False,fail,several_orientations_or_stacks,15,15,15,6
+abdomen,unknown,unknown,False,fail,several_orientations_or_stacks,15,14,9,4
+abdomen,T2/T1,bSSFP,False,fail,regular_positions_orientation_differs,14,13,8,3
+abdomen,T2/T1,bSSFP,False,fail,irregular_spacing,13,10,10,2
+abdomen,diffusion,EPI,False,fail,irregular_spacing,13,13,13,1
+abdomen,T1,unknown,False,pass,regular_single_volume,12,3,3,1
+abdomen,unknown,EPI,False,fail,repeated_positions_multi_volume_suspected,12,8,8,2
+abdomen,T2,unknown,False,pass,regular_single_volume,11,10,10,3
+abdomen,T2,SE/TSE unspecified,False,indeterminate,single_image,10,7,7,5
+abdomen,T2,single-shot TSE,False,fail,regular_positions_orientation_differs,10,9,9,7
+abdomen,T1,TSE,False,pass,regular_single_volume,9,7,2,1
+abdomen,T2/T1,bSSFP,False,fail,several_orientations_or_stacks,9,8,8,4
+abdomen,unknown,SE/TSE unspecified,False,pass,regular_single_volume,9,7,7,4
+abdomen,T1,SE/TSE unspecified,False,pass,regular_single_volume,8,5,3,2
+abdomen,T2,SE/TSE unspecified,False,fail,irregular_spacing,8,5,5,1
+abdomen,T2,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,8,8,8,5
+abdomen,T2,TSE,False,no_record,single_image,8,7,7,5
+abdomen,T1,GRE,False,fail,other_failure,7,4,4,3
+abdomen,T1,GRE,True,fail,regular_positions_orientation_differs,7,2,2,2
+abdomen,diffusion,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,7,4,4,4
+abdomen,unknown,GRE,False,indeterminate,single_image,7,2,2,2
+abdomen,unknown,TSE,False,pass,regular_single_volume,7,4,3,2
+abdomen,unknown,unknown,False,fail,regular_positions_orientation_differs,7,2,2,1
+abdomen,T2,TSE,False,fail,repeated_positions_multi_volume_suspected,6,6,6,4
+abdomen,diffusion,EPI,False,fail,regular_positions_orientation_differs,6,4,4,2
+abdomen,unknown,EPI,False,pass,regular_single_volume,6,3,3,1
+abdomen,T2,TSE,False,fail,regular_positions_orientation_differs,5,2,2,2
+abdomen,unknown,GRE,False,fail,regular_positions_orientation_differs,5,4,4,2
+abdomen,T2,SE/TSE unspecified,False,no_record,not_assessed,4,3,3,2
+abdomen,diffusion,SE/TSE unspecified,False,fail,irregular_spacing,4,3,3,1
+abdomen,T1,GRE,False,indeterminate,single_image,3,3,3,3
+abdomen,T1,unknown,True,pass,regular_single_volume,3,3,1,1
+abdomen,T2/T1,SE/TSE unspecified,False,pass,regular_single_volume,3,2,2,1
+abdomen,T2/T1,bSSFP,False,fail,repeated_positions_multi_volume_suspected,3,3,3,3
+abdomen,unknown,EPI,False,fail,irregular_spacing,3,2,2,1
+abdomen,unknown,unknown,True,fail,repeated_positions_multi_volume_suspected,3,3,2,2
+abdomen,T1,GRE,False,no_record,single_image,2,2,2,1
+abdomen,T1,single-shot TSE,False,pass,regular_single_volume,2,2,2,1
+abdomen,T1,unknown,False,fail,repeated_positions_multi_volume_suspected,2,1,1,1
+abdomen,T2,GRE,False,fail,repeated_positions_multi_volume_suspected,2,2,2,2
+abdomen,T2,SE/TSE unspecified,False,fail,mixed_grid,2,2,2,1
+abdomen,T2,TSE,False,fail,other_failure,2,2,2,1
+abdomen,T2,single-shot TSE,False,fail,other_failure,2,2,2,2
+abdomen,T2*,GRE,False,pass,regular_single_volume,2,2,2,1
+abdomen,T2/T1,bSSFP,False,fail,mixed_grid,2,1,1,1
+abdomen,unknown,unknown,False,fail,mixed_grid,2,1,1,1
+abdomen,T1,GRE,True,fail,mixed_grid,1,1,1,1
+abdomen,T1,GRE,True,fail,several_orientations_or_stacks,1,1,1,1
+abdomen,T1,SE,False,fail,several_orientations_or_stacks,1,1,1,1
+abdomen,T1,SE,False,pass,regular_single_volume,1,1,1,1
+abdomen,T1,SE/TSE unspecified,False,fail,irregular_spacing,1,1,1,1
+abdomen,T1,TSE,False,fail,several_orientations_or_stacks,1,1,1,1
+abdomen,T1,single-shot TSE,False,indeterminate,single_image,1,1,1,1
+abdomen,T1,unknown,True,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+abdomen,T2,GRE,False,indeterminate,single_image,1,1,1,1
+abdomen,T2,GRE,False,pass,regular_single_volume,1,1,1,1
+abdomen,T2,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+abdomen,T2,single-shot TSE,False,fail,mixed_grid,1,1,1,1
+abdomen,T2,single-shot TSE,False,no_record,not_assessed,1,1,1,1
+abdomen,T2,unknown,False,fail,regular_positions_orientation_differs,1,1,1,1
+abdomen,T2*,GRE,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+abdomen,diffusion,unknown,False,fail,irregular_spacing,1,1,1,1
+abdomen,diffusion,unknown,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+abdomen,unknown,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,1,1,1,1
+abdomen,unknown,single-shot TSE,False,pass,regular_single_volume,1,1,1,1
+abdomen,unknown,unknown,False,fail,irregular_spacing,1,1,1,1
+chest,T1,GRE,False,pass,regular_single_volume,96,2,1,1
+chest,T1,GRE,True,fail,irregular_spacing,3,1,1,1
+chest,T2,TSE,False,pass,regular_single_volume,3,3,3,3
+chest,T1,TSE,False,fail,irregular_spacing,1,1,1,1
+chest,T1,TSE,False,pass,regular_single_volume,1,1,1,1
+chest,T2,single-shot TSE,False,fail,several_orientations_or_stacks,1,1,1,1
+chest,diffusion,EPI,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+chest,unknown,SE/TSE unspecified,False,fail,irregular_spacing,1,1,1,1
+chest,unknown,SE/TSE unspecified,False,pass,regular_single_volume,1,1,1,1
+"pelvis, non-prostate",T1,GRE,False,pass,regular_single_volume,628,100,73,12
+"pelvis, non-prostate",T2,TSE,False,pass,regular_single_volume,407,150,115,19
+"pelvis, non-prostate",T1,TSE,False,pass,regular_single_volume,267,70,66,13
+"pelvis, non-prostate",T2,SE/TSE unspecified,False,pass,regular_single_volume,192,74,56,9
+"pelvis, non-prostate",diffusion,EPI,False,fail,repeated_positions_multi_volume_suspected,119,113,74,7
+"pelvis, non-prostate",diffusion,EPI,False,pass,regular_single_volume,102,92,63,7
+"pelvis, non-prostate",T1,GRE,True,pass,regular_single_volume,101,30,30,4
+"pelvis, non-prostate",T1,GRE,False,fail,repeated_positions_multi_volume_suspected,96,82,56,10
+"pelvis, non-prostate",T1,SE/TSE unspecified,False,pass,regular_single_volume,93,65,54,11
+"pelvis, non-prostate",T2,TSE,False,fail,regular_positions_orientation_differs,86,34,34,8
+"pelvis, non-prostate",T2,single-shot TSE,False,pass,regular_single_volume,75,54,52,11
+"pelvis, non-prostate",T2,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,62,32,20,7
+"pelvis, non-prostate",T1,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,46,28,22,8
+"pelvis, non-prostate",T1,GRE,True,fail,repeated_positions_multi_volume_suspected,42,42,19,4
+"pelvis, non-prostate",unknown,GRE,False,fail,repeated_positions_multi_volume_suspected,42,36,35,4
+"pelvis, non-prostate",T1,GRE,False,fail,irregular_spacing,40,16,16,4
+"pelvis, non-prostate",T2/T1,bSSFP,False,fail,several_orientations_or_stacks,34,33,33,2
+"pelvis, non-prostate",T1,SE,False,pass,regular_single_volume,31,13,13,5
+"pelvis, non-prostate",diffusion,unknown,False,pass,regular_single_volume,31,18,14,3
+"pelvis, non-prostate",T2,TSE,False,fail,irregular_spacing,25,16,15,3
+"pelvis, non-prostate",diffusion,EPI,False,fail,regular_positions_orientation_differs,24,15,12,3
+"pelvis, non-prostate",diffusion,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,23,21,17,2
+"pelvis, non-prostate",unknown,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,23,20,20,4
+"pelvis, non-prostate",T1,GRE,False,fail,regular_positions_orientation_differs,21,8,8,5
+"pelvis, non-prostate",T1,TSE,False,fail,regular_positions_orientation_differs,21,20,20,4
+"pelvis, non-prostate",T1,GRE,False,fail,several_orientations_or_stacks,20,13,13,5
+"pelvis, non-prostate",T1,GRE,False,no_record,not_assessed,18,18,18,1
+"pelvis, non-prostate",T2,SE/TSE unspecified,False,fail,irregular_spacing,15,7,7,1
+"pelvis, non-prostate",unknown,unknown,False,fail,repeated_positions_multi_volume_suspected,15,13,13,5
+"pelvis, non-prostate",T1,SE/TSE unspecified,False,fail,irregular_spacing,14,7,6,2
+"pelvis, non-prostate",T1,TSE,False,fail,mixed_grid,14,6,6,2
+"pelvis, non-prostate",unknown,GRE,False,fail,several_orientations_or_stacks,14,12,12,6
+"pelvis, non-prostate",T1,GRE,True,fail,irregular_spacing,11,2,2,1
+"pelvis, non-prostate",T2,single-shot TSE,False,fail,irregular_spacing,10,10,10,2
+"pelvis, non-prostate",unknown,SE/TSE unspecified,False,fail,several_orientations_or_stacks,10,10,10,5
+"pelvis, non-prostate",T1,SE/TSE unspecified,False,fail,mixed_grid,9,5,5,2
+"pelvis, non-prostate",T2/T1,bSSFP,False,pass,regular_single_volume,9,7,7,3
+"pelvis, non-prostate",T1,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,8,3,3,1
+"pelvis, non-prostate",PD,TSE,False,pass,regular_single_volume,7,4,4,3
+"pelvis, non-prostate",diffusion,EPI,False,fail,irregular_spacing,7,6,6,1
+"pelvis, non-prostate",T1,SE,False,fail,irregular_spacing,6,3,3,1
+"pelvis, non-prostate",PD,SE/TSE unspecified,False,pass,regular_single_volume,5,2,2,2
+"pelvis, non-prostate",T1,GRE,True,fail,mixed_grid,5,3,3,1
+"pelvis, non-prostate",T1,unknown,False,pass,regular_single_volume,5,1,1,1
+"pelvis, non-prostate",unknown,GRE,False,pass,regular_single_volume,5,3,3,3
+"pelvis, non-prostate",T1,GRE,False,fail,mixed_grid,4,4,4,2
+"pelvis, non-prostate",diffusion,SE/TSE unspecified,False,pass,regular_single_volume,4,1,1,1
+"pelvis, non-prostate",PD,TSE,False,fail,mixed_grid,3,2,2,2
+"pelvis, non-prostate",T1,SE/TSE unspecified,False,indeterminate,single_image,3,2,2,1
+"pelvis, non-prostate",T1,TSE,False,fail,irregular_spacing,3,3,3,1
+"pelvis, non-prostate",T1,GRE,False,fail,other_failure,2,1,1,1
+"pelvis, non-prostate",T2,GRE,False,fail,several_orientations_or_stacks,2,1,1,1
+"pelvis, non-prostate",T2,SE/TSE unspecified,False,fail,several_orientations_or_stacks,2,2,2,1
+"pelvis, non-prostate",T2,TSE,False,fail,mixed_grid,2,1,1,1
+"pelvis, non-prostate",T2,single-shot TSE,False,fail,mixed_grid,2,2,2,1
+"pelvis, non-prostate",T2/T1,bSSFP,False,fail,mixed_grid,2,2,2,1
+"pelvis, non-prostate",unknown,SE/TSE unspecified,False,pass,regular_single_volume,2,2,2,1
+"pelvis, non-prostate",unknown,unknown,False,pass,regular_single_volume,2,2,2,1
+"pelvis, non-prostate",PD,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,1,1,1,1
+"pelvis, non-prostate",T1,GRE,False,indeterminate,single_image,1,1,1,1
+"pelvis, non-prostate",T1,SE,False,fail,regular_positions_orientation_differs,1,1,1,1
+"pelvis, non-prostate",T1,SE,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+"pelvis, non-prostate",T1,unknown,False,fail,mixed_grid,1,1,1,1
+"pelvis, non-prostate",T2,GRE,True,fail,mixed_grid,1,1,1,1
+"pelvis, non-prostate",T2,SE,False,fail,mixed_grid,1,1,1,1
+"pelvis, non-prostate",T2,SE/TSE unspecified,False,fail,mixed_grid,1,1,1,1
+"pelvis, non-prostate",T2,SE/TSE unspecified,False,indeterminate,single_image,1,1,1,1
+"pelvis, non-prostate",T2,TSE,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+"pelvis, non-prostate",T2,single-shot TSE,False,fail,several_orientations_or_stacks,1,1,1,1
+"pelvis, non-prostate",T2,single-shot TSE,False,indeterminate,single_image,1,1,1,1
+"pelvis, non-prostate",T2,unknown,False,pass,regular_single_volume,1,1,1,1
+"pelvis, non-prostate",T2*,GRE,False,fail,regular_positions_orientation_differs,1,1,1,1
+"pelvis, non-prostate",T2/T1,bSSFP,False,fail,irregular_spacing,1,1,1,1
+"pelvis, non-prostate",T2/T1,bSSFP,False,fail,other_failure,1,1,1,1
+"pelvis, non-prostate",T2/T1,bSSFP,False,fail,regular_positions_orientation_differs,1,1,1,1
+"pelvis, prostate focus",T1,GRE,False,pass,regular_single_volume,15538,409,406,5
+"pelvis, prostate focus",diffusion,EPI,False,pass,regular_single_volume,2742,1372,1193,6
+"pelvis, prostate focus",T2,TSE,False,pass,regular_single_volume,2564,1551,1377,10
+"pelvis, prostate focus",diffusion,EPI,False,fail,repeated_positions_multi_volume_suspected,398,392,376,4
+"pelvis, prostate focus",ambiguous,GRE,False,pass,regular_single_volume,350,347,346,1
+"pelvis, prostate focus",T1,GRE,False,fail,repeated_positions_multi_volume_suspected,229,176,161,5
+"pelvis, prostate focus",T2,single-shot TSE,False,pass,regular_single_volume,177,162,162,2
+"pelvis, prostate focus",T2,single-shot TSE,False,fail,repeated_positions_multi_volume_suspected,116,115,115,1
+"pelvis, prostate focus",T1,TSE,False,pass,regular_single_volume,109,109,109,2
+"pelvis, prostate focus",diffusion,EPI,False,fail,regular_positions_orientation_differs,37,32,26,3
+"pelvis, prostate focus",T2,single-shot TSE,False,fail,several_orientations_or_stacks,35,33,33,1
+"pelvis, prostate focus",diffusion,unknown,False,pass,regular_single_volume,34,33,33,2
+"pelvis, prostate focus",diffusion,single-shot TSE,False,fail,repeated_positions_multi_volume_suspected,26,26,26,1
+"pelvis, prostate focus",T2,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,25,25,17,2
+"pelvis, prostate focus",T1,GRE,True,fail,repeated_positions_multi_volume_suspected,24,22,22,2
+"pelvis, prostate focus",T2,SE/TSE unspecified,False,pass,regular_single_volume,22,22,22,2
+"pelvis, prostate focus",T1,GRE,False,fail,regular_positions_orientation_differs,20,20,13,1
+"pelvis, prostate focus",T1,GRE,True,fail,regular_positions_orientation_differs,12,3,3,1
+"pelvis, prostate focus",T2,TSE,False,fail,irregular_spacing,9,9,9,2
+"pelvis, prostate focus",diffusion,SE/TSE unspecified,False,pass,regular_single_volume,9,9,9,1
+"pelvis, prostate focus",unknown,EPI,False,pass,regular_single_volume,9,9,9,1
+"pelvis, prostate focus",T2,unknown,False,fail,regular_positions_orientation_differs,7,3,3,1
+"pelvis, prostate focus",T1,GRE,False,fail,irregular_spacing,6,5,5,1
+"pelvis, prostate focus",T2,TSE,False,fail,regular_positions_orientation_differs,6,3,3,2
+"pelvis, prostate focus",T1,GRE,True,pass,regular_single_volume,5,2,2,2
+"pelvis, prostate focus",T1,GRE,False,fail,several_orientations_or_stacks,4,4,4,1
+"pelvis, prostate focus",T2/T1,bSSFP,False,pass,regular_single_volume,4,1,1,1
+"pelvis, prostate focus",diffusion,single-shot TSE,False,pass,regular_single_volume,3,3,3,1
+"pelvis, prostate focus",unknown,GRE,False,fail,repeated_positions_multi_volume_suspected,3,1,1,1
+"pelvis, prostate focus",T1,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,2,1,1,1
+"pelvis, prostate focus",T2,unknown,False,pass,regular_single_volume,2,2,2,1
+"pelvis, prostate focus",unknown,SE/TSE unspecified,False,fail,several_orientations_or_stacks,2,2,2,1
+"pelvis, prostate focus",T1,GRE,False,indeterminate,single_image,1,1,1,1
+"pelvis, prostate focus",T2/T1,bSSFP,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+"pelvis, prostate focus",diffusion,EPI,False,fail,irregular_spacing,1,1,1,1
+"pelvis, prostate focus",diffusion,TSE,False,pass,regular_single_volume,1,1,1,1
+"pelvis, prostate focus",unknown,EPI,False,fail,regular_positions_orientation_differs,1,1,1,1
+"pelvis, prostate focus",unknown,GRE,False,fail,several_orientations_or_stacks,1,1,1,1
+"pelvis, prostate focus",unknown,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+"pelvis, prostate only reported",T2,TSE,False,pass,regular_single_volume,26,8,8,1
+"pelvis, prostate only reported",diffusion,EPI,False,fail,repeated_positions_multi_volume_suspected,15,8,8,1
+"pelvis, prostate only reported",unknown,unknown,False,pass,regular_single_volume,14,6,6,1
+"pelvis, prostate only reported",diffusion,EPI,False,pass,regular_single_volume,12,6,6,1
+"pelvis, prostate only reported",unknown,GRE,False,fail,repeated_positions_multi_volume_suspected,12,7,7,1
+"pelvis, prostate only reported",T1,SE/TSE unspecified,False,pass,regular_single_volume,8,8,8,1
+"pelvis, prostate only reported",T1,GRE,False,fail,repeated_positions_multi_volume_suspected,7,7,7,1
+"pelvis, prostate only reported",T1,GRE,False,pass,regular_single_volume,7,7,7,1
+"pelvis, prostate only reported",T2,single-shot TSE,False,pass,regular_single_volume,7,6,6,1
+"pelvis, prostate only reported",T2,TSE,False,fail,regular_positions_orientation_differs,6,6,6,1
+"pelvis, prostate only reported",diffusion,EPI,False,fail,regular_positions_orientation_differs,4,2,2,1
+"pelvis, prostate only reported",T1,GRE,False,fail,regular_positions_orientation_differs,2,1,1,1
+"pelvis, prostate only reported",T2,unknown,False,fail,regular_positions_orientation_differs,2,1,1,1
+"pelvis, prostate only reported",unknown,GRE,False,fail,several_orientations_or_stacks,2,1,1,1
+"pelvis, prostate only reported",unknown,unknown,False,fail,regular_positions_orientation_differs,2,1,1,1
+"pelvis, prostate only reported",T1,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,1,1,1,1
+"pelvis, prostate only reported",T2,unknown,False,pass,regular_single_volume,1,1,1,1
+"pelvis, prostate only reported",unknown,unknown,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+spine,T2,TSE,False,pass,regular_single_volume,152,76,33,9
+spine,T1,TSE,False,pass,regular_single_volume,122,47,22,7
+spine,T2,SE/TSE unspecified,False,pass,regular_single_volume,89,42,22,6
+spine,T1,SE/TSE unspecified,False,pass,regular_single_volume,87,46,28,9
+spine,T1,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,38,16,11,5
+spine,T2,TSE,False,fail,regular_positions_orientation_differs,28,14,10,5
+spine,T1,SE/TSE unspecified,False,fail,several_orientations_or_stacks,21,14,11,4
+spine,T1,TSE,False,fail,irregular_spacing,16,5,5,2
+spine,T2,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,16,9,6,2
+spine,T1,TSE,False,fail,several_orientations_or_stacks,15,8,4,2
+spine,T2,TSE,False,fail,several_orientations_or_stacks,15,14,10,5
+spine,unknown,GRE,False,fail,several_orientations_or_stacks,14,11,9,4
+spine,T1,GRE,False,pass,regular_single_volume,13,6,4,4
+spine,T2,SE/TSE unspecified,False,fail,several_orientations_or_stacks,12,12,7,3
+spine,T1,GRE,False,fail,several_orientations_or_stacks,10,8,1,1
+spine,T1,GRE,False,fail,irregular_spacing,8,6,4,4
+spine,unknown,GRE,False,pass,regular_single_volume,8,6,5,5
+spine,T1,TSE,False,fail,regular_positions_orientation_differs,7,7,5,4
+spine,T2,TSE,False,fail,irregular_spacing,7,4,4,1
+spine,T1,GRE,False,fail,repeated_positions_multi_volume_suspected,6,5,3,2
+spine,T2,SE/TSE unspecified,False,fail,irregular_spacing,6,5,3,2
+spine,diffusion,EPI,False,pass,regular_single_volume,6,3,1,1
+spine,unknown,unknown,False,fail,other_failure,6,6,2,1
+spine,unknown,SE/TSE unspecified,False,fail,several_orientations_or_stacks,5,5,4,4
+spine,T1,SE/TSE unspecified,False,fail,mixed_grid,4,3,3,2
+spine,T2,GRE,False,pass,regular_single_volume,4,4,3,3
+spine,T2,unknown,False,pass,regular_single_volume,4,3,2,2
+spine,unknown,unknown,False,fail,several_orientations_or_stacks,4,2,2,2
+spine,T1,GRE,False,fail,mixed_grid,3,1,1,1
+spine,T1,GRE,False,fail,regular_positions_orientation_differs,3,3,3,3
+spine,T1,GRE,True,fail,repeated_positions_multi_volume_suspected,3,3,1,1
+spine,T1,SE,False,pass,regular_single_volume,3,3,3,2
+spine,T1,SE/TSE unspecified,False,fail,irregular_spacing,3,1,1,1
+spine,diffusion,EPI,False,fail,repeated_positions_multi_volume_suspected,3,3,1,1
+spine,T2,SE/TSE unspecified,False,fail,mixed_grid,2,2,2,1
+spine,T2,single-shot TSE,False,fail,several_orientations_or_stacks,2,1,1,1
+spine,ambiguous,GRE,False,fail,several_orientations_or_stacks,2,2,2,2
+spine,unknown,GRE,False,fail,irregular_spacing,2,2,2,2
+spine,PD,SE/TSE unspecified,False,fail,several_orientations_or_stacks,1,1,1,1
+spine,T1,TSE,True,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+spine,T1,unknown,False,pass,regular_single_volume,1,1,1,1
+spine,T2,unknown,False,fail,other_failure,1,1,1,1
+spine,ambiguous,GRE,False,pass,regular_single_volume,1,1,1,1
+spine,ambiguous,SE/TSE unspecified,False,pass,regular_single_volume,1,1,1,1
+spine,ambiguous,TSE,False,pass,regular_single_volume,1,1,1,1
+spine,unknown,GRE,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+spine,unknown,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+spine,unknown,unknown,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+spine,unknown,unknown,False,pass,regular_single_volume,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,False,pass,regular_single_volume,79,11,11,7
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,True,pass,regular_single_volume,36,10,10,4
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,False,fail,irregular_spacing,31,8,8,2
+"unresolved, abdomen/pelvis/chest candidate",T2,single-shot TSE,False,pass,regular_single_volume,25,9,9,7
+"unresolved, abdomen/pelvis/chest candidate",T2,SE/TSE unspecified,False,pass,regular_single_volume,20,8,8,4
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,True,fail,repeated_positions_multi_volume_suspected,16,14,14,6
+"unresolved, abdomen/pelvis/chest candidate",diffusion,EPI,False,fail,repeated_positions_multi_volume_suspected,14,8,8,3
+"unresolved, abdomen/pelvis/chest candidate",diffusion,EPI,False,fail,irregular_spacing,12,5,5,1
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,True,fail,irregular_spacing,11,2,2,1
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,False,pass,regular_single_volume,10,7,7,6
+"unresolved, abdomen/pelvis/chest candidate",T2,single-shot TSE,False,fail,irregular_spacing,9,4,4,1
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,False,pass,regular_single_volume,8,2,2,1
+"unresolved, abdomen/pelvis/chest candidate",diffusion,EPI,False,pass,regular_single_volume,8,4,4,2
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,False,fail,repeated_positions_multi_volume_suspected,7,4,4,3
+"unresolved, abdomen/pelvis/chest candidate",T1,SE/TSE unspecified,False,pass,regular_single_volume,7,6,6,3
+"unresolved, abdomen/pelvis/chest candidate",unknown,unknown,False,pass,regular_single_volume,7,3,3,2
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,True,pass,regular_single_volume,6,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T1,TSE,False,pass,regular_single_volume,5,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,False,fail,irregular_spacing,5,3,3,1
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,bSSFP,False,pass,regular_single_volume,5,5,5,4
+"unresolved, abdomen/pelvis/chest candidate",unknown,unknown,False,fail,repeated_positions_multi_volume_suspected,5,4,4,2
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,False,no_record,not_assessed,4,2,2,1
+"unresolved, abdomen/pelvis/chest candidate",T2,SE/TSE unspecified,False,fail,irregular_spacing,4,3,3,2
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,False,fail,regular_positions_orientation_differs,4,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,single-shot TSE,False,indeterminate,single_image,4,3,3,3
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,False,fail,mixed_grid,3,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",unknown,GRE,False,pass,regular_single_volume,3,3,3,1
+"unresolved, abdomen/pelvis/chest candidate",T1,SE/TSE unspecified,False,fail,regular_positions_orientation_differs,2,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T1,TSE,False,fail,regular_positions_orientation_differs,2,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",diffusion,SE/TSE unspecified,False,pass,regular_single_volume,2,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",unknown,GRE,False,fail,several_orientations_or_stacks,2,2,2,2
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,False,fail,several_orientations_or_stacks,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,True,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,False,fail,mixed_grid,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,False,no_record,not_assessed,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,False,no_record,single_image,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,single-shot TSE,False,fail,mixed_grid,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,single-shot TSE,False,fail,several_orientations_or_stacks,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,unknown,False,fail,other_failure,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",T2,unknown,False,pass,regular_single_volume,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",unknown,SE/TSE unspecified,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",unknown,SE/TSE unspecified,False,fail,several_orientations_or_stacks,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",unknown,unknown,False,fail,several_orientations_or_stacks,1,1,1,1
+"unresolved, no region evidence",T1,GRE,False,pass,regular_single_volume,34,5,5,3
+"unresolved, no region evidence",T1,GRE,False,fail,irregular_spacing,20,2,2,1
+"unresolved, no region evidence",T2,TSE,False,pass,regular_single_volume,18,9,7,5
+"unresolved, no region evidence",diffusion,EPI,False,fail,repeated_positions_multi_volume_suspected,10,5,4,4
+"unresolved, no region evidence",T1,SE/TSE unspecified,False,pass,regular_single_volume,6,2,2,2
+"unresolved, no region evidence",unknown,EPI,False,fail,repeated_positions_multi_volume_suspected,6,4,2,2
+"unresolved, no region evidence",T1,GRE,True,pass,regular_single_volume,5,2,2,2
+"unresolved, no region evidence",T1,SE,False,fail,irregular_spacing,5,2,1,1
+"unresolved, no region evidence",diffusion,EPI,False,pass,regular_single_volume,5,3,2,2
+"unresolved, no region evidence",T1,TSE,False,fail,irregular_spacing,4,3,2,1
+"unresolved, no region evidence",T1,unknown,False,pass,regular_single_volume,4,1,1,1
+"unresolved, no region evidence",T2,SE/TSE unspecified,False,pass,regular_single_volume,4,1,1,1
+"unresolved, no region evidence",T2,TSE,False,fail,irregular_spacing,3,2,1,1
+"unresolved, no region evidence",T2,single-shot TSE,False,fail,irregular_spacing,3,3,3,1
+"unresolved, no region evidence",T2,single-shot TSE,False,pass,regular_single_volume,3,2,2,1
+"unresolved, no region evidence",T1,GRE,True,fail,irregular_spacing,2,1,1,1
+"unresolved, no region evidence",T1,GRE,True,fail,repeated_positions_multi_volume_suspected,2,2,2,2
+"unresolved, no region evidence",T1,SE,False,pass,regular_single_volume,2,1,1,1
+"unresolved, no region evidence",T1,SE/TSE unspecified,False,fail,irregular_spacing,2,1,1,1
+"unresolved, no region evidence",T2/T1,bSSFP,False,fail,irregular_spacing,2,2,2,1
+"unresolved, no region evidence",unknown,EPI,False,pass,regular_single_volume,2,1,1,1
+"unresolved, no region evidence",unknown,SE/TSE unspecified,False,fail,several_orientations_or_stacks,2,2,2,2
+"unresolved, no region evidence",PD,TSE,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+"unresolved, no region evidence",PD,TSE,False,pass,regular_single_volume,1,1,1,1
+"unresolved, no region evidence",T1,GRE,False,fail,several_orientations_or_stacks,1,1,1,1
+"unresolved, no region evidence",T1,TSE,False,pass,regular_single_volume,1,1,1,1
+"unresolved, no region evidence",T2,SE/TSE unspecified,False,fail,irregular_spacing,1,1,1,1
+"unresolved, no region evidence",T2,unknown,False,fail,irregular_spacing,1,1,1,1
+"unresolved, no region evidence",T2,unknown,False,pass,regular_single_volume,1,1,1,1
+"unresolved, no region evidence",diffusion,EPI,False,fail,irregular_spacing,1,1,1,1
+"unresolved, no region evidence",unknown,GRE,False,fail,irregular_spacing,1,1,1,1
+"unresolved, no region evidence",unknown,GRE,False,pass,regular_single_volume,1,1,1,1
+"unresolved, no region evidence",unknown,SE/TSE unspecified,False,pass,regular_single_volume,1,1,1,1
+"unresolved, no region evidence",unknown,unknown,False,fail,regular_positions_orientation_differs,1,1,1,1
+"unresolved, no region evidence",unknown,unknown,False,fail,repeated_positions_multi_volume_suspected,1,1,1,1
+"unresolved, no region evidence",unknown,unknown,False,fail,several_orientations_or_stacks,1,1,1,1

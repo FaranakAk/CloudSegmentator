@@ -1,0 +1,43 @@
+BodyPartExamined,n_series,pct_of_all_series,n_studies,n_patients,n_collections,collections,pct_in_largest_collection,pct_of_nonmissing,level_of_detail,dicom_annex_L_term,dicom_annex_L_meaning,dicom_annex_L_snomed_ct,mention_groups_for_comparison,raw_strings_idc_maps_to_this_value
+BREAST,47988,37.5499,5587,3639,14,acrin_contralateral_breast_mr (10183); ispy2 (9391); advanced_mri_breast_lesions (6712); ispy1 (6464); duke_breast_cancer_mri (5034); +9 more,21.2,56.205,organ,True,Breast,76752008,breast,LEFT BREAST; RIGHT BREAST
+<NULL or empty>,42417,33.1907,6396,2217,31,ispy2 (20308); acrin_6698 (13792); upenn_gbm (2332); ea1141 (2160); remind (670); +26 more,47.9,,missing,False,,,,
+PROSTATE,20717,16.2107,976,938,9,prostatex (18321); prostate_mri_us_biopsy (1110); prostate_diagnosis (368); prostate_fused_mri_pathology (324); prostate_mri (182); +4 more,88.4,24.264,organ,True,Prostate,41216001,pelvis,
+ABDOMEN,3337,2.6112,1175,395,19,pdmr_texture_analysis (1026); eay131 (314); cmb_crc (290); cptac_pda (254); pdmr_521955_158_r4 (244); +14 more,30.7,3.908,region,True,Abdomen,818981001,abdomen,PORT ABDOMEN; J BRZUSZNA; ABD; BD BD MR ABDOME; BD CT ABD WO_W; BD CT ABD WO_W C
+PELVIS,3231,2.5282,696,535,11,prostate_mri_us_biopsy (1618); cptac_ucec (932); cc_tumor_heterogeneity (523); cmb_crc (54); cmb_pca (32); +6 more,50.1,3.784,region,True,Pelvis,816092008,pelvis,PELVIS; BONYPELVIS
+KIDNEY,1166,0.9124,93,84,5,tcga_kirc (914); tcga_kirp (175); tcga_kich (40); cptac_ccrcc (29); pseudo_phi_dicom_data (8),78.4,1.366,organ,True,Kidney,64033007,abdomen,CT 3PHASE REN; KIDNEY
+HEAD,1162,0.9092,501,198,8,icdc_glioma (650); upenn_gbm (402); vestibular_schwannoma_mc_rc (79); cmb_brca (10); cmb_lca (10); +3 more,55.9,1.361,region,True,Head,69536005,head,
+THIGH,1092,0.8545,18,7,1,qin_sarcoma (1092),100.0,1.279,limb segment,True,Thigh,68367000,lower limb,
+LIVER,1022,0.7997,82,47,6,tcga_lihc (910); cmb_brca (43); eay131 (32); cptac_ccrcc (23); cmb_crc (13); +1 more,89.0,1.197,organ,True,Liver,10200004,abdomen,
+HEADNECK,825,0.6456,725,163,3,upenn_gbm (810); cmb_lca (14); vestibular_schwannoma_mc_rc (1),98.2,0.966,combined regions,True,Head and Neck,774007,head + neck,HEAD_NECK; HEAD-AND-NECK; HEAD-NECK; HEADANDNECK
+TSPINE,737,0.5767,78,30,8,acrin_6698 (578); cmb_mml (98); ispy2 (24); tcga_sarc (11); cmb_lca (9); +3 more,78.4,0.863,spine level,True,Thoracic spine,122495006,spine,THORACIC SPINE
+EXTREMITY,531,0.4155,127,66,5,ea1141 (299); soft_tissue_sarcoma (204); cmb_mml (10); varepop_apollo (10); cptac_sar (8),56.3,0.622,unspecific limb,True,Extremity,66019005,limb unspecified,
+CERVIX,488,0.3819,57,54,1,tcga_cesc (488),100.0,0.572,organ,True,Cervix,71252005,pelvis,
+PHANTOM,409,0.32,44,13,2,gbm_dsc_mri_dro (364); rider_phantom_mri (45),89.0,0.479,not anatomical,True,Phantom,706342009,phantom,
+CHEST,328,0.2567,34,23,4,ea1141 (217); qin_sarcoma (96); cmb_brca (12); eay131 (3),66.2,0.384,region,True,Chest,816094009,chest,TH CT CHEST WO; SPI CHEST 5MM; PORT CHEST; PET_CT SCAN CHE; CTA CHEST; CT CHEST W_ENHA; CT CHEST WITH C; CT CHEST WO CE; AP PORTABLE CHE; CHEST COMPUTED; CHEST INF; CHEST NO GRID; CHEST PE; CHEST; CT CHEST W_ENHAN; CHEST COMPUTED T; PET_CT SCAN CHES; AP PORTABLE CHES; CHEST (THORAX) W; TH CT CHEST WO C
+SKULL,286,0.2238,48,48,1,mouse_astrocytoma (286),100.0,0.335,bone or joint,True,Skull,89546000,head,
+BLADDER,268,0.2097,21,19,1,tcga_blca (268),100.0,0.314,organ,True,Bladder,89837001,pelvis,
+BRAIN,266,0.2081,171,83,11,upenn_gbm (111); vestibular_schwannoma_mc_rc (51); cmb_brca (33); cmb_mml (27); cptac_cm (16); +6 more,41.7,0.312,organ,True,Brain,12738006,head,MR BRAIN W CON; MR NEURO BRAIN; BRAIN W/WO_AH; BRAIN W/WO_AH32
+LOWERLIMB,211,0.1651,5,3,3,qin_sarcoma (192); eay131 (10); tcga_sarc (9),91.0,0.247,region,True,Lower limb,61685007,lower limb,LEG
+CSPINE,183,0.1432,31,10,4,cmb_mml (133); cmb_brca (33); cmb_crc (13); upenn_gbm (4),72.7,0.214,spine level,True,Cervical spine,122494005,spine,CERVICAL_SPINE
+CALF,176,0.1377,3,1,1,qin_sarcoma (176),100.0,0.206,limb segment,True,Calf of leg,53840002,lower limb,
+LSPINE,173,0.1354,25,17,7,cmb_mml (57); cmb_lca (54); varepop_apollo (27); cmb_crc (17); cmb_pca (14); +2 more,32.9,0.203,spine level,True,Lumbar spine,122496007,spine,
+SHOULDER,170,0.133,6,3,3,qin_sarcoma (165); cmb_mml (4); cmb_crc (1),97.1,0.199,bone or joint,True,Shoulder,16982005,upper limb,
+KNEE,87,0.0681,2,1,1,qin_sarcoma (87),100.0,0.102,bone or joint,True,Knee,72696002,lower limb,
+ELBOW,72,0.0563,2,1,1,qin_sarcoma (72),100.0,0.084,bone or joint,True,Elbow joint,16953009,upper limb,
+PANCREAS,66,0.0516,4,4,1,cptac_pda (66),100.0,0.077,organ,True,Pancreas,15776009,abdomen,
+UTERUS,65,0.0509,5,5,1,tcga_ucec (65),100.0,0.076,organ,True,Uterus,35039007,pelvis,
+ABDOMENPELVIS,60,0.0469,3,3,2,eay131 (52); covid_19_ny_sbu (8),86.7,0.07,combined regions,True,Abdomen and Pelvis,818982008,abdomen + pelvis,PET_ABDOMEN_PEL; CT ABD PELVIS; ABD PEL; ABD PELV; ABDOMEN PEL; ABDOMEN PELVIS; ABDOMEN TO PEL; ABDOMEN_PELVIS; ABDPEL; ABDOMEN_PELVIS C; PET_ABDOMEN_PELV
+SPINE,59,0.0462,10,7,5,cmb_mml (18); cmb_brca (16); eay131 (14); cmb_lca (10); cmb_crc (1),30.5,0.069,spine (no level),True,Spine,421060004,spine,
+WHOLEBODY,40,0.0313,3,3,2,nlm_visible_human_project (24); cmb_mml (16),60.0,0.047,whole body,True,Entire body,38266002,whole body,WHOLE BODY
+TLSPINE,31,0.0243,2,1,1,cmb_pca (31),100.0,0.036,"spine, several levels",True,Thoraco-lumbar spine,1217256009,spine,
+RECTUM,27,0.0211,1,1,1,tcga_read (27),100.0,0.032,organ,True,Rectum,34402009,pelvis,
+OVARY,23,0.018,1,1,1,tcga_ov (23),100.0,0.027,organ,True,Ovary,15497006,pelvis,
+FEMUR,17,0.0133,1,1,1,eay131 (17),100.0,0.02,bone or joint,True,Femur,71341001,lower limb,
+HIP,17,0.0133,2,2,2,cmb_lca (10); cmb_mml (7),58.8,0.02,bone or joint,True,Hip joint,24136001,lower limb,
+IAC,15,0.0117,15,14,1,vestibular_schwannoma_mc_rc (15),100.0,0.018,sub-organ structure,True,Internal Auditory Canal,361078006,head,
+UNKNOWN,11,0.0086,10,2,1,upenn_gbm (11),100.0,0.013,not anatomical,False,,,,
+OTHER,10,0.0078,10,3,1,upenn_gbm (10),100.0,0.012,not anatomical,False,,,,
+ANKLE,6,0.0047,1,1,1,eay131 (6),100.0,0.007,bone or joint,True,Ankle joint,70258002,lower limb,
+LSSPINE,6,0.0047,1,1,1,cptac_luad (6),100.0,0.007,"spine, several levels",True,Lumbo-sacral spine,1217253001,spine,LUMBO-SACRAL SP; LUMBO-SACRAL SPI
+EAR,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,0.002,organ,True,Ear,117590005,head,
+OPTICCANAL,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,0.001,sub-organ structure,True,Optic canal,55024004,head,

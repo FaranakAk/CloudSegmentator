@@ -1,0 +1,16 @@
+collection_id,n_series,n_studies,n_patient_ids,pct_of_series
+eay131,189,16,16,0.15
+tcga_prad,140,7,7,0.11
+tcga_kirc,115,8,5,0.09
+tcga_ucec,50,3,3,0.04
+icdc_glioma,47,3,3,0.04
+cptac_ccrcc,27,2,1,0.02
+tcga_kirp,26,1,1,0.02
+tcga_blca,22,3,3,0.02
+nlm_visible_human_project,19,2,2,0.01
+cptac_ucec,17,1,1,0.01
+cmb_mml,13,1,1,0.01
+tcga_lihc,10,1,1,0.01
+ea1141,9,1,1,0.01
+varepop_apollo,9,1,1,0.01
+pseudo_phi_dicom_data,6,2,2,0.0

@@ -1,0 +1,6 @@
+model,package_version,volume_code,status,shape_after_load,spacing,model_grid_shape,native_covered_by_model_grid,note
+impactseg,1.9.0,MR066,pass,"(512, 512, 28)","[0.391, 0.391, 7.02]","[133, 133, 98]",0.9852,oblique volume: 1.5% of voxels lie outside the axis-aligned model grid
+impactseg,1.9.0,MR067,pass,"(512, 512, 28)","[0.391, 0.391, 7.02]","[133, 133, 98]",0.9852,oblique volume: 1.5% of voxels lie outside the axis-aligned model grid
+impactseg,1.9.0,MR068,pass,"(512, 512, 107)","[0.391, 0.391, 1.5]","[133, 133, 80]",0.8752,oblique volume: 12.5% of voxels lie outside the axis-aligned model grid
+impactseg,1.9.0,MR069,pass,"(512, 512, 38)","[0.43, 0.43, 3.0]","[146, 146, 57]",0.8409,oblique volume: 15.9% of voxels lie outside the axis-aligned model grid
+impactseg,1.9.0,MR070,pass,"(43, 256, 256)","[3.99, 0.703, 0.703]","[114, 120, 90]",1.0,

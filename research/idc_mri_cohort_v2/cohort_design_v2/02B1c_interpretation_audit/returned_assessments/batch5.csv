@@ -1,0 +1,31 @@
+case_id,status,regions,possible_regions,multi_region_type,imaging_focus,main_information,fields_contradict,certainty,comment
+CASE-121,determined,pelvis; lower_limb,,spanning_structure,hip,series_description,no,high,Series explicitly names hip and specifies the junctional target within the lower extremity exam.
+CASE-122,determined,breast,,none,,combination,yes,high,Documented ACRIN-6698 breast diffusion protocol outweighs TSPINE meaning thoracic spine in the tag.
+CASE-123,determined,head; neck,,separately_named,,combination,no,medium,Both tag and exam name head and neck; the soft tissue sequence provides no narrower anatomical designation.
+CASE-124,determined,abdomen,pelvis,none,kidney,series_description,no,medium,Thick slab urogram favors upper urinary tract imaging; bladder tag and abdominal or pelvic exam leave pelvic coverage plausible.
+CASE-125,determined,pelvis,,none,uterus_cervix_ovary,combination,no,medium,Portuguese ABDOME INFERIOR means lower abdomen and commonly denotes pelvic MRI; the cervix tag supports that interpretation.
+CASE-126,determined,abdomen,pelvis,none,,series_description,yes,medium,ABD means abdomen in the contrast series name despite the prostate tag and pelvic exam.
+CASE-127,determined,spine,,none,,combination,no,high,LSPINE means lumbar spine and T Spine means thoracic spine; both establish spine but the axial series cannot resolve the level.
+CASE-128,determined,head,abdomen,none,brain,series_description,yes,medium,FLAIR means fluid-attenuated inversion recovery and strongly suggests brain imaging despite the liver tag; the exam name is uninformative.
+CASE-129,determined,breast,,none,,collection_context,no,high,Documented abbreviated breast MRI screening establishes the likely region of this otherwise anatomically unspecified research sequence.
+CASE-130,determined,pelvis,,none,,study_description,no,high,Explicit pelvic exam identifies the region; the coronal sequence and colorectal cancer context do not establish an organ target.
+CASE-131,determined,breast,,none,,collection_context,no,high,Documented research breast MRI protocol explicitly includes multi-flip T1 mapping matching this series.
+CASE-132,determined,pelvis,,none,,combination,no,high,Pelvic tag and exam agree; prostate cancer context alone does not establish prostate-specific imaging.
+CASE-133,determined,spine,,none,cervical_spine; thoracic_spine,series_description,no,high,C1 to T6 denotes first cervical through sixth thoracic vertebrae and identifies the sagittal spine series levels.
+CASE-134,determined,pelvis,,none,,combination,no,medium,Pelvis tag and documented cervical cancer functional imaging support pelvic targeting; dynamic contrast series does not explicitly identify an organ.
+CASE-135,determined,abdomen,pelvis,none,,combination,no,medium,Respiratory triggering suggested by trig and renal cancer context favor abdomen within the combined exam; pelvic coverage remains possible.
+CASE-136,determined,lower_limb,,none,,study_description,no,high,JNT OF LWR EXTRE means joint of lower extremity; neither the exam nor series identifies which joint.
+CASE-137,determined,breast,neck,none,,combination,yes,high,Breast tag and documented ISPY1 breast MRI protocol outweigh the neck exam label; post-needle series is compatible with breast imaging.
+CASE-138,determined,pelvis,,none,,combination,no,high,Pelvis tag and pelvic exam agree; the coronal series does not specify an organ or joint.
+CASE-139,determined,abdomen,,none,kidney,combination,no,high,ABD means abdomen and agrees with the kidney tag; dynamic imaging is compatible with renal targeting.
+CASE-140,determined,head,,none,brain,collection_context,no,high,Documented multiparametric brain MRI and processed research volumes identify the likely brain target of this series.
+CASE-141,determined,head,,none,brain,combination,no,high,Documented brain MRI and the axial stealth navigation series support brain imaging within the spectroscopy exam.
+CASE-142,determined,pelvis,,none,prostate,combination,no,high,Dutch prostaat means prostate; the tag and documented prostate MRI protocol agree with the named exam.
+CASE-143,determined,pelvis; lower_limb,,spanning_structure,hip; thigh,series_description,no,high,Series explicitly names hip and thigh; RT means right and the buttock exam is compatible with this junctional target.
+CASE-144,determined,lower_limb,pelvis,none,thigh,combination,no,medium,Thigh tag matches a documented sarcoma site; hip protocol may be broader and tumor-directed dynamic imaging does not resolve exact coverage.
+CASE-145,determined,abdomen,pelvis,none,liver,study_description,yes,medium,Explicit abdominal liver exam favors hepatic imaging over the uterine tag; the FIESTA sequence does not independently localize anatomy.
+CASE-146,determined,pelvis; lower_limb,,spanning_structure,hip,combination,no,high,Hip tag and left hip exam agree; L and Lt denote left.
+CASE-147,determined,abdomen,,none,,combination,no,medium,Polish JB I PRZ. Z likely abbreviates abdominal cavity and retroperitoneal space; contrast imaging and pancreatic cancer context are compatible.
+CASE-148,determined,pelvis; lower_limb,,spanning_structure,hip,study_description,no,high,Explicit left hip exam specifies a junctional target compatible with the pelvic tag; L denotes left.
+CASE-149,not_determinable,,,none,,none,no,low,Generic MR labels contain no anatomical information and the collection encompasses many cancer types without a specific imaging location.
+CASE-150,determined,breast,,none,,combination,no,high,Breast tag and bilateral breast exam agree with the documented dynamic contrast-enhanced breast MRI protocol.

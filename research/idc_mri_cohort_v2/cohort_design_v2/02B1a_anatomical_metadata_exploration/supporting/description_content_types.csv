@@ -1,0 +1,9 @@
+field,content_type,n_distinct_values,pct_distinct_values,n_series,pct_series
+StudyDescription,acquisition or processing terms only,79,7.26,47486,37.16
+StudyDescription,anatomical term,908,83.46,73653,57.63
+StudyDescription,missing,0,,676,0.53
+StudyDescription,no recognised term,101,9.28,5983,4.68
+SeriesDescription,acquisition or processing terms only,6778,77.57,119651,93.63
+SeriesDescription,anatomical term,1014,11.6,4781,3.74
+SeriesDescription,missing,0,,1619,1.27
+SeriesDescription,no recognised term,946,10.83,1747,1.37

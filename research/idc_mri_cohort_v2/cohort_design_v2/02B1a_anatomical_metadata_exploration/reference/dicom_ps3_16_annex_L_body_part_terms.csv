@@ -1,0 +1,544 @@
+table,snomed_ct,code_meaning,body_part_examined
+Table L-1,818981001,Abdomen,ABDOMEN
+Table L-1,818982008,Abdomen and Pelvis,ABDOMENPELVIS
+Table L-1,7832008,Abdominal aorta,ABDOMINALAORTA
+Table L-1,85856004,Acromioclavicular joint,ACJOINT
+Table L-1,23451007,Adrenal gland,ADRENAL
+Table L-1,77012006,Amniotic fluid,AMNIOTICFLUID
+Table L-1,70258002,Ankle joint,ANKLE
+Table L-1,128585006,Anomalous pulmonary vein,
+Table L-1,128553008,Antecubital vein,ANTECUBITALV
+Table L-1,194996006,Anterior cardiac vein,ANTCARDIACV
+Table L-1,60176003,Anterior cerebral artery,ACA
+Table L-1,8012006,Anterior communicating artery,ANTCOMMA
+Table L-1,17388009,Anterior spinal artery,ANTSPINALA
+Table L-1,68053000,Anterior tibial artery,ANTTIBIALA
+Table L-1,53505006,Anus,ANUS
+Table L-1,110612005,"Anus, rectum and sigmoid colon",ANUSRECTUMSIGMD
+Table L-1,15825003,Aorta,AORTA
+Table L-1,57034009,Aortic arch,AORTICARCH
+Table L-1,128551005,Aortic fistula,
+Table L-1,128564006,Apex of left ventricle,
+Table L-1,86598002,Apex of Lung,
+Table L-1,128565007,Apex of right ventricle,
+Table L-1,66754008,Appendix,APPENDIX
+Table L-1,51114001,Artery,ARTERY
+Table L-1,54247002,Ascending aorta,ASCAORTA
+Table L-1,9040008,Ascending colon,ASCENDINGCOLON
+Table L-1,59652004,Atrium,
+Table L-1,91470000,Axilla,AXILLA
+Table L-1,67937003,Axillary Artery,AXILLARYA
+Table L-1,68705008,Axillary vein,AXILLARYV
+Table L-1,72107004,Azygos vein,AZYGOSVEIN
+Table L-1,77568009,Back,BACK
+Table L-1,128981007,Baffle,
+Table L-1,59011009,Basilar artery,BASILARA
+Table L-1,28273000,Bile duct,BILEDUCT
+Table L-1,34707002,Biliary tract,BILIARYTRACT
+Table L-1,89837001,Bladder,BLADDER
+Table L-1,110837003,Bladder and urethra,BLADDERURETHRA
+Table L-1,91830000,Body conduit,
+Table L-1,72001000,Bone of lower limb,
+Table L-1,371195002,Bone of upper limb,
+Table L-1,128548003,Boyd's perforating vein,
+Table L-1,17137000,Brachial artery,BRACHIALA
+Table L-1,20115005,Brachial vein,BRACHIALV
+Table L-1,12738006,Brain,BRAIN
+Table L-1,76752008,Breast,BREAST
+Table L-1,34411009,Broad ligament,
+Table L-1,955009,Bronchus,BRONCHUS
+Table L-1,60819002,Buccal region of face,
+Table L-1,46862004,Buttock,BUTTOCK
+Table L-1,80144004,Calcaneus,CALCANEUS
+Table L-1,53840002,Calf of leg,CALF
+Table L-1,2334006,Calyx,
+Table L-1,113257007,Cardiovascular system,CARDIOVASCSYS
+Table L-1,69105007,Carotid Artery,CAROTID
+Table L-1,21479005,Carotid bulb,BULB
+Table L-1,57850000,Celiac artery,CELIACA
+Table L-1,20699002,Cephalic vein,CEPHALICV
+Table L-1,113305005,Cerebellum,CEREBELLUM
+Table L-1,88556005,Cerebral artery,CEREBRALA
+Table L-1,372073000,Cerebral hemisphere,CEREBHEMISPHERE
+Table L-1,122494005,Cervical spine,CSPINE
+Table L-1,1217257000,Cervico-thoracic spine,CTSPINE
+Table L-1,71252005,Cervix,CERVIX
+Table L-1,60819002,Cheek,CHEEK
+Table L-1,816094009,Chest,CHEST
+Table L-1,416775004,"Chest, Abdomen and Pelvis",CHESTABDPELVIS
+Table L-1,416550000,Chest and Abdomen,CHESTABDOMEN
+Table L-1,80621003,Choroid plexus,CHOROIDPLEXUS
+Table L-1,11279006,Circle of Willis,CIRCLEOFWILLIS
+Table L-1,51299004,Clavicle,CLAVICLE
+Table L-1,64688005,Coccyx,COCCYX
+Table L-1,71854001,Colon,COLON
+Table L-1,253276007,Common atrium,
+Table L-1,79741001,Common bile duct,COMMONBILEDUCT
+Table L-1,32062004,Common carotid artery,CCA
+Table L-1,181347005,Common femoral artery,CFA
+Table L-1,397363009,Common femoral vein,CFV
+Table L-1,73634005,Common iliac artery,COMILIACA
+Table L-1,46027005,Common iliac vein,COMILIACV
+Table L-1,45503006,Common ventricle,
+Table L-1,128555001,Congenital coronary artery fistula to left atrium,
+Table L-1,128556000,Congenital coronary artery fistula to left ventricle,
+Table L-1,128557009,Congenital coronary artery fistula to right atrium,
+Table L-1,128558004,Congenital coronary artery fistula to right ventricle,
+Table L-1,28726007,Cornea,CORNEA
+Table L-1,41801008,Coronary artery,CORONARYARTERY
+Table L-1,90219004,Coronary sinus,CORONARYSINUS
+Table L-1,128320002,Cranial venous system,
+Table L-1,281130003,Descending aorta,DESCAORTA
+Table L-1,32622004,Descending colon,DESCENDINGCOLON
+Table L-1,128554002,Dodd's perforating vein,
+Table L-1,38848004,Duodenum,DUODENUM
+Table L-1,117590005,Ear,EAR
+Table L-1,16953009,Elbow joint,ELBOW
+Table L-1,51114001,Endo-arterial,ENDOARTERIAL
+Table L-1,80891009,Endo-cardiac,ENDOCARDIAC
+Table L-1,32849002,Endo-esophageal,ENDOESOPHAGEAL
+Table L-1,2739003,Endometrium,ENDOMETRIUM
+Table L-1,53342003,Endo-nasal,ENDONASAL
+Table L-1,18962004,Endo-nasopharyngeal,ENDONASOPHARYNYX
+Table L-1,34402009,Endo-rectal,ENDORECTAL
+Table L-1,64033007,Endo-renal,ENDORENAL
+Table L-1,87953007,Endo-ureteric,ENDOURETERIC
+Table L-1,13648007,Endo-urethral,ENDOURETHRAL
+Table L-1,76784001,Endo-vaginal,ENDOVAGINAL
+Table L-1,59820001,Endo-vascular,ENDOVASCULAR
+Table L-1,29092000,Endo-venous,ENDOVENOUS
+Table L-1,48367006,Endo-vesical,ENDOVESICAL
+Table L-1,38266002,Entire body,WHOLEBODY
+Table L-1,87644002,Epididymis,EPIDIDYMIS
+Table L-1,27947004,Epigastric region,EPIGASTRIC
+Table L-1,32849002,Esophagus,ESOPHAGUS
+Table L-1,110861005,"Esophagus, stomach and duodenum",
+Table L-1,84301002,External auditory canal,EAC
+Table L-1,22286001,External carotid artery,ECA
+Table L-1,113269004,External iliac artery,EXTILIACA
+Table L-1,63507001,External iliac vein,EXTILIACV
+Table L-1,71585003,External jugular vein,EXTJUGV
+Table L-1,66019005,Extremity,EXTREMITY
+Table L-1,81745001,Eye,EYE
+Table L-1,80243003,Eyelid,EYELID
+Table L-1,371398005,Eye region,
+Table L-1,89545001,Face,FACE
+Table L-1,23074001,Facial artery,FACIALA
+Table L-1,91397008,Facial bones,
+Table L-1,7657000,Femoral artery,FEMORALA
+Table L-1,83419000,Femoral vein,FEMORALV
+Table L-1,71341001,Femur,FEMUR
+Table L-1,,Fetal arm,FETALARM
+Table L-1,,Fetal digit,FETALDIGIT
+Table L-1,,Fetal heart,FETALHEART
+Table L-1,,Fetal leg,FETALLEG
+Table L-1,,Fetal pole,FETALPOLE
+Table L-1,87342007,Fibula,FIBULA
+Table L-1,7569003,Finger,FINGER
+Table L-1,58602004,Flank,FLANK
+Table L-1,79361005,Fontanel of skull,FONTANEL
+Table L-1,56459004,Foot,FOOT
+Table L-1,14975008,Forearm,FOREARM
+Table L-1,35918002,Fourth ventricle,4THVENTRICLE
+Table L-1,28231008,Gallbladder,GALLBLADDER
+Table L-1,110568007,Gastric vein,GASTRICV
+Table L-1,128559007,Genicular artery,GENICULARA
+Table L-1,300571009,Gestational sac,GESTSAC
+Table L-1,46862004,Gluteal region,GLUTEAL
+Table L-1,5928000,Great cardiac vein,
+Table L-1,60734001,Great saphenous vein,GSV
+Table L-1,85562004,Hand,HAND
+Table L-1,69536005,Head,HEAD
+Table L-1,774007,Head and Neck,HEADNECK
+Table L-1,80891009,Heart,HEART
+Table L-1,76015000,Hepatic artery,HEPATICA
+Table L-1,8993003,Hepatic vein,HEPATICV
+Table L-1,24136001,Hip joint,HIP
+Table L-1,85050009,Humerus,HUMERUS
+Table L-1,128560002,Hunterian perforating vein,
+Table L-1,11708003,Hypogastric region,HYPOGASTRIC
+Table L-1,81502006,Hypopharynx,HYPOPHARYNX
+Table L-1,34516001,Ileum,ILEUM
+Table L-1,299716001,Iliac and/or femoral artery,
+Table L-1,10293006,Iliac artery,ILIACA
+Table L-1,244411005,Iliac vein,ILIACV
+Table L-1,22356005,Ilium,ILIUM
+Table L-1,195416006,Inferior cardiac vein,
+Table L-1,51249003,Inferior left pulmonary vein,
+Table L-1,33795007,Inferior mesenteric artery,INFMESA
+Table L-1,113273001,Inferior right pulmonary vein,
+Table L-1,64131007,Inferior vena cava,INFVENACAVA
+Table L-1,26893007,Inguinal region,INGUINAL
+Table L-1,12691009,Innominate artery,INNOMINATEA
+Table L-1,8887007,Innominate vein,INNOMINATEV
+Table L-1,361078006,Internal Auditory Canal,IAC
+Table L-1,86117002,Internal carotid artery,ICA
+Table L-1,90024005,Internal iliac artery,INTILIACA
+Table L-1,12123001,Internal jugular vein,INTJUGULARV
+Table L-1,69327007,Internal mammary artery,INTMAMMARYA
+Table L-1,818987002,Intra-abdominopelvic,
+Table L-1,131183008,Intra-articular,
+Table L-1,1101003,Intracranial,INTRACRANIAL
+Table L-1,32849002,Intra-esophageal,
+Table L-1,816989007,Intra-pelvic,
+Table L-1,661005,Jaw region,JAW
+Table L-1,21306003,Jejunum,JEJUNUM
+Table L-1,39352004,Joint,JOINT
+Table L-1,128563000,Juxtaposed atrial appendage,
+Table L-1,64033007,Kidney,KIDNEY
+Table L-1,72696002,Knee,KNEE
+Table L-1,59749000,Lacrimal artery,LACRIMALA
+Table L-1,14742008,Large intestine,LARGEINTESTINE
+Table L-1,4596009,Larynx,LARYNX
+Table L-1,66720007,Lateral Ventricle,LATVENTRICLE
+Table L-1,82471001,Left atrium,LATRIUM
+Table L-1,33626005,Left auricular appendage,
+Table L-1,113270003,Left femoral artery,LFEMORALA
+Table L-1,273202007,Left hepatic vein,LHEPATICV
+Table L-1,133945003,Left hypochondriac region,LHYPOCHONDRIAC
+Table L-1,85119005,Left inguinal region,LINGUINAL
+Table L-1,68505006,Left lower quadrant of abdomen,LLQ
+Table L-1,1017210004,Left lumbar region,LLUMBAR
+Table L-1,70253006,Left portal vein,LPORTALV
+Table L-1,50408007,Left pulmonary artery,LPULMONARYA
+Table L-1,86367003,Left upper quadrant of abdomen,LUQ
+Table L-1,87878005,Left ventricle,LVENTRICLE
+Table L-1,70238003,Left ventricle inflow tract,
+Table L-1,13418002,Left ventricle outflow tract,
+Table L-1,113264009,Lingual artery,LINGUALA
+Table L-1,10200004,Liver,LIVER
+Table L-1,19100000,Lower inner quadrant of breast,
+Table L-1,30021000,Lower leg,LOWERLEG
+Table L-1,61685007,Lower limb,LOWERLIMB
+Table L-1,33564002,Lower outer quadrant of breast,
+Table L-1,63337009,Lower trunk,LOWERTRUNK
+Table L-1,34635009,Lumbar artery,LUMBARA
+Table L-1,52612000,Lumbar region,LUMBAR
+Table L-1,122496007,Lumbar spine,LSPINE
+Table L-1,1217253001,Lumbo-sacral spine,LSSPINE
+Table L-1,91747007,Lumen of blood vessel,LUMEN
+Table L-1,39607008,Lung,LUNG
+Table L-1,91609006,Mandible,MANDIBLE
+Table L-1,59066005,Mastoid bone,MASTOID
+Table L-1,70925003,Maxilla,MAXILLA
+Table L-1,72410000,Mediastinum,MEDIASTINUM
+Table L-1,86570000,Mesenteric artery,MESENTRICA
+Table L-1,128583004,Mesenteric vein,MESENTRICV
+Table L-1,17232002,Middle cerebral artery,MCA
+Table L-1,273099000,Middle hepatic vein,MIDHEPATICV
+Table L-1,243977002,Morisons pouch,MORISONSPOUCH
+Table L-1,123851003,Mouth,MOUTH
+Table L-1,102292000,Muscle of lower limb,
+Table L-1,30608006,Muscle of upper limb,
+Table L-1,74386004,Nasal bone,
+Table L-1,360955006,Nasopharynx,NASOPHARYNX
+Table L-1,45048000,Neck,NECK
+Table L-1,416319003,"Neck, Chest, Abdomen and Pelvis",NECKCHESTABDPELV
+Table L-1,416152001,"Neck, Chest and Abdomen",NECKCHESTABDOMEN
+Table L-1,417437006,Neck and Chest,NECKCHEST
+Table L-1,45206002,Nose,NOSE
+Table L-1,31145008,Occipital artery,OCCPITALA
+Table L-1,32114007,Occipital vein,OCCIPTALV
+Table L-1,113346000,Omental bursa,
+Table L-1,27398004,Omentum,
+Table L-1,53549008,Ophthalmic artery,OPHTHALMICA
+Table L-1,55024004,Optic canal,OPTICCANAL
+Table L-1,363654007,Orbital structure,ORBIT
+Table L-1,15497006,Ovary,OVARY
+Table L-1,15776009,Pancreas,PANCREAS
+Table L-1,69930009,Pancreatic duct,PANCREATICDUCT
+Table L-1,110621006,Pancreatic duct and bile duct systems,PANCBILEDUCT
+Table L-1,2095001,Paranasal sinus,
+Table L-1,91691001,Parasternal,PARASTERNAL
+Table L-1,111002,Parathyroid,PARATHYROID
+Table L-1,45289007,Parotid gland,PAROTID
+Table L-1,64234005,Patella,PATELLA
+Table L-1,83330001,Patent ductus arteriosus,
+Table L-1,816092008,Pelvis,PELVIS
+Table L-1,1231522001,Pelvis and lower extremities,PELVISLOWEXTREMT
+Table L-1,282044005,Penile artery,PENILEA
+Table L-1,18911002,Penis,PENIS
+Table L-1,38864007,Perineum,PERINEUM
+Table L-1,8821006,Peroneal artery,PERONEALA
+Table L-1,706342009,Phantom,PHANTOM
+Table L-1,54066008,Pharynx,PHARYNX
+Table L-1,312535008,Pharynx and larynx,PHARYNXLARYNX
+Table L-1,78067005,Placenta,PLACENTA
+Table L-1,43899006,Popliteal artery,POPLITEALA
+Table L-1,32361000,Popliteal fossa,POPLITEALFOSSA
+Table L-1,56849005,Popliteal vein,POPLITEALV
+Table L-1,32764006,Portal vein,PORTALV
+Table L-1,70382005,Posterior cerebral artery,PCA
+Table L-1,43119007,Posterior communicating artery,POSCOMMA
+Table L-1,128569001,Posterior medial tributary,
+Table L-1,13363002,Posterior tibial artery,POSTIBIALA
+Table L-1,14944004,Primitive aorta,
+Table L-1,91707000,Primitive pulmonary artery,
+Table L-1,31677005,Profunda femoris artery,PROFFEMA
+Table L-1,23438002,Profunda femoris vein,PROFFEMV
+Table L-1,41216001,Prostate,PROSTATE
+Table L-1,111289009,Pulmonary arteriovenous fistula,
+Table L-1,81040000,Pulmonary artery,PULMONARYA
+Table L-1,128584005,Pulmonary artery conduit,
+Table L-1,128586007,Pulmonary chamber of cor triatriatum,
+Table L-1,122972007,Pulmonary vein,PULMONARYV
+Table L-1,128566008,Pulmonary vein confluence,
+Table L-1,128567004,Pulmonary venous atrium,
+Table L-1,45631007,Radial artery,RADIALA
+Table L-1,62413002,Radius,RADIUS
+Table L-1,110535000,Radius and ulna,RADIUSULNA
+Table L-1,53843000,Rectouterine pouch,CULDESAC
+Table L-1,34402009,Rectum,RECTUM
+Table L-1,2841007,Renal artery,RENALA
+Table L-1,25990002,Renal pelvis,
+Table L-1,56400007,Renal vein,RENALV
+Table L-1,82849001,Retroperitoneum,RETROPERITONEUM
+Table L-1,113197003,Rib,RIB
+Table L-1,73829009,Right atrium,RATRIUM
+Table L-1,68300000,Right auricular appendage,
+Table L-1,69833005,Right femoral artery,RFEMORALA
+Table L-1,272998002,Right hepatic vein,RHEPATICV
+Table L-1,133946002,Right hypochondriac region,RHYPOCHONDRIAC
+Table L-1,37117007,Right inguinal region,RINGUINAL
+Table L-1,48544008,Right lower quadrant of abdomen,RLQ
+Table L-1,1017211000,Right lumbar region,RLUMBAR
+Table L-1,73931004,Right portal vein,RPORTALV
+Table L-1,78480002,Right pulmonary artery,RPULMONARYA
+Table L-1,50519007,Right upper quadrant of abdomen,RUQ
+Table L-1,53085002,Right ventricle,RVENTRICLE
+Table L-1,8017000,Right ventricle inflow,
+Table L-1,44627009,Right ventricle outflow tract,
+Table L-1,39723000,Sacroiliac joint,SIJOINT
+Table L-1,54735007,Sacrum,SSPINE
+Table L-1,128587003,Saphenofemoral junction,SFJ
+Table L-1,362072009,Saphenous vein,SAPHENOUSV
+Table L-1,41695006,Scalp,SCALP
+Table L-1,79601000,Scapula,SCAPULA
+Table L-1,18619003,Sclera,SCLERA
+Table L-1,20233005,Scrotum,SCROTUM
+Table L-1,42575006,Sella turcica,SELLA
+Table L-1,64739004,Seminal vesicle,SEMVESICLE
+Table L-1,58742003,Sesamoid bones of foot,SESAMOID
+Table L-1,16982005,Shoulder,SHOULDER
+Table L-1,60184004,Sigmoid colon,SIGMOID
+Table L-1,89546000,Skull,SKULL
+Table L-1,30315005,Small intestine,SMALLINTESTINE
+Table L-1,2748008,Spinal cord,SPINALCORD
+Table L-1,421060004,Spine,SPINE
+Table L-1,78961009,Spleen,SPLEEN
+Table L-1,22083002,Splenic artery,SPLENICA
+Table L-1,35819009,Splenic vein,SPLENICV
+Table L-1,7844006,Sternoclavicular joint,SCJOINT
+Table L-1,56873002,Sternum,STERNUM
+Table L-1,69695003,Stomach,STOMACH
+Table L-1,36765005,Subclavian artery,SUBCLAVIANA
+Table L-1,9454009,Subclavian vein,SUBCLAVIANV
+Table L-1,19695001,Subcostal,SUBCOSTAL
+Table L-1,5713008,Submandibular area,
+Table L-1,54019009,Submandibular gland,SUBMANDIBULAR
+Table L-1,170887008,Submental,
+Table L-1,5076001,Subxiphoid,
+Table L-1,181349008,Superficial femoral artery,SFA
+Table L-1,397364003,Superficial femoral vein,SFV
+Table L-1,15672000,Superficial temporal artery,
+Table L-1,43863001,Superior left pulmonary vein,LSUPPULMONARYV
+Table L-1,42258001,Superior mesenteric artery,SMA
+Table L-1,8629005,Superior right pulmonary vein,RSUPPULMONARYV
+Table L-1,72021004,Superior thyroid artery,SUPTHYROIDA
+Table L-1,48345005,Superior vena cava,SVC
+Table L-1,77621008,Supraclavicular region of neck,SUPRACLAVICULAR
+Table L-1,11708003,Suprapubic region,SUPRAPUBIC
+Table L-1,26493002,Suprasternal notch,
+Table L-1,128589000,Systemic collateral artery to lung,
+Table L-1,128568009,Systemic venous atrium,
+Table L-1,27949001,Tarsal joint,
+Table L-1,53620006,Temporomandibular joint,TMJ
+Table L-1,40689003,Testis,TESTIS
+Table L-1,42695009,Thalamus,THALAMUS
+Table L-1,68367000,Thigh,THIGH
+Table L-1,49841001,Third ventricle,3RDVENTRICLE
+Table L-1,113262008,Thoracic aorta,THORACICAORTA
+Table L-1,122495006,Thoracic spine,TSPINE
+Table L-1,1217256009,Thoraco-lumbar spine,TLSPINE
+Table L-1,816094009,Chest,THORAX
+Table L-1,76505004,Thumb,THUMB
+Table L-1,9875009,Thymus,THYMUS
+Table L-1,69748006,Thyroid,THYROID
+Table L-1,12611008,Tibia,TIBIA
+Table L-1,110536004,Tibia and fibula,TIBIAFIBULA
+Table L-1,29707007,Toe,TOE
+Table L-1,21974007,Tongue,TONGUE
+Table L-1,44567001,Trachea,TRACHEA
+Table L-1,110726009,Trachea and bronchus,TRACHEABRONCHUS
+Table L-1,485005,Transverse colon,TRANSVERSECOLON
+Table L-1,61959006,Truncus arteriosus communis,
+Table L-1,57850000,Truncus coeliacus,
+Table L-1,22943007,Trunk,TRUNK
+Table L-1,23416004,Ulna,ULNA
+Table L-1,44984001,Ulnar artery,ULNARA
+Table L-1,50536004,Umbilical artery,UMBILICALA
+Table L-1,90290004,Umbilical region,UMBILICAL
+Table L-1,284639000,Umbilical vein,UMBILICALV
+Table L-1,40983000,Upper arm,UPPERARM
+Table L-1,77831004,Upper inner quadrant of breast,
+Table L-1,53120007,Upper limb,UPPERLIMB
+Table L-1,76365002,Upper outer quadrant of breast,
+Table L-1,67734004,Upper trunk,UPPERTRUNK
+Table L-1,431491007,Upper urinary tract,UPRURINARYTRACT
+Table L-1,87953007,Ureter,URETER
+Table L-1,13648007,Urethra,URETHRA
+Table L-1,35039007,Uterus,UTERUS
+Table L-1,110639002,Uterus and fallopian tubes,
+Table L-1,76784001,Vagina,VAGINA
+Table L-1,312288001,Vascular graft,
+Table L-1,29092000,Vein,VEIN
+Table L-1,34340008,Venous network,
+Table L-1,21814001,Ventricle,
+Table L-1,85234005,Vertebral artery,VERTEBRALA
+Table L-1,110517009,Vertebral column and cranium,
+Table L-1,45292006,Vulva,VULVA
+Table L-1,74670003,Wrist joint,WRIST
+Table L-1,13881006,Zygoma,ZYGOMA
+Table L-2,818981001,Abdomen,ABDOMEN
+Table L-2,42694008,All legs,LEGS
+Table L-2,62555009,Atlantal-axial joint,ATLANTOAXIAL
+Table L-2,20292002,Atlanto-occipital joint,ATLANTOOCCIPITAL
+Table L-2,89837001,Bladder,BLADDER
+Table L-2,82474009,Calcaneal tubercle,
+Table L-2,8205005,Carpus,CARPUS
+Table L-2,122494005,Cervical spine,CSPINE
+Table L-2,1217257000,Cervico-thoracic spine,CTSPINE
+Table L-2,816094009,Chest,CHEST
+Table L-2,416550000,Chest and Abdomen,CHESTABDOMEN
+Table L-2,18149002,Coccygeal vertrebrae,TAIL
+Table L-2,71854001,Colon,COLON
+Table L-2,82680008,Digit,DIGIT
+Table L-2,C3669027,Distal phalanx,DISTALPHALANX
+Table L-2,16953009,Elbow joint,ELBOW
+Table L-2,38266002,Entire body,WHOLEBODY
+Table L-2,32849002,Esophagus,ESOPHAGUS
+Table L-2,71341001,Femur,FEMUR
+Table L-2,13190002,Fetlock of forelimb,FOREFETLOCK
+Table L-2,113351006,Fetlock of hindlimb,HINDFETLOCK
+Table L-2,87342007,Fibula,FIBULA
+Table L-2,419176008,Forefoot,FOREFOOT
+Table L-2,55060009,Frontal sinus,FRONTALSINUS
+Table L-2,416804009,Hindfoot,HINDFOOT
+Table L-2,24136001,Hip joint,HIP
+Table L-2,85050009,Humerus,HUMERUS
+Table L-2,122496007,Lumbar spine,LSPINE
+Table L-2,1217253001,Lumbo-sacral spine,LSSPINE
+Table L-2,91609006,Mandible,MANDIBLE
+Table L-2,88176008,Mandibular dental arch,
+Table L-2,442274007,Mandibular incisor teeth,
+Table L-2,39481002,Maxillary dental arch,
+Table L-2,442100006,Maxillary incisor teeth,
+Table L-2,36455000,Metacarpus,METACARPUS
+Table L-2,280711000,Metatarsus,METATARSUS
+Table L-2,30518006,Navicular of forefoot,FORENAVICULAR
+Table L-2,75772009,Navicular of hindfoot,HINDNAVICULAR
+Table L-2,363654007,Orbital structure,ORBIT
+Table L-2,2095001,Paranasal sinus,
+Table L-2,31329001,Pastern of forefoot,FOREPASTERN
+Table L-2,18525008,Pastern of hindfoot,HINDPASTERN
+Table L-2,64234005,Patella,PATELLA
+Table L-2,816092008,Pelvis,PELVIS
+Table L-2,62413002,Radius,RADIUS
+Table L-2,110535000,Radius and ulna,RADIUSULNA
+Table L-2,54735007,Sacrum,SSPINE
+Table L-2,16982005,Shoulder,SHOULDER
+Table L-2,89546000,Skull,SKULL
+Table L-2,116010006,Stiffle,STIFLE
+Table L-2,108371006,Tarsus,TARSUS
+Table L-2,122495006,Thoracic spine,TSPINE
+Table L-2,1217256009,Thoraco-lumbar spine,TLSPINE
+Table L-2,12611008,Tibia,TIBIA
+Table L-2,110536004,Tibia and fibula,TIBIAFIBULA
+Table L-2,62834003,Upper gastro-intestinal tract,UGITRACT
+Table L-2,23416004,Ulna,ULNA
+Table L-2,13648007,Urethra,URETHRA
+Table L-2,431938005,Urinary tract,URINARYTRACT
+Table L-2,53036007,Wing,WING
+Table L-3,23451007,Adrenal gland,ADRENAL
+Table L-3,70258002,Ankle joint,ANKLE
+Table L-3,15825003,Aorta,AORTA
+Table L-3,89837001,Bladder,BLADDER
+Table L-3,12738006,Brain,BRAIN
+Table L-3,76752008,Breast,BREAST
+Table L-3,955009,Bronchus,BRONCHUS
+Table L-3,60819002,Buccal region of face,CHEEK
+Table L-3,80144004,Calcaneus,CALCANEUS
+Table L-3,69105007,Carotid Artery,CAROTID
+Table L-3,113305005,Cerebellum,CEREBELLUM
+Table L-3,71252005,Cervix,CERVIX
+Table L-3,51299004,Clavicle,CLAVICLE
+Table L-3,64688005,Coccyx,COCCYX
+Table L-3,71854001,Colon,COLON
+Table L-3,28726007,Cornea,CORNEA
+Table L-3,41801008,Coronary artery,CORONARYARTERY
+Table L-3,82680008,Digit,DIGIT
+Table L-3,38848004,Duodenum,DUODENUM
+Table L-3,16953009,Elbow joint,ELBOW
+Table L-3,32849002,Esophagus,ESOPHAGUS
+Table L-3,66019005,Extremity,EXTREMITY
+Table L-3,81745001,Eye,EYE
+Table L-3,80243003,Eyelid,EYELID
+Table L-3,89545001,Face,FACE
+Table L-3,71341001,Femur,FEMUR
+Table L-3,87342007,Fibula,FIBULA
+Table L-3,7569003,Finger,FINGER
+Table L-3,56459004,Foot,FOOT
+Table L-3,55060009,Frontal sinus,FRONTALSINUS
+Table L-3,28231008,Gallbladder,GALLBLADDER
+Table L-3,85562004,Hand,HAND
+Table L-3,69536005,Head,HEAD
+Table L-3,774007,Head and Neck,HEADNECK
+Table L-3,80891009,Heart,HEART
+Table L-3,24136001,Hip joint,HIP
+Table L-3,85050009,Humerus,HUMERUS
+Table L-3,34516001,Ileum,ILEUM
+Table L-3,22356005,Ilium,ILIUM
+Table L-3,661005,Jaw region,JAW
+Table L-3,21306003,Jejunum,JEJUNUM
+Table L-3,64033007,Kidney,KIDNEY
+Table L-3,10200004,Liver,LIVER
+Table L-3,30021000,Lower leg,LOWERLEG
+Table L-3,39607008,Lung,LUNG
+Table L-3,91609006,Mandible,MANDIBLE
+Table L-3,70925003,Maxilla,MAXILLA
+Table L-3,30518006,Navicular of forefoot,FORENAVICULAR
+Table L-3,45048000,Neck,NECK
+Table L-3,363654007,Orbital structure,ORBIT
+Table L-3,15497006,Ovary,OVARY
+Table L-3,15776009,Pancreas,PANCREAS
+Table L-3,45289007,Parotid gland,PAROTID
+Table L-3,64234005,Patella,PATELLA
+Table L-3,816092008,Pelvis,PELVIS
+Table L-3,18911002,Penis,PENIS
+Table L-3,54066008,Pharynx,PHARYNX
+Table L-3,62413002,Radius,RADIUS
+Table L-3,34402009,Rectum,RECTUM
+Table L-3,113197003,Rib,RIB
+Table L-3,79601000,Scapula,SCAPULA
+Table L-3,18619003,Sclera,SCLERA
+Table L-3,20233005,Scrotum,SCROTUM
+Table L-3,16982005,Shoulder,SHOULDER
+Table L-3,89546000,Skull,SKULL
+Table L-3,78961009,Spleen,SPLEEN
+Table L-3,56873002,Sternum,STERNUM
+Table L-3,53620006,Temporomandibular joint,TMJ
+Table L-3,40689003,Testis,TESTIS
+Table L-3,68367000,Thigh,THIGH
+Table L-3,76505004,Thumb,THUMB
+Table L-3,9875009,Thymus,THYMUS
+Table L-3,69748006,Thyroid,THYROID
+Table L-3,12611008,Tibia,TIBIA
+Table L-3,29707007,Toe,TOE
+Table L-3,21974007,Tongue,TONGUE
+Table L-3,23416004,Ulna,ULNA
+Table L-3,40983000,Upper arm,ARM
+Table L-3,87953007,Ureter,URETER
+Table L-3,13648007,Urethra,URETHRA
+Table L-3,35039007,Uterus,UTERUS
+Table L-3,76784001,Vagina,VAGINA
+Table L-3,45292006,Vulva,VULVA

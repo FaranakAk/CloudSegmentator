@@ -1,0 +1,5 @@
+# Image-derived material stays local
+*.png
+*.jpg
+# Extracted copies of review packages stay local
+visual_qc/ai_review_batches/packages/

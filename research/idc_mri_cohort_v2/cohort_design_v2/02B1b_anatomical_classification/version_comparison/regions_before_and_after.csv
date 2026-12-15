@@ -1,0 +1,23 @@
+objects,region,n_series_v0.2,n_series_v0.3,n_patient_ids_v0.2,n_patient_ids_v0.3
+all,<any region>,126680,126656,8208,8210
+all,abdomen,6000,5976,561,562
+all,breast,85632,85632,4644,4644
+all,chest,113,113,7,7
+all,head,6384,6384,1297,1297
+all,limb_unspecified,112,112,51,51
+all,lower_limb,1785,1785,67,67
+all,neck,21,21,5,5
+all,pelvis,25594,25556,1638,1638
+all,spine,849,849,62,62
+all,upper_limb,303,303,10,10
+human,<any region>,123653,123629,7786,7788
+human,abdomen,3917,3893,246,247
+human,breast,85632,85632,4644,4644
+human,chest,108,108,5,5
+human,head,5549,5549,1198,1198
+human,limb_unspecified,112,112,51,51
+human,lower_limb,1777,1777,65,65
+human,neck,17,17,2,2
+human,pelvis,25591,25553,1636,1636
+human,spine,760,760,54,54
+human,upper_limb,303,303,10,10

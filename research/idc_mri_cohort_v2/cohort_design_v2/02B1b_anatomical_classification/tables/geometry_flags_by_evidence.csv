@@ -1,0 +1,17 @@
+evidence_type,metadata_override,n_assessed,n_flagged,pct_flagged
+collection_protocol,False,25189,501,1.99
+collection_protocol,True,382,22,5.76
+constant_tag_only,False,400,10,2.5
+series_text_corroborated,False,3319,30,0.9
+series_text_corroborated,True,22,0,0.0
+series_text_only,False,61,0,0.0
+series_text_only,True,2,0,0.0
+series_text_over_context,False,1,0,0.0
+series_text_over_context,True,67,0,0.0
+study_text_only,False,6827,45,0.66
+study_text_only,True,346,1,0.29
+tag_and_study_agree,False,44912,40,0.09
+tag_and_study_agree,True,3,0,0.0
+tag_and_study_partial,False,601,1,0.17
+tag_only,False,12527,215,1.72
+tag_only,True,534,0,0.0

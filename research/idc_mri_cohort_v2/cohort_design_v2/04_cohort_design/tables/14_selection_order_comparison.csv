@@ -1,0 +1,7 @@
+order,cap,pct_draws_full,median_collections,mean_effective_collections,median_largest,mean_eay131,mean_tcga_cesc
+rank by rank (proposed),3,100.0,22.0,19.0,3.0,2.7,2.3
+rank by rank (proposed),5,100.0,22.0,18.4,4.0,2.7,2.3
+rank by rank (proposed),none,100.0,22.0,18.4,4.0,2.7,2.3
+plain random order,3,98.7,19.0,16.9,3.0,3.0,3.0
+plain random order,5,100.0,16.0,12.3,5.0,4.8,4.3
+plain random order,none,100.0,16.0,10.6,7.0,6.1,4.5

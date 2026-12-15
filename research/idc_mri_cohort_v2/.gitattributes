@@ -1,0 +1,2 @@
+# Keep bytes exactly as recorded: locked records and frozen inputs are verified by SHA-256
+* -text

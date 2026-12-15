@@ -1,0 +1,5 @@
+I have attached five files: 01_instructions.md, 02_taxonomy.md, 03_cases.csv, 04_collection_context.csv and 05_response_template.csv.
+
+Please read 01_instructions.md and 02_taxonomy.md first. Then assess CASE-001 to CASE-030 from 03_cases.csv by following the instructions, and return the result as CSV in one code block. Wait for my message "next" before you continue with the following 30 cases.
+
+Judge each case yourself. Do not write a script or keyword rules to fill the table, and do not search the web.

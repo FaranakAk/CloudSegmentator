@@ -1,0 +1,67 @@
+step,person_group,collection_id,provenance,eligible_rows,decision,final_row
+1,cmb_brca|MSB-01857,cmb_brca,other_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen T2 coronal
+2,tcga_ucec|TCGA-DI-A1NO,tcga_ucec,other_collection,abdomen pair axial; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis pair axial
+3,cc_tumor_heterogeneity|CCTH-B07,cc_tumor_heterogeneity,other_collection,pelvis T1 sagittal; pelvis T2 sagittal,accepted,pelvis T1 sagittal
+4,cmb_mml|MSB-01865,cmb_mml,ts_source_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis T1 sagittal
+5,cptac_pda|C3L-05754,cptac_pda,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen pair axial
+6,cmb_gec|MSB-04437,cmb_gec,other_collection,abdomen T1 coronal; abdomen pair axial,accepted,abdomen pair axial
+7,tcga_blca|TCGA-DK-AA6P,tcga_blca,ts_source_collection,pelvis T2 sagittal,accepted,pelvis T2 sagittal
+8,varepop_apollo|AP-R45K,varepop_apollo,other_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen pair axial
+9,cptac_ucec|C3N-00858,cptac_ucec,other_collection,abdomen T1 coronal; abdomen pair axial; pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,abdomen pair axial
+10,cmb_ov|MSB-09513,cmb_ov,other_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis T1 sagittal
+11,cmb_lca|MSB-06864,cmb_lca,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen T1 coronal
+12,tcga_kich|TCGA-KM-8476,tcga_kich,ts_source_collection,abdomen T1 coronal; abdomen pair axial,accepted,abdomen pair axial
+13,covid_19_ny_sbu|A896847,covid_19_ny_sbu,ts_source_collection,abdomen T2 coronal,accepted,abdomen T2 coronal
+14,tcga_kirp|TCGA-DW-7842,tcga_kirp,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen T1 coronal
+15,eay131|EAY131-78363,eay131,other_collection,abdomen T1 coronal,accepted,abdomen T1 coronal
+16,tcga_cesc|TCGA-VS-A9UD,tcga_cesc,other_collection,pelvis T2 sagittal; pelvis pair axial,accepted,pelvis T2 sagittal
+17,cmb_crc|MSB-09151,cmb_crc,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen pair axial
+18,cptac_ccrcc|C3L-01962,cptac_ccrcc,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen T1 coronal
+19,tcga_lihc|TCGA-DD-A113,tcga_lihc,ts_source_collection,abdomen T2 coronal; abdomen pair axial,accepted,abdomen pair axial
+20,tcga_prad|TCGA-J4-8198,tcga_prad,other_collection,abdomen T2 coronal; abdomen pair axial,accepted,abdomen T2 coronal
+21,cptac_sar|C3L-01059,cptac_sar,ts_source_collection,pelvis T2 sagittal; pelvis pair axial,accepted,pelvis pair axial
+22,tcga_kirc|TCGA-BP-4331,tcga_kirc,ts_source_collection,abdomen T2 coronal; abdomen pair axial,accepted,abdomen T2 coronal
+23,tcga_kirp|TCGA-B9-4116,tcga_kirp,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen pair axial
+24,cc_tumor_heterogeneity|CCTH-B01,cc_tumor_heterogeneity,other_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis pair axial
+25,tcga_kirc|TCGA-CW-5587,tcga_kirc,ts_source_collection,abdomen T2 coronal,accepted,abdomen T2 coronal
+26,tcga_lihc|TCGA-DD-A1EJ,tcga_lihc,ts_source_collection,abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+27,tcga_ucec|TCGA-DI-A2QY,tcga_ucec,other_collection,pelvis T2 sagittal; pelvis pair axial,accepted,pelvis pair axial
+28,cptac_sar|C3L-03403,cptac_sar,ts_source_collection,pelvis T1 sagittal; pelvis pair axial,accepted,pelvis pair axial
+29,tcga_cesc|TCGA-VS-A8EI,tcga_cesc,other_collection,pelvis T2 sagittal; pelvis pair axial,accepted,pelvis pair axial
+30,cptac_ucec|C3N-02639,cptac_ucec,other_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis T1 sagittal
+31,cmb_brca|MSB-05714,cmb_brca,other_collection,pelvis T2 sagittal,accepted,pelvis T2 sagittal
+32,cptac_pda|C3N-02010,cptac_pda,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+33,covid_19_ny_sbu|A750765,covid_19_ny_sbu,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+34,varepop_apollo|AP-E7LJ,varepop_apollo,other_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen T1 coronal
+35,cmb_lca|MSB-06072,cmb_lca,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+36,eay131|EAY131-7605044,eay131,other_collection,abdomen T1 coronal,accepted,abdomen T1 coronal
+37,cmb_crc|MSB-09498,cmb_crc,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial; pelvis T1 sagittal; pelvis T2 sagittal,accepted,pelvis T1 sagittal
+38,tcga_prad|TCGA-J4-A67M,tcga_prad,other_collection,abdomen T2 coronal; abdomen pair axial,accepted,abdomen pair axial
+39,tcga_kich|TCGA-KM-8439,tcga_kich,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+40,cptac_ccrcc|C3N-01803,cptac_ccrcc,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+41,tcga_blca|TCGA-ZF-AA4T,tcga_blca,ts_source_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis T2 sagittal
+42,covid_19_ny_sbu|A790978,covid_19_ny_sbu,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+43,tcga_kich|TCGA-KN-8427,tcga_kich,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+44,cptac_ccrcc|C3L-00609,cptac_ccrcc,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+45,cmb_lca|MSB-05365,cmb_lca,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+46,tcga_kirp|TCGA-G7-7502,tcga_kirp,ts_source_collection,pelvis T2 sagittal; pelvis pair axial,accepted,pelvis T2 sagittal
+47,cptac_ucec|C3N-01880,cptac_ucec,other_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis T2 sagittal
+48,tcga_kirc|TCGA-CZ-5454,tcga_kirc,ts_source_collection,abdomen T2 coronal,skipped: no free place in the rows this patient fits,
+49,cptac_sar|C3N-03914,cptac_sar,ts_source_collection,pelvis pair axial,accepted,pelvis pair axial
+50,tcga_prad|TCGA-J4-AATZ,tcga_prad,other_collection,abdomen T2 coronal,accepted,abdomen T2 coronal
+51,tcga_cesc|TCGA-VS-A9UV,tcga_cesc,other_collection,pelvis T2 sagittal; pelvis pair axial,accepted,pelvis pair axial
+52,cmb_brca|MSB-04588,cmb_brca,other_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,accepted,abdomen pair axial
+53,tcga_lihc|TCGA-K7-A5RF,tcga_lihc,ts_source_collection,abdomen T2 coronal,skipped: no free place in the rows this patient fits,
+54,eay131|EAY131-3891953,eay131,other_collection,abdomen T1 coronal,skipped: no free place in the rows this patient fits,
+55,cptac_pda|C3L-05578,cptac_pda,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+56,tcga_blca|TCGA-ZF-A9RC,tcga_blca,ts_source_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis T1 sagittal
+57,tcga_ucec|TCGA-D1-A16N,tcga_ucec,other_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,skipped: no free place in the rows this patient fits,
+58,cmb_crc|MSB-05299,cmb_crc,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+59,cc_tumor_heterogeneity|CCTH-B08,cc_tumor_heterogeneity,other_collection,pelvis T1 sagittal; pelvis T2 sagittal,skipped: no free place in the rows this patient fits,
+60,cptac_ccrcc|C3N-02818,cptac_ccrcc,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+61,tcga_blca|TCGA-ZF-AA51,tcga_blca,ts_source_collection,pelvis T1 sagittal; pelvis T2 sagittal; pelvis pair axial,accepted,pelvis pair axial
+62,tcga_prad|TCGA-J4-A67S,tcga_prad,other_collection,abdomen T2 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+63,cptac_pda|C3N-00514,cptac_pda,ts_source_collection,abdomen T1 coronal,skipped: no free place in the rows this patient fits,
+64,tcga_kirp|TCGA-DW-7838,tcga_kirp,ts_source_collection,abdomen T1 coronal; abdomen pair axial,skipped: no free place in the rows this patient fits,
+65,covid_19_ny_sbu|A833500,covid_19_ny_sbu,ts_source_collection,abdomen T2 coronal,skipped: no free place in the rows this patient fits,
+66,cmb_lca|MSB-09027,cmb_lca,ts_source_collection,abdomen T1 coronal; abdomen T2 coronal; abdomen pair axial; pelvis pair axial,accepted,pelvis pair axial

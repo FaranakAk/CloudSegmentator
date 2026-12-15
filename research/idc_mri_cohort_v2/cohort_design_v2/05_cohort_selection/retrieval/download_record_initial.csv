@@ -1,0 +1,2 @@
+started_utc,finished_utc,idc_version,idc_index,tool,series_requested,series_downloaded_now,files,bytes,series_passed
+2026-12-14T23:17:42+00:00,2026-12-14T23:17:56+00:00,v25,0.13.7,"idc-index download_from_selection (s5cmd), AWS bucket idc-open-data, anonymous",64,64,3062,1182965912,64

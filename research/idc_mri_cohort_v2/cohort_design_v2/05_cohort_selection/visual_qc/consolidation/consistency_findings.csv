@@ -1,0 +1,13 @@
+code,issue,detail
+MR012,not_applicable inside observed region,liver;spleen;stomach;gallbladder
+MR014,"reconstruction_problem uncertain with accept; automated slice-order, spacing and missing-slice checks passed",
+MR016,"reconstruction_problem uncertain with accept; automated slice-order, spacing and missing-slice checks passed",
+MR033,"reconstruction_problem uncertain with accept; automated slice-order, spacing and missing-slice checks passed",
+MR048,AI accept although observed region differs from the intended region (AI was blind to it),pelvis -> abdomen
+MR048,"reconstruction_problem uncertain with accept; automated slice-order, spacing and missing-slice checks passed",
+MR057,not_applicable inside observed region,spleen;stomach;pancreas;gallbladder
+MR058,not_applicable inside observed region,liver;spleen;stomach;pancreas;gallbladder;urinary_bladder;femurs
+MR063,"reconstruction_problem uncertain with accept; automated slice-order, spacing and missing-slice checks passed",
+PAIR01,pair shared structure not meaningful in both volume rows,kidney_right
+PAIR14,pair shared structure not meaningful in both volume rows,liver
+PAIR20,pair shared structure not meaningful in both volume rows,sacrum

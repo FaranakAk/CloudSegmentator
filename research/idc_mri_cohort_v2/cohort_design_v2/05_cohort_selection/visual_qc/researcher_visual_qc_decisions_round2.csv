@@ -1,0 +1,8 @@
+code,kind,decision,reason,decided_by,recorded_utc,basis
+MR066,volume,accept,replacement round 2; screening supported; researcher approved,researcher,2026-12-15T04:30:33+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR067,volume,accept,replacement round 2; screening supported; researcher approved,researcher,2026-12-15T04:30:33+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR068,volume,accept,replacement round 2; screening supported; researcher approved,researcher,2026-12-15T04:30:33+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR069,volume,accept,replacement round 2; screening supported; researcher approved,researcher,2026-12-15T04:30:33+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR070,volume,accept,"targeted visual review confirms pelvic anatomy and meaningful bladder coverage; metadata support pelvic imaging, insufficient evidence of a dedicated prostate examination; restricted field of view and uncertain examination focus recorded",researcher,2026-12-15T04:30:33+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR21,pair,accept,replacement round 2; shared qualifying structures in both; researcher approved,researcher,2026-12-15T04:30:33+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR22,pair,accept,replacement round 2; shared qualifying structures in both; researcher approved,researcher,2026-12-15T04:30:33+00:00,AI-assisted screening + researcher review; not expert anatomical validation

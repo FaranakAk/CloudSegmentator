@@ -1,0 +1,73 @@
+domain,a,b,cramers_v_series_level
+abdomen,collection_id,manufacturer_group,0.46
+abdomen,collection_id,field_strength_T,0.29
+abdomen,collection_id,weighting,0.15
+abdomen,collection_id,acquisition_plane,0.17
+abdomen,collection_id,acquisition_type,0.22
+abdomen,collection_id,through_plane_class,0.25
+abdomen,collection_id,contrast_state,0.23
+abdomen,collection_id,sex,0.62
+abdomen,manufacturer_group,field_strength_T,0.25
+abdomen,manufacturer_group,weighting,0.13
+abdomen,manufacturer_group,acquisition_plane,0.13
+abdomen,manufacturer_group,acquisition_type,0.18
+abdomen,manufacturer_group,through_plane_class,0.23
+abdomen,manufacturer_group,contrast_state,0.1
+abdomen,manufacturer_group,sex,0.32
+abdomen,field_strength_T,weighting,0.07
+abdomen,field_strength_T,acquisition_plane,0.06
+abdomen,field_strength_T,acquisition_type,0.1
+abdomen,field_strength_T,through_plane_class,0.13
+abdomen,field_strength_T,contrast_state,0.07
+abdomen,field_strength_T,sex,0.08
+abdomen,weighting,acquisition_plane,0.13
+abdomen,weighting,acquisition_type,0.49
+abdomen,weighting,through_plane_class,0.29
+abdomen,weighting,contrast_state,0.32
+abdomen,weighting,sex,0.09
+abdomen,acquisition_plane,acquisition_type,0.15
+abdomen,acquisition_plane,through_plane_class,0.39
+abdomen,acquisition_plane,contrast_state,0.17
+abdomen,acquisition_plane,sex,0.08
+abdomen,acquisition_type,through_plane_class,0.61
+abdomen,acquisition_type,contrast_state,0.43
+abdomen,acquisition_type,sex,0.13
+abdomen,through_plane_class,contrast_state,0.28
+abdomen,through_plane_class,sex,0.12
+abdomen,contrast_state,sex,0.12
+"pelvis, non-prostate",collection_id,manufacturer_group,0.5
+"pelvis, non-prostate",collection_id,field_strength_T,0.67
+"pelvis, non-prostate",collection_id,weighting,0.32
+"pelvis, non-prostate",collection_id,acquisition_plane,0.22
+"pelvis, non-prostate",collection_id,acquisition_type,0.61
+"pelvis, non-prostate",collection_id,through_plane_class,0.46
+"pelvis, non-prostate",collection_id,contrast_state,0.37
+"pelvis, non-prostate",collection_id,sex,0.84
+"pelvis, non-prostate",manufacturer_group,field_strength_T,0.66
+"pelvis, non-prostate",manufacturer_group,weighting,0.16
+"pelvis, non-prostate",manufacturer_group,acquisition_plane,0.07
+"pelvis, non-prostate",manufacturer_group,acquisition_type,0.18
+"pelvis, non-prostate",manufacturer_group,through_plane_class,0.37
+"pelvis, non-prostate",manufacturer_group,contrast_state,0.23
+"pelvis, non-prostate",manufacturer_group,sex,0.2
+"pelvis, non-prostate",field_strength_T,weighting,0.07
+"pelvis, non-prostate",field_strength_T,acquisition_plane,0.08
+"pelvis, non-prostate",field_strength_T,acquisition_type,0.45
+"pelvis, non-prostate",field_strength_T,through_plane_class,0.26
+"pelvis, non-prostate",field_strength_T,contrast_state,0.19
+"pelvis, non-prostate",field_strength_T,sex,0.21
+"pelvis, non-prostate",weighting,acquisition_plane,0.15
+"pelvis, non-prostate",weighting,acquisition_type,0.33
+"pelvis, non-prostate",weighting,through_plane_class,0.2
+"pelvis, non-prostate",weighting,contrast_state,0.33
+"pelvis, non-prostate",weighting,sex,0.14
+"pelvis, non-prostate",acquisition_plane,acquisition_type,0.15
+"pelvis, non-prostate",acquisition_plane,through_plane_class,0.2
+"pelvis, non-prostate",acquisition_plane,contrast_state,0.16
+"pelvis, non-prostate",acquisition_plane,sex,0.09
+"pelvis, non-prostate",acquisition_type,through_plane_class,0.57
+"pelvis, non-prostate",acquisition_type,contrast_state,0.44
+"pelvis, non-prostate",acquisition_type,sex,0.09
+"pelvis, non-prostate",through_plane_class,contrast_state,0.31
+"pelvis, non-prostate",through_plane_class,sex,0.28
+"pelvis, non-prostate",contrast_state,sex,0.22

@@ -1,0 +1,30 @@
+collection_id,instance_count_bin,has_mr_index_record,n_series,example_series_descriptions
+ea1141,1,True,318,<MIP Collection>;AX CE HIGH RES isotro post_SUB_MIP_TRA;AX T1 3D FS 1 PRE + 1 POST_SUB_MIP_TRA;AX T1 DYN FS GD_SUB_MIP_TRA;AX T1 DYN FS _SUB_MIP_TRA
+ea1141,>3,True,112,<MIP RT TO LT;<MIP Range>;<MIP TUMBLE;AX 3D ROTATE.;AX MIP
+tcga_brca,1,True,93,1 MIN GAD SUB LT BREAST;1 MIN GAD SUB RT BREAST;1 MIN SUB GAD RT BREAST;1 min bilateral<MIP Collection>;1 min sub gad lt breast
+acrin_contralateral_breast_mr,>3,True,88,1ST SUB LT BREAST<MIP Range>;1ST SUB RT BREAST<MIP Range>;1st mip lt breast<MIP Range>;1st mip rt breast<MIP Range>;3RD SUB LT BREAST<MIP Range>
+tcga_brca,>3,True,70,1 MIN GAD SUB  RT RADIAL;1 MIN GAD SUB LT RADIAL;1 MIN GAD SUB RT RADIAL;1 MIN SUB GAD RT RADIAL;1 min sub gad lt radial
+acrin_contralateral_breast_mr,1,True,63,AXIAL<MIP Collection>;BILAT BREAST<MIP Collection>;BILAT MIP<MIP Collection>;BILAT<MIP Collection>;PJN
+ispy1,>3,True,38,PJN
+cptac_ucec,>3,True,18,t1_fl3d_tra fs_dyn CM_SUB_MIP_COR
+tcga_kirc,>3,True,16,MIP SUB;Maximum_Intensity_Projection;PJN
+ea1141,2-3,True,15,<MIP Collection>;AX  HIGH RES isotro_MIP_COR;AX  HIGH RES isotro_MIP_TRA
+cmb_brca,>3,True,13,COR 3D MRCP_MIP_Radials;COR BRAVO;Processed Images;ROTATE;SAG BRAVO
+cptac_pda,>3,True,9,<MIP Range>;<MIP Range[1]>;<MIP Range[2]>;MRCP;Processed Images
+tcga_lihc,>3,True,8,AORTA;AORTA MIP;AORTA ROT;ARTERIAL;MIP
+cptac_pda,1,True,4,COR T2 SPACE 3D mrcp _MIP_COR;t2_space_cor_MRCP_MIP_COR;None
+acrin_contralateral_breast_mr,2-3,True,3,fl3d_AXIAL_1-pre_5-post_SUB_MIP_TRA
+eay131,>3,True,3,AX_PV_3x3;MR
+icdc_glioma,1,True,3,TOF_3D_multi-slab lrg dogs_MIP_COR;TOF_3D_multi-slab lrg dogs_MIP_SAG;TOF_3D_multi-slab lrg dogs_MIP_TRA
+cptac_ccrcc,>3,True,2,MIP;MIP1
+tcga_kirc,1,True,2,PJN
+cmb_brca,1,True,1,Projection Images phase 1
+cmb_lca,1,True,1,COR SPACE MRCP_MIP_COR
+covid_19_ny_sbu,1,True,1,T2 SPC COR 3D MRCP_MIP_COR
+cptac_ccrcc,1,True,1,3D__MIP_COR
+eay131,2-3,True,1,3D_COR_REFORM_MRCP
+ispy1,1,True,1,<MIP Thin Collection>
+tcga_brca,2-3,True,1,left 6 min<MIP Collection>
+tcga_kirp,1,True,1,t2_tse3d_rst_cor_trig_FREE_MIP_COR
+tcga_ov,1,True,1,COR TSE3D NON BH MRCP_MIP_COR
+tcga_ov,>3,True,1,RESTORE

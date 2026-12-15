@@ -1,0 +1,214 @@
+# Collection-specific rules (PROVISIONAL, Step 2B.1b).
+# basis: "documentation" = stated by the cited source; "metadata_pattern" = observed in Step 2B.1a
+# tables of this population; both may apply. Tumour location alone is never a basis for a region.
+# Sources were read in Step 2B.1a (see its collection_anatomical_context.csv).
+
+version = "0.2-provisional"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Documented imaging protocol: used only when no usable field evidence is left.
+# ---------------------------------------------------------------------------------------------
+[[protocol]]
+id = "P-BREAST-PROTOCOL"
+collections = ["ispy1", "ispy2", "acrin_6698"]
+regions = ["breast"]
+statement = "Trial protocol describes dedicated breast MRI (breast coil; sagittal unilateral in ispy1, axial bilateral in ispy2 and acrin_6698)."
+documentation = "protocol or coverage described"
+source = "https://www.cancerimagingarchive.net/collection/ispy1/ ; https://www.cancerimagingarchive.net/collection/ispy2/ ; https://www.cancerimagingarchive.net/collection/acrin-6698/"
+
+[[protocol]]
+id = "P-BREAST-NAMED"
+collections = ["acrin_contralateral_breast_mr", "advanced_mri_breast_lesions", "breast_mri_nact_pilot", "duke_breast_cancer_mri", "ea1141", "qin_breast", "qin_breast_02", "qin_breast_dce_mri", "rider_breast_mri"]
+regions = ["breast"]
+statement = "Collection description names breast MRI as the imaging performed."
+documentation = "imaged organ or region named"
+source = "IDC v25 collection descriptions; https://www.cancerimagingarchive.net/collection/acrin-contralateral-breast-mr/"
+
+[[protocol]]
+id = "P-BRAIN-NAMED"
+collections = ["upenn_gbm", "remind"]
+regions = ["head"]
+targets = ["brain"]
+statement = "Collection description names brain MRI as the imaging performed."
+documentation = "imaged organ or region named"
+source = "IDC v25 collection descriptions; https://www.cancerimagingarchive.net/collection/upenn-gbm/"
+
+[[protocol]]
+id = "P-SCHWANNOMA-HEAD"
+collections = ["vestibular_schwannoma_seg", "vestibular_schwannoma_mc_rc"]
+regions = ["head"]
+statement = "MRI acquired for Gamma Knife planning or follow-up of vestibular schwannoma: T1 and high-resolution T2 of the head."
+documentation = "imaged organ or region named"
+source = "IDC v25 collection descriptions; https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-mc-rc/"
+
+[[protocol]]
+id = "P-PROSTATE-PROTOCOL"
+collections = ["prostatex", "prostate_mri_us_biopsy", "prostate_diagnosis", "prostate_fused_mri_pathology", "prostate_mri", "prostate_3t", "qin_prostate_repeatability"]
+regions = ["pelvis"]
+targets = ["prostate"]
+statement = "Collection description names prostate MRI (several with coil or field of view)."
+documentation = "protocol described, or imaged organ named"
+source = "IDC v25 collection descriptions; https://www.cancerimagingarchive.net/collection/prostatex/ ; https://www.cancerimagingarchive.net/collection/prostate-mri-us-biopsy/"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Masks: known misleading field content. The original value is preserved and still reported.
+# field: BodyPartExamined | StudyDescription | SeriesDescription
+# match: regex on the normalised text ("" = every value); for BodyPartExamined, exact values.
+# ---------------------------------------------------------------------------------------------
+[[mask]]
+id = "M-TRIAL-TSPINE"
+collections = ["ispy2", "acrin_6698"]
+field = "BodyPartExamined"
+match = ["TSPINE"]
+basis = "documentation + metadata_pattern"
+reason = "All imaging in these trials is dedicated breast MRI; TSPINE occurs in 602 series of exams that carry only the trial name."
+
+[[mask]]
+id = "M-EA1141-TAG"
+collections = ["ea1141"]
+field = "BodyPartExamined"
+match = ["EXTREMITY", "CHEST"]
+basis = "documentation + metadata_pattern"
+reason = "Breast screening trial; every affected exam is called breast MRI in StudyDescription."
+
+[[mask]]
+id = "M-UPENN-CSPINE"
+collections = ["upenn_gbm"]
+field = "BodyPartExamined"
+match = ["CSPINE"]
+basis = "documentation + metadata_pattern"
+reason = "Documented brain MRI protocol; the affected studies are called BrainTumor."
+
+[[mask]]
+id = "M-UPENN-SPINE-FOLDER"
+collections = ["upenn_gbm"]
+field = "StudyDescription"
+match = ['''^spine ctl$''']
+basis = "documentation + metadata_pattern"
+reason = "Scanner exam-folder name; the series are the standard processed brain protocol (T1, T2, FLAIR, perfusion, diffusion)."
+
+[[mask]]
+id = "M-ISPY1-PROTOCOL-FOLDER"
+collections = ["ispy1"]
+field = "StudyDescription"
+match = ['''hup5 protocols neck''']
+basis = "documentation + metadata_pattern"
+reason = "Scanner protocol folder reused for breast exams."
+
+[[mask]]
+id = "M-ISPY1-PELVIC-COIL"
+collections = ["ispy1"]
+field = "SeriesDescription"
+match = ['''^pelvic (ax|sag|cor)''']
+basis = "documentation + metadata_pattern"
+reason = "Leading coil or preset name written by the scanner, followed by plane and sequence."
+
+[[mask]]
+id = "M-SARCOMA-PROTOCOL-NAME"
+collections = ["qin_sarcoma"]
+field = "StudyDescription"
+match = ['''sarcoma (hip|knee)''']
+basis = "metadata_pattern"
+reason = "One scanner protocol name (Sarcoma Hip, Sarcoma Knee) is reused for exams with shoulder, elbow, calf, chest and breast tags; the tag varies by exam."
+
+[[mask]]
+id = "M-BIOPSY-TAG"
+collections = ["prostate_mri_us_biopsy"]
+field = "BodyPartExamined"
+match = ["ABDOMEN", "TSPINE"]
+basis = "documentation + metadata_pattern"
+reason = "Documented prostate MRI; the same StudyDescription occurs with four different tags."
+
+[[mask]]
+id = "M-BIOPSY-IMPORT-LABEL"
+collections = ["prostate_mri_us_biopsy"]
+field = "StudyDescription"
+match = ['''\babd''']
+basis = "documentation + metadata_pattern"
+reason = "Administrative label for imported outside images (MR ABD IMAGE IMPORT), not an abdominal protocol."
+
+[[mask]]
+id = "M-MOUSE-MAMMARY-MODEL"
+collections = ["mouse_mammary"]
+field = "StudyDescription"
+match = ['''mammary''']
+basis = "metadata_pattern"
+reason = "Preinvasive mammary neoplasia names the disease model (clinical target), not the imaged region."
+
+# ---------------------------------------------------------------------------------------------
+# 3. Constant tags: BodyPartExamined has one value in the whole collection and repeats the
+# tumour organ or a generic region. It says nothing about the single series. It is used only if
+# no other evidence exists, and is then reported as separate, weak evidence.
+# ---------------------------------------------------------------------------------------------
+[[constant_tag]]
+id = "K-TUMOUR-ORGAN-TAG"
+collections = ["tcga_blca", "tcga_brca", "tcga_cesc", "tcga_kich", "tcga_kirc", "tcga_kirp", "tcga_lihc", "tcga_ov", "tcga_prad", "tcga_read", "tcga_ucec"]
+basis = "metadata_pattern"
+reason = "The only tag value equals the tumour organ. In several of these collections it also appears on exams whose StudyDescription names another region."
+
+[[constant_tag]]
+id = "K-GENERIC-TAG"
+collections = ["icdc_glioma", "soft_tissue_sarcoma", "mouse_mammary", "pdmr_292921_168_r", "pdmr_425362_245_t", "pdmr_521955_158_r4", "pdmr_833975_119_r", "pdmr_997537_175_t", "pdmr_bl0293_f563", "pdmr_texture_analysis"]
+basis = "metadata_pattern"
+reason = "One generic tag for the whole collection (HEAD, EXTREMITY or ABDOMEN), although several collections contain exams of other regions."
+
+# ---------------------------------------------------------------------------------------------
+# 4. Meaning of an ambiguous term in one collection.
+# ---------------------------------------------------------------------------------------------
+[[disambiguation]]
+id = "A-CANINE-CERVICAL"
+collections = ["icdc_glioma"]
+term = "cervical_ambiguous"
+region = "spine"
+target = "cervical_spine"
+basis = "metadata_pattern"
+reason = "Canine neurology exams; sibling exam names are SPINE PROTOCOLS and K9 SPINE. The uterine meaning is implausible."
+
+# ---------------------------------------------------------------------------------------------
+# 5. Object type. Default: species in the IDC collection index.
+# ---------------------------------------------------------------------------------------------
+[[object_type]]
+id = "O-CADAVER"
+collections = ["nlm_visible_human_project"]
+type = "human_cadaver"
+represents = ""
+source = "IDC v25 collection description"
+
+[[object_type]]
+id = "O-DRO"
+collections = ["gbm_dsc_mri_dro"]
+type = "synthetic"
+represents = "simulated brain tumour perfusion"
+source = "IDC v25 collection description"
+
+[[object_type]]
+id = "O-GEL-PHANTOM"
+collections = ["rider_phantom_mri"]
+type = "physical_phantom"
+represents = "gel tubes in a head coil"
+source = "https://www.cancerimagingarchive.net/collection/rider-phantom-mri/"
+
+[[object_type]]
+id = "O-PORCINE-PHANTOM"
+collections = ["mri_dir"]
+study_match = "phantom"
+type = "physical_phantom"
+represents = "porcine phantom in a head and neck set-up"
+source = "https://www.cancerimagingarchive.net/collection/mri-dir/"
+
+[[object_type]]
+id = "O-SYNTHETIC-HEADNECK"
+collections = ["mri_dir"]
+study_match = "head"
+type = "synthetic"
+represents = "synthetic human head and neck MRI"
+source = "https://www.cancerimagingarchive.net/collection/mri-dir/"
+
+# ---------------------------------------------------------------------------------------------
+# 6. Clinical caution for a valid-looking tag that is kept but should be checked on images.
+# ---------------------------------------------------------------------------------------------
+[[caution]]
+id = "W-SARCOMA-BREAST-TAG"
+collections = ["qin_sarcoma"]
+region = "breast"
+reason = "Soft-tissue sarcoma protocol, not a dedicated breast protocol; chest wall is equally possible."

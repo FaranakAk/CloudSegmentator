@@ -1,0 +1,17 @@
+token,n_series,n_collections,pct_in_largest_collection,n_with_single_reference_group,most_frequent_reference_group,pct_most_frequent_group,n_reference_groups,collections_by_dominant_group,pattern
+VIBRANT,7383,9,48.26,4742,breast,99.54,2,breast (8),vibrant
+VOLSER,15192,2,70.77,4288,breast,94.59,2,breast (2),volser
+FLAIR,902,8,73.5,561,head,99.29,3,head (5); spine (1); abdomen (1),flair
+MPRAGE,117,3,77.78,83,head,100.0,1,head (3),mprage|mp rage
+LAVA,425,16,26.59,388,abdomen,78.61,3,abdomen (11); pelvis (5),lava
+STEALTH,568,2,99.82,445,head,99.78,2,head (1),stealth
+HASTE / SSFSE,1581,30,25.55,882,breast,46.03,6,abdomen (14); pelvis (7); breast (5); head (2); spine (1),haste|ssfse
+MRCP,108,10,20.37,107,abdomen,94.39,3,abdomen (9); pelvis (1),mrcp
+in/opposed phase,257,18,16.34,248,abdomen,74.6,3,abdomen (11); pelvis (6); spine (1),\bopp|\bin out|dual ?e(?:cho)?\b
+breath hold (BH),820,19,15.61,752,abdomen,86.3,5,abdomen (13); pelvis (5); whole body (1),\bbh\b|breath
+DWI / ADC,9856,43,52.99,5483,pelvis,63.94,8,pelvis (14); abdomen (14); breast (8); head (5); spine (1),dwi|adc|diff
+SPACE / SPC,1305,12,73.26,1211,pelvis,78.45,5,abdomen (5); pelvis (3); head (2); breast (1),space|\bspc\b
+CISS / ci3d,226,2,85.4,13,head,100.0,1,head (2),ciss|ci3d
+VIBE,2977,24,56.0,2929,breast,76.14,5,abdomen (12); pelvis (6); breast (5); head (1),vibe
+T1,15936,55,20.18,13840,breast,65.41,11,pelvis (14); head (10); breast (9); abdomen (9); spine (6); lower limb (2); whole body (1); phantom (1); limb unspecified (1),\bt1
+T2,19380,53,16.92,12704,breast,50.28,11,pelvis (17); abdomen (11); breast (8); head (8); spine (4); lower limb (2); whole body (1); limb unspecified (1),\bt2

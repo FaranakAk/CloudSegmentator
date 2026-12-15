@@ -1,0 +1,85 @@
+section,scope,metric,unit,value,n_units,mean,sd,min,p05,p25,median,p75,p90,p95,p99,max
+total,all_MR_series,series,,127798.0,,,,,,,,,,,,
+total,all_MR_series,studies,,16858.0,,,,,,,,,,,,
+total,all_MR_series,patients_collection_scoped,,8264.0,,,,,,,,,,,,
+total,all_MR_series,patient_ids_raw,,8175.0,,,,,,,,,,,,
+total,all_MR_series,collections,,72.0,,,,,,,,,,,,
+total,all_MR_series,instances,,15232506.0,,,,,,,,,,,,
+total,all_MR_series,size_MB,,4828824.744,,,,,,,,,,,,
+total,all_MR_series,size_TB,,4.8288,,,,,,,,,,,,
+total,all_MR_series,pct_of_all_MR_series,,100.0,,,,,,,,,,,,
+distribution,all_MR_series,series_per_patient,"patient (collection_id, PatientID)",,8264.0,15.464,17.918,1.0,2.0,5.0,8.0,17.0,48.0,54.0,68.0,244.0
+distribution,all_MR_series,studies_per_patient,"patient (collection_id, PatientID)",,8264.0,2.04,1.588,1.0,1.0,1.0,1.0,3.0,4.0,5.0,6.0,24.0
+distribution,all_MR_series,series_per_study,study,,16858.0,7.581,8.898,1.0,1.0,2.0,5.0,11.0,15.0,17.0,53.0,116.0
+distribution,all_MR_series,instances_per_series,series,,127798.0,119.192,187.749,1.0,12.0,24.0,63.0,136.0,198.0,560.0,992.0,3720.0
+distribution,all_MR_series,series_per_collection,collection,,72.0,1774.972,4682.952,1.0,12.65,95.25,273.0,730.0,4898.5999999999985,8273.95000000001,21627.58000000007,29723.0
+total,species_Human,series,,124201.0,,,,,,,,,,,,
+total,species_Human,studies,,15539.0,,,,,,,,,,,,
+total,species_Human,patients_collection_scoped,,7807.0,,,,,,,,,,,,
+total,species_Human,patient_ids_raw,,7749.0,,,,,,,,,,,,
+total,species_Human,collections,,59.0,,,,,,,,,,,,
+total,species_Human,instances,,15060988.0,,,,,,,,,,,,
+total,species_Human,size_MB,,4779520.729,,,,,,,,,,,,
+total,species_Human,size_TB,,4.7795,,,,,,,,,,,,
+total,species_Human,pct_of_all_MR_series,,97.185,,,,,,,,,,,,
+distribution,species_Human,series_per_patient,"patient (collection_id, PatientID)",,7807.0,15.909,18.105,1.0,2.0,5.0,8.0,19.0,49.0,54.0,68.0,244.0
+distribution,species_Human,studies_per_patient,"patient (collection_id, PatientID)",,7807.0,1.99,1.517,1.0,1.0,1.0,1.0,3.0,4.0,5.0,6.0,24.0
+distribution,species_Human,series_per_study,study,,15539.0,7.993,9.117,1.0,1.0,2.0,6.0,12.0,15.0,18.0,54.0,116.0
+distribution,species_Human,instances_per_series,series,,124201.0,121.263,189.519,1.0,12.0,24.0,64.0,136.0,200.0,560.0,1000.0,3720.0
+distribution,species_Human,series_per_collection,collection,,59.0,2105.102,5120.119,1.0,10.9,74.0,316.0,985.0,5794.400000000002,10818.099999999964,23109.84000000002,29723.0
+total,species_non_Human,series,,3597.0,,,,,,,,,,,,
+total,species_non_Human,studies,,1319.0,,,,,,,,,,,,
+total,species_non_Human,patients_collection_scoped,,457.0,,,,,,,,,,,,
+total,species_non_Human,patient_ids_raw,,426.0,,,,,,,,,,,,
+total,species_non_Human,collections,,13.0,,,,,,,,,,,,
+total,species_non_Human,instances,,171518.0,,,,,,,,,,,,
+total,species_non_Human,size_MB,,49304.015,,,,,,,,,,,,
+total,species_non_Human,size_TB,,0.0493,,,,,,,,,,,,
+total,species_non_Human,pct_of_all_MR_series,,2.815,,,,,,,,,,,,
+distribution,species_non_Human,series_per_patient,"patient (collection_id, PatientID)",,457.0,7.871,12.071,1.0,2.0,4.0,6.0,10.0,14.0,15.0,18.0,180.0
+distribution,species_non_Human,studies_per_patient,"patient (collection_id, PatientID)",,457.0,2.886,2.353,1.0,1.0,1.0,2.0,4.0,6.0,7.0,13.439999999999998,15.0
+distribution,species_non_Human,series_per_study,study,,1319.0,2.727,2.685,1.0,1.0,2.0,2.0,2.0,5.2000000000000455,10.0,15.0,23.0
+distribution,species_non_Human,instances_per_series,series,,3597.0,47.684,83.292,1.0,1.0,1.0,36.0,38.0,121.0,181.0,600.0,600.0
+distribution,species_non_Human,series_per_collection,collection,,13.0,276.692,275.99,45.0,46.8,131.0,190.0,286.0,592.8000000000002,801.1999999999995,982.6399999999996,1028.0
+total,ts_mri_v2_source_collections,series,,4902.0,,,,,,,,,,,,
+total,ts_mri_v2_source_collections,studies,,500.0,,,,,,,,,,,,
+total,ts_mri_v2_source_collections,patients_collection_scoped,,326.0,,,,,,,,,,,,
+total,ts_mri_v2_source_collections,patient_ids_raw,,326.0,,,,,,,,,,,,
+total,ts_mri_v2_source_collections,collections,,18.0,,,,,,,,,,,,
+total,ts_mri_v2_source_collections,instances,,268765.0,,,,,,,,,,,,
+total,ts_mri_v2_source_collections,size_MB,,90374.948,,,,,,,,,,,,
+total,ts_mri_v2_source_collections,size_TB,,0.0904,,,,,,,,,,,,
+total,ts_mri_v2_source_collections,pct_of_all_MR_series,,3.836,,,,,,,,,,,,
+distribution,ts_mri_v2_source_collections,series_per_patient,"patient (collection_id, PatientID)",,326.0,15.037,13.075,1.0,2.0,6.0,12.0,19.0,26.5,40.25,69.5,84.0
+distribution,ts_mri_v2_source_collections,studies_per_patient,"patient (collection_id, PatientID)",,326.0,1.534,1.122,1.0,1.0,1.0,1.0,2.0,2.0,3.0,7.0,10.0
+distribution,ts_mri_v2_source_collections,series_per_study,study,,500.0,9.804,6.659,1.0,2.0,2.0,10.0,14.0,19.0,22.0,27.00999999999999,33.0
+distribution,ts_mri_v2_source_collections,instances_per_series,series,,4902.0,54.828,65.28,1.0,6.0,24.0,37.0,72.0,100.0,123.94999999999982,339.9599999999991,1615.0
+distribution,ts_mri_v2_source_collections,series_per_collection,collection,,18.0,272.333,280.231,10.0,17.650000000000002,53.5,229.0,345.75,630.7000000000003,910.6,913.3199999999999,914.0
+total,other_collections,series,,122896.0,,,,,,,,,,,,
+total,other_collections,studies,,16358.0,,,,,,,,,,,,
+total,other_collections,patients_collection_scoped,,7938.0,,,,,,,,,,,,
+total,other_collections,patient_ids_raw,,7849.0,,,,,,,,,,,,
+total,other_collections,collections,,54.0,,,,,,,,,,,,
+total,other_collections,instances,,14963741.0,,,,,,,,,,,,
+total,other_collections,size_MB,,4738449.795,,,,,,,,,,,,
+total,other_collections,size_TB,,4.7384,,,,,,,,,,,,
+total,other_collections,pct_of_all_MR_series,,96.164,,,,,,,,,,,,
+distribution,other_collections,series_per_patient,"patient (collection_id, PatientID)",,7938.0,15.482,18.09,1.0,2.0,5.0,7.0,17.0,48.0,54.0,68.0,244.0
+distribution,other_collections,studies_per_patient,"patient (collection_id, PatientID)",,7938.0,2.061,1.601,1.0,1.0,1.0,1.0,3.0,4.0,5.0,6.0,24.0
+distribution,other_collections,series_per_study,study,,16358.0,7.513,8.949,1.0,1.0,2.0,5.0,11.0,15.0,17.0,53.43000000000029,116.0
+distribution,other_collections,instances_per_series,series,,122896.0,121.759,190.563,1.0,12.0,24.0,64.0,138.0,200.0,560.0,1008.0,3720.0
+distribution,other_collections,series_per_collection,collection,,54.0,2275.852,5322.625,1.0,12.950000000000001,108.0,320.0,1089.0,6212.900000000002,12405.849999999964,23679.939999999988,29723.0
+total,sop_MR_Image_Storage,series,,126106.0,,,,,,,,,,,,
+total,sop_MR_Image_Storage,studies,,16848.0,,,,,,,,,,,,
+total,sop_MR_Image_Storage,patients_collection_scoped,,8264.0,,,,,,,,,,,,
+total,sop_MR_Image_Storage,patient_ids_raw,,8175.0,,,,,,,,,,,,
+total,sop_MR_Image_Storage,collections,,72.0,,,,,,,,,,,,
+total,sop_MR_Image_Storage,instances,,15156394.0,,,,,,,,,,,,
+total,sop_MR_Image_Storage,size_MB,,4807993.307,,,,,,,,,,,,
+total,sop_MR_Image_Storage,size_TB,,4.808,,,,,,,,,,,,
+total,sop_MR_Image_Storage,pct_of_all_MR_series,,98.676,,,,,,,,,,,,
+distribution,sop_MR_Image_Storage,series_per_patient,"patient (collection_id, PatientID)",,8264.0,15.26,18.0,1.0,2.0,5.0,7.0,17.0,48.0,54.0,68.0,244.0
+distribution,sop_MR_Image_Storage,studies_per_patient,"patient (collection_id, PatientID)",,8264.0,2.039,1.586,1.0,1.0,1.0,1.0,3.0,4.0,5.0,6.0,24.0
+distribution,sop_MR_Image_Storage,series_per_study,study,,16848.0,7.485,8.926,1.0,1.0,1.0,5.0,11.0,15.0,17.0,53.0,116.0
+distribution,sop_MR_Image_Storage,instances_per_series,series,,126106.0,120.188,188.689,1.0,13.0,24.0,63.0,136.0,200.0,560.0,992.0,3720.0
+distribution,sop_MR_Image_Storage,series_per_collection,collection,,72.0,1751.472,4678.225,1.0,12.65,69.0,273.0,653.5,4897.699999999998,8136.55000000001,21627.58000000007,29723.0

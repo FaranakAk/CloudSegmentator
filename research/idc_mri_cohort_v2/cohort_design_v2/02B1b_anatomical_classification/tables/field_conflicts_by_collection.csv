@@ -1,0 +1,57 @@
+collection_id,conflict,outcome,n_series,n_studies,n_patient_ids,pct_of_series
+qin_sarcoma,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",505,10,5,0.4
+ea1141,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",299,22,12,0.23
+ea1141,BodyPartExamined~StudyDescription:nested,inferred,217,30,20,0.17
+mouse_mammary,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",145,132,15,0.11
+ea1141,BodyPartExamined~SeriesDescription:nested,inferred,106,23,13,0.08
+soft_tissue_sarcoma,BodyPartExamined~StudyDescription:nested,inferred,76,38,38,0.06
+prostate_mri_us_biopsy,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",58,20,20,0.05
+icdc_glioma,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",44,3,3,0.03
+cmb_brca,BodyPartExamined~StudyDescription:disjoint,unresolved,29,4,2,0.02
+tcga_prad,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",29,7,7,0.02
+tcga_prad,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",29,7,7,0.02
+cmb_mml,BodyPartExamined~StudyDescription:disjoint,unresolved,28,5,4,0.02
+icdc_glioma,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",26,7,7,0.02
+tcga_kirp,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",26,1,1,0.02
+tcga_kirc,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",24,3,3,0.02
+tcga_ucec,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",22,3,3,0.02
+cptac_ucec,BodyPartExamined~StudyDescription:disjoint,unresolved,21,6,6,0.02
+eay131,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",19,7,7,0.01
+icdc_glioma,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",17,4,4,0.01
+tcga_kirc,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",16,8,5,0.01
+cmb_brca,BodyPartExamined~StudyDescription:nested,unresolved,14,1,1,0.01
+tcga_ucec,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",13,1,1,0.01
+cmb_brca,BodyPartExamined~StudyDescription:nested,inferred,12,1,1,0.01
+soft_tissue_sarcoma,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",12,6,6,0.01
+tcga_kirc,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",12,5,2,0.01
+cmb_mml,BodyPartExamined~StudyDescription:nested,inferred,10,1,1,0.01
+prostate_mri_us_biopsy,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",10,10,10,0.01
+soft_tissue_sarcoma,BodyPartExamined~SeriesDescription:nested,inferred,10,6,6,0.01
+varepop_apollo,BodyPartExamined~StudyDescription:nested,inferred,10,1,1,0.01
+eay131,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",9,5,5,0.01
+ispy1,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",9,2,1,0.01
+cptac_sar,BodyPartExamined~StudyDescription:nested,inferred,8,1,1,0.01
+cmb_mml,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",7,1,1,0.01
+cmb_mml,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",7,1,1,0.01
+tcga_blca,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",7,2,2,0.01
+tcga_ucec,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",6,1,1,0.0
+cptac_ccrcc,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",5,2,1,0.0
+tcga_ov,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",5,1,1,0.0
+ispy1,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",4,1,1,0.0
+ispy1,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",4,1,1,0.0
+upenn_gbm,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",4,4,1,0.0
+tcga_kirp,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",3,1,1,0.0
+tcga_lihc,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",3,1,1,0.0
+tcga_lihc,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",3,1,1,0.0
+cptac_ucec,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",2,1,1,0.0
+soft_tissue_sarcoma,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",2,1,1,0.0
+soft_tissue_sarcoma,BodyPartExamined~StudyDescription:disjoint,inferred,2,1,1,0.0
+varepop_apollo,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",2,1,1,0.0
+cmb_brca,BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",1,1,1,0.0
+cmb_brca,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",1,1,1,0.0
+cmb_crc,BodyPartExamined~StudyDescription:disjoint,unresolved,1,1,1,0.0
+cmb_mml,BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",1,1,1,0.0
+ea1141,StudyDescription~SeriesDescription:nested,inferred,1,1,1,0.0
+prostate_mri_us_biopsy,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",1,1,1,0.0
+tcga_blca,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",1,1,1,0.0
+tcga_kirp,StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",1,1,1,0.0

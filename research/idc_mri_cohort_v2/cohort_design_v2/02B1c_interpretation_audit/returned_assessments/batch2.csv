@@ -1,0 +1,31 @@
+case_id,status,regions,possible_regions,multi_region_type,imaging_focus,main_information,fields_contradict,certainty,comment
+CASE-031,determined,pelvis,,none,bladder,combination,no,high,Bladder tag identifies a pelvic organ consistent with the pelvic contrast exam.
+CASE-032,determined,pelvis; lower_limb,,spanning_structure,hip,study_description,no,high,French HANCHE DROITE means right hip and specifies the junctional target within the extremity exam.
+CASE-033,determined,pelvis,,none,,study_description,no,high,Pelvic exam identifies the localizer region; no specific organ is established.
+CASE-034,determined,breast,,none,,combination,yes,high,Documented dedicated ISPY2 breast protocol outweighs TSPINE meaning thoracic spine in the tag.
+CASE-035,determined,neck; chest,,spanning_structure,brachial_plexus,study_description,no,high,Explicit brachial plexus exam identifies a spanning structure compatible with the chest tag.
+CASE-036,determined,pelvis,abdomen,none,uterus_cervix_ovary,body_part_tag,no,medium,Ovary tag favors a pelvic target within the combined abdominal and pelvic exam; series location is not explicit.
+CASE-037,not_determinable,,chest; limb_unspecified,none,,combination,yes,low,Thorax exam conflicts with the extremity tag and documented extremity MRI; the series does not resolve this.
+CASE-038,determined,breast,,none,,combination,yes,high,Explicit bilateral breast exam and documented breast screening protocol outweigh the chest tag.
+CASE-039,determined,abdomen,head,none,,combination,yes,medium,Abdominal exam and NAV (navigator) series suggest abdominal imaging despite the brain tag.
+CASE-040,not_determinable,,chest; limb_unspecified,none,,combination,yes,low,Thorax exam conflicts with the extremity tag and collection protocol; the axial sequence lacks site information.
+CASE-041,determined,breast,,none,,collection_context,no,high,Documented research breast MRI includes B0 mapping consistent with this otherwise anatomically unspecified series.
+CASE-042,determined,pelvis,,none,prostate,combination,no,high,Prostate tag and dedicated exam agree with the documented BLISS prostate imaging protocol.
+CASE-043,determined,breast,,none,,combination,yes,high,Documented ISPY2 single-breast cropped volumes explain the series despite TSPINE meaning thoracic spine in the tag.
+CASE-044,determined,abdomen,,none,,body_part_tag,no,medium,Abdomen tag identifies a likely station of the whole-body exam; diffusion series provides no specific anatomical label.
+CASE-045,determined,chest,,none,,study_description,no,high,Explicit chest exam establishes the likely region; the coronal sequence does not specify an organ.
+CASE-046,determined,spine,,none,thoracic_spine,combination,no,high,TSPINE and T-SPINE denote thoracic spine and agree with the thoracic exam.
+CASE-047,determined,head,,none,brain,combination,no,high,Brain tag and brain exam independently identify the same target.
+CASE-048,determined,abdomen,,none,liver,combination,no,medium,Liver tag and abdominal exam support liver-directed imaging; the calibration series itself provides no anatomical specificity.
+CASE-049,determined,pelvis,abdomen,none,,series_description,yes,medium,Series explicitly names pelvis despite the kidney tag and abdominal exam.
+CASE-050,determined,pelvis,abdomen,none,prostate,combination,no,medium,Documented prostate biopsy MRI protocol supports a prostate target despite ABD meaning abdomen in the outside exam label.
+CASE-051,determined,breast,,none,,combination,no,high,Named ISPY2 trial protocol and documented dedicated breast MRI identify the scout region.
+CASE-052,determined,breast,,none,,combination,yes,high,Documented single-breast cropped ISPY2 series outweighs TSPINE meaning thoracic spine in the tag.
+CASE-053,determined,chest,pelvis; lower_limb,none,,combination,yes,medium,Chest tag matches a documented sarcoma site; hip protocol name could be reused and dynamic series does not localize anatomy.
+CASE-054,determined,lower_limb,,none,thigh,body_part_tag,no,medium,Thigh tag identifies a documented sarcoma site; the exam and dynamic series do not specify another location.
+CASE-055,determined,upper_limb,,none,,study_description,no,high,Exam explicitly specifies right upper extremity without joint targeting; no segment is established.
+CASE-056,determined,head; neck,,separately_named,,combination,no,medium,Head and neck are named in both tag and exam; the series provides no narrower anatomical localization.
+CASE-057,determined,breast,,none,,combination,no,high,Breast tag and prone breast exam agree with the documented quantitative breast MRI protocol.
+CASE-058,not_determinable,,spine; chest,none,,combination,yes,low,Spine tag conflicts with chest exam; sagittal postcontrast imaging and myeloma context do not resolve the target.
+CASE-059,determined,abdomen,,none,kidney,combination,no,high,Kidney tag specifies an abdominal target consistent with the abdominal contrast exam.
+CASE-060,determined,breast,,none,,combination,no,medium,Breast tag and biopsy exam suggest a breast-directed localizer consistent with collection context.

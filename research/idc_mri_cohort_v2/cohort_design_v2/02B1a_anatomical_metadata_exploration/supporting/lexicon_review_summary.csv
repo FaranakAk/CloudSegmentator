@@ -1,0 +1,4 @@
+field,stratum,n_distinct_in_stratum,n_reviewed,n_wrong,pct_wrong,upper_95pct_bound
+StudyDescription,lexicon found a term,908,150,0,0.0,2.4
+SeriesDescription,lexicon found a term,1014,150,0,0.0,2.4
+SeriesDescription,lexicon found no term,7724,150,1,0.67,3.7

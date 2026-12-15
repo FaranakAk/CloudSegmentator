@@ -1,0 +1,29 @@
+structure,body_region,TotalSegmentator MRI,MRSegmentator,VIBESegmentator,IMPACT-Seg,comparison_note
+liver,abdomen,liver,liver,liver,liver,direct
+spleen,abdomen,spleen,spleen,spleen,spleen,direct
+kidney (each side),abdomen,kidney_left,left_kidney,kidney_left,kidney_left,direct
+gallbladder,abdomen,gallbladder,gallbladder,gallbladder,gallbladder,direct; small
+stomach,abdomen,stomach,stomach,stomach,stomach,direct
+pancreas,abdomen,pancreas,pancreas,pancreas,pancreas,direct; weak class in several models
+adrenal gland (each side),abdomen,adrenal_gland_left,left_adrenal_gland,adrenal_gland_left,adrenal_gland_left,direct; small and sensitive to thick slices
+duodenum,abdomen,duodenum,duodenum,duodenum,duodenum,direct
+bowel without duodenum,abdomen and pelvis,small_bowel + colon,small_bowel + colon,intestine,small_intestine + colon,merge small bowel and colon to match VIBESegmentator
+aorta,abdomen and chest,aorta,aorta,aorta,aorta,VIBESegmentator includes the wall
+inferior vena cava,abdomen,inferior_vena_cava,inferior_vena_cava,inferior_vena_cava,inferior_vena_cava,direct
+portal and splenic vein,abdomen,portal_vein_and_splenic_vein,portal_vein_and_splenic_vein,portal_vein_and_splenic_vein,portal_and_splenic_veins,direct; small
+iliac artery (each side),pelvis,iliac_artery_left,left_iliac_artery,iliac_artery_left,common_iliac_artery_left,IMPACT-Seg names the common iliac artery only
+iliac vein (each side),pelvis,iliac_vena_left,left_iliac_vena,iliac_vena_left,common_iliac_vein_left,IMPACT-Seg names the common iliac vein only
+urinary bladder,pelvis,urinary_bladder,urinary_bladder,urinary_bladder,urinary_bladder,direct
+prostate,pelvis,prostate,,prostate,prostate,no MRSegmentator label
+sacrum,pelvis,sacrum,sacrum,sacrum,sacrum,direct
+hip bone (each side),pelvis,hip_left,left_hip,hip_left,hip_left,direct
+femur (each side),pelvis,femur_left,left_femur,femur_left,femur_left,often cut by the field of view
+gluteal muscles (three per side),pelvis,gluteus_maximus_left + gluteus_medius_left + gluteus_minimus_left,left_gluteus_maximus + left_gluteus_medius + left_gluteus_minimus,gluteus_maximus_left + gluteus_medius_left + gluteus_minimus_left,gluteus_maximus_left + gluteus_medius_left + gluteus_minimus_left,direct
+iliopsoas (each side),abdomen and pelvis,iliopsoas_left,left_iliopsoas_muscle,iliopsoas_left,iliopsoas_left,direct
+deep back muscle (each side),abdomen and spine,autochthon_left,left_autochthonous_muscle,autochthon_left,deep_back_muscle_left,direct
+lung (each side),chest,lung_left,left_lung,lung_upper_lobe_left + lung_lower_lobe_left,left_lung_upper_lobe + left_lung_lower_lobe,merge lobes
+heart,chest,heart,heart,heart,myocardium + heart_atrium_left + heart_ventricle_left + heart_atrium_right + heart_ventricle_right,IMPACT-Seg has parts only; the merged extent may differ
+esophagus,chest,esophagus,esophagus,esophagus,esophagus,direct
+vertebrae,spine,vertebrae,spine,vertebra_body + vertebra_posterior_elements,vertebrae_l5 + vertebrae_l4 + vertebrae_l3,"MRSegmentator covers vertebral bodies only; IMPACT-Seg has 24 separate labels (three shown)"
+intervertebral discs,spine,intervertebral_discs,,IVD,,two models only
+spinal cord or canal,spine,spinal_cord,,spinal_cord + spinal_channel,spinal_canal,cord and canal are different structures

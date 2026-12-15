@@ -1,0 +1,85 @@
+code,kind,decision,reason,decided_by,recorded_utc,basis
+MR023,volume,reject,"anatomical region mismatch: thigh only, no meaningful regional pelvic coverage",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR064,volume,reject,"anatomical region mismatch: thigh only, no meaningful regional pelvic coverage",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR038,volume,reject,"anatomical region mismatch: thigh only, no meaningful regional pelvic coverage",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR054,volume,reject,"anatomical region mismatch: thigh only, no meaningful regional pelvic coverage",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR048,volume,reject,anatomical region mismatch: predominantly abdomen; does not satisfy the pelvic sampling slot,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR11,pair,reject,both volumes rejected for region,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR19,pair,reject,both volumes rejected for region,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR001,volume,accept,"pelvic imaging, not a dedicated prostate exam (visual and metadata evidence); restricted field of view recorded",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR010,volume,accept,"pelvic imaging, not a dedicated prostate exam (visual and metadata evidence); restricted field of view recorded",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR013,volume,accept,"pelvic imaging, not a dedicated prostate exam (visual and metadata evidence); restricted field of view recorded",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR028,volume,accept,"pelvic imaging, not a dedicated prostate exam (visual and metadata evidence); restricted field of view recorded",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR02,pair,accept,"shared qualifying structures in both; T1-T2 anatomical displacement recorded, cause uncertain; not an exclusion criterion",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR10,pair,accept,"shared qualifying structures in both; T1-T2 anatomical displacement recorded, cause uncertain; not an exclusion criterion",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR14,pair,accept,"shared qualifying structures in both; T1-T2 anatomical displacement recorded, cause uncertain; not an exclusion criterion",researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR002,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR003,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR004,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR005,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR006,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR007,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR008,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR009,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR011,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR012,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR014,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR015,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR016,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR017,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR018,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR019,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR020,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR021,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR022,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR024,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR025,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR026,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR027,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR029,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR030,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR031,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR032,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR033,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR034,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR035,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR036,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR037,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR039,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR040,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR041,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR042,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR043,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR044,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR045,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR046,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR047,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR049,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR050,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR051,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR053,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR055,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR056,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR057,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR058,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR059,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR060,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR061,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR062,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR063,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+MR065,volume,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR01,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR03,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR04,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR05,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR06,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR07,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR08,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR09,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR12,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR13,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR15,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR16,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR17,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR18,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation
+PAIR20,pair,accept,screening supported; researcher approved,researcher,2026-12-15T04:04:54+00:00,AI-assisted screening + researcher review; not expert anatomical validation

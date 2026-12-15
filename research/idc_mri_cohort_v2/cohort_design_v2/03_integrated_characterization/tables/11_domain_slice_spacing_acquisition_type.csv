@@ -1,0 +1,68 @@
+domain,through_plane_class,acquisition_type,n_series,n_studies,n_patient_ids,n_collections,largest_collection,pct_patients_in_largest
+abdomen,>6 mm,2D,809,223,176,18,tcga_kirc,29.0
+abdomen,>2-4 mm,3D,656,148,123,16,tcga_lihc,17.1
+abdomen,>4-6 mm,2D,226,110,92,15,tcga_kirc,28.3
+abdomen,<=2 mm,3D,109,40,35,11,tcga_kirc,25.7
+abdomen,unknown,3D,80,39,25,6,tcga_lihc,44.0
+abdomen,>4-6 mm,3D,59,23,22,8,tcga_lihc,36.4
+abdomen,>2-4 mm,2D,48,32,29,9,cptac_pda,24.1
+abdomen,unknown,2D,42,30,23,8,tcga_lihc,39.1
+abdomen,>6 mm,unknown,10,3,3,3,eay131,33.3
+abdomen,>6 mm,3D,8,3,2,2,cmb_crc,50.0
+abdomen,>2-4 mm,unknown,2,2,2,2,tcga_kirc,50.0
+chest,>4-6 mm,3D,96,2,1,1,qin_sarcoma,100.0
+chest,>6 mm,unknown,2,1,1,1,soft_tissue_sarcoma,100.0
+chest,<=2 mm,3D,1,1,1,1,eay131,100.0
+chest,>6 mm,2D,1,1,1,1,ea1141,100.0
+"pelvis, non-prostate",>4-6 mm,2D,749,165,128,15,tcga_cesc,29.7
+"pelvis, non-prostate",>2-4 mm,2D,233,76,60,9,tcga_cesc,61.7
+"pelvis, non-prostate",>6 mm,2D,233,87,81,16,cptac_ucec,28.4
+"pelvis, non-prostate",<=2 mm,3D,230,38,38,5,cptac_ucec,78.9
+"pelvis, non-prostate",unknown,2D,207,58,46,10,tcga_cesc,45.7
+"pelvis, non-prostate",>2-4 mm,3D,138,31,31,9,cptac_ucec,48.4
+"pelvis, non-prostate",unknown,3D,14,7,7,6,cptac_ucec,28.6
+"pelvis, non-prostate",unknown,unknown,12,6,6,1,soft_tissue_sarcoma,100.0
+"pelvis, non-prostate",>4-6 mm,3D,9,6,3,3,cc_tumor_heterogeneity,33.3
+"pelvis, non-prostate",>4-6 mm,unknown,9,3,3,2,tcga_cesc,66.7
+"pelvis, non-prostate",>2-4 mm,unknown,7,2,2,1,tcga_cesc,100.0
+"pelvis, non-prostate",>6 mm,unknown,7,4,4,2,soft_tissue_sarcoma,75.0
+"pelvis, non-prostate",>6 mm,3D,1,1,1,1,tcga_cesc,100.0
+"pelvis, prostate focus",>2-4 mm,3D,11200,265,263,4,prostatex,92.8
+"pelvis, prostate focus",>4-6 mm,3D,4483,119,118,2,prostatex,87.3
+"pelvis, prostate focus",>2-4 mm,2D,1621,610,608,10,prostatex,56.9
+"pelvis, prostate focus",<=2 mm,3D,952,952,781,3,prostate_mri_us_biopsy,99.6
+"pelvis, prostate focus",>4-6 mm,2D,117,111,111,6,prostate_diagnosis,67.6
+"pelvis, prostate focus",>6 mm,2D,56,38,38,4,prostate_fused_mri_pathology,52.6
+"pelvis, prostate focus",unknown,2D,40,30,22,4,qin_prostate_repeatability,68.2
+"pelvis, prostate focus",unknown,3D,13,4,4,2,cmb_pca,75.0
+"pelvis, prostate focus",>6 mm,3D,11,11,11,1,prostate_mri,100.0
+"pelvis, prostate focus",>2-4 mm,unknown,3,3,3,1,prostate_mri_us_biopsy,100.0
+"pelvis, prostate only reported",>2-4 mm,2D,18,8,8,1,tcga_prad,100.0
+"pelvis, prostate only reported",>6 mm,2D,17,8,8,1,tcga_prad,100.0
+"pelvis, prostate only reported",>4-6 mm,2D,14,7,7,1,tcga_prad,100.0
+"pelvis, prostate only reported",unknown,2D,11,7,7,1,tcga_prad,100.0
+"pelvis, prostate only reported",<=2 mm,3D,6,3,3,1,tcga_prad,100.0
+"pelvis, prostate only reported",>2-4 mm,3D,6,3,3,1,tcga_prad,100.0
+"pelvis, prostate only reported",unknown,3D,2,1,1,1,tcga_prad,100.0
+spine,>4-6 mm,2D,255,59,32,8,cmb_mml,46.9
+spine,>2-4 mm,2D,170,44,25,8,cmb_mml,44.0
+spine,unknown,2D,89,22,14,6,cmb_mml,50.0
+spine,>6 mm,2D,11,9,4,3,cmb_mml,50.0
+spine,<=2 mm,3D,5,5,4,2,cmb_lca,75.0
+spine,>2-4 mm,3D,3,2,2,2,cmb_crc,50.0
+spine,>6 mm,unknown,2,1,1,1,soft_tissue_sarcoma,100.0
+spine,unknown,3D,2,2,2,2,cmb_crc,50.0
+"unresolved, abdomen/pelvis/chest candidate",>2-4 mm,3D,63,12,12,7,tcga_kirc,33.3
+"unresolved, abdomen/pelvis/chest candidate",>6 mm,2D,55,14,14,7,tcga_kirc,42.9
+"unresolved, abdomen/pelvis/chest candidate",<=2 mm,3D,29,10,10,4,cptac_ucec,40.0
+"unresolved, abdomen/pelvis/chest candidate",>4-6 mm,2D,19,7,7,6,tcga_kirc,28.6
+"unresolved, abdomen/pelvis/chest candidate",unknown,2D,8,1,1,1,cmb_mml,100.0
+"unresolved, abdomen/pelvis/chest candidate",>2-4 mm,2D,5,4,4,3,tcga_kirc,50.0
+"unresolved, abdomen/pelvis/chest candidate",<=2 mm,2D,2,1,1,1,cmb_brca,100.0
+"unresolved, no region evidence",>6 mm,2D,29,9,8,5,eay131,37.5
+"unresolved, no region evidence",>4-6 mm,2D,23,8,5,5,acrin_nsclc_fdg_pet,20.0
+"unresolved, no region evidence",>2-4 mm,3D,21,5,5,3,eay131,40.0
+"unresolved, no region evidence",<=2 mm,3D,4,1,1,1,tcga_kirp,100.0
+"unresolved, no region evidence",>2-4 mm,2D,1,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",>4-6 mm,3D,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",unknown,2D,1,1,1,1,eay131,100.0

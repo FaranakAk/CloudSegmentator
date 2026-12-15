@@ -1,0 +1,135 @@
+# Anatomical taxonomy for IDC MRI series (PROVISIONAL, Step 2B.1b).
+# Level 1: region = broad part of the body that the exam or series is inferred to image.
+# Level 2: target = specific organ, joint or spinal level named as the focus of imaging.
+# A region never implies that the region, or any organ in it, is completely covered.
+# SNOMED CT codes are those given in DICOM PS3.16 Annex L ("" = no exact Annex L term).
+
+version = "0.3-provisional"
+
+[[region]]
+id = "head"
+name = "Head"
+snomed = "69536005"
+includes = "Brain, skull, orbits, inner ear and internal auditory canal"
+boundary = "Kept apart from neck. A series receives both only if the evidence names both."
+models = "Brain label in TotalSegmentator MRI only; torso models are outside their documented domain"
+
+[[region]]
+id = "neck"
+name = "Neck"
+snomed = "45048000"
+includes = "Cervical soft tissue, thyroid, brachial plexus (shared with chest)"
+boundary = "Cervical spine exams belong to spine, not neck."
+models = "IMPACT-Seg scope starts at head-neck; VIBESegmentator scope starts at neck"
+
+[[region]]
+id = "spine"
+name = "Spine"
+snomed = "421060004"
+includes = "Spine-directed imaging of any level; the level is stored as target"
+boundary = "Used for dedicated spine exams. The trunk region behind or in front of the spine is not added."
+models = "Vertebral labels differ in definition between all four models"
+
+[[region]]
+id = "breast"
+name = "Breast (dedicated imaging)"
+snomed = "76752008"
+includes = "Breast-directed imaging, one or both sides"
+boundary = "Distinct from general thoracic imaging, although the field of view often includes chest wall, heart and lung."
+models = "No breast gland label is compared; thoracic labels may be partly visible"
+
+[[region]]
+id = "chest"
+name = "Chest (general thoracic imaging)"
+snomed = "816094009"
+includes = "Thoracic wall, lungs, heart, mediastinum, oesophagus"
+boundary = "Not used for dedicated breast imaging or thoracic spine imaging."
+models = "Torso scope of all four models"
+
+[[region]]
+id = "abdomen"
+name = "Abdomen"
+snomed = "818981001"
+includes = "Liver, biliary tract, pancreas, kidneys, adrenals, stomach, bowel, retroperitoneum"
+boundary = "Pelvis is added only if the evidence names it."
+models = "Core scope of all four models"
+
+[[region]]
+id = "pelvis"
+name = "Pelvis"
+snomed = "816092008"
+includes = "Prostate, bladder, rectum, uterus, cervix, ovaries, pelvic wall, buttock"
+boundary = "An organ exam such as prostate MRI maps to pelvis without any claim that the whole pelvis is covered."
+models = "Core scope of all four models"
+
+[[region]]
+id = "upper_limb"
+name = "Upper limb"
+snomed = "53120007"
+includes = "Shoulder, upper arm, elbow, forearm, wrist, hand"
+boundary = "Includes the shoulder joint."
+models = "TotalSegmentator MRI only; outside the documented torso models"
+
+[[region]]
+id = "lower_limb"
+name = "Lower limb"
+snomed = "61685007"
+includes = "Hip, thigh, knee, lower leg, ankle, foot"
+boundary = "Hip is a junction: hip imaging is recorded as lower limb and pelvis."
+models = "TotalSegmentator MRI; the thigh is partly inside MRSegmentator and VIBESegmentator scope"
+
+[[region]]
+id = "limb_unspecified"
+name = "Limb, not specified"
+snomed = "66019005"
+includes = "Evidence says extremity without upper or lower"
+boundary = "Replaced by upper_limb or lower_limb as soon as any evidence specifies it."
+models = "Not decidable"
+
+# whole_body is a reported exam scope, never an inferred series region: a series of a
+# multi-station exam shows one station, and the station is unknown unless the text names it.
+[[scope]]
+id = "whole_body"
+name = "Whole-body exam"
+snomed = "38266002"
+
+# Pairs (broad, specific) in which the specific region may replace the broad one when
+# two fields differ. Deliberately asymmetric for chest and breast: a chest tag on an exam
+# called "breast" is refined to breast, but a BREAST tag on an exam called "chest" is a conflict.
+[nesting]
+field_neutral = [["limb_unspecified", "upper_limb"], ["limb_unspecified", "lower_limb"]]
+tag_broad_study_specific = [["chest", "breast"]]
+
+# Targets: id = [name, [allowed regions], SNOMED code from Annex L]
+[target]
+brain = ["Brain", ["head"], "12738006"]
+inner_ear_iac = ["Inner ear / internal auditory canal", ["head"], "361078006"]
+orbit_optic = ["Orbit / optic canal", ["head"], "55024004"]
+thyroid = ["Thyroid", ["neck"], "69748006"]
+brachial_plexus = ["Brachial plexus", ["neck", "chest"], ""]
+cervical_spine = ["Cervical spine", ["spine"], "122494005"]
+thoracic_spine = ["Thoracic spine", ["spine"], "122495006"]
+lumbar_spine = ["Lumbar spine", ["spine"], "122496007"]
+sacrum = ["Sacrum", ["spine"], "54735007"]
+axilla = ["Axilla", ["breast", "chest", "upper_limb"], "91470000"]
+heart = ["Heart", ["chest"], "80891009"]
+lung = ["Lung", ["chest"], "39607008"]
+mediastinum = ["Mediastinum / thymus", ["chest"], "72410000"]
+oesophagus = ["Oesophagus", ["chest"], "32849002"]
+liver = ["Liver", ["abdomen"], "10200004"]
+biliary = ["Biliary tract (incl. MRCP)", ["abdomen"], "34707002"]
+pancreas = ["Pancreas", ["abdomen"], "15776009"]
+kidney = ["Kidney / upper urinary tract", ["abdomen"], "64033007"]
+adrenal = ["Adrenal gland", ["abdomen"], "23451007"]
+bowel_stomach = ["Stomach / bowel", ["abdomen"], ""]
+prostate = ["Prostate", ["pelvis"], "41216001"]
+bladder = ["Urinary bladder", ["pelvis"], "89837001"]
+rectum_anus = ["Rectum / anus", ["pelvis"], "34402009"]
+uterus_cervix_ovary = ["Uterus, cervix or ovary", ["pelvis"], ""]
+shoulder = ["Shoulder", ["upper_limb"], "16982005"]
+arm_hand = ["Arm, elbow, forearm or hand", ["upper_limb"], ""]
+hip = ["Hip", ["lower_limb", "pelvis"], "24136001"]
+thigh = ["Thigh / femur", ["lower_limb"], "68367000"]
+knee = ["Knee", ["lower_limb"], "72696002"]
+lower_leg = ["Lower leg", ["lower_limb"], "30021000"]
+ankle_foot = ["Ankle / foot", ["lower_limb"], ""]

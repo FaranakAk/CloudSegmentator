@@ -1,0 +1,1090 @@
+StudyDescription,n_series,pct_of_all_series,n_studies,n_patients,n_collections,collections,pct_in_largest_collection,content_type,anatomical_terms,mention_groups_for_comparison,n_mention_groups,laterality_terms,non_english,normalised_text
+MR prostaat kanker detectie WDS_mc MCAPRODETW,8541,6.6832,173,172,2,prostatex (8530); prostate_3t (11),99.9,anatomical term,prostate,pelvis,1,,Dutch,mr prostaat kanker detectie wds mc mcaprodetw
+ISPY2_MRI_T0,7893,6.1762,717,717,1,ispy2 (7893),100.0,acquisition or processing terms only,,,0,,,ispy2 mri t0
+ISPY2_MRI_T1,7603,5.9492,690,690,1,ispy2 (7603),100.0,acquisition or processing terms only,,,0,,,ispy2 mri t1
+ISPY2_MRI_T2,7118,5.5697,647,647,1,ispy2 (7118),100.0,acquisition or processing terms only,,,0,,,ispy2 mri t2
+ISPY2_MRI_T3,7109,5.5627,634,634,1,ispy2 (7109),100.0,acquisition or processing terms only,,,0,,,ispy2 mri t3
+MRI BREASTS - Delayed contrast,6712,5.252,632,632,1,advanced_mri_breast_lesions (6712),100.0,anatomical term,breast,breast,1,,,mri breasts delayed contrast
+ACRIN-6698_ISPY2_MRI_T0,6048,4.7325,385,385,1,acrin_6698 (6048),100.0,acquisition or processing terms only,,,0,,,acrin 6698 ispy2 mri t0
+MR prostaat kanker detectie_mc MCAPRODET,5232,4.094,127,126,2,prostatex (5206); prostate_3t (26),99.5,anatomical term,prostate,pelvis,1,,Dutch,mr prostaat kanker detectie mc mcaprodet
+MC prostaat kliniek detectie-mc MCPROSKL30,4024,3.1487,79,78,2,prostatex (4021); prostate_3t (3),99.9,anatomical term,prostate,pelvis,1,,Dutch,mc prostaat kliniek detectie mc mcproskl30
+ACRIN-6698_ISPY2_MRI_T1,3749,2.9335,258,258,1,acrin_6698 (3749),100.0,acquisition or processing terms only,,,0,,,acrin 6698 ispy2 mri t1
+ACRIN-6698_ISPY2_MRI_T2,3459,2.7066,243,243,1,acrin_6698 (3459),100.0,acquisition or processing terms only,,,0,,,acrin 6698 ispy2 mri t2
+ACRIN-6698_ISPY2_MRI_T3,3278,2.565,237,237,1,acrin_6698 (3278),100.0,acquisition or processing terms only,,,0,,,acrin 6698 ispy2 mri t3
+MRI BREAST BILATERAL W/WO,2514,1.9672,441,441,1,duke_breast_cancer_mri (2514),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral w wo
+MR BREASTUNI UE,2205,1.7254,232,78,3,ispy1 (1720); breast_mri_nact_pilot (387); acrin_contralateral_breast_mr (98),78.0,anatomical term,breast,breast,1,,,mr breastuni ue
+MR PROSTATE WO+W CONTRAST,2017,1.5783,917,758,1,prostate_mri_us_biopsy (2017),100.0,anatomical term,prostate,pelvis,1,,,mr prostate wo w contrast
+NCI PDMR Tumor Characterization,1999,1.5642,1000,298,7,pdmr_texture_analysis (1028); pdmr_521955_158_r4 (244); pdmr_425362_245_t (190); pdmr_833975_119_r (160); pdmr_292921_168_r (142); +2 more,51.4,no recognised term,,,0,,,nci pdmr tumor characterization
+"MR BREAS, UNIT",1393,1.09,157,59,2,breast_mri_nact_pilot (1208); ispy1 (185),86.7,anatomical term,breast,breast,1,,,mr breas unit
+BrainTumor,1214,0.9499,1054,206,1,upenn_gbm (1214),100.0,anatomical term,brain,head,1,,,braintumor
+HUP5 PROTOCOLS^BREAST,1139,0.8913,127,45,2,ispy1 (876); acrin_contralateral_breast_mr (263),76.9,anatomical term,breast,breast,1,,,hup5 protocols breast
+MRI BREAST BILATERAL W + W/O,1000,0.7825,192,192,1,duke_breast_cancer_mri (1000),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral w w o
+MR BREAST BILAT W OR WO,969,0.7582,59,51,1,acrin_contralateral_breast_mr (969),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat w or wo
+Orthro-Sarcoma^Newest Sarcoma Hip,926,0.7246,16,9,1,qin_sarcoma (926),100.0,anatomical term,hip,lower limb,1,,,orthro sarcoma newest sarcoma hip
+MRI BREAST BILAT WO/W CONTRAST,919,0.7191,52,28,1,ea1141 (919),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat wo w contrast
+MIEDNICA,781,0.6111,26,26,1,cptac_ucec (781),100.0,anatomical term,pelvis,pelvis,1,,Polish,miednica
+"BREAST  W/O followed by W CONTRAST, BILATERAL",774,0.6056,67,58,2,acrin_contralateral_breast_mr (568); ispy1 (206),73.4,anatomical term,breast,breast,1,bilateral,,breast w o followed by w contrast bilateral
+MRI PROSTATE W WO CONTRAST,756,0.5916,756,631,2,prostate_mri_us_biopsy (754); pseudo_phi_dicom_data (2),99.7,anatomical term,prostate,pelvis,1,,,mri prostate w wo contrast
+MR BREAST BILAT W OR WO CA,733,0.5736,47,39,1,acrin_contralateral_breast_mr (733),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat w or wo ca
+MRI BREAST UNI 1ST EXA,733,0.5736,71,70,1,acrin_contralateral_breast_mr (733),100.0,anatomical term,breast,breast,1,,,mri breast uni 1st exa
+<NULL or empty>,676,0.529,74,67,15,tcga_brca (254); acrin_contralateral_breast_mr (165); mouse_astrocytoma (42); acrin_nsclc_fdg_pet (26); mouse_mammary (26); +10 more,37.6,missing,,,0,,,
+breast^standard,649,0.5078,60,59,1,acrin_contralateral_breast_mr (649),100.0,anatomical term,breast,breast,1,,,breast standard
+"BREAST W/O followed by W CONTRAST, UNILAT",635,0.4969,82,30,2,ispy1 (598); acrin_contralateral_breast_mr (37),94.2,anatomical term,breast,breast,1,,,breast w o followed by w contrast unilat
+Breast CE,632,0.4945,20,10,1,qin_breast_dce_mri (632),100.0,anatomical term,breast,breast,1,,,breast ce
+BREAST^ACRIN STUDY,596,0.4664,46,43,1,acrin_contralateral_breast_mr (596),100.0,anatomical term,breast,breast,1,,,breast acrin study
+BREAST MRI,540,0.4225,43,43,1,tcga_brca (540),100.0,anatomical term,breast,breast,1,,,breast mri
+BRAIN^ROUTINE,523,0.4092,491,141,1,upenn_gbm (523),100.0,anatomical term,brain,head,1,,,brain routine
+Orthro/Sarcoma^Newest Sarcoma Hip,518,0.4053,9,6,1,qin_sarcoma (518),100.0,anatomical term,hip,lower limb,1,,,orthro sarcoma newest sarcoma hip
+WI-MR BREAST BILAT W+WO,492,0.385,22,12,1,ea1141 (492),100.0,anatomical term,breast,breast,1,bilateral,,wi mr breast bilat w wo
+MR prostaat kanker detectie ND_mc MCAPRODETN,474,0.3709,12,12,2,prostatex (471); prostate_3t (3),99.4,anatomical term,prostate,pelvis,1,,Dutch,mr prostaat kanker detectie nd mc mcaprodetn
+MR Breast Research Gra,371,0.2903,67,30,1,ispy1 (371),100.0,anatomical term,breast,breast,1,,,mr breast research gra
+Preop,369,0.2887,114,114,1,remind (369),100.0,no recognised term,,,0,,,preop
+Breast^Screen,357,0.2793,72,72,1,ea1141 (357),100.0,anatomical term,breast,breast,1,,,breast screen
+BREAST^MASS PROTOCAL,351,0.2747,27,25,1,acrin_contralateral_breast_mr (351),100.0,anatomical term,breast,breast,1,,,breast mass protocal
+Orthro-Sarcoma^Bone tumor,349,0.2731,6,5,1,qin_sarcoma (349),100.0,no recognised term,,,0,,,orthro sarcoma bone tumor
+MRI BREAST ABBREVIATED - RESEARCH,341,0.2668,68,68,1,ea1141 (341),100.0,anatomical term,breast,breast,1,,,mri breast abbreviated research
+MRI PROSTATE WITH AND WITHOUT CONTRAST,336,0.2629,84,84,1,prostate_diagnosis (336),100.0,anatomical term,prostate,pelvis,1,,,mri prostate with and without contrast
+BILAT/ATTN LEFT,330,0.2582,15,15,1,acrin_contralateral_breast_mr (330),100.0,no recognised term,,,0,bilateral; left,,bilat attn left
+PELVIS^PROSTATE,324,0.2535,28,28,1,prostate_fused_mri_pathology (324),100.0,anatomical term,pelvis; prostate,pelvis,1,,,pelvis prostate
+BREAST PRONE,316,0.2473,106,41,1,qin_breast (316),100.0,anatomical term,breast,breast,1,,,breast prone
+BRAIN^SPECTROSCOPY,307,0.2402,299,100,1,upenn_gbm (307),100.0,anatomical term,brain,head,1,,,brain spectroscopy
+RESSONANCIA MAGNETICA DE ABDOME INFERIOR,307,0.2402,37,36,2,tcga_cesc (298); tcga_blca (9),97.1,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,Portuguese,ressonancia magnetica de abdome inferior
+66671F,305,0.2387,25,24,1,acrin_contralateral_breast_mr (305),100.0,no recognised term,,,0,,,66671f
+Avanto RoutineImage Guidance,304,0.2379,152,152,1,vestibular_schwannoma_seg (304),100.0,no recognised term,,,0,,,avanto routineimage guidance
+Intraop,301,0.2355,114,114,1,remind (301),100.0,no recognised term,,,0,,,intraop
+BREAST^ROUTINE DYNAMICS,293,0.2293,59,59,1,duke_breast_cancer_mri (293),100.0,anatomical term,breast,breast,1,,,breast routine dynamics
+MRM 6667,291,0.2277,67,65,1,acrin_contralateral_breast_mr (291),100.0,anatomical term,breast,breast,1,,,mrm 6667
+MRM,290,0.2269,68,61,1,acrin_contralateral_breast_mr (290),100.0,anatomical term,breast,breast,1,,,mrm
+BRAIN^BRAIN,273,0.2136,237,51,1,upenn_gbm (273),100.0,anatomical term,brain,head,1,,,brain brain
+BRAIN^BRAIN TUMOR,269,0.2105,228,47,1,upenn_gbm (269),100.0,anatomical term,brain,head,1,,,brain brain tumor
+MR BREAST BILAT W AND W/O CONT-DR,264,0.2066,44,44,1,duke_breast_cancer_mri (264),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat w and w o cont dr
+MR Breast Research Gr?,261,0.2042,58,30,1,ispy1 (261),100.0,anatomical term,breast,breast,1,,,mr breast research gr
+MRI_Abdomen,259,0.2027,16,9,3,cmb_crc (88); cmb_brca (87); cmb_lca (84),34.0,anatomical term,abdomen,abdomen,1,,,mri abdomen
+MRI Abd wo&w,253,0.198,24,15,2,tcga_lihc (219); tcga_kirc (34),86.6,anatomical term,abdomen,abdomen,1,,,mri abd wo w
+BREAST^ROUTINE,249,0.1948,50,50,2,duke_breast_cancer_mri (237); ea1141 (12),95.2,anatomical term,breast,breast,1,,,breast routine
+"MR BREAST, BILATERAL W/WO CONT",242,0.1894,34,34,2,tcga_brca (238); ea1141 (4),98.3,anatomical term,breast,breast,1,bilateral,,mr breast bilateral w wo cont
+MRI BREAST BI W/WO CONTRAST,233,0.1823,33,18,1,ea1141 (233),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bi w wo contrast
+IMR BREAST W/O & W/BILATERAL,226,0.1768,23,23,1,acrin_contralateral_breast_mr (226),100.0,anatomical term,breast,breast,1,bilateral,,imr breast w o w bilateral
+Breast^Bil tumor ax,213,0.1667,8,8,1,tcga_brca (213),100.0,anatomical term,breast,breast,1,bilateral,,breast bil tumor ax
+MRI ABD W+WO CONT,212,0.1659,18,12,3,tcga_lihc (124); tcga_kirp (47); tcga_kirc (41),58.5,anatomical term,abdomen,abdomen,1,,,mri abd w wo cont
+MRI Abdomen,210,0.1643,15,14,5,cmb_crc (88); tcga_kirp (70); tcga_kich (20); cmb_lca (19); tcga_kirc (13),41.9,anatomical term,abdomen,abdomen,1,,,mri abdomen
+BREAST^AB-MRI STUDY,209,0.1635,38,20,1,ea1141 (209),100.0,anatomical term,breast,breast,1,,,breast ab mri study
+MR BREAST RESEARCH EXAM,205,0.1604,39,21,1,ea1141 (205),100.0,anatomical term,breast,breast,1,,,mr breast research exam
+BILAT/ATTN RIGHT,202,0.1581,11,11,1,acrin_contralateral_breast_mr (202),100.0,no recognised term,,,0,bilateral; right,,bilat attn right
+MR HEAD W AND WO IV CONTRAST TUMOR NEW,198,0.1549,171,36,1,upenn_gbm (198),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast tumor new
+HEAD^SMALL ANIMAL,197,0.1541,15,15,1,icdc_glioma (197),100.0,anatomical term,head,head,1,,,head small animal
+BREAST^LESION,195,0.1526,17,16,2,acrin_contralateral_breast_mr (152); ea1141 (43),77.9,anatomical term,breast,breast,1,,,breast lesion
+MR BREAST,188,0.1471,21,11,1,breast_mri_nact_pilot (188),100.0,anatomical term,breast,breast,1,,,mr breast
+*MRI - ABDOMEN,187,0.1463,15,7,2,tcga_lihc (121); tcga_kirc (66),64.7,anatomical term,abdomen,abdomen,1,,,mri abdomen
+MR ACRN STUDY,187,0.1463,33,33,1,acrin_contralateral_breast_mr (187),100.0,acquisition or processing terms only,,,0,,,mr acrn study
+MR BREAST BIL SCREENING WO W CONTRAST,184,0.144,32,18,1,ea1141 (184),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bil screening wo w contrast
+MR ABDOMEN W/WO CONTRAST,180,0.1408,14,14,3,tcga_kirc (122); tcga_kirp (37); tcga_lihc (21),67.8,anatomical term,abdomen,abdomen,1,,,mr abdomen w wo contrast
+MR HEAD W AND WO IV CONTRAST,178,0.1393,175,43,1,upenn_gbm (178),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast
+MRI Prostate ERC,175,0.1369,25,25,1,prostate_mri (175),100.0,anatomical term,prostate,pelvis,1,,,mri prostate erc
+BODY^MIEDNICA,172,0.1346,6,6,1,cptac_ucec (172),100.0,anatomical term,pelvis,pelvis,1,,Polish,body miednica
+Avanto RoutineHead,168,0.1315,84,84,1,vestibular_schwannoma_seg (168),100.0,no recognised term,,,0,,,avanto routinehead
+MRI RESEARCH GRANT,168,0.1315,25,11,1,ispy1 (168),100.0,acquisition or processing terms only,,,0,,,mri research grant
+ACRIN6667-RESEARCH,167,0.1307,24,21,1,acrin_contralateral_breast_mr (167),100.0,no recognised term,,,0,,,acrin6667 research
+GBM_intracranial,166,0.1299,28,28,1,mouse_astrocytoma (166),100.0,anatomical term,brain,head,1,,,gbm intracranial
+BRAIN,160,0.1252,14,14,1,icdc_glioma (160),100.0,anatomical term,brain,head,1,,,brain
+MR1,158,0.1236,30,20,1,cc_tumor_heterogeneity (158),100.0,no recognised term,,,0,,,mr1
+MR2,158,0.1236,28,20,1,cc_tumor_heterogeneity (158),100.0,no recognised term,,,0,,,mr2
+Research 1^breast,157,0.1229,30,30,1,acrin_contralateral_breast_mr (157),100.0,anatomical term,breast,breast,1,,,research 1 breast
+MR BREAST BILAT W OR WO SCCA,155,0.1213,17,6,1,ispy1 (155),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat w or wo scca
+BREAST^ROUTINE DYNAMIC,154,0.1205,31,31,1,duke_breast_cancer_mri (154),100.0,anatomical term,breast,breast,1,,,breast routine dynamic
+PROTOCOLS^BREAST,154,0.1205,11,10,1,acrin_contralateral_breast_mr (154),100.0,anatomical term,breast,breast,1,,,protocols breast
+MR BREAST UNI U,152,0.1189,18,13,2,ispy1 (134); breast_mri_nact_pilot (18),88.2,anatomical term,breast,breast,1,,,mr breast uni u
+MR3,150,0.1174,27,19,1,cc_tumor_heterogeneity (150),100.0,no recognised term,,,0,,,mr3
+Preinvasive mammary neoplasia,145,0.1135,132,15,1,mouse_mammary (145),100.0,anatomical term,breast,breast,1,,,preinvasive mammary neoplasia
+MRI BREAST SCREENING AB BILATERAL WITH AND WITHOUT CONTRAST,142,0.1111,48,25,1,ea1141 (142),100.0,anatomical term,breast,breast,1,bilateral,,mri breast screening ab bilateral with and without contrast
+MRI PELVIS W+WO CONT,140,0.1095,7,7,1,tcga_prad (140),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis w wo cont
+MRI BREAST BILATERAL W WO CONTRAST,139,0.1088,34,32,1,ea1141 (139),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral w wo contrast
+MR BREAST UNILAT,138,0.108,14,6,1,ispy1 (138),100.0,anatomical term,breast,breast,1,,,mr breast unilat
+0,136,0.1064,31,27,1,ea1141 (136),100.0,no recognised term,,,0,,,0
+Outside Read or Comparison MRI,135,0.1056,11,10,3,tcga_kirc (62); tcga_lihc (51); tcga_kirp (22),45.9,acquisition or processing terms only,,,0,,,outside read or comparison mri
+MR,130,0.1017,13,10,2,eay131 (120); ea1141 (10),92.3,acquisition or processing terms only,,,0,,,mr
+MRI BREAST BILATERAL ABBREVIATED STUDY,128,0.1002,18,11,1,ea1141 (128),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral abbreviated study
+MRI BREAST RESEARCH,127,0.0994,13,7,1,ea1141 (127),100.0,anatomical term,breast,breast,1,,,mri breast research
+MR BREAST BILAT W AND W-O CONT -DR,126,0.0986,21,21,1,duke_breast_cancer_mri (126),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat w and w o cont dr
+K9 BRAIN,123,0.0962,15,14,1,icdc_glioma (123),100.0,anatomical term,brain,head,1,,,k9 brain
+MR ABDOMEN NONENHANCED & ENHANCED-BODY,123,0.0962,6,6,1,tcga_lihc (123),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen nonenhanced enhanced body
+MRI Pelvis with contrast,118,0.0923,8,8,1,tcga_blca (118),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis with contrast
+BREAST^ROUTINE FOR MASS,116,0.0908,11,3,1,ispy1 (116),100.0,anatomical term,breast,breast,1,,,breast routine for mass
+MRI BREAST BILAT CAD WWO,115,0.09,11,10,1,tcga_brca (115),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat cad wwo
+MR prostaat detectie PCMAPS_mc MCAPCMAPS,110,0.0861,18,18,2,prostatex (93); prostate_3t (17),84.5,anatomical term,prostate,pelvis,1,,Dutch,mr prostaat detectie pcmaps mc mcapcmaps
+ABD W/&W/O CONT,108,0.0845,7,7,1,tcga_kirc (108),100.0,anatomical term,abdomen,abdomen,1,,,abd w w o cont
+BREAST^LESION  DETECTION,107,0.0837,22,20,1,ea1141 (107),100.0,anatomical term,breast,breast,1,,,breast lesion detection
+MRI BRAIN W/INJ/MHDI,106,0.0829,99,30,1,upenn_gbm (106),100.0,anatomical term,brain,head,1,,,mri brain w inj mhdi
+/Sarcoma^Sarcoma Knee,105,0.0822,2,1,1,qin_sarcoma (105),100.0,anatomical term,knee,lower limb,1,,,sarcoma sarcoma knee
+MR BREAST FAST BILATERAL,102,0.0798,15,12,1,ea1141 (102),100.0,anatomical term,breast,breast,1,bilateral,,mr breast fast bilateral
+MRI BR UNILAT W&WO CONT RIGHT,100,0.0782,12,4,1,ispy1 (100),100.0,anatomical term,breast,breast,1,right,,mri br unilat w wo cont right
+MR BREAST BILAT W/WO C,96,0.0751,8,8,1,ispy1 (96),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat w wo c
+MRI_L_Spine,94,0.0736,10,9,3,cmb_mml (66); cmb_brca (18); cmb_lca (10),70.2,anatomical term,spine,spine,1,left,,mri l spine
+BREAST^7 CHANNEL WHITE COIL ROUTINE FOV 320,92,0.072,22,15,1,ea1141 (92),100.0,anatomical term,breast,breast,1,,,breast 7 channel white coil routine fov 320
+MRI ABDOMEN PELVIS W+WO CONT,92,0.072,6,6,4,tcga_kirc (43); tcga_read (27); tcga_kirp (16); pseudo_phi_dicom_data (6),46.7,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,mri abdomen pelvis w wo cont
+RESEARCH^BREAST RESEARCH,92,0.072,6,6,1,acrin_contralateral_breast_mr (92),100.0,anatomical term,breast,breast,1,,,research breast research
+MR BRAIN WO+W CONTRAST,91,0.0712,8,2,2,cptac_cm (78); cptac_luad (13),85.7,anatomical term,brain,head,1,,,mr brain wo w contrast
+CONTRABREAST (RIGHT),90,0.0704,15,15,1,acrin_contralateral_breast_mr (90),100.0,anatomical term,breast,breast,1,right,,contrabreast right
+MRMAM,90,0.0704,16,10,1,ea1141 (90),100.0,anatomical term,breast,breast,1,,,mrmam
+*MRI - BREAST,88,0.0689,9,6,1,tcga_brca (88),100.0,anatomical term,breast,breast,1,,,mri breast
+BODY^BREAST,87,0.0681,26,14,2,ea1141 (76); tcga_brca (11),87.4,anatomical term,breast,breast,1,,,body breast
+MR BREAST UNILAT RIGHT,87,0.0681,9,4,1,ispy1 (87),100.0,anatomical term,breast,breast,1,right,,mr breast unilat right
+MRI_BREAST,87,0.0681,6,5,1,cmb_brca (87),100.0,anatomical term,breast,breast,1,,,mri breast
+RESSONANCIA MAGNETICA DE PELVE,87,0.0681,10,10,2,tcga_cesc (82); tcga_blca (5),94.3,anatomical term,pelvis,pelvis,1,,Portuguese,ressonancia magnetica de pelve
+BREAST- BREAST MASS,85,0.0665,4,4,1,acrin_contralateral_breast_mr (85),100.0,anatomical term,breast,breast,1,,,breast breast mass
+MR BREAST BILAT,84,0.0657,5,4,1,ispy1 (84),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat
+MR PELVIS IMAGE IMPORT,84,0.0657,44,42,1,prostate_mri_us_biopsy (84),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis image import
+MRI BREAST ABBREVIATED BILATERAL W/WO CONTRAST,84,0.0657,21,19,1,ea1141 (84),100.0,anatomical term,breast,breast,1,bilateral,,mri breast abbreviated bilateral w wo contrast
+Orthro-Sarcoma^Sarcoma Hip,84,0.0657,1,1,1,qin_sarcoma (84),100.0,anatomical term,hip,lower limb,1,,,orthro sarcoma sarcoma hip
+MRI BREAST BILAT W+ OR WO CONT,83,0.0649,11,5,1,ispy1 (83),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat w or wo cont
+MRI_ABDOMEN,83,0.0649,5,5,3,cmb_crc (55); cmb_brca (20); eay131 (8),66.3,anatomical term,abdomen,abdomen,1,,,mri abdomen
+MR HEAD W AND WO IV CONTRAST TUMOR HIGH GRADE,82,0.0642,70,15,1,upenn_gbm (82),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast tumor high grade
+BREAST W/WO,81,0.0634,14,14,1,acrin_contralateral_breast_mr (81),100.0,anatomical term,breast,breast,1,,,breast w wo
+MR BREAST UNILAT LEFT,81,0.0634,10,4,1,ispy1 (81),100.0,anatomical term,breast,breast,1,left,,mr breast unilat left
+MR ABDOMEN NONENHANCED & ENHANCED=AB,80,0.0626,4,4,1,cptac_pda (80),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen nonenhanced enhanced ab
+Orthro/Sarcoma^Sarcoma Hip,80,0.0626,2,2,1,qin_sarcoma (80),100.0,anatomical term,hip,lower limb,1,,,orthro sarcoma sarcoma hip
+PCAMPMRI,80,0.0626,16,8,1,qin_prostate_repeatability (80),100.0,no recognised term,,,0,,,pcampmri
+PET CT with registered MR,80,0.0626,40,40,1,soft_tissue_sarcoma (80),100.0,acquisition or processing terms only,,,0,,,pet ct with registered mr
+BREAST^ROUTINE_DYNAMICS,79,0.0618,15,15,1,duke_breast_cancer_mri (79),100.0,anatomical term,breast,breast,1,,,breast routine dynamics
+MRI ABDOMEN W AND W/O GADOLINIUM,79,0.0618,4,4,1,cptac_ccrcc (79),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w and w o gadolinium
+"MRI BREAST, BILATERAL",77,0.0603,6,5,1,tcga_brca (77),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral
+MRI_LSpine,77,0.0603,9,6,2,cmb_mml (60); cmb_pca (17),77.9,anatomical term,spine,spine,1,,,mri lspine
+MR SCREENING BREAST WANDW/O CONTRAST,76,0.0595,12,7,1,ea1141 (76),100.0,anatomical term,breast,breast,1,,,mr screening breast wandw o contrast
+MRI Breast w w o Contrast bilat (Birad),76,0.0595,13,8,1,ea1141 (76),100.0,anatomical term,breast,breast,1,bilateral,,mri breast w w o contrast bilat birad
+BREAST^GENERAL,75,0.0587,14,14,1,duke_breast_cancer_mri (75),100.0,anatomical term,breast,breast,1,,,breast general
+MR BREAST BILATERAL WITH/WITHOUT CONTRAST,74,0.0579,14,13,1,ea1141 (74),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilateral with without contrast
+MRI RESEARCH AB BREAST BILAT LIMITED W AND WO CONT ECH,74,0.0579,25,12,1,ea1141 (74),100.0,anatomical term,breast,breast,1,bilateral,,mri research ab breast bilat limited w and wo cont ech
+LEFT BREAST,73,0.0571,13,13,2,acrin_contralateral_breast_mr (45); ispy1 (28),61.6,anatomical term,breast,breast,1,left,,left breast
+MR BREASTS ABBREV WO W,73,0.0571,24,12,1,ea1141 (73),100.0,anatomical term,breast,breast,1,,,mr breasts abbrev wo w
+MRI BREAST UNI 2ND EXA,72,0.0563,7,7,1,acrin_contralateral_breast_mr (72),100.0,anatomical term,breast,breast,1,,,mri breast uni 2nd exa
+MRI_T_Spine,72,0.0563,8,6,3,cmb_mml (45); cmb_lca (16); cmb_brca (11),62.5,anatomical term,spine,spine,1,,,mri t spine
+MRM/6667,72,0.0563,17,16,1,acrin_contralateral_breast_mr (72),100.0,anatomical term,breast,breast,1,,,mrm 6667
+MR HEAD W AND WO IV CONTRAST TUMOR FOLLOWUP WITH PERFUSION PERME,71,0.0556,62,14,1,upenn_gbm (71),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast tumor followup with perfusion perme
+MRI_Abdomen_Pelvis_w__w_o_Contrast,71,0.0556,6,6,1,eay131 (71),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,mri abdomen pelvis w w o contrast
+RESEARCH001^BREAST RESEARCH,71,0.0556,5,5,1,acrin_contralateral_breast_mr (71),100.0,anatomical term,breast,breast,1,,,research001 breast research
+mri_abdomen,71,0.0556,3,2,1,cmb_crc (71),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen
+Pio Xll001^Pelve,67,0.0524,9,8,1,tcga_cesc (67),100.0,anatomical term,pelvis,pelvis,1,,Portuguese,pio xll001 pelve
+/Sarcoma^sarcoma in  absence,66,0.0516,1,1,1,qin_sarcoma (66),100.0,no recognised term,,,0,,,sarcoma sarcoma in absence
+BREAST^BREAST MASS,66,0.0516,3,3,1,acrin_contralateral_breast_mr (66),100.0,anatomical term,breast,breast,1,,,breast breast mass
+CONTRABREAST (LEFT),66,0.0516,11,11,1,acrin_contralateral_breast_mr (66),100.0,anatomical term,breast,breast,1,left,,contrabreast left
+FORFILE CD MR ABDOMEN,66,0.0516,6,6,1,tcga_kirc (66),100.0,anatomical term,abdomen,abdomen,1,,,forfile cd mr abdomen
+MRI_Pelvis,66,0.0516,5,5,3,cmb_crc (48); cmb_brca (9); cmb_mml (9),72.7,anatomical term,pelvis,pelvis,1,,,mri pelvis
+RIGHT BREAST,66,0.0516,11,11,2,acrin_contralateral_breast_mr (40); ispy1 (26),60.6,anatomical term,breast,breast,1,right,,right breast
+MR PELVIS WITH AND WITHOUT CONTRAST,65,0.0509,3,3,1,cptac_ucec (65),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis with and without contrast
+MRI BREAST BILAT WWO,65,0.0509,6,6,2,tcga_brca (55); ea1141 (10),84.6,anatomical term,breast,breast,1,bilateral,,mri breast bilat wwo
+MR ABD/PEL W&W/O CONT,64,0.0501,4,4,2,tcga_kirc (49); tcga_blca (15),76.6,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,mr abd pel w w o cont
+BREAST^ROUTINE CA,60,0.0469,12,12,1,duke_breast_cancer_mri (60),100.0,anatomical term,breast,breast,1,,,breast routine ca
+MRI BREAST UNI 2ND EX?,59,0.0462,6,6,1,acrin_contralateral_breast_mr (59),100.0,anatomical term,breast,breast,1,,,mri breast uni 2nd ex
+MRI BREAST W&WO/CONTRA,59,0.0462,6,6,1,acrin_contralateral_breast_mr (59),100.0,anatomical term,breast,breast,1,,,mri breast w wo contra
+MR BREAST LT W/WO,58,0.0454,9,7,1,acrin_contralateral_breast_mr (58),100.0,anatomical term,breast,breast,1,left,,mr breast lt w wo
+MRI CLINICAL SPECTROSCOPY,57,0.0446,56,20,1,upenn_gbm (57),100.0,acquisition or processing terms only,,,0,,,mri clinical spectroscopy
+MR RENAL PROTOCOL W/WO CONTRAST,56,0.0438,4,4,1,tcga_kirc (56),100.0,anatomical term,kidney / urinary,abdomen,1,,,mr renal protocol w wo contrast
+MR_Abdomen,56,0.0438,2,2,1,cmb_lca (56),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen
+BREAST^EA1141 RESEARCH STUDY,54,0.0423,10,5,1,ea1141 (54),100.0,anatomical term,breast,breast,1,,,breast ea1141 research study
+MRI BREAST RT,54,0.0423,5,5,1,acrin_contralateral_breast_mr (54),100.0,anatomical term,breast,breast,1,right,,mri breast rt
+MRI BREAST W/ + W/O CONTRAST BILATERAL,54,0.0423,18,9,1,ea1141 (54),100.0,anatomical term,breast,breast,1,bilateral,,mri breast w w o contrast bilateral
+RT BREAST,54,0.0423,10,10,1,acrin_contralateral_breast_mr (54),100.0,anatomical term,breast,breast,1,right,,rt breast
+Spontaneous Brain Tumor Model,54,0.0423,9,9,1,mouse_astrocytoma (54),100.0,anatomical term,brain,head,1,,,spontaneous brain tumor model
+Breast^Bilateral Tumor,53,0.0415,2,2,1,tcga_brca (53),100.0,anatomical term,breast,breast,1,bilateral,,breast bilateral tumor
+HEAD^ROUTINE,53,0.0415,47,10,1,upenn_gbm (53),100.0,anatomical term,head,head,1,,,head routine
+MRI BR BILAT W&WO CONTRAST,53,0.0415,5,4,1,ispy1 (53),100.0,anatomical term,breast,breast,1,bilateral,,mri br bilat w wo contrast
+MRI Pelvis,52,0.0407,4,4,2,cmb_crc (41); cmb_lca (11),78.8,anatomical term,pelvis,pelvis,1,,,mri pelvis
+BREAST^16 Channel Coil,50,0.0391,10,10,1,ea1141 (50),100.0,anatomical term,breast,breast,1,,,breast 16 channel coil
+MRI BREAST LT,50,0.0391,5,5,1,acrin_contralateral_breast_mr (50),100.0,anatomical term,breast,breast,1,left,,mri breast lt
+MRI_ABDOMEN_W_WO_CONTRAST,50,0.0391,6,6,1,eay131 (50),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w wo contrast
+BREAST ROUTINE,49,0.0383,10,10,1,duke_breast_cancer_mri (49),100.0,anatomical term,breast,breast,1,,,breast routine
+BREAST^EA1141 - AB MRI ECOG-ACRIN,49,0.0383,10,9,1,ea1141 (49),100.0,anatomical term,breast,breast,1,,,breast ea1141 ab mri ecog acrin
+MR BREAST WO/W CONT,49,0.0383,16,16,2,acrin_contralateral_breast_mr (39); ispy1 (10),79.6,anatomical term,breast,breast,1,,,mr breast wo w cont
+MRI BREAST BILATERAL,49,0.0383,10,9,2,duke_breast_cancer_mri (26); ea1141 (23),53.1,anatomical term,breast,breast,1,bilateral,,mri breast bilateral
+MR_LT BREAST,49,0.0383,7,7,1,acrin_contralateral_breast_mr (49),100.0,anatomical term,breast,breast,1,left,,mr lt breast
+MR PELVIS W/WO CONTRAST,48,0.0376,2,2,2,tcga_kirp (26); tcga_blca (22),54.2,anatomical term,pelvis,pelvis,1,,,mr pelvis w wo contrast
+MRI BREAST ABBREVIATED,48,0.0376,12,12,1,ea1141 (48),100.0,anatomical term,breast,breast,1,,,mri breast abbreviated
+LT BREAST,46,0.036,10,10,1,acrin_contralateral_breast_mr (46),100.0,anatomical term,breast,breast,1,left,,lt breast
+MRI W/WO CONT BILBR,46,0.036,6,6,1,acrin_contralateral_breast_mr (46),100.0,anatomical term,breast,breast,1,,,mri w wo cont bilbr
+MRI ABDOMEN W+WO CONTRAST,45,0.0352,3,3,2,tcga_lihc (29); tcga_kirp (16),64.4,anatomical term,abdomen,abdomen,1,,,mri abdomen w wo contrast
+MRI FOREIGN IMAGES,45,0.0352,3,3,1,cptac_ccrcc (45),100.0,acquisition or processing terms only,,,0,,,mri foreign images
+MRI_Prostate,45,0.0352,4,4,1,cmb_pca (45),100.0,anatomical term,prostate,pelvis,1,,,mri prostate
+BR MRI BREAST BILATERAL WITH CONTRAST FULL PROTOCOL,44,0.0344,7,7,1,ea1141 (44),100.0,anatomical term,breast,breast,1,bilateral,,br mri breast bilateral with contrast full protocol
+MRI BREAST UNI/MBRU,44,0.0344,9,5,1,ispy1 (44),100.0,anatomical term,breast,breast,1,,,mri breast uni mbru
+MRI BREAST/UNILAT WO/WITH CON,44,0.0344,6,3,1,ispy1 (44),100.0,anatomical term,breast,breast,1,,,mri breast unilat wo with con
+MRI PELVIS WO/W CONTRAST,43,0.0336,7,3,1,cc_tumor_heterogeneity (43),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis wo w contrast
+"BR MRI BREAST, BILATERAL W/O-W CONTRAST",42,0.0329,7,7,1,ea1141 (42),100.0,anatomical term,breast,breast,1,bilateral,,br mri breast bilateral w o w contrast
+BR-BreastBwc MR,42,0.0329,2,2,1,acrin_contralateral_breast_mr (42),100.0,anatomical term,breast,breast,1,,,br breastbwc mr
+MR Breast Research Grant Study,42,0.0329,9,7,1,ispy1 (42),100.0,anatomical term,breast,breast,1,,,mr breast research grant study
+MRI BREAST,42,0.0329,4,4,2,tcga_brca (38); acrin_contralateral_breast_mr (4),90.5,anatomical term,breast,breast,1,,,mri breast
+MRI BREAST BIL/MBRB,41,0.0321,8,5,1,ispy1 (41),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bil mbrb
+MRI BREAST BILATERAL WITH AND WITHOUT CONTRAST,41,0.0321,8,8,1,duke_breast_cancer_mri (41),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral with and without contrast
+MR PELVIS WO+W CONTRAST,40,0.0313,20,19,1,prostate_mri_us_biopsy (40),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis wo w contrast
+MRI HEAD WITHOUT CON,40,0.0313,16,8,1,mri_dir (40),100.0,anatomical term,head,head,1,,,mri head without con
+Orthro/Sarcoma^Bone tumor,40,0.0313,1,1,1,qin_sarcoma (40),100.0,no recognised term,,,0,,,orthro sarcoma bone tumor
+BIOPSY,39,0.0305,8,8,1,tcga_brca (39),100.0,no recognised term,,,0,,,biopsy
+BREAST LESION,39,0.0305,6,6,1,ea1141 (39),100.0,anatomical term,breast,breast,1,,,breast lesion
+MRI BR UNI W/IN/MBUI,39,0.0305,8,4,1,ispy1 (39),100.0,anatomical term,breast,breast,1,,,mri br uni w in mbui
+CONTRABREAST,38,0.0297,6,6,1,acrin_contralateral_breast_mr (38),100.0,anatomical term,breast,breast,1,,,contrabreast
+MRI ABDOMEN W/WO CONTRAST (74183),38,0.0297,2,2,1,tcga_lihc (38),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w wo contrast 74183
+MRI_Breast_Bilat,38,0.0297,3,3,1,cmb_brca (38),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat
+MRI_C_Spine,38,0.0297,5,3,2,cmb_brca (27); cmb_mml (11),71.1,anatomical term,spine,spine,1,,,mri c spine
+MR Breast Bi w/wo contrast,37,0.029,12,6,1,ea1141 (37),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bi w wo contrast
+MRI PELVIS wo&w,37,0.029,3,3,2,tcga_ucec (28); tcga_kirc (9),75.7,anatomical term,pelvis,pelvis,1,,,mri pelvis wo w
+Breast-Left,36,0.0282,4,4,1,ispy1 (36),100.0,anatomical term,breast,breast,1,left,,breast left
+MR Breast Bilateral,36,0.0282,6,4,1,ea1141 (36),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilateral
+MRI Abdomen WWO Contrast,36,0.0282,3,1,1,tcga_lihc (36),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen wwo contrast
+ECOG-ACRIN^ECOG-ACRIN,35,0.0274,10,6,1,ea1141 (35),100.0,no recognised term,,,0,,,ecog acrin ecog acrin
+3607 MR BREAST WO/W CONT,34,0.0266,4,4,1,ispy1 (34),100.0,anatomical term,breast,breast,1,,,3607 mr breast wo w cont
+"MR BREAST, UNILATERAL W/WO CONT",34,0.0266,5,5,2,tcga_brca (30); ea1141 (4),88.2,anatomical term,breast,breast,1,,,mr breast unilateral w wo cont
+MRI ABD W WO CON,34,0.0266,3,2,1,tcga_lihc (34),100.0,anatomical term,abdomen,abdomen,1,,,mri abd w wo con
+MRI_spine,34,0.0266,5,1,1,cmb_mml (34),100.0,anatomical term,spine,spine,1,,,mri spine
+RT BREAST STUDY,34,0.0266,7,6,1,acrin_contralateral_breast_mr (34),100.0,anatomical term,breast,breast,1,right,,rt breast study
+breast^general,34,0.0266,6,4,2,acrin_contralateral_breast_mr (19); ea1141 (15),55.9,anatomical term,breast,breast,1,,,breast general
+with DCE,34,0.0266,9,9,1,mouse_mammary (34),100.0,acquisition or processing terms only,,,0,,,with dce
+BRAIN BRAIN TUMOR,33,0.0258,28,7,1,upenn_gbm (33),100.0,anatomical term,brain,head,1,,,brain brain tumor
+HEAD^BRAIN TUMOR,33,0.0258,27,6,1,upenn_gbm (33),100.0,anatomical term,brain; head,head,1,,,head brain tumor
+LIVER,33,0.0258,1,1,1,cptac_ccrcc (33),100.0,anatomical term,liver / biliary,abdomen,1,,,liver
+MR BREAST RT W/WO,33,0.0258,6,6,1,acrin_contralateral_breast_mr (33),100.0,anatomical term,breast,breast,1,right,,mr breast rt w wo
+"MR PELVIS, OUTSIDE IMAGING",32,0.025,32,32,1,prostate_mri_us_biopsy (32),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis outside imaging
+MRA RENAL,32,0.025,1,1,1,tcga_kirc (32),100.0,anatomical term,kidney / urinary,abdomen,1,,,mra renal
+MRI_ABDOMEN_WITH_AND_WITHOUT_CONTRAST,32,0.025,2,2,1,eay131 (32),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen with and without contrast
+_t1of3  External Images for PACS,32,0.025,29,29,1,vestibular_schwannoma_mc_rc (32),100.0,acquisition or processing terms only,,,0,,,t1of3 external images for pacs
+MR BREAST BI UE,31,0.0243,3,3,2,ispy1 (19); breast_mri_nact_pilot (12),61.3,anatomical term,breast,breast,1,bilateral,,mr breast bi ue
+MRI_Pelvis_W_WO_Contrast,31,0.0243,2,1,1,eay131 (31),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis w wo contrast
+MR HEAD FUNCTIONAL MOTOR LANGUAGE,30,0.0235,25,5,1,upenn_gbm (30),100.0,anatomical term,head,head,1,,,mr head functional motor language
+MRI ABDOMEN EXTERNAL IMAGING,30,0.0235,1,1,1,cptac_pda (30),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen external imaging
+MRI_WholeBody,30,0.0235,2,2,2,cmb_mml (16); cmb_gec (14),53.3,anatomical term,whole body,whole body,1,,,mri wholebody
+SPINE PROTOCOLS^SMALL ANIMAL,30,0.0235,2,2,1,icdc_glioma (30),100.0,anatomical term,spine,spine,1,,,spine protocols small animal
+MRI ABD WWO IV CONT,29,0.0227,2,2,1,covid_19_ny_sbu (29),100.0,anatomical term,abdomen,abdomen,1,,,mri abd wwo iv cont
+MRI Bladder,29,0.0227,3,3,1,tcga_blca (29),100.0,anatomical term,bladder,pelvis,1,,,mri bladder
+3607 MR BREAST WO OR W BILAT,28,0.0219,2,2,1,ispy1 (28),100.0,anatomical term,breast,breast,1,bilateral,,3607 mr breast wo or w bilat
+ABDOMEN_PELVIS_AUTO_BH,28,0.0219,1,1,1,eay131 (28),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,abdomen pelvis auto bh
+BRAIN^STEALTH,28,0.0219,25,5,1,upenn_gbm (28),100.0,anatomical term,brain,head,1,,,brain stealth
+BREAST^ACRIN RESEARCH,28,0.0219,7,7,1,ea1141 (28),100.0,anatomical term,breast,breast,1,,,breast acrin research
+MR ABD IMAGE IMPORT,28,0.0219,14,14,1,prostate_mri_us_biopsy (28),100.0,anatomical term,abdomen,abdomen,1,,,mr abd image import
+MR jamy brzusznej,28,0.0219,1,1,1,cptac_pda (28),100.0,anatomical term,abdomen,abdomen,1,,Polish,mr jamy brzusznej
+MRI Prostate With and Without Contrast,28,0.0219,7,7,1,prostate_diagnosis (28),100.0,anatomical term,prostate,pelvis,1,,,mri prostate with and without contrast
+MRI_Abd_wow,28,0.0219,2,2,1,eay131 (28),100.0,anatomical term,abdomen,abdomen,1,,,mri abd wow
+BREAST 1^CE BREAST,27,0.0211,1,1,1,acrin_contralateral_breast_mr (27),100.0,anatomical term,breast,breast,1,,,breast 1 ce breast
+MRI_tspine,27,0.0211,4,2,1,cmb_mml (27),100.0,anatomical term,spine,spine,1,,,mri tspine
+PELVIS^PELVIS,27,0.0211,2,1,1,cptac_ccrcc (27),100.0,anatomical term,pelvis,pelvis,1,,,pelvis pelvis
+STANDARD Abdomen,27,0.0211,1,1,1,cptac_pda (27),100.0,anatomical term,abdomen,abdomen,1,,,standard abdomen
+*MRI - PELVIS,26,0.0203,2,2,2,tcga_ucec (17); tcga_kirc (9),65.4,anatomical term,pelvis,pelvis,1,,,mri pelvis
+ACRIN 6667 RESEARCH,26,0.0203,4,4,1,acrin_contralateral_breast_mr (26),100.0,no recognised term,,,0,,,acrin 6667 research
+MRI_CSpine,26,0.0203,3,1,1,cmb_mml (26),100.0,anatomical term,spine,spine,1,,,mri cspine
+MR_BREAST-RT,26,0.0203,4,4,1,acrin_contralateral_breast_mr (26),100.0,anatomical term,breast,breast,1,right,,mr breast rt
+BODY/BREAST STUDY LEFT,25,0.0196,2,2,1,ispy1 (25),100.0,anatomical term,breast,breast,1,left,,body breast study left
+BREAST^ECOG-ACRIN,25,0.0196,5,4,1,ea1141 (25),100.0,anatomical term,breast,breast,1,,,breast ecog acrin
+HEAD^BRAIN,25,0.0196,6,3,2,acrin_nsclc_fdg_pet (21); upenn_gbm (4),84.0,anatomical term,brain; head,head,1,,,head brain
+MR BRST BI BIRAD W WO CNTRST,25,0.0196,5,3,1,ea1141 (25),100.0,anatomical term,breast,breast,1,bilateral,,mr brst bi birad w wo cntrst
+MR jamy brzusznej: wielofazowo,25,0.0196,1,1,1,cptac_pda (25),100.0,anatomical term,abdomen,abdomen,1,,Polish,mr jamy brzusznej wielofazowo
+MRI PELVIS,25,0.0196,3,3,2,tcga_blca (17); tcga_prad (8),68.0,anatomical term,pelvis,pelvis,1,,,mri pelvis
+MRI_PELVIS_W_WO_CONTRAST,25,0.0196,2,2,1,eay131 (25),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis w wo contrast
+coffee break exam - t+0 mins,25,0.0196,5,5,1,rider_breast_mri (25),100.0,acquisition or processing terms only,,,0,,,coffee break exam t 0 mins
+ABDOMEN^UPPER,24,0.0188,1,1,1,cptac_pda (24),100.0,anatomical term,abdomen,abdomen,1,,,abdomen upper
+ABDOMEN_PELVIS__NEWPERITONEUM__SEE_NOTE,24,0.0188,1,1,1,eay131 (24),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,abdomen pelvis newperitoneum see note
+ABDOMEN_WITH_AND_WITHOUT_CONTRAST,24,0.0188,1,1,1,eay131 (24),100.0,anatomical term,abdomen,abdomen,1,,,abdomen with and without contrast
+CONTRABREAST - RT,24,0.0188,4,4,1,acrin_contralateral_breast_mr (24),100.0,anatomical term,breast,breast,1,right,,contrabreast rt
+HEAD^FUNCTIONAL,24,0.0188,20,4,1,upenn_gbm (24),100.0,anatomical term,head,head,1,,,head functional
+JK^Brzuch,24,0.0188,1,1,1,cptac_pda (24),100.0,anatomical term,abdomen,abdomen,1,,Polish,jk brzuch
+"MR BREAST, BIL",24,0.0188,3,3,1,breast_mri_nact_pilot (24),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bil
+MR PROSTATE W ENDORECTAL COIL WO+W CONTRAST,24,0.0188,12,12,1,prostate_mri_us_biopsy (24),100.0,anatomical term,prostate,pelvis,1,,,mr prostate w endorectal coil wo w contrast
+MRI ABDOMEN W&W/O CONTRAST,24,0.0188,1,1,1,tcga_ucec (24),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w w o contrast
+MRI BREAST RESEARCH BILAT WO/W CONTRAST,24,0.0188,6,3,1,ea1141 (24),100.0,anatomical term,breast,breast,1,bilateral,,mri breast research bilat wo w contrast
+MRI RT. BREAST,24,0.0188,6,6,1,acrin_contralateral_breast_mr (24),100.0,anatomical term,breast,breast,1,right,,mri rt breast
+MRI_Brain,24,0.0188,12,11,6,cmb_lca (8); cmb_brca (7); cmb_mml (4); cmb_aml (3); cmb_crc (1); +1 more,33.3,anatomical term,brain,head,1,,,mri brain
+Physics^EFJ NCI,24,0.0188,3,3,1,rider_phantom_mri (24),100.0,no recognised term,,,0,,,physics efj nci
+RT  BREAST,24,0.0188,4,4,1,acrin_contralateral_breast_mr (24),100.0,anatomical term,breast,breast,1,right,,rt breast
+_t3of3  MRI IAMS,24,0.0188,19,19,1,vestibular_schwannoma_mc_rc (24),100.0,anatomical term,inner ear / IAC,head,1,,,t3of3 mri iams
+pelvis_0001^MALYI TAZ,24,0.0188,1,1,1,cptac_sar (24),100.0,anatomical term,pelvis,pelvis,1,,Russian (transliterated),pelvis 0001 malyi taz
+BODY^ABDOMEN PELVIS,23,0.018,1,1,1,tcga_ov (23),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,body abdomen pelvis
+BREAST LEFT,23,0.018,6,6,1,acrin_contralateral_breast_mr (23),100.0,anatomical term,breast,breast,1,left,,breast left
+CERVICAL,23,0.018,1,1,1,icdc_glioma (23),100.0,anatomical term,spine,spine,1,,,cervical
+MR CholangoPancreagram with without Contrast,23,0.018,1,1,1,cptac_ccrcc (23),100.0,anatomical term,liver / biliary; pancreas,abdomen,1,,,mr cholangopancreagram with without contrast
+MRI Breast Bilateral wo then w Contrast,23,0.018,11,7,1,ea1141 (23),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral wo then w contrast
+MR_ABDOMEN_PELVIS_ONCOLOGY_WITHOUT__WITH_CONTRAST,23,0.018,1,1,1,eay131 (23),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,mr abdomen pelvis oncology without with contrast
+MR_BREAST-LT,23,0.018,3,3,1,acrin_contralateral_breast_mr (23),100.0,anatomical term,breast,breast,1,left,,mr breast lt
+MR_Chest,23,0.018,2,2,2,cmb_brca (14); cmb_mml (9),60.9,anatomical term,chest / thorax,chest,1,,,mr chest
+MR_PELVIS_WITH_AND_WITHOUT_CONTRAST,23,0.018,1,1,1,eay131 (23),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis with and without contrast
+pe/6516,23,0.018,1,1,1,tcga_kirc (23),100.0,acquisition or processing terms only,,,0,,,pe 6516
+BREAST^CE BREAST,22,0.0172,1,1,1,acrin_contralateral_breast_mr (22),100.0,anatomical term,breast,breast,1,,,breast ce breast
+Breast-Right,22,0.0172,3,2,1,ispy1 (22),100.0,anatomical term,breast,breast,1,right,,breast right
+MR BREAST BI,22,0.0172,4,4,1,acrin_contralateral_breast_mr (22),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bi
+MR- Cholangiografia,22,0.0172,1,1,1,cptac_pda (22),100.0,anatomical term,liver / biliary,abdomen,1,,Polish,mr cholangiografia
+MRI BRAIN WITH INJ - MHDI,22,0.0172,21,7,1,upenn_gbm (22),100.0,anatomical term,brain,head,1,,,mri brain with inj mhdi
+MRI BREAST W/CONTRAST,22,0.0172,2,2,1,acrin_contralateral_breast_mr (22),100.0,anatomical term,breast,breast,1,,,mri breast w contrast
+MR_Skull_MidThigh,22,0.0172,3,1,1,cmb_brca (22),100.0,anatomical term,thigh / femur; whole body,lower limb + whole body,2,,,mr skull midthigh
+mri_pelvis,22,0.0172,2,2,2,cmb_ov (11); cmb_pca (11),50.0,anatomical term,pelvis,pelvis,1,,,mri pelvis
+Breast Bil tumor ax,21,0.0164,1,1,1,tcga_brca (21),100.0,anatomical term,breast,breast,1,bilateral,,breast bil tumor ax
+FORFILE MR ABDO AND/OR PEL - CD,21,0.0164,1,1,1,tcga_blca (21),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,forfile mr abdo and or pel cd
+MR - JB I PRZ. Z,21,0.0164,1,1,1,cptac_pda (21),100.0,acquisition or processing terms only,,,0,,,mr jb i prz z
+MR ABDOMEN ENHANCED & NON-BODY,21,0.0164,1,1,1,tcga_lihc (21),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen enhanced non body
+MRI ABD WO/W CONTRAST,21,0.0164,1,1,1,cptac_pda (21),100.0,anatomical term,abdomen,abdomen,1,,,mri abd wo w contrast
+MRI ABDOMEN W/O&W/DYE,21,0.0164,1,1,1,varepop_apollo (21),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w o w dye
+MRI OF THE ABDOMEN WITH AND WITHOUT CONTRAST,21,0.0164,1,1,1,varepop_apollo (21),100.0,anatomical term,abdomen,abdomen,1,,,mri of the abdomen with and without contrast
+MR_AbdPelvis,21,0.0164,1,1,1,cmb_crc (21),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,mr abdpelvis
+/BD/PRO   Pelvis w&w/oCon,20,0.0156,4,3,1,qin_prostate_repeatability (20),100.0,anatomical term,pelvis,pelvis,1,,,bd pro pelvis w w ocon
+ACRIN6667 RESEARCH,20,0.0156,3,3,1,acrin_contralateral_breast_mr (20),100.0,no recognised term,,,0,,,acrin6667 research
+MRI BREAST BILAT PRE&POST INF,20,0.0156,3,2,1,ispy1 (20),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat pre post inf
+MRI BREAST BILATERAL WWO CONTRAST W 3D,20,0.0156,4,4,1,duke_breast_cancer_mri (20),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral wwo contrast w 3d
+MRI BREAST UNI 1ST EX?,20,0.0156,2,2,1,acrin_contralateral_breast_mr (20),100.0,anatomical term,breast,breast,1,,,mri breast uni 1st ex
+MRI LOWER EXTREMITY NOT JOINT WITHOUT CONTRAST RIGHT,20,0.0156,2,2,1,cptac_sar (20),100.0,anatomical term,lower leg / foot,lower limb,1,right,,mri lower extremity not joint without contrast right
+MRI^BREAST,20,0.0156,6,3,1,ea1141 (20),100.0,anatomical term,breast,breast,1,,,mri breast
+MRI_abd,20,0.0156,1,1,1,cmb_crc (20),100.0,anatomical term,abdomen,abdomen,1,,,mri abd
+MR_ABD_W_CON,20,0.0156,1,1,1,eay131 (20),100.0,anatomical term,abdomen,abdomen,1,,,mr abd w con
+MR_LIVER_WITH_AND_WITHOUT_CONTRAST,20,0.0156,1,1,1,eay131 (20),100.0,anatomical term,liver / biliary,abdomen,1,,,mr liver with and without contrast
+Pelvis,20,0.0156,1,1,1,tcga_blca (20),100.0,anatomical term,pelvis,pelvis,1,,,pelvis
+ACRIN 6667 CONTRALAT B,19,0.0149,4,2,1,acrin_contralateral_breast_mr (19),100.0,no recognised term,,,0,,,acrin 6667 contralat b
+ACRIN6667/CONTRALAT BR,19,0.0149,2,2,1,acrin_contralateral_breast_mr (19),100.0,anatomical term,breast,breast,1,,,acrin6667 contralat br
+BREAST^LESION EVALUATION,19,0.0149,5,4,1,ea1141 (19),100.0,anatomical term,breast,breast,1,,,breast lesion evaluation
+BRZUCH,19,0.0149,1,1,1,cptac_ucec (19),100.0,anatomical term,abdomen,abdomen,1,,Polish,brzuch
+MR PELVIS WITH CONTRAST,19,0.0149,1,1,1,cptac_ucec (19),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis with contrast
+MRI Kidneys,19,0.0149,2,2,2,tcga_kirc (10); tcga_kich (9),52.6,anatomical term,kidney / urinary,abdomen,1,,,mri kidneys
+MRI T Spine,19,0.0149,3,3,3,cmb_crc (7); cmb_lca (7); cmb_mml (5),36.8,anatomical term,spine,spine,1,,,mri t spine
+MRI W/WO CONT UN,19,0.0149,3,3,1,acrin_contralateral_breast_mr (19),100.0,acquisition or processing terms only,,,0,,,mri w wo cont un
+MRI_ABDOMEN_WITH_CONTRAST,19,0.0149,1,1,1,eay131 (19),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen with contrast
+MRI_TSpine,19,0.0149,2,2,2,cmb_pca (14); cmb_mml (5),73.7,anatomical term,spine,spine,1,,,mri tspine
+_t2of3  MRI IAMS,19,0.0149,15,15,1,vestibular_schwannoma_mc_rc (19),100.0,anatomical term,inner ear / IAC,head,1,,,t2of3 mri iams
+3607 MR LT BREAST WO/W CONT,18,0.0141,2,2,1,ispy1 (18),100.0,anatomical term,breast,breast,1,left,,3607 mr lt breast wo w cont
+57MRI BREAST BILAT WO/W CONTRAST,18,0.0141,1,1,1,ea1141 (18),100.0,anatomical term,breast,breast,1,bilateral,,57mri breast bilat wo w contrast
+BILAT BRST,18,0.0141,1,1,1,acrin_contralateral_breast_mr (18),100.0,anatomical term,breast,breast,1,bilateral,,bilat brst
+CLINICAL^BODY,18,0.0141,1,1,1,acrin_contralateral_breast_mr (18),100.0,no recognised term,,,0,,,clinical body
+CONTRA BREAST RIGHT,18,0.0141,3,3,1,acrin_contralateral_breast_mr (18),100.0,anatomical term,breast,breast,1,right,,contra breast right
+CT PET with registered MR,18,0.0141,9,9,1,soft_tissue_sarcoma (18),100.0,acquisition or processing terms only,,,0,,,ct pet with registered mr
+Group-487 Cells,18,0.0141,3,3,1,mouse_astrocytoma (18),100.0,no recognised term,,,0,,,group 487 cells
+MR JAMY BRZUSZNEJ Z KONTRASTEM,18,0.0141,1,1,1,cptac_pda (18),100.0,anatomical term,abdomen,abdomen,1,,Polish,mr jamy brzusznej z kontrastem
+MRI BR UNILAT W&WO CONT LEFT,18,0.0141,2,1,1,ispy1 (18),100.0,anatomical term,breast,breast,1,left,,mri br unilat w wo cont left
+MRI BREAST BIL WO W CONTRAST,18,0.0141,1,1,1,tcga_brca (18),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bil wo w contrast
+MRI PELVIS W WO CONTRAST,18,0.0141,18,17,1,prostate_mri_us_biopsy (18),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis w wo contrast
+MRIBB3,18,0.0141,6,6,1,ea1141 (18),100.0,no recognised term,,,0,,,mribb3
+MRI_CERVICAL_SPINE,18,0.0141,2,1,1,cmb_crc (18),100.0,anatomical term,spine,spine,1,,,mri cervical spine
+RT BREAST BIOPSY,18,0.0141,2,2,1,acrin_contralateral_breast_mr (18),100.0,anatomical term,breast,breast,1,right,,rt breast biopsy
+^BRAIN RESEARCH,18,0.0141,15,3,1,upenn_gbm (18),100.0,anatomical term,brain,head,1,,,brain research
+BRAIN/SPINE,17,0.0133,1,1,1,icdc_glioma (17),100.0,anatomical term,brain; spine,head + spine,2,,,brain spine
+HEAD,17,0.0133,2,2,2,icdc_glioma (16); eay131 (1),94.1,anatomical term,head,head,1,,,head
+LT BREAST STUDY,17,0.0133,3,3,1,acrin_contralateral_breast_mr (17),100.0,anatomical term,breast,breast,1,left,,lt breast study
+MR ABDOMEN +/- CONTRAST=AB,17,0.0133,1,1,1,cptac_pda (17),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen contrast ab
+MR LOWER EXTREMITY ANY JOINT WITH AND WITHOUT CONTRAST RIGHT,17,0.0133,1,1,1,cptac_sar (17),100.0,anatomical term,lower leg / foot,lower limb,1,right,,mr lower extremity any joint with and without contrast right
+MRI ABDOMEN W&W/O CONT,17,0.0133,1,1,1,tcga_kirc (17),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w w o cont
+MRI Abd wo,17,0.0133,2,2,1,tcga_lihc (17),100.0,anatomical term,abdomen,abdomen,1,,,mri abd wo
+MRI Spine,17,0.0133,2,2,2,cmb_lca (10); cmb_pca (7),58.8,anatomical term,spine,spine,1,,,mri spine
+MRI_FEMUR_LEFT_WITH_AND_WITHOUT_CONTRAST,17,0.0133,1,1,1,eay131 (17),100.0,anatomical term,thigh / femur,lower limb,1,left,,mri femur left with and without contrast
+MR_ABDOMEN_W_AND_WO_IV_CONTRAST,17,0.0133,1,1,1,eay131 (17),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen w and wo iv contrast
+MR_Outside_Films_Abdomen_Pelvis,17,0.0133,1,1,1,eay131 (17),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,mr outside films abdomen pelvis
+6667 CONTRALATERAL,16,0.0125,1,1,1,acrin_contralateral_breast_mr (16),100.0,no recognised term,,,0,,,6667 contralateral
+Abdomen_A_P_MRI,16,0.0125,1,1,1,eay131 (16),100.0,anatomical term,abdomen,abdomen,1,,,abdomen a p mri
+MR Breast Bilat WWO Contrast,16,0.0125,3,3,1,ea1141 (16),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat wwo contrast
+MR JB,16,0.0125,1,1,1,cptac_ccrcc (16),100.0,acquisition or processing terms only,,,0,,,mr jb
+MRBRUR,16,0.0125,2,2,1,ispy1 (16),100.0,no recognised term,,,0,,,mrbrur
+MRI BREAST BILATERAL EXAM,16,0.0125,4,4,1,ea1141 (16),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral exam
+MRI RENAL W/WO CONTRAST,16,0.0125,1,1,1,tcga_kirp (16),100.0,anatomical term,kidney / urinary,abdomen,1,,,mri renal w wo contrast
+MRI_ABDOMEN_WO_W_CONTRAST,16,0.0125,1,1,1,eay131 (16),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen wo w contrast
+MRI_Breast,16,0.0125,1,1,1,cmb_brca (16),100.0,anatomical term,breast,breast,1,,,mri breast
+MRI_Rectum,16,0.0125,1,1,1,cmb_crc (16),100.0,anatomical term,rectum / anus,pelvis,1,,,mri rectum
+MRI__ABDOMEN_WITHOUT_AND_WITH_IV_CONTRAST,16,0.0125,1,1,1,eay131 (16),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen without and with iv contrast
+MRI_brain,16,0.0125,3,2,2,cmb_mml (14); cmb_crc (2),87.5,anatomical term,brain,head,1,,,mri brain
+MR_CSpine,16,0.0125,1,1,1,cmb_mml (16),100.0,anatomical term,spine,spine,1,,,mr cspine
+MR_PELVIS_TUMOR_IVCON_WO_W,16,0.0125,1,1,1,eay131 (16),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis tumor ivcon wo w
+PROSTATE,16,0.0125,1,1,1,tcga_prad (16),100.0,anatomical term,prostate,pelvis,1,,,prostate
+RM PELVE - EXT,16,0.0125,1,1,1,tcga_cesc (16),100.0,anatomical term,pelvis,pelvis,1,,Portuguese,rm pelve ext
+ABDOMEN +/-CONT,15,0.0117,1,1,1,tcga_kirc (15),100.0,anatomical term,abdomen,abdomen,1,,,abdomen cont
+ABDOMEN/PELVIS,15,0.0117,3,3,2,tcga_kirc (13); pseudo_phi_dicom_data (2),86.7,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,abdomen pelvis
+ABDOMEN^METRO MRI,15,0.0117,1,1,1,tcga_lihc (15),100.0,anatomical term,abdomen,abdomen,1,,,abdomen metro mri
+BRAIN BRAIN,15,0.0117,14,5,1,upenn_gbm (15),100.0,anatomical term,brain,head,1,,,brain brain
+CONTRA BREAST (LEFT),15,0.0117,3,3,1,acrin_contralateral_breast_mr (15),100.0,anatomical term,breast,breast,1,left,,contra breast left
+MR BREAST BILAT W WO CONTRAST,15,0.0117,3,2,1,ea1141 (15),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat w wo contrast
+MR Research Grant Stu?,15,0.0117,3,3,1,ispy1 (15),100.0,acquisition or processing terms only,,,0,,,mr research grant stu
+MRI ABDOMENI WO CONT,15,0.0117,1,1,1,tcga_kirc (15),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomeni wo cont
+MRI Breast w/ + w/o Contrast Bil Abbrev,15,0.0117,5,3,1,ea1141 (15),100.0,anatomical term,breast,breast,1,bilateral,,mri breast w w o contrast bil abbrev
+MRI L Spine,15,0.0117,2,2,2,cmb_mml (8); cmb_crc (7),53.3,anatomical term,spine,spine,1,left,,mri l spine
+MRI LOWER EXTREMITY NOT JOINT WITH CONTRAST LEFT,15,0.0117,1,1,1,cptac_sar (15),100.0,anatomical term,lower leg / foot,lower limb,1,left,,mri lower extremity not joint with contrast left
+MRIBB3/4054,15,0.0117,5,5,1,ea1141 (15),100.0,no recognised term,,,0,,,mribb3 4054
+MRI_BRAIN,15,0.0117,9,7,3,cmb_lca (7); cmb_brca (4); cmb_mml (4),46.7,anatomical term,brain,head,1,,,mri brain
+MR_IMAGING_ABDOMEN_WITH_WITHOUT_CONTRAST_74183,15,0.0117,1,1,1,eay131 (15),100.0,anatomical term,abdomen,abdomen,1,,,mr imaging abdomen with without contrast 74183
+PRO/BD Pelvis w,15,0.0117,5,4,1,qin_prostate_repeatability (15),100.0,anatomical term,pelvis,pelvis,1,,,pro bd pelvis w
+coffee break exam - t+15 mins,15,0.0117,5,5,1,rider_breast_mri (15),100.0,acquisition or processing terms only,,,0,,,coffee break exam t 15 mins
+3607 -#6657 ACRIN BOLD  RIGHT BREAST WO/W CONT,14,0.011,1,1,1,ispy1 (14),100.0,anatomical term,breast,breast,1,right,,3607 6657 acrin bold right breast wo w cont
+3607 6657 BREAST LEFT MR RESEARCH,14,0.011,1,1,1,ispy1 (14),100.0,anatomical term,breast,breast,1,left,,3607 6657 breast left mr research
+6667 CONTRALAT. BREAST,14,0.011,4,2,1,acrin_contralateral_breast_mr (14),100.0,anatomical term,breast,breast,1,,,6667 contralat breast
+ACRIN 6667,14,0.011,2,2,1,acrin_contralateral_breast_mr (14),100.0,no recognised term,,,0,,,acrin 6667
+AbdomenChest_Abdo_Pelvis,14,0.011,1,1,1,eay131 (14),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,,abdomenchest abdo pelvis
+BILAT/ATTN LEFT BREAST,14,0.011,1,1,1,acrin_contralateral_breast_mr (14),100.0,anatomical term,breast,breast,1,bilateral; left,,bilat attn left breast
+BRAIN^HEAD,14,0.011,13,3,1,upenn_gbm (14),100.0,anatomical term,brain; head,head,1,,,brain head
+BREAST MRI BIL W WO CON,14,0.011,1,1,1,tcga_brca (14),100.0,anatomical term,breast,breast,1,bilateral,,breast mri bil w wo con
+BREAST RT,14,0.011,1,1,1,acrin_contralateral_breast_mr (14),100.0,anatomical term,breast,breast,1,right,,breast rt
+BREAST^BIOPSY BREAST,14,0.011,1,1,1,acrin_contralateral_breast_mr (14),100.0,anatomical term,breast,breast,1,,,breast biopsy breast
+BREAST^BREAST MRI,14,0.011,2,2,1,ea1141 (14),100.0,anatomical term,breast,breast,1,,,breast breast mri
+CONTRA BREAST LEFT,14,0.011,2,2,1,acrin_contralateral_breast_mr (14),100.0,anatomical term,breast,breast,1,left,,contra breast left
+K9 SPINE,14,0.011,1,1,1,icdc_glioma (14),100.0,anatomical term,spine,spine,1,,,k9 spine
+MR AB ANGIO,14,0.011,1,1,1,tcga_kirc (14),100.0,acquisition or processing terms only,,,0,,,mr ab angio
+MR BREAST BILATERAL WITHOUT AND WITH IV CONTRAST,14,0.011,3,3,1,ea1141 (14),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilateral without and with iv contrast
+MR BREAST UNI E,14,0.011,2,2,1,ispy1 (14),100.0,anatomical term,breast,breast,1,,,mr breast uni e
+MR HEAD W AND WO IV CONTRAST FOLLOWUP WITH PERFUSION PERMEABILIT,14,0.011,13,4,1,upenn_gbm (14),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast followup with perfusion permeabilit
+MR RT BREAST WO/W CONT/6657,14,0.011,1,1,1,ispy1 (14),100.0,anatomical term,breast,breast,1,right,,mr rt breast wo w cont 6657
+MRI BREAST W/WO + SUB + RECON,14,0.011,1,1,1,tcga_brca (14),100.0,anatomical term,breast,breast,1,,,mri breast w wo sub recon
+MRI LIVER ELASTOGRAPHY W/O,14,0.011,1,1,1,tcga_lihc (14),100.0,anatomical term,liver / biliary,abdomen,1,,,mri liver elastography w o
+MRI Pelvis W/WO Contrast=A,14,0.011,8,5,1,cc_tumor_heterogeneity (14),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis w wo contrast a
+MRI SPINE - LUMBAR W/O CONTRAST FOLLOWED BY W CONTRAST,14,0.011,1,1,1,varepop_apollo (14),100.0,anatomical term,spine,spine,1,,,mri spine lumbar w o contrast followed by w contrast
+"MRI, BRAIN W&W/O CONTRAST",14,0.011,1,1,1,acrin_nsclc_fdg_pet (14),100.0,anatomical term,brain,head,1,,,mri brain w w o contrast
+MRI_ABDOMEN_WITHOUT_AND_WITH_CONTRAST,14,0.011,1,1,1,eay131 (14),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen without and with contrast
+MRI_ABDOMEN_WO_W_IV_CONT,14,0.011,1,1,1,eay131 (14),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen wo w iv cont
+MRI_ABDOMEN_W_PLUS_WO_CONT,14,0.011,1,1,1,eay131 (14),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w plus wo cont
+MRI_LIVER,14,0.011,1,1,1,eay131 (14),100.0,anatomical term,liver / biliary,abdomen,1,,,mri liver
+MRI_MRCP_WITHOUT_AND_WITH_CONTRAST,14,0.011,1,1,1,eay131 (14),100.0,anatomical term,liver / biliary,abdomen,1,,,mri mrcp without and with contrast
+MR_ABDOMEN_WITH_AND_WITHOUT_CONTRAST,14,0.011,1,1,1,eay131 (14),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen with and without contrast
+RESEARCH BREAST,14,0.011,1,1,1,acrin_contralateral_breast_mr (14),100.0,anatomical term,breast,breast,1,,,research breast
+RESSONANCIA MAGNETICA ABDOME INFERIOR,14,0.011,1,1,1,tcga_cesc (14),100.0,anatomical term,abdomen; pelvis,abdomen + pelvis,2,,Portuguese,ressonancia magnetica abdome inferior
+SPINESPINE,14,0.011,1,1,1,eay131 (14),100.0,anatomical term,spine,spine,1,,,spinespine
+_t1of3External Images for PACS,14,0.011,12,12,1,vestibular_schwannoma_mc_rc (14),100.0,acquisition or processing terms only,,,0,,,t1of3external images for pacs
+_t2of3_MR IAM's,14,0.011,12,12,1,vestibular_schwannoma_mc_rc (14),100.0,anatomical term,inner ear / IAC,head,1,,,t2of3 mr iam s
+e+1 BILAT/ATTN LEFT,14,0.011,1,1,1,acrin_contralateral_breast_mr (14),100.0,no recognised term,,,0,bilateral; left,,e 1 bilat attn left
+mri_headneck,14,0.011,1,1,1,cmb_lca (14),100.0,anatomical term,head; neck,head + neck,2,,,mri headneck
+ABDOMEN,13,0.0102,1,1,1,tcga_kirc (13),100.0,anatomical term,abdomen,abdomen,1,,,abdomen
+BREAST ACRIN STUDY,13,0.0102,1,1,1,acrin_contralateral_breast_mr (13),100.0,anatomical term,breast,breast,1,,,breast acrin study
+CONTRABREAST  LEFT,13,0.0102,2,2,1,acrin_contralateral_breast_mr (13),100.0,anatomical term,breast,breast,1,left,,contrabreast left
+HAND_LEFT_W_O__W_CONT,13,0.0102,2,1,1,eay131 (13),100.0,anatomical term,arm / hand,upper limb,1,left,,hand left w o w cont
+MRI ABDOMEN LIVER WWO CONTRAST,13,0.0102,1,1,1,tcga_ucec (13),100.0,anatomical term,abdomen; liver / biliary,abdomen,1,,,mri abdomen liver wwo contrast
+MRI Breast w/w/o Contrast bilat (Birad),13,0.0102,2,2,1,ea1141 (13),100.0,anatomical term,breast,breast,1,bilateral,,mri breast w w o contrast bilat birad
+MRI_ABDOMEN_WWO_CONTRAST,13,0.0102,1,1,1,eay131 (13),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen wwo contrast
+MRI_L_Hip,13,0.0102,2,2,1,cmb_mml (13),100.0,anatomical term,hip,lower limb,1,left,,mri l hip
+MR_ABDOMEN_WWO_CONT,13,0.0102,1,1,1,eay131 (13),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen wwo cont
+PELVIS_PELVIS,13,0.0102,1,1,1,eay131 (13),100.0,anatomical term,pelvis,pelvis,1,,,pelvis pelvis
+breast research,13,0.0102,1,1,1,acrin_contralateral_breast_mr (13),100.0,anatomical term,breast,breast,1,,,breast research
+3607 MR BREAST/GAD-BOLD,12,0.0094,1,1,1,ispy1 (12),100.0,anatomical term,breast,breast,1,,,3607 mr breast gad bold
+3608 MR #6657 BOLD BREAST WO/W CONT,12,0.0094,1,1,1,ispy1 (12),100.0,anatomical term,breast,breast,1,,,3608 mr 6657 bold breast wo w cont
+ACRIN6667,12,0.0094,3,2,1,acrin_contralateral_breast_mr (12),100.0,no recognised term,,,0,,,acrin6667
+BRAIN^FUNCTIONAL,12,0.0094,10,2,1,upenn_gbm (12),100.0,anatomical term,brain,head,1,,,brain functional
+CADAVER,12,0.0094,1,1,1,nlm_visible_human_project (12),100.0,anatomical term,whole body,whole body,1,,,cadaver
+CONTRABREAST LEFT,12,0.0094,2,2,1,acrin_contralateral_breast_mr (12),100.0,anatomical term,breast,breast,1,left,,contrabreast left
+FORFILE MR ABDOMEN,12,0.0094,1,1,1,tcga_kirc (12),100.0,anatomical term,abdomen,abdomen,1,,,forfile mr abdomen
+GBM DSC DRO b0 1.5T CA pre Full bolus Full  - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre full bolus full tr 1 5sec
+GBM DSC DRO b0 1.5T CA pre Full bolus Full  - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre full bolus full tr 1sec
+GBM DSC DRO b0 1.5T CA pre Full bolus Full  - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre full bolus full tr 2sec
+GBM DSC DRO b0 1.5T CA pre half bolus half - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre half bolus half tr 1 5sec
+GBM DSC DRO b0 1.5T CA pre half bolus half - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre half bolus half tr 1sec
+GBM DSC DRO b0 1.5T CA pre half bolus half - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre half bolus half tr 2sec
+GBM DSC DRO b0 1.5T CA pre none bolus full - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre none bolus full tr 1 5sec
+GBM DSC DRO b0 1.5T CA pre none bolus full - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre none bolus full tr 1sec
+GBM DSC DRO b0 1.5T CA pre none bolus full - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre none bolus full tr 2sec
+GBM DSC DRO b0 1.5T CA pre quarter bolus Full  - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre quarter bolus full tr 1 5sec
+GBM DSC DRO b0 1.5T CA pre quarter bolus Full  - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre quarter bolus full tr 1sec
+GBM DSC DRO b0 1.5T CA pre quarter bolus Full  - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre quarter bolus full tr 2sec
+GBM DSC DRO b0 1.5T CA pre quarter bolus three-quarter - TR 1.5s,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre quarter bolus three quarter tr 1 5s
+GBM DSC DRO b0 1.5T CA pre quarter bolus three-quarter - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre quarter bolus three quarter tr 1sec
+GBM DSC DRO b0 1.5T CA pre quarter bolus three-quarter - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 1 5t ca pre quarter bolus three quarter tr 2sec
+GBM DSC DRO b0 3T CA pre Full bolus Full  - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre full bolus full tr 1 5sec
+GBM DSC DRO b0 3T CA pre Full bolus Full  - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre full bolus full tr 1sec
+GBM DSC DRO b0 3T CA pre Full bolus Full  - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre full bolus full tr 2sec
+GBM DSC DRO b0 3T CA pre half bolus half - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre half bolus half tr 1 5sec
+GBM DSC DRO b0 3T CA pre half bolus half - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre half bolus half tr 1sec
+GBM DSC DRO b0 3T CA pre half bolus half - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre half bolus half tr 2sec
+GBM DSC DRO b0 3T CA pre none bolus full - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre none bolus full tr 1 5sec
+GBM DSC DRO b0 3T CA pre none bolus full - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre none bolus full tr 1sec
+GBM DSC DRO b0 3T CA pre none bolus full - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre none bolus full tr 2sec
+GBM DSC DRO b0 3T CA pre quarter bolus Full  - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre quarter bolus full tr 1 5sec
+GBM DSC DRO b0 3T CA pre quarter bolus Full  - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre quarter bolus full tr 1sec
+GBM DSC DRO b0 3T CA pre quarter bolus Full  - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre quarter bolus full tr 2sec
+GBM DSC DRO b0 3T CA pre quarter bolus three-quarter - TR 1.5sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre quarter bolus three quarter tr 1 5sec
+GBM DSC DRO b0 3T CA pre quarter bolus three-quarter - TR 1sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre quarter bolus three quarter tr 1sec
+GBM DSC DRO b0 3T CA pre quarter bolus three-quarter - TR 2sec,12,0.0094,1,1,1,gbm_dsc_mri_dro (12),100.0,anatomical term,brain; phantom,head + phantom,2,,,gbm dsc dro b0 3t ca pre quarter bolus three quarter tr 2sec
+K9 SRS FULL BRAIN,12,0.0094,1,1,1,icdc_glioma (12),100.0,anatomical term,brain,head,1,,,k9 srs full brain
+"MR ABD, OUTSIDE IMAGING",12,0.0094,12,12,1,prostate_mri_us_biopsy (12),100.0,anatomical term,abdomen,abdomen,1,,,mr abd outside imaging
+MR ANGIOGRAPHY ABDOMEN WITH CONTRAST,12,0.0094,1,1,1,tcga_kirc (12),100.0,anatomical term,abdomen,abdomen,1,,,mr angiography abdomen with contrast
+MR PELVIS OUTSIDE IMAGING,12,0.0094,12,12,1,prostate_mri_us_biopsy (12),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis outside imaging
+MR SCREENING BREAST W&W/O CONTRAST,12,0.0094,2,2,1,ea1141 (12),100.0,anatomical term,breast,breast,1,,,mr screening breast w w o contrast
+MRI ABDOMEN WITHOUT CONTRAST,12,0.0094,1,1,1,tcga_ucec (12),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen without contrast
+MRI BREAST BILAT W-WO-RH,12,0.0094,2,2,1,duke_breast_cancer_mri (12),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat w wo rh
+MRM-6667,12,0.0094,3,3,1,acrin_contralateral_breast_mr (12),100.0,anatomical term,breast,breast,1,,,mrm 6667
+MR_PELVIS_W_WO_CONT,12,0.0094,1,1,1,eay131 (12),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis w wo cont
+R-BREAST,12,0.0094,3,3,1,acrin_contralateral_breast_mr (12),100.0,anatomical term,breast,breast,1,right,,r breast
+4,11,0.0086,1,1,1,eay131 (11),100.0,no recognised term,,,0,,,4
+6667 CONTRA LATERAL,11,0.0086,2,2,1,acrin_contralateral_breast_mr (11),100.0,no recognised term,,,0,,,6667 contra lateral
+73220_MRI_Humerus_w__w_o_Contrast_Left,11,0.0086,1,1,1,eay131 (11),100.0,anatomical term,arm / hand,upper limb,1,left,,73220 mri humerus w w o contrast left
+ABDOMENLIVER,11,0.0086,1,1,1,eay131 (11),100.0,anatomical term,abdomen,abdomen,1,,,abdomenliver
+ACRIN 6667-RESEARCH,11,0.0086,2,2,1,acrin_contralateral_breast_mr (11),100.0,no recognised term,,,0,,,acrin 6667 research
+BREAST,11,0.0086,4,3,2,ea1141 (6); duke_breast_cancer_mri (5),54.5,anatomical term,breast,breast,1,,,breast
+MR ABDOMEN WITHOUT CONTRAST,11,0.0086,1,1,1,cptac_ccrcc (11),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen without contrast
+MR BR SC HR,11,0.0086,1,1,1,acrin_contralateral_breast_mr (11),100.0,anatomical term,breast,breast,1,,,mr br sc hr
+MR DIAGNOSTIC BILAT BREAST WANDW/O CONTRAST,11,0.0086,2,2,1,ea1141 (11),100.0,anatomical term,breast,breast,1,bilateral,,mr diagnostic bilat breast wandw o contrast
+MR HEAD W AND WO IV CONTRAST TUMOR NAVIGATION,11,0.0086,10,2,1,upenn_gbm (11),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast tumor navigation
+MRI ABDOMEN W/O AND WITH CONTRAST,11,0.0086,1,1,1,tcga_lihc (11),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w o and with contrast
+MRI CLINICAL SPECTROSCOPY - MRSPC,11,0.0086,11,4,1,upenn_gbm (11),100.0,acquisition or processing terms only,,,0,,,mri clinical spectroscopy mrspc
+MRI GUIDED BREAST BIOPSY AUT VAC ROT LEFT,11,0.0086,1,1,1,ea1141 (11),100.0,anatomical term,breast,breast,1,left,,mri guided breast biopsy aut vac rot left
+MRI LOWER EXTREMITY NOT JOINT WITH CONTRAST RIGHT,11,0.0086,1,1,1,cptac_sar (11),100.0,anatomical term,lower leg / foot,lower limb,1,right,,mri lower extremity not joint with contrast right
+MRI MRCP,11,0.0086,1,1,1,covid_19_ny_sbu (11),100.0,anatomical term,liver / biliary,abdomen,1,,,mri mrcp
+MRI PROSTATE W ENDORECTAL COIL,11,0.0086,11,11,1,prostate_mri_us_biopsy (11),100.0,anatomical term,prostate,pelvis,1,,,mri prostate w endorectal coil
+MRI THORACIC SPINE WITH AND WITHOUT CONTRAST,11,0.0086,1,1,1,cmb_mml (11),100.0,anatomical term,spine,spine,1,,,mri thoracic spine with and without contrast
+MRI THORACIC W/WO CONTRAST,11,0.0086,1,1,1,tcga_sarc (11),100.0,anatomical term,chest / thorax,chest,1,,,mri thoracic w wo contrast
+MRI W/WO CONT BI,11,0.0086,1,1,1,acrin_contralateral_breast_mr (11),100.0,acquisition or processing terms only,,,0,bilateral,,mri w wo cont bi
+MRI_ABDOMEN_WITH_a_WITHOUT_IV_CONTRAST,11,0.0086,1,1,1,eay131 (11),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen with a without iv contrast
+MRI_ABDOMEN_W_WO_IV_CONTRAST,11,0.0086,1,1,1,eay131 (11),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w wo iv contrast
+MRI_Abdomen_w__w_o_Contrast,11,0.0086,1,1,1,eay131 (11),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w w o contrast
+MRI_Abdomen_w_and_w_o_Contrast,11,0.0086,2,2,1,eay131 (11),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w and w o contrast
+MRI_PELVIS_WWO,11,0.0086,1,1,1,eay131 (11),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis wwo
+MRI_Pelvis_w_and_w_o_Contrast,11,0.0086,1,1,1,eay131 (11),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis w and w o contrast
+MRI_cspine,11,0.0086,2,1,1,cmb_mml (11),100.0,anatomical term,spine,spine,1,,,mri cspine
+MRI_t_spine,11,0.0086,2,1,1,cmb_mml (11),100.0,anatomical term,spine,spine,1,,,mri t spine
+MR_Spine_Cervical,11,0.0086,1,1,1,cmb_brca (11),100.0,anatomical term,spine,spine,1,,,mr spine cervical
+MS4183/GAD   Abdomen w & w/o,11,0.0086,1,1,1,tcga_kich (11),100.0,anatomical term,abdomen,abdomen,1,,,ms4183 gad abdomen w w o
+PELVE,11,0.0086,1,1,1,tcga_cesc (11),100.0,anatomical term,pelvis,pelvis,1,,Portuguese,pelve
+PELVISONCOLOGY_PELVIS,11,0.0086,1,1,1,eay131 (11),100.0,anatomical term,pelvis,pelvis,1,,,pelvisoncology pelvis
+ab/5589,11,0.0086,1,1,1,tcga_kirc (11),100.0,no recognised term,,,0,,,ab 5589
+e+1 ACRIN 6667 CONTRAL,11,0.0086,2,1,1,acrin_contralateral_breast_mr (11),100.0,no recognised term,,,0,,,e 1 acrin 6667 contral
+head^general,11,0.0086,1,1,1,icdc_glioma (11),100.0,anatomical term,head,head,1,,,head general
+/PRO/BD   Pelvis w&w/oCon,10,0.0078,2,2,1,qin_prostate_repeatability (10),100.0,anatomical term,pelvis,pelvis,1,,,pro bd pelvis w w ocon
+/PRO/BD Pelvis w,10,0.0078,5,4,1,qin_prostate_repeatability (10),100.0,anatomical term,pelvis,pelvis,1,,,pro bd pelvis w
+3607 MR RT BREAST WO/W CONT,10,0.0078,3,2,1,ispy1 (10),100.0,anatomical term,breast,breast,1,right,,3607 mr rt breast wo w cont
+BODY/ BREAST STUDY,10,0.0078,2,2,1,ispy1 (10),100.0,anatomical term,breast,breast,1,,,body breast study
+BRAIN-STEROTATIC,10,0.0078,1,1,1,icdc_glioma (10),100.0,anatomical term,brain,head,1,,,brain sterotatic
+Breast  Right,10,0.0078,1,1,1,ispy1 (10),100.0,anatomical term,breast,breast,1,right,,breast right
+CONTRA HIGH RISK,10,0.0078,1,1,1,acrin_contralateral_breast_mr (10),100.0,no recognised term,,,0,,,contra high risk
+MR ABBREVIATED BREAST,10,0.0078,2,2,1,ea1141 (10),100.0,anatomical term,breast,breast,1,,,mr abbreviated breast
+MR ARM W/O CONTRAST,10,0.0078,1,1,1,varepop_apollo (10),100.0,anatomical term,arm / hand,upper limb,1,,,mr arm w o contrast
+MR PELVIS WITH INTRACAVITY COIL WITHOUT CONTRAST,10,0.0078,1,1,1,tcga_prad (10),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis with intracavity coil without contrast
+MR PROSTATE WO CONTRAST,10,0.0078,4,4,1,prostate_mri_us_biopsy (10),100.0,anatomical term,prostate,pelvis,1,,,mr prostate wo contrast
+MR UPPER EXTREMITY NOT JOINT WITHOUT CONTRAST RIGHT,10,0.0078,1,1,1,cptac_sar (10),100.0,anatomical term,arm / hand,upper limb,1,right,,mr upper extremity not joint without contrast right
+MRI ABDOMEN  WTHOUT CONTRAST,10,0.0078,1,1,1,cptac_ccrcc (10),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen wthout contrast
+MRI ABDOMEN WITH AND WITHOUT CONTRAST,10,0.0078,1,1,1,cptac_ccrcc (10),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen with and without contrast
+MRI ABDOMEN WO CONT,10,0.0078,1,1,1,tcga_kirp (10),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen wo cont
+MRI Abd wo+w,10,0.0078,1,1,1,tcga_lihc (10),100.0,anatomical term,abdomen,abdomen,1,,,mri abd wo w
+MRI C Spine,10,0.0078,2,2,2,cmb_crc (6); cmb_mml (4),60.0,anatomical term,spine,spine,1,,,mri c spine
+MRI LT BREAST,10,0.0078,1,1,1,acrin_contralateral_breast_mr (10),100.0,anatomical term,breast,breast,1,left,,mri lt breast
+MRI _LUMBAR_SPINE,10,0.0078,1,1,1,cmb_lca (10),100.0,anatomical term,spine,spine,1,,,mri lumbar spine
+MRI_L_Shoulder,10,0.0078,1,1,1,cmb_mml (10),100.0,anatomical term,shoulder,upper limb,1,left,,mri l shoulder
+MRI_T_spine,10,0.0078,1,1,1,cmb_mml (10),100.0,anatomical term,spine,spine,1,,,mri t spine
+MRM-6667-,10,0.0078,2,2,1,acrin_contralateral_breast_mr (10),100.0,anatomical term,breast,breast,1,,,mrm 6667
+MR_Pelvis,10,0.0078,1,1,1,cmb_lca (10),100.0,anatomical term,pelvis,pelvis,1,,,mr pelvis
+ROUTINE BRAIN,10,0.0078,1,1,1,icdc_glioma (10),100.0,anatomical term,brain,head,1,,,routine brain
+_t1of3_MR IAM's,10,0.0078,8,8,1,vestibular_schwannoma_mc_rc (10),100.0,anatomical term,inner ear / IAC,head,1,,,t1of3 mr iam s
+6667 CONTRA-LATERAL,9,0.007,2,2,1,acrin_contralateral_breast_mr (9),100.0,no recognised term,,,0,,,6667 contra lateral
+6667 acrin,9,0.007,1,1,1,acrin_contralateral_breast_mr (9),100.0,no recognised term,,,0,,,6667 acrin
+AB/6514,9,0.007,1,1,1,tcga_kirc (9),100.0,no recognised term,,,0,,,ab 6514
+BREAST RIGHT,9,0.007,2,2,1,acrin_contralateral_breast_mr (9),100.0,anatomical term,breast,breast,1,right,,breast right
+BREAST-LEFT,9,0.007,2,2,2,ispy1 (5); acrin_contralateral_breast_mr (4),55.6,anatomical term,breast,breast,1,left,,breast left
+HUP5 PROTOCOLS^NECK,9,0.007,2,1,1,ispy1 (9),100.0,anatomical term,neck,neck,1,,,hup5 protocols neck
+IC MRI ABD WO+W CON,9,0.007,1,1,1,tcga_lihc (9),100.0,anatomical term,abdomen,abdomen,1,,,ic mri abd wo w con
+"MAGNETIC IMAGE,LOWER EXTREMITY",9,0.007,1,1,1,varepop_apollo (9),100.0,anatomical term,lower leg / foot,lower limb,1,,,magnetic image lower extremity
+MR BODY RESEARC,9,0.007,1,1,1,breast_mri_nact_pilot (9),100.0,acquisition or processing terms only,,,0,,,mr body researc
+MR BREAST BIL W AND WO GAD,9,0.007,1,1,1,ea1141 (9),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bil w and wo gad
+MR BREAST WO/W CONT #6657,9,0.007,2,2,1,ispy1 (9),100.0,anatomical term,breast,breast,1,,,mr breast wo w cont 6657
+MR GUIDED BREAST BIOPSY; FIRST LESION,9,0.007,2,2,1,ea1141 (9),100.0,anatomical term,breast,breast,1,,,mr guided breast biopsy first lesion
+MR RENAL PROTOCOL W/O CONTRAST,9,0.007,1,1,1,tcga_kirc (9),100.0,anatomical term,kidney / urinary,abdomen,1,,,mr renal protocol w o contrast
+"MRI ,ABD W&W/O, CONT 74183",9,0.007,1,1,1,tcga_lihc (9),100.0,anatomical term,abdomen,abdomen,1,,,mri abd w w o cont 74183
+MRI ABDOMEN,9,0.007,1,1,1,tcga_blca (9),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen
+MRI ABDOMEN W/WO CONTR,9,0.007,1,1,1,tcga_kirc (9),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w wo contr
+MRI BREAST BIL WO/W CON,9,0.007,1,1,1,tcga_brca (9),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bil wo w con
+MRI BREAST BILAT WO/W CONTR,9,0.007,1,1,1,ispy1 (9),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat wo w contr
+MRI BREAST CORE BIOPSY,9,0.007,1,1,1,acrin_contralateral_breast_mr (9),100.0,anatomical term,breast,breast,1,,,mri breast core biopsy
+MRI BREAST RESEARCH ECOG ACRIN W WO CONTRAST,9,0.007,1,1,1,ea1141 (9),100.0,anatomical term,breast,breast,1,,,mri breast research ecog acrin w wo contrast
+"MRI BREAST, UNILATERAL",9,0.007,1,1,1,tcga_brca (9),100.0,anatomical term,breast,breast,1,,,mri breast unilateral
+MRI Breast Biopsy,9,0.007,1,1,1,tcga_brca (9),100.0,anatomical term,breast,breast,1,,,mri breast biopsy
+MRI LOWER EXTREMITY W/WO CONT,9,0.007,1,1,1,tcga_sarc (9),100.0,anatomical term,lower leg / foot,lower limb,1,,,mri lower extremity w wo cont
+"MRI, BRAIN W&W/O CONTR",9,0.007,1,1,1,acrin_nsclc_fdg_pet (9),100.0,anatomical term,brain,head,1,,,mri brain w w o contr
+"MRI,BRAIN W&W/O",9,0.007,1,1,1,icdc_glioma (9),100.0,anatomical term,brain,head,1,,,mri brain w w o
+MRM - 6667,9,0.007,2,2,1,acrin_contralateral_breast_mr (9),100.0,anatomical term,breast,breast,1,,,mrm 6667
+Outside Read or Comparison BREAST MRI,9,0.007,1,1,1,tcga_brca (9),100.0,anatomical term,breast,breast,1,,,outside read or comparison breast mri
+SPINE^THORACIC,9,0.007,1,1,1,cmb_mml (9),100.0,anatomical term,spine; chest / thorax,spine + chest,2,,,spine thoracic
+_t2of3  External Images for PACS,9,0.007,9,9,1,vestibular_schwannoma_mc_rc (9),100.0,acquisition or processing terms only,,,0,,,t2of3 external images for pacs
+_t2of3  MRI Head,9,0.007,8,8,1,vestibular_schwannoma_mc_rc (9),100.0,anatomical term,head,head,1,,,t2of3 mri head
+pelvis^Pelvis (Y),9,0.007,1,1,1,cptac_sar (9),100.0,anatomical term,pelvis,pelvis,1,,,pelvis pelvis y
+6667CONTRALAT. BREAST,8,0.0063,2,1,1,acrin_contralateral_breast_mr (8),100.0,anatomical term,breast,breast,1,,,6667contralat breast
+BREAST (L),8,0.0063,2,2,1,acrin_contralateral_breast_mr (8),100.0,anatomical term,breast,breast,1,left,,breast l
+BREAST-RIGHT,8,0.0063,1,1,1,ispy1 (8),100.0,anatomical term,breast,breast,1,right,,breast right
+Breast-Rifht,8,0.0063,1,1,1,ispy1 (8),100.0,anatomical term,breast,breast,1,,,breast rifht
+FOREARM^ROUTINE,8,0.0063,1,1,1,cptac_sar (8),100.0,anatomical term,arm / hand,upper limb,1,,,forearm routine
+MBUI,8,0.0063,2,1,1,ispy1 (8),100.0,no recognised term,,,0,,,mbui
+MR ABDOMEN NO CONTRAST=AB,8,0.0063,1,1,1,cptac_pda (8),100.0,anatomical term,abdomen,abdomen,1,,,mr abdomen no contrast ab
+MR BREAST UNILAT LEFT W&WO CONT,8,0.0063,1,1,1,ispy1 (8),100.0,anatomical term,breast,breast,1,left,,mr breast unilat left w wo cont
+MR BREAST WO/W CONT #6667,8,0.0063,1,1,1,acrin_contralateral_breast_mr (8),100.0,anatomical term,breast,breast,1,,,mr breast wo w cont 6667
+MR BREAST-RIGHT,8,0.0063,1,1,1,ispy1 (8),100.0,anatomical term,breast,breast,1,right,,mr breast right
+MR Breast WWO Research ECOG-ACRIN,8,0.0063,2,2,1,ea1141 (8),100.0,anatomical term,breast,breast,1,,,mr breast wwo research ecog acrin
+MR HEAD W IV CONTRAST,8,0.0063,7,2,1,upenn_gbm (8),100.0,anatomical term,head,head,1,,,mr head w iv contrast
+MR MR Spine Lumbar W/WO Cont,8,0.0063,1,1,1,cmb_lca (8),100.0,anatomical term,spine,spine,1,,,mr mr spine lumbar w wo cont
+MRI ABD WO IV CONT,8,0.0063,1,1,1,covid_19_ny_sbu (8),100.0,anatomical term,abdomen,abdomen,1,,,mri abd wo iv cont
+MRI BR BI W/INJ/MBBI,8,0.0063,2,2,1,ispy1 (8),100.0,anatomical term,breast,breast,1,bilateral,,mri br bi w inj mbbi
+MRI BREAST BILATERAL WO THEN W CONTRAST,8,0.0063,4,4,1,ea1141 (8),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral wo then w contrast
+MRI LT. BREAST,8,0.0063,2,2,1,acrin_contralateral_breast_mr (8),100.0,anatomical term,breast,breast,1,left,,mri lt breast
+MRI LUMBAR SPINE WITH AND WITHOUT CONTRAST,8,0.0063,1,1,1,cmb_mml (8),100.0,anatomical term,spine,spine,1,,,mri lumbar spine with and without contrast
+MRI OF LUMBAR SPINE WITHOUT CONTRAST,8,0.0063,1,1,1,varepop_apollo (8),100.0,anatomical term,spine,spine,1,,,mri of lumbar spine without contrast
+MRI_L_spine,8,0.0063,1,1,1,cmb_lca (8),100.0,anatomical term,spine,spine,1,left,,mri l spine
+MRI_PELVIS_WO_W_IV_CONT,8,0.0063,1,1,1,eay131 (8),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis wo w iv cont
+MRI_SPINE THORACIC,8,0.0063,1,1,1,cmb_mml (8),100.0,anatomical term,spine; chest / thorax,spine + chest,2,,,mri spine thoracic
+MRI_THORACIC_SPINE,8,0.0063,1,1,1,cmb_mml (8),100.0,anatomical term,spine,spine,1,,,mri thoracic spine
+MR_BREAST-lT,8,0.0063,1,1,1,acrin_contralateral_breast_mr (8),100.0,anatomical term,breast,breast,1,left,,mr breast lt
+MR_Spine_Thoracic_w__w_o_Contrast,8,0.0063,1,1,1,eay131 (8),100.0,anatomical term,spine; chest / thorax,spine + chest,2,,,mr spine thoracic w w o contrast
+Porcine Phantom,8,0.0063,4,1,1,mri_dir (8),100.0,anatomical term,phantom,phantom,1,,,porcine phantom
+_t1of8External Images for PACS,8,0.0063,8,8,1,vestibular_schwannoma_mc_rc (8),100.0,acquisition or processing terms only,,,0,,,t1of8external images for pacs
+_t4of7MRI IAMS,8,0.0063,8,8,1,vestibular_schwannoma_mc_rc (8),100.0,anatomical term,inner ear / IAC,head,1,,,t4of7mri iams
+_t6of6  MRI IAMS,8,0.0063,6,6,1,vestibular_schwannoma_mc_rc (8),100.0,anatomical term,inner ear / IAC,head,1,,,t6of6 mri iams
+2065_126240,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 126240
+2065_126682,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 126682
+2065_126830,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 126830
+2065_126884,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 126884
+2065_126967,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 126967
+2065_127039,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 127039
+2065_127075,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 127075
+2065_127562,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 127562
+2065_127840,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 127840
+2065_127852,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 127852
+2065_127984,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 127984
+2065_128164,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 128164
+2065_128920,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 128920
+2065_129302,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 129302
+2065_129391,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 129391
+2065_129730,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 129730
+2065_129989,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 129989
+2065_130239,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 130239
+2065_130361,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 130361
+2065_130392,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 130392
+2065_130795,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 130795
+2065_130901,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 130901
+2065_131046,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 131046
+2065_131243,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 131243
+2065_131289,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 131289
+2065_132018,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 132018
+2065_132208,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 132208
+2065_132394,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 132394
+2065_228091,7,0.0055,1,1,1,qin_breast_02 (7),100.0,no recognised term,,,0,,,2065 228091
+70553_MRI_Brain_w__w_o_Contrast,7,0.0055,4,4,1,eay131 (7),100.0,anatomical term,brain,head,1,,,70553 mri brain w w o contrast
+ACRIN 6667 CONTRA. BRE,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,,,acrin 6667 contra bre
+BI-LATERAL BREASTS,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,bilateral,,bi lateral breasts
+K-9 BRAIN,7,0.0055,1,1,1,icdc_glioma (7),100.0,anatomical term,brain,head,1,,,k 9 brain
+KIDNEYS,7,0.0055,1,1,1,tcga_kirc (7),100.0,anatomical term,kidney / urinary,abdomen,1,,,kidneys
+MR BREAST UNIL W OR WO SCCA,7,0.0055,1,1,1,ispy1 (7),100.0,anatomical term,breast,breast,1,,,mr breast unil w or wo scca
+MR NONE HEAD W AND WO IV CONTRAST,7,0.0055,7,2,1,upenn_gbm (7),100.0,anatomical term,head,head,1,,,mr none head w and wo iv contrast
+MR Prostate,7,0.0055,1,1,1,prostate_mri (7),100.0,anatomical term,prostate,pelvis,1,,,mr prostate
+MR RT BREAST BOLD,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,right,,mr rt breast bold
+MR SPECTROSCOPY,7,0.0055,7,2,1,upenn_gbm (7),100.0,acquisition or processing terms only,,,0,,,mr spectroscopy
+"MRI Abdomen W, W/O Contrast",7,0.0055,1,1,1,tcga_lihc (7),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen w w o contrast
+MRI BREAST UNILA,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,,,mri breast unila
+MRI Breast w  wo Contrast Bilateral,7,0.0055,1,1,1,ea1141 (7),100.0,anatomical term,breast,breast,1,bilateral,,mri breast w wo contrast bilateral
+MRI LUMBAR SPINE W/O DYE,7,0.0055,1,1,1,varepop_apollo (7),100.0,anatomical term,spine,spine,1,,,mri lumbar spine w o dye
+MRI OF BLADDER,7,0.0055,1,1,1,tcga_blca (7),100.0,anatomical term,bladder,pelvis,1,,,mri of bladder
+MRI PELVIS W&W/O CONTR,7,0.0055,1,1,1,tcga_ucec (7),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis w w o contr
+MRI PELVIS WO/W,7,0.0055,1,1,1,tcga_ucec (7),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis wo w
+MRI W/O CONT UNIBR,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,,,mri w o cont unibr
+MRI_Abdomen_wo_w_contrast,7,0.0055,1,1,1,eay131 (7),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen wo w contrast
+MRI_PELVIS ],7,0.0055,1,1,1,cmb_mml (7),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis
+MRI_PELVIS_W_PLUS_WO_CONT,7,0.0055,1,1,1,eay131 (7),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis w plus wo cont
+MRI_T_spine.,7,0.0055,1,1,1,cmb_mml (7),100.0,anatomical term,spine,spine,1,,,mri t spine
+MRM  6667,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,,,mrm 6667
+MR_LT BR,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,left,,mr lt br
+MR_LT BREAST-STUDY PT,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,left,,mr lt breast study pt
+MR_RT BREAST,7,0.0055,1,1,1,acrin_contralateral_breast_mr (7),100.0,anatomical term,breast,breast,1,right,,mr rt breast
+MR_Spine,7,0.0055,1,1,1,cmb_mml (7),100.0,anatomical term,spine,spine,1,,,mr spine
+RT BREAST ACCRIN,7,0.0055,1,1,1,ispy1 (7),100.0,anatomical term,breast,breast,1,right,,rt breast accrin
+_t3of3  External Images for PACS,7,0.0055,7,7,1,vestibular_schwannoma_mc_rc (7),100.0,no recognised term,,,0,,,t3of3 external images for pacs
+_t3of3  MRI Head,7,0.0055,7,7,1,vestibular_schwannoma_mc_rc (7),100.0,anatomical term,head,head,1,,,t3of3 mri head
+_t5of8  MRI IAMS,7,0.0055,5,5,1,vestibular_schwannoma_mc_rc (7),100.0,anatomical term,inner ear / IAC,head,1,,,t5of8 mri iams
+_t5of8MRI IAMS,7,0.0055,7,7,1,vestibular_schwannoma_mc_rc (7),100.0,anatomical term,inner ear / IAC,head,1,,,t5of8mri iams
+mri_lumbar_spine,7,0.0055,1,1,1,cmb_pca (7),100.0,anatomical term,spine,spine,1,,,mri lumbar spine
+2065_126974,6,0.0047,1,1,1,qin_breast_02 (6),100.0,no recognised term,,,0,,,2065 126974
+2065_130274,6,0.0047,1,1,1,qin_breast_02 (6),100.0,no recognised term,,,0,,,2065 130274
+BD/PRO Pelvis w,6,0.0047,2,2,1,qin_prostate_repeatability (6),100.0,anatomical term,pelvis,pelvis,1,,,bd pro pelvis w
+BILAT BREAT,6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,bilateral,,bilat breat
+BRAIN^3T ADVANCED IMAGING,6,0.0047,5,1,1,upenn_gbm (6),100.0,anatomical term,brain,head,1,,,brain 3t advanced imaging
+BREAST^SENTINELLE  COIL,6,0.0047,1,1,1,ea1141 (6),100.0,anatomical term,breast,breast,1,,,breast sentinelle coil
+CONTRA BREAST(LEFT),6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,left,,contra breast left
+CONTRA RIGHT BREAST,6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,right,,contra right breast
+CONTRABREAST  (LEFT),6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,left,,contrabreast left
+CONTRABREAST -LT,6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,left,,contrabreast lt
+Group-487 Cells and 425,6,0.0047,1,1,1,mouse_astrocytoma (6),100.0,no recognised term,,,0,,,group 487 cells and 425
+HEAD^BTP/STEALTH/SPECT,6,0.0047,5,1,1,upenn_gbm (6),100.0,anatomical term,head,head,1,,,head btp stealth spect
+L MRI PRE&POST INF BREAMR,6,0.0047,1,1,1,ispy1 (6),100.0,anatomical term,breast,breast,1,left,,l mri pre post inf breamr
+LEFT THIGH C+,6,0.0047,3,3,1,soft_tissue_sarcoma (6),100.0,anatomical term,thigh / femur,lower limb,1,left,,left thigh c
+LT. BREAST,6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,left,,lt breast
+MAMMAE,6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,,,mammae
+MRI BREAST BILAT PRE&POMR,6,0.0047,2,2,1,ispy1 (6),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat pre pomr
+MRI BREAST BILAT W-WO,6,0.0047,1,1,1,duke_breast_cancer_mri (6),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat w wo
+MRI BREAST BILATERAL ABREV.,6,0.0047,1,1,1,ea1141 (6),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral abrev
+MRI BREAST UNILATERAL W/WO,6,0.0047,1,1,1,duke_breast_cancer_mri (6),100.0,anatomical term,breast,breast,1,,,mri breast unilateral w wo
+MRI BREAST/UNILAT WO/?,6,0.0047,1,1,1,ispy1 (6),100.0,anatomical term,breast,breast,1,,,mri breast unilat wo
+MRI INTERPRETATION OF OUTSIDE ABDOMINAL IMAGES,6,0.0047,2,2,1,prostate_mri_us_biopsy (6),100.0,anatomical term,abdomen,abdomen,1,,,mri interpretation of outside abdominal images
+MRI JNT OF LWR EXTRE W/O DYE - LEFT,6,0.0047,1,1,1,varepop_apollo (6),100.0,anatomical term,lower leg / foot,lower limb,1,left,,mri jnt of lwr extre w o dye left
+MRI PELVIS WO CONT,6,0.0047,1,1,1,tcga_kirc (6),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis wo cont
+MRI PRE&POST INF BREASTMR,6,0.0047,1,1,1,ispy1 (6),100.0,anatomical term,breast,breast,1,,,mri pre post inf breastmr
+"MRI SPINAL CANAL, LUMBAR WITHOUT CONTRAST",6,0.0047,1,1,1,cptac_luad (6),100.0,anatomical term,spine,spine,1,,,mri spinal canal lumbar without contrast
+MRI_ABDOMEN_WITH_a_W_O_CONTRAST,6,0.0047,1,1,1,eay131 (6),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen with a w o contrast
+MRI_Chest_w__w_o_Contrast,6,0.0047,1,1,1,eay131 (6),100.0,anatomical term,chest / thorax,chest,1,,,mri chest w w o contrast
+MRI_LUMBAR,6,0.0047,1,1,1,cmb_mml (6),100.0,anatomical term,spine,spine,1,,,mri lumbar
+MRI_Lumbar_spine,6,0.0047,1,1,1,cmb_mml (6),100.0,anatomical term,spine,spine,1,,,mri lumbar spine
+MRI_lumbarspine,6,0.0047,1,1,1,cmb_mml (6),100.0,anatomical term,spine,spine,1,,,mri lumbarspine
+MR_FEMUR_RT_W_O_CONTRAST,6,0.0047,1,1,1,eay131 (6),100.0,anatomical term,thigh / femur,lower limb,1,right,,mr femur rt w o contrast
+MR_LIVER_PANCREAS_WITH_AND_WITHOUT_CONTRAST,6,0.0047,1,1,1,eay131 (6),100.0,anatomical term,liver / biliary; pancreas,abdomen,1,,,mr liver pancreas with and without contrast
+MR_OUTSIDE_IMAGES_SPINE,6,0.0047,1,1,1,cmb_brca (6),100.0,anatomical term,spine,spine,1,,,mr outside images spine
+SPINE^CTL,6,0.0047,5,1,1,upenn_gbm (6),100.0,anatomical term,spine,spine,1,,,spine ctl
+Unspecified MR,6,0.0047,6,1,1,upenn_gbm (6),100.0,acquisition or processing terms only,,,0,,,unspecified mr
+Xray_spine_lumbar,6,0.0047,1,1,1,cmb_mml (6),100.0,anatomical term,spine,spine,1,,,xray spine lumbar
+_t1of2  External Images for PACS,6,0.0047,5,5,1,vestibular_schwannoma_mc_rc (6),100.0,acquisition or processing terms only,,,0,,,t1of2 external images for pacs
+_t1of7External Images for PACS,6,0.0047,6,6,1,vestibular_schwannoma_mc_rc (6),100.0,acquisition or processing terms only,,,0,,,t1of7external images for pacs
+_t1of8  External Images for PACS,6,0.0047,6,6,1,vestibular_schwannoma_mc_rc (6),100.0,acquisition or processing terms only,,,0,,,t1of8 external images for pacs
+_t1of9External Images for PACS,6,0.0047,6,6,1,vestibular_schwannoma_mc_rc (6),100.0,acquisition or processing terms only,,,0,,,t1of9external images for pacs
+brain,6,0.0047,1,1,1,icdc_glioma (6),100.0,anatomical term,brain,head,1,,,brain
+contrabreast (LEFT),6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,left,,contrabreast left
+e+1 LEFT BREAST,6,0.0047,1,1,1,acrin_contralateral_breast_mr (6),100.0,anatomical term,breast,breast,1,left,,e 1 left breast
+e+1 MR BREAST BILAT W AND W/O CONT-DR,6,0.0047,1,1,1,duke_breast_cancer_mri (6),100.0,anatomical term,breast,breast,1,bilateral,,e 1 mr breast bilat w and w o cont dr
+e+1 MRI BREAST BILAT W-WO-RH,6,0.0047,1,1,1,duke_breast_cancer_mri (6),100.0,anatomical term,breast,breast,1,bilateral,,e 1 mri breast bilat w wo rh
+3607 MR BREAST WO/W CONT 6657,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,,,3607 mr breast wo w cont 6657
+6667/sodium,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,no recognised term,,,0,,,6667 sodium
+ABDOMEN_EOVIST,5,0.0039,1,1,1,eay131 (5),100.0,anatomical term,abdomen; liver / biliary,abdomen,1,,,abdomen eovist
+ACRIN6667 CONTRA-LAT.,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,no recognised term,,,0,,,acrin6667 contra lat
+ACRIN6667CONTRALAT. BR,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,anatomical term,breast,breast,1,,,acrin6667contralat br
+BILATERAL BREAST,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,anatomical term,breast,breast,1,bilateral,,bilateral breast
+BODY/BREAST RESEARCH,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,,,body breast research
+BODY/BREAST STUDY/LEFT,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,left,,body breast study left
+BODY/LEFTBREAST,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,left,,body leftbreast
+BODY/LT BREAST STUDY,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,left,,body lt breast study
+BODY/RESEARCH STUDY,5,0.0039,1,1,1,ispy1 (5),100.0,no recognised term,,,0,,,body research study
+BODY/RT BREAST,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,right,,body rt breast
+BRAIN POST OP,5,0.0039,1,1,1,icdc_glioma (5),100.0,anatomical term,brain,head,1,,,brain post op
+BREAST - LT,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,left,,breast lt
+BREAST^lesion evaluation,5,0.0039,1,1,1,duke_breast_cancer_mri (5),100.0,anatomical term,breast,breast,1,,,breast lesion evaluation
+BX MRI RT,5,0.0039,1,1,1,ea1141 (5),100.0,acquisition or processing terms only,,,0,right,,bx mri rt
+HEAD^SPECTROSCOPY,5,0.0039,5,2,1,upenn_gbm (5),100.0,anatomical term,head,head,1,,,head spectroscopy
+LEFT   BREAST,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,anatomical term,breast,breast,1,left,,left breast
+MR BREAST BI W O W CONTRAST,5,0.0039,1,1,1,ea1141 (5),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bi w o w contrast
+MR BREAST BI W/WO,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bi w wo
+MR BREAST WO/W CONT-6657,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,,,mr breast wo w cont 6657
+MR BRST UNI E L,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,left,,mr brst uni e l
+MR Breast Bilateral w?,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilateral w
+MR Breast Left wo+w co,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,left,,mr breast left wo w co
+MR HEAD W AND WO IV CONTRAST METASTASIS,5,0.0039,5,1,1,upenn_gbm (5),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast metastasis
+MR HEAD W AND WO IV CONTRAST TUMOR FOLLOWUP,5,0.0039,5,1,1,upenn_gbm (5),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast tumor followup
+MR RECTUM (SCH),5,0.0039,1,1,1,qin_prostate_repeatability (5),100.0,anatomical term,rectum / anus,pelvis,1,,,mr rectum sch
+MRI BREAST BILAT WO/W?,5,0.0039,1,1,1,ispy1 (5),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat wo w
+MRI BREAST BILATERAL - WITH AND WITHOUT CONTRAST,5,0.0039,1,1,1,ea1141 (5),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral with and without contrast
+MRI BREAST BILATERAL W & W/O,5,0.0039,1,1,1,duke_breast_cancer_mri (5),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral w w o
+MRI BREAST BILATERAL W & WO,5,0.0039,1,1,1,duke_breast_cancer_mri (5),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral w wo
+MRI BREAST BILATERAL W/ & WO,5,0.0039,1,1,1,duke_breast_cancer_mri (5),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral w wo
+MRI BREAST BIOPSY RIGHT  1ST LESION,5,0.0039,1,1,1,ea1141 (5),100.0,anatomical term,breast,breast,1,right,,mri breast biopsy right 1st lesion
+MRI Breast Bilateral,5,0.0039,1,1,1,duke_breast_cancer_mri (5),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral
+MRI SPINE - THORACIC W/O CONTRAST FOLLOWED BY W CONTRAST,5,0.0039,1,1,1,varepop_apollo (5),100.0,anatomical term,spine; chest / thorax,spine + chest,2,,,mri spine thoracic w o contrast followed by w contrast
+MRI-Pelvis,5,0.0039,1,1,1,cptac_sar (5),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis
+MR_BREAST-LT STUDY PT,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,anatomical term,breast,breast,1,left,,mr breast lt study pt
+RESEARCH-ACRIN6667,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,no recognised term,,,0,,,research acrin6667
+RT Breast Study,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,anatomical term,breast,breast,1,right,,rt breast study
+RT-BREAST,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,anatomical term,breast,breast,1,right,,rt breast
+SPECT^SPECT 3D,5,0.0039,5,2,1,upenn_gbm (5),100.0,acquisition or processing terms only,,,0,,,spect spect 3d
+Standard Screening - Combo,5,0.0039,1,1,1,ea1141 (5),100.0,no recognised term,,,0,,,standard screening combo
+_t1of5  External Images for PACS,5,0.0039,4,4,1,vestibular_schwannoma_mc_rc (5),100.0,acquisition or processing terms only,,,0,,,t1of5 external images for pacs
+_t1of7  External Images for PACS,5,0.0039,5,5,1,vestibular_schwannoma_mc_rc (5),100.0,acquisition or processing terms only,,,0,,,t1of7 external images for pacs
+_t3of3MRI Stereo Gamma Knife,5,0.0039,5,5,1,vestibular_schwannoma_mc_rc (5),100.0,no recognised term,,,0,,,t3of3mri stereo gamma knife
+_t8of8_MRI IAMS,5,0.0039,5,5,1,vestibular_schwannoma_mc_rc (5),100.0,anatomical term,inner ear / IAC,head,1,,,t8of8 mri iams
+breast^lesion evaluation,5,0.0039,1,1,1,duke_breast_cancer_mri (5),100.0,anatomical term,breast,breast,1,,,breast lesion evaluation
+e+1 BREAST W/WO,5,0.0039,1,1,1,acrin_contralateral_breast_mr (5),100.0,anatomical term,breast,breast,1,,,e 1 breast w wo
+e+1 MRI 3D REFORMATION NON INDEPENDENT WORKSTATION,5,0.0039,1,1,1,duke_breast_cancer_mri (5),100.0,acquisition or processing terms only,,,0,,,e 1 mri 3d reformation non independent workstation
+/BD/PRO Pelvis w,4,0.0031,2,2,1,qin_prostate_repeatability (4),100.0,anatomical term,pelvis,pelvis,1,,,bd pro pelvis w
+3607 - 6657 LT BREAST WO/W CONT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,left,,3607 6657 lt breast wo w cont
+3607 - 6657 LT BREAST/GAD,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,left,,3607 6657 lt breast gad
+3607 - 6657 MR RIGHT BREAST,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3607 6657 mr right breast
+3607 - 6657 RT BREAST WO/W CONT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3607 6657 rt breast wo w cont
+3607 - MR BREAST WO/W CONT ACRIN 6657,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,,,3607 mr breast wo w cont acrin 6657
+3607 6657 RT BREAST WO/W CONT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3607 6657 rt breast wo w cont
+3607 ACRIN 6657 LT BREAST/GAD,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,left,,3607 acrin 6657 lt breast gad
+3607 LT MR BREAST WO/W CONT 6657,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,left,,3607 lt mr breast wo w cont 6657
+3607 MR ACRIN 6657: RIGHT BREAST WO/W CONT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3607 mr acrin 6657 right breast wo w cont
+3607 MR BOLD BREAST WO/W CONT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,,,3607 mr bold breast wo w cont
+3607 MR BREAST RIGHT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3607 mr breast right
+3607 MR BREAST W/WO LEFT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,left,,3607 mr breast w wo left
+3607 MR BREAST WO/W CONT & BOLD,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,,,3607 mr breast wo w cont bold
+3607 MR BREAST WO/W CONT/BOLD,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,,,3607 mr breast wo w cont bold
+3607 MR LT BREAST WO/W CONT (6657),4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,left,,3607 mr lt breast wo w cont 6657
+3607 MR RESEARCH 6657: LEFT BREAST WO/W,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,left,,3607 mr research 6657 left breast wo w
+3607 MR RIGHT BREAST W/WO CONTRAST,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3607 mr right breast w wo contrast
+3607 MRI RT BREAST WO/W CONT 6657,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3607 mri rt breast wo w cont 6657
+3607 RT BREAST WO/W CONT 6657,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3607 rt breast wo w cont 6657
+3607- MR BREAST WO OR W BILAT 6657,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,bilateral,,3607 mr breast wo or w bilat 6657
+3607-6657 LT BREAST,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,left,,3607 6657 lt breast
+3611 - 6657 RT BREAST/GAD,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,3611 6657 rt breast gad
+6667CONDRLATERAL BREAS,4,0.0031,1,1,1,acrin_contralateral_breast_mr (4),100.0,anatomical term,breast,breast,1,,,6667condrlateral breas
+B LT THIGH,4,0.0031,2,2,1,soft_tissue_sarcoma (4),100.0,anatomical term,thigh / femur,lower limb,1,left,,b lt thigh
+B MRI-RT THIGH,4,0.0031,2,2,1,soft_tissue_sarcoma (4),100.0,anatomical term,thigh / femur,lower limb,1,right,,b mri rt thigh
+BREAST RESEARCH,4,0.0031,1,1,1,acrin_contralateral_breast_mr (4),100.0,anatomical term,breast,breast,1,,,breast research
+CT_chest_abd_pel_MRI_Lumbarspine,4,0.0031,1,1,1,cmb_lca (4),100.0,anatomical term,spine; chest / thorax; abdomen; pelvis,spine + chest + abdomen + pelvis,4,,,ct chest abd pel mri lumbarspine
+DRO QIN,4,0.0031,1,1,1,gbm_dsc_mri_dro (4),100.0,anatomical term,phantom,phantom,1,,,dro qin
+HEAD^ BRAIN,4,0.0031,4,1,1,upenn_gbm (4),100.0,anatomical term,brain; head,head,1,,,head brain
+LT BRST STUDY,4,0.0031,1,1,1,acrin_contralateral_breast_mr (4),100.0,anatomical term,breast,breast,1,left,,lt brst study
+LT.  BREAST,4,0.0031,1,1,1,acrin_contralateral_breast_mr (4),100.0,anatomical term,breast,breast,1,left,,lt breast
+MR 3607 RT BREAST WO/W CONT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,mr 3607 rt breast wo w cont
+MR 6657 RT BREAST WO/W #92,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,mr 6657 rt breast wo w 92
+MR 6667 BREAST WO/W CONT,4,0.0031,2,2,1,acrin_contralateral_breast_mr (4),100.0,anatomical term,breast,breast,1,,,mr 6667 breast wo w cont
+MR BREAST BIL DIAG WO W CONTRAST,4,0.0031,1,1,1,ea1141 (4),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bil diag wo w contrast
+MR BREAST BILAT/SPECIAL BILLING,4,0.0031,2,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bilat special billing
+MR BREAST WO OR W BILAT,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,bilateral,,mr breast wo or w bilat
+MR BREAST WO/W CONT#6657,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,,,mr breast wo w cont 6657
+MR HEAD W AND WO IV CONTRAST POST-OP,4,0.0031,4,1,1,upenn_gbm (4),100.0,anatomical term,head,head,1,,,mr head w and wo iv contrast post op
+MR LT BREAST WO/W CONT,4,0.0031,2,2,1,acrin_contralateral_breast_mr (4),100.0,anatomical term,breast,breast,1,left,,mr lt breast wo w cont
+MR LT BREAST WO/W CONT 6667,4,0.0031,2,2,1,acrin_contralateral_breast_mr (4),100.0,anatomical term,breast,breast,1,left,,mr lt breast wo w cont 6667
+MRI  RT. BREAST,4,0.0031,1,1,1,acrin_contralateral_breast_mr (4),100.0,anatomical term,breast,breast,1,right,,mri rt breast
+MRI BREAST BIL ABBREVIATED W WO CONTRAST WO CAD,4,0.0031,2,1,1,ea1141 (4),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bil abbreviated w wo contrast wo cad
+MRI BREAST BILAT COMPLETE O/P,4,0.0031,1,1,1,ea1141 (4),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat complete o p
+MRI BREAST BX VAC CLIP 2 LSN RT WPPM SI,4,0.0031,1,1,1,tcga_brca (4),100.0,anatomical term,breast,breast,1,right,,mri breast bx vac clip 2 lsn rt wppm si
+MRI BREAST W/WO CONT 6657,4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,,,mri breast w wo cont 6657
+MRI PROSTATE WITHOUT CONTRAST,4,0.0031,1,1,1,prostate_diagnosis (4),100.0,anatomical term,prostate,pelvis,1,,,mri prostate without contrast
+MRI-PELVIS,4,0.0031,2,2,1,soft_tissue_sarcoma (4),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis
+MRI_CERVICAL,4,0.0031,1,1,1,cmb_mml (4),100.0,anatomical term,spine,spine,1,,,mri cervical
+MRI_HIPS_W_WO_CONT,4,0.0031,1,1,1,eay131 (4),100.0,anatomical term,hip,lower limb,1,,,mri hips w wo cont
+MRI_THORACIC_SPINE_WITH_AND_WITHOUT_CONTRAST,4,0.0031,1,1,1,eay131 (4),100.0,anatomical term,spine,spine,1,,,mri thoracic spine with and without contrast
+MR_ABDOMEN_LIVER_wwo_CONTRAST,4,0.0031,1,1,1,eay131 (4),100.0,anatomical term,abdomen; liver / biliary,abdomen,1,,,mr abdomen liver wwo contrast
+MSK - Thigh (C+),4,0.0031,2,2,1,soft_tissue_sarcoma (4),100.0,anatomical term,thigh / femur,lower limb,1,,,msk thigh c
+"R MRI PRE&POST INF BREAST,UNILAT",4,0.0031,1,1,1,ispy1 (4),100.0,anatomical term,breast,breast,1,right,,r mri pre post inf breast unilat
+Research,4,0.0031,3,2,2,upenn_gbm (2); vestibular_schwannoma_seg (2),50.0,no recognised term,,,0,,,research
+RoutineImage Guidance,4,0.0031,2,2,1,vestibular_schwannoma_seg (4),100.0,no recognised term,,,0,,,routineimage guidance
+SPINE^C SPINE,4,0.0031,1,1,1,varepop_apollo (4),100.0,anatomical term,spine,spine,1,,,spine c spine
+Trio RoutineHead,4,0.0031,2,2,1,vestibular_schwannoma_seg (4),100.0,no recognised term,,,0,,,trio routinehead
+_t1of3_MRI External Films,4,0.0031,3,3,1,vestibular_schwannoma_mc_rc (4),100.0,acquisition or processing terms only,,,0,,,t1of3 mri external films
+_t1of5External Images for PACS,4,0.0031,3,3,1,vestibular_schwannoma_mc_rc (4),100.0,acquisition or processing terms only,,,0,,,t1of5external images for pacs
+_t1of6  External Images for PACS,4,0.0031,4,4,1,vestibular_schwannoma_mc_rc (4),100.0,acquisition or processing terms only,,,0,,,t1of6 external images for pacs
+_t2of3 MRI IAMS,4,0.0031,3,3,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,inner ear / IAC,head,1,,,t2of3 mri iams
+_t2of3External Images for PACS,4,0.0031,4,4,1,vestibular_schwannoma_mc_rc (4),100.0,acquisition or processing terms only,,,0,,,t2of3external images for pacs
+_t3of3_MR IAM's,4,0.0031,4,4,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,inner ear / IAC,head,1,,,t3of3 mr iam s
+_t3of4  MRI IAMS,4,0.0031,3,3,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,inner ear / IAC,head,1,,,t3of4 mri iams
+_t4of6  MRI Head,4,0.0031,2,2,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,head,head,1,,,t4of6 mri head
+_t4of7  MRI IAMS,4,0.0031,4,4,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,inner ear / IAC,head,1,,,t4of7 mri iams
+_t6of6_MRI IAMS,4,0.0031,2,2,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,inner ear / IAC,head,1,,,t6of6 mri iams
+_t7of7_MRI IAMS,4,0.0031,3,3,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,inner ear / IAC,head,1,,,t7of7 mri iams
+_t8of8MRI Head,4,0.0031,3,3,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,head,head,1,,,t8of8mri head
+_t8of8MRI IAMS,4,0.0031,3,3,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,inner ear / IAC,head,1,,,t8of8mri iams
+_t9of9MRI IAMS,4,0.0031,4,4,1,vestibular_schwannoma_mc_rc (4),100.0,anatomical term,inner ear / IAC,head,1,,,t9of9mri iams
+e+1 MRI BREAST ABBREVIATED BILATERAL W/WO CONTRAST,4,0.0031,1,1,1,ea1141 (4),100.0,anatomical term,breast,breast,1,bilateral,,e 1 mri breast abbreviated bilateral w wo contrast
+6667 CONTRA BREAST,3,0.0023,1,1,1,acrin_contralateral_breast_mr (3),100.0,anatomical term,breast,breast,1,,,6667 contra breast
+BODY/LEFT BREAST,3,0.0023,1,1,1,ispy1 (3),100.0,anatomical term,breast,breast,1,left,,body left breast
+MR BREAST BIL SCREENING W CONTRAST,3,0.0023,1,1,1,ea1141 (3),100.0,anatomical term,breast,breast,1,bilateral,,mr breast bil screening w contrast
+MR NONE SPECTROSCOPY,3,0.0023,3,1,1,upenn_gbm (3),100.0,acquisition or processing terms only,,,0,,,mr none spectroscopy
+MR Research Grant Study,3,0.0023,2,2,1,ispy1 (3),100.0,acquisition or processing terms only,,,0,,,mr research grant study
+MR Research wo w 30 minutes,3,0.0023,1,1,1,ea1141 (3),100.0,acquisition or processing terms only,,,0,,,mr research wo w 30 minutes
+MRI BREAST BILAT WO/WITH CON,3,0.0023,1,1,1,ispy1 (3),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilat wo with con
+MRI BREAST BILATERAL W W/O CONTRAST,3,0.0023,1,1,1,ea1141 (3),100.0,anatomical term,breast,breast,1,bilateral,,mri breast bilateral w w o contrast
+MRI NECK SPINE W/O DYE,3,0.0023,1,1,1,varepop_apollo (3),100.0,anatomical term,spine,spine,1,,,mri neck spine w o dye
+MRI_Brain_w_o_w_cont,3,0.0023,1,1,1,eay131 (3),100.0,anatomical term,brain,head,1,,,mri brain w o w cont
+MRI_FEMUR_RT_W_WO_CONTRAST,3,0.0023,1,1,1,eay131 (3),100.0,anatomical term,thigh / femur,lower limb,1,right,,mri femur rt w wo contrast
+MR_BRACHIAL_PLEXUS_W_AND_WO_IV_CONTRAST,3,0.0023,1,1,1,eay131 (3),100.0,anatomical term,neck,neck,1,,,mr brachial plexus w and wo iv contrast
+_t1of1  MRI IAMS,3,0.0023,2,2,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t1of1 mri iams
+_t1of11  External Images for PACS,3,0.0023,2,2,1,vestibular_schwannoma_mc_rc (3),100.0,acquisition or processing terms only,,,0,,,t1of11 external images for pacs
+_t1of4  External Images for PACS,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,acquisition or processing terms only,,,0,,,t1of4 external images for pacs
+_t1of8_MR IAM's,3,0.0023,2,2,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t1of8 mr iam s
+_t2of2  External Images for PACS,3,0.0023,2,2,1,vestibular_schwannoma_mc_rc (3),100.0,acquisition or processing terms only,,,0,,,t2of2 external images for pacs
+_t2of2  MRI IAMS,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t2of2 mri iams
+_t3of3MRI Head,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,head,head,1,,,t3of3mri head
+_t3of3MRI Stereo Gamma Knife gad,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,acquisition or processing terms only,,,0,,,t3of3mri stereo gamma knife gad
+_t3of5MRI IAMS,3,0.0023,2,2,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t3of5mri iams
+_t3of6  MRI IAMS,3,0.0023,2,2,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t3of6 mri iams
+_t4of6MRI IAMS,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t4of6mri iams
+_t5of5  MRI IAMS,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t5of5 mri iams
+_t5of9MRI Stereo Gamma Knife,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,no recognised term,,,0,,,t5of9mri stereo gamma knife
+_t7of7  MRI IAMS,3,0.0023,2,2,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t7of7 mri iams
+_t7of7MRI IAMS,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t7of7mri iams
+_t8of8_MRI IAMS WITH CONTRAST,3,0.0023,2,2,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t8of8 mri iams with contrast
+_t9of9MRI IAMS post Gad,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,inner ear / IAC,head,1,,,t9of9mri iams post gad
+_t9of9_MRI HEAD,3,0.0023,3,3,1,vestibular_schwannoma_mc_rc (3),100.0,anatomical term,head,head,1,,,t9of9 mri head
+mri_brain,3,0.0023,2,2,2,cmb_brca (2); cmb_lca (1),66.7,anatomical term,brain,head,1,,,mri brain
+3615 - MR BREAST WO/W CONT #6667,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,,,3615 mr breast wo w cont 6667
+3615 MR RIGHT BREAST WO/W CONT,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,right,,3615 mr right breast wo w cont
+6667 BREAST WO/W CONT,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,,,6667 breast wo w cont
+6667 LT BREAST/GAD,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,left,,6667 lt breast gad
+ACRIN ABR BREAST,2,0.0016,2,1,1,ea1141 (2),100.0,anatomical term,breast,breast,1,,,acrin abr breast
+B  MRI THIGH C- LEFT,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,,b mri thigh c left
+B KNEE RT,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,knee,lower limb,1,right,,b knee rt
+B MRI THIGH C+- LEFT,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,,b mri thigh c left
+B MRI-LT KNEE,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,knee,lower limb,1,left,,b mri lt knee
+B MRI-LT THIGH,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,,b mri lt thigh
+B MRI-PELVIS,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,pelvis,pelvis,1,,,b mri pelvis
+B RT THIGH,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,right,,b rt thigh
+BODY/ BREAST,2,0.0016,1,1,1,ispy1 (2),100.0,anatomical term,breast,breast,1,,,body breast
+BREAST WO/W CONT,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,,,breast wo w cont
+IRM - CUISSE GAUCHE,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,French,irm cuisse gauche
+IRM BRAS GAUCHE C-C+,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,arm / hand,upper limb,1,left,French,irm bras gauche c c
+IRM EXTRU+00C9MITU+00C9S SANS & AVEC INFUSION,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,extremity (unspecified),limb unspecified,1,,French,irm extru 00c9mitu 00c9s sans avec infusion
+IRM Extremites Gauche Epaule,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,shoulder; extremity (unspecified),upper limb + limb unspecified,2,left,French,irm extremites gauche epaule
+IRM FEMUR GAUCHE C-/C+,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,French,irm femur gauche c c
+IRM FEMUR/CUISSE GAUCHE C+,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,French,irm femur cuisse gauche c
+IRM FEMUR/CUISSE GAUCHE C- C+,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,French,irm femur cuisse gauche c c
+IRM FÉMUR/CUISSE GAUCHE C- C+ -MUSQ,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,French,irm femur cuisse gauche c c musq
+IRM HANCHE DROITE C+,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,hip,lower limb,1,right,French,irm hanche droite c
+IRM HANCHE DROITE C- C+,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,hip,lower limb,1,right,French,irm hanche droite c c
+IRM extremite gauche sans et avec contraste,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,extremity (unspecified),limb unspecified,1,left,French,irm extremite gauche sans et avec contraste
+JAMBE^Reso-Concorde,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,lower leg / foot,lower limb,1,,French,jambe reso concorde
+L-SPINE,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,spine,spine,1,left,,l spine
+LEFT KNEE/FEMUR,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur; knee,lower limb,1,left,,left knee femur
+MC prostaat kliniek stadiering_mc MCPROSKL45,2,0.0016,2,2,1,prostate_3t (2),100.0,anatomical term,prostate,pelvis,1,,Dutch,mc prostaat kliniek stadiering mc mcproskl45
+MR 6667 BREAST W/WO CONTRAST,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,,,mr 6667 breast w wo contrast
+MR BREAST #6667 WO/W CONT,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,,,mr breast 6667 wo w cont
+MR BREAST WO/W CONT (6667 - LT BREAST),2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,left,,mr breast wo w cont 6667 lt breast
+MR BREAST WO/W CONT 6667,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,,,mr breast wo w cont 6667
+MR LEFT BREAST WO/W CONT 6667,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,left,,mr left breast wo w cont 6667
+MR LT BREAST 6667,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,left,,mr lt breast 6667
+MR LT BREAST WO/W CONT/6667,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,left,,mr lt breast wo w cont 6667
+MR RT BREAST WO/W CONT,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,right,,mr rt breast wo w cont
+MR RT BREAST WO/W CONT 6667,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,right,,mr rt breast wo w cont 6667
+MR RT BREAST WO/W CONT/6667,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,right,,mr rt breast wo w cont 6667
+MRI EXTREMITIES WITHOU AND WITH CONTRAST - LEFT,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,extremity (unspecified),limb unspecified,1,left,,mri extremities withou and with contrast left
+MRI LT LEG +C,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,lower leg / foot,lower limb,1,left,,mri lt leg c
+MRI PELVIS C- C,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis c c
+MRI PELVIS WW CON,2,0.0016,2,2,1,prostate_mri_us_biopsy (2),100.0,anatomical term,pelvis,pelvis,1,,,mri pelvis ww con
+MRI PROSTATE WO CONTRAST,2,0.0016,2,2,1,prostate_mri_us_biopsy (2),100.0,anatomical term,prostate,pelvis,1,,,mri prostate wo contrast
+MRI RT THIGH,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,right,,mri rt thigh
+MRI RT THIGH +C,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,right,,mri rt thigh c
+MRI THIGH C+ LEFT,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,left,,mri thigh c left
+MRI THIGH C+ RIGHT,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,right,,mri thigh c right
+MRI-EXTREMITIES,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,extremity (unspecified),limb unspecified,1,,,mri extremities
+MRI-LT LEG,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,lower leg / foot,lower limb,1,left,,mri lt leg
+MRI-RT BUTTOCK,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,pelvis,pelvis,1,right,,mri rt buttock
+MRI-RT LEG,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,lower leg / foot,lower limb,1,right,,mri rt leg
+MRI-RT THIGH,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,right,,mri rt thigh
+MRI-UNLISTED AREA,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,acquisition or processing terms only,,,0,,,mri unlisted area
+MRI_ANGIOGRAM_RENAL_W_WO_CONTRAST,2,0.0016,1,1,1,eay131 (2),100.0,anatomical term,kidney / urinary,abdomen,1,,,mri angiogram renal w wo contrast
+MRI_BRAIN_W_WO_CONTRAST,2,0.0016,2,2,1,eay131 (2),100.0,anatomical term,brain,head,1,,,mri brain w wo contrast
+MRI_PELVIS_RECTUM_WITHOUT_AND_WITH_CONTRAST,2,0.0016,1,1,1,eay131 (2),100.0,anatomical term,pelvis; rectum / anus,pelvis,1,,,mri pelvis rectum without and with contrast
+MRI_SPINE_THORACIC_W__W_O_CONTRAST,2,0.0016,1,1,1,eay131 (2),100.0,anatomical term,spine; chest / thorax,spine + chest,2,,,mri spine thoracic w w o contrast
+MR_BRAIN_WITH_AND_WITHOUT_CONTRAST,2,0.0016,1,1,1,eay131 (2),100.0,anatomical term,brain,head,1,,,mr brain with and without contrast
+MR_Brain,2,0.0016,2,2,1,cmb_lca (2),100.0,anatomical term,brain,head,1,,,mr brain
+MR_SPINE_THORACIC_WO_AND_W_CONTRAST,2,0.0016,1,1,1,eay131 (2),100.0,anatomical term,spine; chest / thorax,spine + chest,2,,,mr spine thoracic wo and w contrast
+MSK^HIP,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,hip,lower limb,1,,,msk hip
+ORTHO CHUS^OS LONGS,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,extremity (unspecified),limb unspecified,1,,,ortho chus os longs
+ORTHO THORAX,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,chest / thorax,chest,1,,,ortho thorax
+OUTSIDE FILM REVIEW-ABDOMINAL MRI,2,0.0016,1,1,1,prostate_mri_us_biopsy (2),100.0,anatomical term,abdomen,abdomen,1,,,outside film review abdominal mri
+PET CT,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,no recognised term,,,0,,,pet ct
+PET/CT with added MR,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,acquisition or processing terms only,,,0,,,pet ct with added mr
+RIGHT THIGH C+,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,right,,right thigh c
+RT BREAST/GAD,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,right,,rt breast gad
+STUDY RT BREAST,2,0.0016,1,1,1,acrin_contralateral_breast_mr (2),100.0,anatomical term,breast,breast,1,right,,study rt breast
+Trio RoutineImage Guidance,2,0.0016,1,1,1,vestibular_schwannoma_seg (2),100.0,no recognised term,,,0,,,trio routineimage guidance
+^THIGH,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,thigh / femur,lower limb,1,,,thigh
+_MR_BRAIN_W_WO_INF,2,0.0016,1,1,1,eay131 (2),100.0,anatomical term,brain,head,1,,,mr brain w wo inf
+_t11of11_MRI IAMS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t11of11 mri iams
+_t11of11_MRI IAMS WITH CONTRAST,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t11of11 mri iams with contrast
+_t1of2_MR IAM's,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t1of2 mr iam s
+_t1of3  MRI Head,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t1of3 mri head
+_t1of3  MRI IAMS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t1of3 mri iams
+_t1of3_MRI RNTNE historical imaging,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,acquisition or processing terms only,,,0,,,t1of3 mri rntne historical imaging
+_t1of6 External Images for PACS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,acquisition or processing terms only,,,0,,,t1of6 external images for pacs
+_t1of7  MRI Head,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t1of7 mri head
+_t1of7_MRI External Films,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,acquisition or processing terms only,,,0,,,t1of7 mri external films
+_t1of9MRI Head,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t1of9mri head
+_t2of4External Images for PACS,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,acquisition or processing terms only,,,0,,,t2of4external images for pacs
+_t2of5  External Images for PACS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,acquisition or processing terms only,,,0,,,t2of5 external images for pacs
+_t3of3  MRI Stereo Gamma Knife,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,acquisition or processing terms only,,,0,,,t3of3 mri stereo gamma knife
+_t3of3MRI IAMS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t3of3mri iams
+_t3of3_MR Head,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t3of3 mr head
+_t3of4MRI IAMS,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t3of4mri iams
+_t3of5  External Images for PACS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,no recognised term,,,0,,,t3of5 external images for pacs
+_t3of7  External Images for PACS,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,no recognised term,,,0,,,t3of7 external images for pacs
+_t4of5  External Images for PACS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,no recognised term,,,0,,,t4of5 external images for pacs
+_t4of6  MRI IAMS post Gad,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t4of6 mri iams post gad
+_t4of7  External Images for PACS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,no recognised term,,,0,,,t4of7 external images for pacs
+_t5of5_MRI IAMS,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t5of5 mri iams
+_t5of8MRI Stereo Gamma Knife,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,no recognised term,,,0,,,t5of8mri stereo gamma knife
+_t5of9MRI IAMS post Gad,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t5of9mri iams post gad
+_t5of9MRI Stereo Gamma Knife gad,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,acquisition or processing terms only,,,0,,,t5of9mri stereo gamma knife gad
+_t6of11  MRI IAMS,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t6of11 mri iams
+_t6of6_MRI HEAD,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t6of6 mri head
+_t6of6_MRI HEAD WITH CONTRAST,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t6of6 mri head with contrast
+_t6of8MRI IAMS,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t6of8mri iams
+_t7of7External Images for PACS,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,no recognised term,,,0,,,t7of7external images for pacs
+_t7of7MRI Head,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t7of7mri head
+_t8of8  MRI IAMS,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,inner ear / IAC,head,1,,,t8of8 mri iams
+_t8of8_MRI HEAD,2,0.0016,2,2,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t8of8 mri head
+_t8of9MRI Head,2,0.0016,1,1,1,vestibular_schwannoma_mc_rc (2),100.0,anatomical term,head,head,1,,,t8of9mri head
+e+1 HANCHE GAUCHE C+,2,0.0016,1,1,1,soft_tissue_sarcoma (2),100.0,anatomical term,hip,lower limb,1,left,French,e 1 hanche gauche c
+lumbar_ROUTINE,2,0.0016,1,1,1,eay131 (2),100.0,anatomical term,spine,spine,1,,,lumbar routine
+3615 - 6667 LIMITED MR RT BREAST WO/W CONT,1,0.0008,1,1,1,acrin_contralateral_breast_mr (1),100.0,anatomical term,breast,breast,1,right,,3615 6667 limited mr rt breast wo w cont
+Brain Tumor,1,0.0008,1,1,1,upenn_gbm (1),100.0,anatomical term,brain,head,1,,,brain tumor
+HeadTumor_protocol,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,head,head,1,,,headtumor protocol
+MR ABD OUTSIDE IMAGING,1,0.0008,1,1,1,prostate_mri_us_biopsy (1),100.0,anatomical term,abdomen,abdomen,1,,,mr abd outside imaging
+MR PROSTATE W ENDORECTAL COIL,1,0.0008,1,1,1,prostate_mri_us_biopsy (1),100.0,anatomical term,prostate,pelvis,1,,,mr prostate w endorectal coil
+MR prostaat 3T + ERC_mc MCAPRO3T,1,0.0008,1,1,1,prostate_3t (1),100.0,anatomical term,prostate,pelvis,1,,Dutch,mr prostaat 3t erc mc mcapro3t
+MR prostaat stadiering PCMAPS_mc MCAPCMAPS,1,0.0008,1,1,1,prostate_3t (1),100.0,anatomical term,prostate,pelvis,1,,Dutch,mr prostaat stadiering pcmaps mc mcapcmaps
+MRI BRAIN,1,0.0008,1,1,1,cmb_lca (1),100.0,anatomical term,brain,head,1,,,mri brain
+MRI BRAIN WITH AND WITHOUT CONTRAST,1,0.0008,1,1,1,cmb_lca (1),100.0,anatomical term,brain,head,1,,,mri brain with and without contrast
+MRI Brain,1,0.0008,1,1,1,cmb_lca (1),100.0,anatomical term,brain,head,1,,,mri brain
+MRI_ABDOMEN_MRCP,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,abdomen; liver / biliary,abdomen,1,,,mri abdomen mrcp
+MRI_Abdomen_wwo_IV,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,abdomen,abdomen,1,,,mri abdomen wwo iv
+MRI_BRAIN_WITH_WITHOUT_CONTRAST,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,brain,head,1,,,mri brain with without contrast
+MRI_Brain_w__w_o_Contrast,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,brain,head,1,,,mri brain w w o contrast
+MRI_Hd_wow,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,head,head,1,,,mri hd wow
+MRI_LUMBAR_SPINE_WITH_a_WITHOUT_CONTRAST,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,spine,spine,1,,,mri lumbar spine with a without contrast
+MRM/DYN,1,0.0008,1,1,1,acrin_contralateral_breast_mr (1),100.0,anatomical term,breast,breast,1,,,mrm dyn
+MR_BRAIN_W_WO_CONTRAST,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,brain,head,1,,,mr brain w wo contrast
+OUTSIDE FILM REVIEW_ABDOMINAL MRI,1,0.0008,1,1,1,prostate_mri_us_biopsy (1),100.0,anatomical term,abdomen,abdomen,1,,,outside film review abdominal mri
+Outside_Films_MR,1,0.0008,1,1,1,eay131 (1),100.0,acquisition or processing terms only,,,0,,,outside films mr
+Spine_Thoracic,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,spine; chest / thorax,spine + chest,2,,,spine thoracic
+_t10of10  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t10of10 mri iams
+_t10of10MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t10of10mri iams
+_t17of17_MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t17of17 mri iams
+_t1of10  External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of10 external images for pacs
+_t1of10External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of10external images for pacs
+_t1of11External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of11external images for pacs
+_t1of11_MRI RNTNE historical imaging,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of11 mri rntne historical imaging
+_t1of17  External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of17 external images for pacs
+_t1of2  MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t1of2 mri head
+_t1of3  MRI Head Post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t1of3 mri head post gad
+_t1of3  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of3 mri iams post gad
+_t1of4 MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of4 mri iams
+_t1of4_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of4 mr iam s
+_t1of5  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of5 mri iams post gad
+_t1of5_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of5 mr iam s
+_t1of6  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of6 mri iams
+_t1of6 MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of6 mri iams
+_t1of6_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of6 mr iam s
+_t1of6_MRI RNTNE historical imaging,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of6 mri rntne historical imaging
+_t1of7_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of7 mr iam s
+_t1of8_MRI External Films,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of8 mri external films
+_t1of8_MRI RNTNE historical imaging,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of8 mri rntne historical imaging
+_t1of9  External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of9 external images for pacs
+_t1of9_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t1of9 mr iam s
+_t1of9_MRI RNTNE historical imaging,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t1of9 mri rntne historical imaging
+_t2of2  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t2of2 mri iams post gad
+_t2of2_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t2of2 mr iam s
+_t2of3  MRI HEAD,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t2of3 mri head
+_t2of3  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t2of3 mri iams post gad
+_t2of3MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t2of3mri head
+_t2of3MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t2of3mri iams post gad
+_t2of3_MRI RNTNE historical imaging,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t2of3 mri rntne historical imaging
+_t2of4  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t2of4 mri iams
+_t2of4  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t2of4 mri iams post gad
+_t2of7  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t2of7 mri iams
+_t2of8MRI Stereo Gamma Knife gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t2of8mri stereo gamma knife gad
+_t3of3  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t3of3 mri iams post gad
+_t3of3_MRI RNTNE historical imaging,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t3of3 mri rntne historical imaging
+_t3of4  External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,no recognised term,,,0,,,t3of4 external images for pacs
+_t3of4MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t3of4mri head
+_t3of4_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t3of4 mr iam s
+_t3of5  MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t3of5 mri head
+_t3of5  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t3of5 mri iams post gad
+_t3of5External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,no recognised term,,,0,,,t3of5external images for pacs
+_t3of6  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t3of6 mri iams post gad
+_t4of4  External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,no recognised term,,,0,,,t4of4 external images for pacs
+_t4of4  MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t4of4 mri head
+_t4of4  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t4of4 mri iams
+_t4of4MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t4of4mri head
+_t4of4_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t4of4 mr iam s
+_t4of4_MRI IAMS WITH CONTRAST,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t4of4 mri iams with contrast
+_t4of5  MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t4of5 mri head
+_t4of5 MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t4of5 mri head
+_t4of6  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t4of6 mri iams
+_t4of7MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t4of7mri iams post gad
+_t4of8MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t4of8mri iams
+_t5of5  MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t5of5 mri head
+_t5of5EXTERNAL IMAGES,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,no recognised term,,,0,,,t5of5external images
+_t5of5MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t5of5mri iams
+_t5of5MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t5of5mri iams post gad
+_t5of6  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t5of6 mri iams
+_t5of7  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t5of7 mri iams
+_t5of8MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t5of8mri head
+_t5of8MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t5of8mri iams post gad
+_t5of9  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t5of9 mri iams
+_t5of9MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t5of9mri head
+_t5of9MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t5of9mri iams
+_t5of9_MR IAM's,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t5of9 mr iam s
+_t6of10  MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t6of10 mri iams
+_t6of10MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t6of10mri iams
+_t6of11MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t6of11mri iams
+_t6of11MRI Stereo Gamma Knife gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t6of11mri stereo gamma knife gad
+_t6of6MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t6of6mri iams
+_t7of7  External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,no recognised term,,,0,,,t7of7 external images for pacs
+_t7of7  MRI Stereo Gamma Knife,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,acquisition or processing terms only,,,0,,,t7of7 mri stereo gamma knife
+_t7of7 MRI IAMS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t7of7 mri iams
+_t7of7_MRI HEAD,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t7of7 mri head
+_t8of8  MRI Head,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,head,head,1,,,t8of8 mri head
+_t8of8  MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t8of8 mri iams post gad
+_t8of8EXTERNAL IMAGES,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,no recognised term,,,0,,,t8of8external images
+_t8of8MRI IAMS post Gad,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,anatomical term,inner ear / IAC,head,1,,,t8of8mri iams post gad
+_t9of17  External Images for PACS,1,0.0008,1,1,1,vestibular_schwannoma_mc_rc (1),100.0,no recognised term,,,0,,,t9of17 external images for pacs
+he/37280,1,0.0008,1,1,1,tcga_lihc (1),100.0,no recognised term,,,0,,,he 37280
+headclinical_libraries,1,0.0008,1,1,1,eay131 (1),100.0,anatomical term,head,head,1,,,headclinical libraries

@@ -1,0 +1,75 @@
+section,category,n_series,pct_of_MR_population,pct_of_geometry_records,note
+assessment_status,no geometry record: MR Image Storage,888,0.695,,
+assessment_status,no geometry record: Raw Data Storage,999,0.782,,
+assessment_status,no geometry record: Secondary Capture Image Storage,692,0.541,,
+assessment_status,record: >=1 check failed (regularly_spaced_3d_volume FALSE),27234,21.31,21.749,
+assessment_status,record: all checks pass (regularly_spaced_3d_volume TRUE),97242,76.09,77.658,
+assessment_status,record: indeterminate (regularly_spaced_3d_volume NULL),743,0.581,0.593,
+assessment_status,geometry record present (any outcome),125219,97.982,100.0,
+check_result,single_orientation = TRUE,116052,90.809,92.679,
+check_result,single_orientation = FALSE,9167,7.173,7.321,
+check_result,single_orientation = NULL,0,0.0,0.0,
+check_result,orthogonal_orientation = TRUE,125219,97.982,100.0,
+check_result,orthogonal_orientation = FALSE,0,0.0,0.0,
+check_result,orthogonal_orientation = NULL,0,0.0,0.0,
+check_result,unique_slice_positions = TRUE,104848,82.042,83.732,
+check_result,unique_slice_positions = FALSE,20371,15.94,16.268,
+check_result,unique_slice_positions = NULL,0,0.0,0.0,
+check_result,consistent_in_plane_row = TRUE,120293,94.127,96.066,
+check_result,consistent_in_plane_row = FALSE,4926,3.855,3.934,
+check_result,consistent_in_plane_row = NULL,0,0.0,0.0,
+check_result,consistent_in_plane_col = TRUE,120501,94.29,96.232,
+check_result,consistent_in_plane_col = FALSE,4718,3.692,3.768,
+check_result,consistent_in_plane_col = NULL,0,0.0,0.0,
+check_result,consistent_pixel_spacing = TRUE,124373,97.32,99.324,
+check_result,consistent_pixel_spacing = FALSE,846,0.662,0.676,
+check_result,consistent_pixel_spacing = NULL,0,0.0,0.0,
+check_result,consistent_image_dimensions = TRUE,125021,97.827,99.842,
+check_result,consistent_image_dimensions = FALSE,198,0.155,0.158,
+check_result,consistent_image_dimensions = NULL,0,0.0,0.0,
+check_result,uniform_slice_spacing = TRUE,99056,77.51,79.106,
+check_result,uniform_slice_spacing = FALSE,25420,19.891,20.3,
+check_result,uniform_slice_spacing = NULL,743,0.581,0.593,
+check_result,regularly_spaced_3d_volume = TRUE,97242,76.09,77.658,
+check_result,regularly_spaced_3d_volume = FALSE,27234,21.31,21.749,
+check_result,regularly_spaced_3d_volume = NULL,743,0.581,0.593,
+n_failed_checks,0 checks FALSE,97985,76.672,78.251,NULL check results are not counted as failures
+n_failed_checks,1 checks FALSE,2487,1.946,1.986,NULL check results are not counted as failures
+n_failed_checks,2 checks FALSE,17089,13.372,13.647,NULL check results are not counted as failures
+n_failed_checks,3 checks FALSE,3090,2.418,2.468,NULL check results are not counted as failures
+n_failed_checks,4 checks FALSE,3330,2.606,2.659,NULL check results are not counted as failures
+n_failed_checks,5 checks FALSE,1042,0.815,0.832,NULL check results are not counted as failures
+n_failed_checks,6 checks FALSE,191,0.149,0.153,NULL check results are not counted as failures
+n_failed_checks,7 checks FALSE,5,0.004,0.004,NULL check results are not counted as failures
+value_availability,all checks pass: ImageOrientationPatient (6 values) available,97242,76.09,77.658,of 97242 series with status 'all checks pass'
+value_availability,all checks pass: origin_patient (3 values) available,97242,76.09,77.658,of 97242 series with status 'all checks pass'
+value_availability,all checks pass: slice_spacing_mm available,97242,76.09,77.658,of 97242 series with status 'all checks pass'
+value_availability,all checks pass: obliquity_degrees available,97242,76.09,77.658,of 97242 series with status 'all checks pass'
+value_availability,failed: ImageOrientationPatient (6 values) available,0,0.0,0.0,of 27234 series with status 'failed'
+value_availability,failed: origin_patient (3 values) available,0,0.0,0.0,of 27234 series with status 'failed'
+value_availability,failed: slice_spacing_mm available,0,0.0,0.0,of 27234 series with status 'failed'
+value_availability,failed: obliquity_degrees available,27234,21.31,21.749,of 27234 series with status 'failed'
+value_availability,indeterminate: ImageOrientationPatient (6 values) available,0,0.0,0.0,of 743 series with status 'indeterminate'
+value_availability,indeterminate: origin_patient (3 values) available,0,0.0,0.0,of 743 series with status 'indeterminate'
+value_availability,indeterminate: slice_spacing_mm available,0,0.0,0.0,of 743 series with status 'indeterminate'
+value_availability,indeterminate: obliquity_degrees available,743,0.581,0.593,of 743 series with status 'indeterminate'
+obliquity_degrees_distribution,all checks pass: 0 deg,71221,55.729,56.877,
+obliquity_degrees_distribution,"all checks pass: (0,1] deg",3392,2.654,2.709,
+obliquity_degrees_distribution,"all checks pass: (1,5] deg",3915,3.063,3.127,
+obliquity_degrees_distribution,"all checks pass: (5,15] deg",12514,9.792,9.994,
+obliquity_degrees_distribution,"all checks pass: (15,30] deg",5760,4.507,4.6,
+obliquity_degrees_distribution,all checks pass: >30 deg,440,0.344,0.351,
+obliquity_degrees_distribution,failed: 0 deg,22463,17.577,17.939,
+obliquity_degrees_distribution,"failed: (0,1] deg",1121,0.877,0.895,
+obliquity_degrees_distribution,"failed: (1,5] deg",1229,0.962,0.981,
+obliquity_degrees_distribution,"failed: (5,15] deg",1550,1.213,1.238,
+obliquity_degrees_distribution,"failed: (15,30] deg",668,0.523,0.533,
+obliquity_degrees_distribution,failed: >30 deg,203,0.159,0.162,
+status_by_instanceCount,fail: instanceCount 2-3,281,0.22,0.224,
+status_by_instanceCount,fail: instanceCount 4-10,763,0.597,0.609,
+status_by_instanceCount,fail: instanceCount >10,26190,20.493,20.915,
+status_by_instanceCount,indeterminate: instanceCount 1,742,0.581,0.593,
+status_by_instanceCount,indeterminate: instanceCount >10,1,0.001,0.001,
+status_by_instanceCount,pass: instanceCount 2-3,444,0.347,0.355,
+status_by_instanceCount,pass: instanceCount 4-10,1132,0.886,0.904,
+status_by_instanceCount,pass: instanceCount >10,95666,74.857,76.399,

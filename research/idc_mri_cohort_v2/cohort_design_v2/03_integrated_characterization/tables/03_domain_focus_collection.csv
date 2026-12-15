@@ -1,0 +1,162 @@
+domain,focus,collection_id,n_series,n_studies,n_patient_ids,n_collections,n_series_conventional_regular,n_patient_ids_conventional_regular,reported_focus
+abdomen,none named,tcga_lihc,845,69,39,1,501,38,liver
+abdomen,none named,tcga_kirc,594,52,46,1,343,43,kidney
+abdomen,none named,eay131,457,43,43,1,82,23,
+abdomen,none named,cmb_crc,312,19,11,1,203,11,
+abdomen,none named,cptac_pda,256,12,12,1,153,12,
+abdomen,none named,tcga_kirp,178,16,13,1,118,12,kidney
+abdomen,kidney,tcga_kirc,142,18,17,1,66,13,kidney
+abdomen,none named,cptac_ccrcc,137,11,10,1,100,10,
+abdomen,none named,cmb_lca,136,8,6,1,96,6,
+abdomen,liver,eay131,78,12,12,1,4,2,liver
+abdomen,pancreas,cptac_pda,59,6,6,1,33,6,pancreas
+abdomen,liver,tcga_lihc,54,8,6,1,37,4,liver
+abdomen,biliary,cptac_pda,47,9,9,1,8,3,pancreas
+abdomen,none named,varepop_apollo,42,2,2,1,24,2,
+abdomen,liver,cmb_brca,41,3,1,1,31,1,liver
+abdomen,none named,cmb_brca,41,2,2,1,28,2,
+abdomen,kidney,cptac_ccrcc,39,5,5,1,25,5,kidney
+abdomen,liver,cptac_ccrcc,33,1,1,1,18,1,
+abdomen,none named,covid_19_ny_sbu,32,3,3,1,15,3,
+abdomen,none named,tcga_kich,31,2,2,1,18,2,kidney
+abdomen,none named,tcga_prad,29,7,7,1,22,7,prostate
+abdomen,biliary,eay131,24,10,10,1,10,2,
+abdomen,biliary,cmb_lca,22,6,4,1,0,0,
+abdomen,none named,cptac_ucec,21,2,2,1,16,2,
+abdomen,liver; biliary; pancreas,cptac_ccrcc,19,1,1,1,12,1,liver
+abdomen,none named,tcga_ucec,19,2,2,1,12,2,
+abdomen,biliary,cmb_crc,16,7,6,1,0,0,
+abdomen,biliary,covid_19_ny_sbu,16,3,3,1,4,1,
+abdomen,kidney,tcga_kirp,14,1,1,1,7,1,kidney
+abdomen,none named,cmb_gec,14,1,1,1,8,1,
+abdomen,none named,tcga_blca,14,2,2,1,10,2,bladder
+abdomen,liver,cmb_crc,13,1,1,1,6,1,liver
+abdomen,liver,tcga_ucec,13,1,1,1,2,1,uterus_cervix_ovary
+abdomen,liver,tcga_kirc,10,4,4,1,6,2,kidney
+abdomen,liver; pancreas,eay131,10,4,4,1,1,1,
+abdomen,kidney,tcga_kich,9,1,1,1,7,1,kidney
+abdomen,liver; kidney,tcga_kirc,9,1,1,1,8,1,kidney
+abdomen,biliary,tcga_kirc,8,5,5,1,0,0,kidney
+abdomen,biliary,cmb_brca,6,5,2,1,0,0,brain; liver
+abdomen,biliary,tcga_lihc,6,4,4,1,0,0,liver
+abdomen,liver; kidney,eay131,6,2,2,1,0,0,
+abdomen,biliary,tcga_ov,5,1,1,1,0,0,uterus_cervix_ovary
+abdomen,kidney,eay131,5,4,4,1,1,1,
+abdomen,biliary,cptac_ccrcc,4,1,1,1,0,0,liver
+abdomen,liver,pseudo_phi_dicom_data,4,2,2,1,4,2,kidney
+abdomen,kidney,tcga_blca,3,3,3,1,2,2,bladder
+abdomen,liver,tcga_kirp,3,2,2,1,3,2,kidney
+abdomen,biliary,tcga_kirp,2,1,1,1,0,0,
+abdomen,kidney,pseudo_phi_dicom_data,2,2,2,1,0,0,kidney
+abdomen,liver; biliary,cmb_crc,2,2,1,1,0,0,
+abdomen,liver; kidney,pseudo_phi_dicom_data,2,2,2,1,2,2,kidney
+abdomen,liver; pancreas,cptac_pda,2,2,2,1,2,2,
+abdomen,pancreas,eay131,2,2,2,1,0,0,
+abdomen,kidney,tcga_lihc,1,1,1,1,0,0,liver
+abdomen,liver,cmb_lca,1,1,1,1,1,1,liver
+abdomen,liver,cptac_pda,1,1,1,1,0,0,
+abdomen,liver; kidney,tcga_ucec,1,1,1,1,0,0,
+abdomen,pancreas,tcga_kirc,1,1,1,1,0,0,kidney
+chest,none named,qin_sarcoma,96,2,1,1,96,1,
+chest,none named,eay131,6,1,1,1,0,0,
+chest,brachial_plexus,eay131,3,1,1,1,1,1,
+chest,none named,soft_tissue_sarcoma,2,1,1,1,2,1,
+chest,none named,ea1141,1,1,1,1,1,1,
+"pelvis, non-prostate",none named,cptac_ucec,1012,36,36,1,665,36,
+"pelvis, non-prostate",none named,cc_tumor_heterogeneity,523,100,23,1,322,23,
+"pelvis, non-prostate",none named,tcga_cesc,488,57,54,1,345,54,uterus_cervix_ovary
+"pelvis, non-prostate",none named,tcga_blca,210,18,16,1,114,16,bladder
+"pelvis, non-prostate",none named,eay131,200,25,24,1,50,9,
+"pelvis, non-prostate",none named,cmb_crc,85,6,4,1,71,4,
+"pelvis, non-prostate",none named,tcga_ucec,63,7,7,1,45,7,uterus_cervix_ovary
+"pelvis, non-prostate",none named,tcga_kirc,39,10,7,1,28,6,kidney
+"pelvis, non-prostate",none named,cptac_sar,38,3,3,1,27,3,
+"pelvis, non-prostate",bladder,tcga_blca,36,4,4,1,29,4,bladder
+"pelvis, non-prostate",none named,tcga_kirp,25,1,1,1,20,1,kidney
+"pelvis, non-prostate",rectum_anus,cmb_crc,20,2,2,1,14,2,
+"pelvis, non-prostate",none named,cptac_ccrcc,17,2,1,1,12,1,
+"pelvis, non-prostate",hip,cmb_mml,13,2,2,1,11,2,hip
+"pelvis, non-prostate",none named,cmb_ov,11,1,1,1,9,1,
+"pelvis, non-prostate",none named,cmb_pca,11,1,1,1,11,1,
+"pelvis, non-prostate",hip,cmb_lca,10,1,1,1,9,1,hip
+"pelvis, non-prostate",hip,soft_tissue_sarcoma,10,5,5,1,8,4,
+"pelvis, non-prostate",none named,cmb_brca,9,1,1,1,9,1,
+"pelvis, non-prostate",rectum_anus,eay131,9,4,4,1,1,1,
+"pelvis, non-prostate",none named,soft_tissue_sarcoma,8,4,4,1,8,4,
+"pelvis, non-prostate",none named,cmb_mml,7,1,1,1,7,1,
+"pelvis, non-prostate",hip,varepop_apollo,6,1,1,1,4,1,
+"pelvis, non-prostate",liver,tcga_kirc,6,1,1,1,4,1,kidney
+"pelvis, non-prostate",uterus_cervix_ovary,tcga_ucec,6,1,1,1,6,1,uterus_cervix_ovary
+"pelvis, non-prostate",bladder,cptac_ccrcc,5,1,1,1,5,1,
+"pelvis, non-prostate",hip,eay131,4,1,1,1,0,0,
+"pelvis, non-prostate",liver,pseudo_phi_dicom_data,4,2,2,1,4,2,kidney
+"pelvis, non-prostate",none named,cmb_lca,4,1,1,1,2,1,
+"pelvis, non-prostate",none named,tcga_lihc,3,1,1,1,3,1,liver
+"pelvis, non-prostate",hip; thigh,soft_tissue_sarcoma,2,1,1,1,2,1,
+"pelvis, non-prostate",none named,varepop_apollo,2,1,1,1,2,1,
+"pelvis, non-prostate",uterus_cervix_ovary,cptac_ucec,2,1,1,1,2,1,
+"pelvis, prostate focus",prostate,prostatex,18321,349,346,1,16780,346,prostate
+"pelvis, prostate focus",prostate,prostate_mri_us_biopsy,3056,1037,842,1,1017,835,prostate; thoracic_spine
+"pelvis, prostate focus",prostate,prostate_diagnosis,368,92,92,1,277,92,prostate
+"pelvis, prostate focus",prostate,prostate_fused_mri_pathology,324,28,28,1,178,28,prostate
+"pelvis, prostate focus",prostate,prostate_mri,182,26,26,1,104,26,prostate
+"pelvis, prostate focus",prostate,qin_prostate_repeatability,145,29,15,1,29,15,prostate
+"pelvis, prostate focus",prostate,prostate_3t,64,64,64,1,64,64,prostate
+"pelvis, prostate focus",prostate,cmb_pca,45,4,4,1,28,4,prostate
+"pelvis, prostate focus",prostate,tcga_prad,16,1,1,1,12,1,prostate
+"pelvis, prostate focus",prostate,cmb_lca,7,1,1,1,3,1,
+"pelvis, prostate focus",prostate; rectum_anus,qin_prostate_repeatability,5,1,1,1,1,1,prostate
+"pelvis, prostate focus",prostate,pseudo_phi_dicom_data,2,2,2,1,2,2,
+"pelvis, prostate focus",prostate; bladder,prostate_mri_us_biopsy,1,1,1,1,1,1,
+"pelvis, prostate only reported",none named,tcga_prad,129,9,9,1,74,9,prostate
+spine,thoracic_spine,cmb_mml,142,21,11,1,108,11,brain; cervical_spine; thoracic_spine
+spine,lumbar_spine,cmb_mml,135,22,15,1,82,14,cervical_spine; lumbar_spine; thoracic_spine
+spine,cervical_spine,cmb_mml,79,14,7,1,71,6,cervical_spine
+spine,lumbar_spine,cmb_lca,50,6,5,1,37,5,lumbar_spine
+spine,cervical_spine,cmb_brca,40,8,4,1,32,4,cervical_spine
+spine,cervical_spine; thoracic_spine,cmb_mml,34,6,3,1,26,3,cervical_spine
+spine,lumbar_spine,cmb_pca,31,3,3,1,20,3,lumbar_spine; thoracic_spine; lumbar_spine
+spine,lumbar_spine,varepop_apollo,27,3,3,1,20,3,lumbar_spine
+spine,cervical_spine; lumbar_spine,cmb_mml,26,4,1,1,16,1,cervical_spine
+spine,lumbar_spine,cmb_brca,23,3,3,1,16,3,cervical_spine; lumbar_spine
+spine,thoracic_spine,eay131,19,6,6,1,2,2,thoracic_spine
+spine,thoracic_spine,cmb_brca,16,2,2,1,13,2,cervical_spine
+spine,cervical_spine,cmb_crc,14,3,2,1,13,2,cervical_spine
+spine,thoracic_spine,cmb_pca,14,1,1,1,8,1,thoracic_spine; lumbar_spine
+spine,thoracic_spine,cmb_lca,11,2,2,1,9,1,lumbar_spine; thoracic_spine
+spine,thoracic_spine; lumbar_spine,cmb_lca,11,2,2,1,8,2,lumbar_spine
+spine,cervical_spine,eay131,7,1,1,1,1,1,
+spine,cervical_spine,varepop_apollo,7,2,1,1,5,1,
+spine,lumbar_spine,cmb_crc,7,1,1,1,5,1,lumbar_spine
+spine,thoracic_spine,tcga_sarc,7,1,1,1,5,1,thoracic_spine
+spine,cervical_spine; thoracic_spine,cmb_crc,6,1,1,1,5,1,thoracic_spine
+spine,lumbar_spine,cptac_luad,6,1,1,1,5,1,lumbar_spine; sacrum
+spine,none named,cmb_brca,6,1,1,1,3,1,
+spine,none named,eay131,6,1,1,1,0,0,
+spine,thoracic_spine; lumbar_spine,cmb_mml,6,1,1,1,5,1,thoracic_spine
+spine,thoracic_spine; lumbar_spine,cmb_crc,5,1,1,1,5,1,lumbar_spine
+spine,lumbar_spine,eay131,4,3,3,1,1,1,lumbar_spine
+spine,thoracic_spine; lumbar_spine,varepop_apollo,4,1,1,1,4,1,lumbar_spine
+spine,cervical_spine; lumbar_spine,cmb_crc,3,1,1,1,3,1,lumbar_spine
+spine,thoracic_spine,varepop_apollo,3,2,1,1,3,1,lumbar_spine
+spine,cervical_spine,tcga_sarc,2,1,1,1,1,1,thoracic_spine
+spine,lumbar_spine,soft_tissue_sarcoma,2,1,1,1,2,1,
+spine,lumbar_spine,tcga_sarc,2,1,1,1,1,1,thoracic_spine
+spine,none named,cmb_mml,2,1,1,1,2,1,
+spine,thoracic_spine,cmb_crc,2,1,1,1,0,0,lumbar_spine
+spine,cervical_spine,cmb_lca,1,1,1,1,0,0,lumbar_spine
+"unresolved, abdomen/pelvis/chest candidate",none named,tcga_kirc,111,6,6,1,61,6,kidney
+"unresolved, abdomen/pelvis/chest candidate",none named,eay131,100,9,9,1,3,3,
+"unresolved, abdomen/pelvis/chest candidate",none named,cmb_brca,33,2,2,1,20,2,brain
+"unresolved, abdomen/pelvis/chest candidate",none named,tcga_read,27,1,1,1,24,1,rectum_anus
+"unresolved, abdomen/pelvis/chest candidate",none named,tcga_blca,24,2,2,1,12,2,bladder
+"unresolved, abdomen/pelvis/chest candidate",none named,cptac_ucec,21,6,6,1,21,6,
+"unresolved, abdomen/pelvis/chest candidate",none named,tcga_ov,18,1,1,1,12,1,uterus_cervix_ovary
+"unresolved, abdomen/pelvis/chest candidate",none named,cmb_mml,17,2,2,1,15,2,thoracic_spine
+"unresolved, abdomen/pelvis/chest candidate",none named,tcga_kirp,16,1,1,1,13,1,
+"unresolved, abdomen/pelvis/chest candidate",none named,tcga_lihc,1,1,1,1,0,0,liver
+"unresolved, no region evidence",none named,eay131,80,8,5,1,28,5,
+"unresolved, no region evidence",none named,acrin_nsclc_fdg_pet,26,2,1,1,10,1,
+"unresolved, no region evidence",none named,tcga_kirp,22,2,2,1,21,2,
+"unresolved, no region evidence",none named,cptac_sar,16,1,1,1,13,1,
+"unresolved, no region evidence",none named,cmb_mml,14,1,1,1,8,1,

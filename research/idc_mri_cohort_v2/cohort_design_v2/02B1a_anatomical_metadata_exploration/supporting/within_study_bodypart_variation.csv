@@ -1,0 +1,13 @@
+BodyPartExamined_values_in_study,collection_id,n_studies,n_series
+CHEST | EXTREMITY,ea1141,22,492
+ABDOMEN | PELVIS,cptac_ucec,6,172
+PELVIS | PROSTATE,cmb_pca,3,33
+HEAD | SPINE,cmb_brca,2,21
+CSPINE | SHOULDER | SPINE | TSPINE,cmb_mml,2,16
+ABDOMEN | LIVER,cmb_lca,1,29
+BREAST | CHEST,cmb_brca,1,15
+CSPINE | TSPINE,cmb_mml,1,11
+CSPINE | LSPINE,cmb_crc,1,9
+CSPINE | SHOULDER | SPINE | TSPINE,cmb_crc,1,9
+HEAD | LSPINE | SPINE,cmb_brca,1,8
+BRAIN | HEAD,cmb_lca,1,2

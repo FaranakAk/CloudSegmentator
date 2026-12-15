@@ -1,0 +1,15 @@
+inferred_regions,cases,same,detail_only,reviewer_fewer,reviewer_more,partial_overlap,different,reviewer_undetermined,reviewer_resolves,both_undetermined,disagreements,different_with_high_certainty
+unresolved,18,0,0,0,0,0,0,0,10,8,10,0
+abdomen; pelvis,3,0,0,1,0,0,0,2,0,0,3,0
+chest,5,3,0,0,0,0,0,2,0,0,2,0
+pelvis,25,24,0,0,0,0,0,1,0,0,1,0
+abdomen,24,23,0,0,0,0,1,0,0,0,1,0
+head,11,10,0,0,0,0,1,0,0,0,1,0
+lower_limb,11,10,0,0,1,0,0,0,0,0,1,0
+upper_limb,9,8,0,0,0,0,0,1,0,0,1,0
+breast,23,23,0,0,0,0,0,0,0,0,0,0
+spine,9,9,0,0,0,0,0,0,0,0,0,0
+pelvis; lower_limb,7,7,0,0,0,0,0,0,0,0,0,0
+head; neck,2,2,0,0,0,0,0,0,0,0,0,0
+limb_unspecified,2,2,0,0,0,0,0,0,0,0,0,0
+neck; chest,1,1,0,0,0,0,0,0,0,0,0,0

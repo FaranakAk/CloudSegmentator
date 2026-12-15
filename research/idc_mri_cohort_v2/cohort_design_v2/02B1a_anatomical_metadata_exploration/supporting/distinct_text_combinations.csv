@@ -1,0 +1,5 @@
+combination,n_distinct,n_series
+BodyPartExamined + StudyDescription,1336,127798
+collection + BodyPartExamined + StudyDescription,1407,127798
+BodyPartExamined + StudyDescription + SeriesDescription,15424,127798
+collection + all three fields,15525,127798

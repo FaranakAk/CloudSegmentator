@@ -1,0 +1,5 @@
+collection_group,n_collections,n_series,n_patients,n_geometry_record,n_pass,n_fail,n_indeterminate,n_no_record,n_fail_single_orientation,n_fail_orthogonal_orientation,n_fail_unique_slice_positions,n_fail_consistent_in_plane_row,n_fail_consistent_in_plane_col,n_fail_consistent_pixel_spacing,n_fail_consistent_image_dimensions,n_fail_uniform_slice_spacing,fail_pct_of_all_series,fail_pct_of_geometry_records,fail_pct_of_pass_plus_fail,share_of_all_failures_pct
+Breast,14,85583,4653,84119,62324,21134,661,1464,6712,0,16726,4140,3956,667,76,20390,24.69,25.12,25.32,77.6
+All remaining collections,58,42215,3611,41100,34918,6100,82,1115,2455,0,3645,786,762,179,122,5030,14.45,14.84,14.87,22.4
+All collections,72,127798,8264,125219,97242,27234,743,2579,9167,0,20371,4926,4718,846,198,25420,21.31,21.75,21.88,100.0
+Context: remaining collections excluding label 'Prostate',49,19474,2181,18359,13211,5067,81,1115,2078,0,2811,732,711,179,119,4127,26.02,27.6,27.72,18.61

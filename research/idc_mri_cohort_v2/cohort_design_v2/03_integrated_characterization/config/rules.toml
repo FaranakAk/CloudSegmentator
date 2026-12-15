@@ -1,0 +1,83 @@
+# Text rules are applied to SeriesDescription (lower case, "_" and "^" replaced by blanks, blanks collapsed).
+# Sequence-name rules are applied to SequenceName (lower case). Patterns are Python regular expressions.
+version = "1.0"
+
+[plane]
+# angle between slice normal and nearest patient axis (IDC obliquity_degrees)
+near_axis_max_deg = 20.0        # above this a series is called oblique; nearest axis is kept in its own column
+axial    = '\b(ax|axi|axial|axl|tra|trans|transversal|transverse|tr|tra\d|axials)\b|^a t[12]|\bax(?=t\d|fs|lava|vibe)|axial'
+coronal  = '\b(cor|coronal|coro|c t[12] 3mm)\b|coronal|\bcor(?=t\d|fs|lava|vibe)'
+sagittal = '\b(sag|sagittal|s t[12] 3mm)\b|sagittal|\bsag(?=t\d|fs|lava|vibe)'
+
+[object]   # first match wins, in this order
+localizer   = '\b(loc|locs|localizer|localiser|locator|scout|survey|surveys|plane loc|topogram|aahscout)\b|localizer|3 ?-?\+?(plane|pln|axis)|\b3 ?p\b|3plane|\b3 ?-?pl\b|\bscano|aascout|posdisp|podisp|localizador|/?scou$'
+calibration = '\b(calib|calibration|calibrazione|asset cal|cal)\b|calib|ref(erence)? scan|coil ?survey|^shim|b1 ?map|asset scan|^ref scan'
+timing      = 'test ?bolus|timing|bolus ?tra[ck]|care ?bolus|smart ?prep|2d ?bolus|bolustrak|testbolus|test dos|fluoro|bolus ?run|test ?inj'
+capture     = 'screen ?save|screen ?shot|screen ?capture|\breport\b|key ?image|\bsnap ?shot\b|processed images|results?\b.*(summary|table)|graph'
+parametric  = '\b(d?d?adc|eadc|ddadc|dadc|average dc|fractional an\w*|r2\*?|fa map|perf map|ttp|pei|ktrans|wash ?in|wash ?out|ve|kep|iaugc|auc|rbv|rcbv|mtt|t1 ?map|t2 ?map|r2star|t2star map|wave|elastogram|stiffness|conf(idence)? map|relcbf|colfa|fat ?frac(tion)?|ff)\b|apparent.?diffusion|adc|exponential|\bt2\*? ?map|diff.* exp$|parametric|^r2\*|summary series'
+subtraction = '\b(sub|subs|subtr|subtract|subtracted|subtraction|subtractions|subtraktion)\b|post contrast - t1w pre|^\(?\(?\d+\)?-\(?\d+\)|\bsub\d|\)-\(|minus'
+projection  = '\b(mip|mips|pjn|minip|proj|projection|projections|thk mip|radial mip|pjns|vrt|volume render\w*|3d rec\w*)\b|\bmip|collapse'
+reformat    = '\b(mpr|mprs|reformat|reformats|reformatted|reform|curved|rfmt|reconstruct\w*)\b|\bmpr|reformat'
+realtime    = 'real ?time|\bcine\b|movie'
+
+[dixon]
+named       = 'dixon|\bdix\b|ideal|lava[- ]?flex|flex|\bwfs\b|\bwfi\b|medal|water ?:|fat ?:|(?<!t1)(?<!t2)(?<!pd)(?<!rho) (w|in|opp)$|inphase ?:|outphase ?:|\bfatfrac|quant'
+in_opposed  = '(\bin ?(/|-|\+|&|and|_)? ?(out|opp|op)\b)|(\bout ?(/|-|\+|&|and)? ?(of)? ?(phase)? ?(/|-|\+|&|and)? ?in\b)|\b(ip|i/p) ?(/|-|\+|&|and)? ?(op|oop|o/p)\b|\bop ?(/|-) ?ip\b|\bin ?(/|-)? ?(opp|opposed|out)|opp ?(/|-)? ?in\b|dual ?-?(echo|fspgr|ffe|grad)|\bde (fspgr|spgr|gre|bh|t1)|ipop|\bin and out|out and in|in-opp|in/op'
+in_phase    = '\b(in|ip|inphase|in-phase|in phase|inph|i/p)\b|in.?phase'
+opposed     = '\b(opp|oop|op|out|opposed|outphase|out-phase|o/p)\b|out.?(of.?)?phase|opp(osed)?.?phase'
+water       = '\b(w|water|water only|wat)\b|^water|mdixon.?w\b|water'
+fat         = '\b(fat only|fat image)\b|^fat\b|dixon fat|(dix\w*|flex|vibe|bh 320)[ -](?:.* )?f\b|mdixon.?f\b|fat only|dix\w* f\b|[ -]f$'
+
+[diffusion]
+text = '\b(dwi|dwibs\w*|dti|diff|diffusion|difusao|[a-z]?difusao|trace|tracew|ep2d diff\w*|b ?-?= ?\d+|b-?zero|b0|b[- ]?\d{2,4})\b|b.?value|diffusi|difus|\bdw\b|dwi|tracew|ep2d'
+seqname = 'ep_b\d|^\*?ep2?d?_?b|epi\d*\+|dwi'
+
+[special]
+mrcp = 'mrcp|cholang|\bmrcp\b|thick ?sl|thickslab'
+mra  = '\b(mra|angio|tricks|twist|tof|cemra|inhance|venogram|mrv|renal art\w*|fl3d_ce)\b|angio'
+mre  = '\bmre\b|elasto'
+flow = '\b(phase contrast|pc|flow|venc|flow sensitive)\b'
+
+[weighting]
+t1 = 't1|\b(fspgr|spgr|lava\w*|vibe\w*|thrive\w*|flash\w*|fame|fgre|grass|fl[23]d\w*|efgre3d|e-?thrive|mprage|quick ?3d|dynamic|dyn|dce)\b|lava|vibe|spgr|thrive|\bfame\b|tfl\b'
+t2star = 't2 ?\*|t2 ?star|\bmerge\b|medic|swi|swan|gre t2'
+t2 = '(?<![a-z])t2(?! ?\*| ?star)|\b(haste|ssfse|ss fse|frfse\w*|ssh|sssh|stir|tirm|tse stir|mrcp|space|blade|fse-xl|resp gate 3d mrcp|spair haste)\b|haste|ssfse|frfse|stir|/hast\b|flair'
+pd = '\b(pd|proton|pdw|rho)\b'
+bssfp = '\b(trufi\w*|fiesta\w*|true ?fisp|bffe|b-ffe|ssfp|balanced|fisp|steady state|btfe|b-tfe|tfi2d\w*)\b|fiesta|trufi|btfe|b-?ffe'
+
+[family_text]
+bssfp  = '\b(trufi\w*|fiesta\w*|true ?fisp|bffe|b-ffe|ssfp|steady state|btfe|b-tfe|tfi2d\w*)\b|fiesta|trufi|btfe|b-?ffe'
+ssfse  = 'haste|ssfse|ss fse|single ?shot|\b(ssh|sssh|sshtse|fase\w*|ss)\b|sst2'
+tse    = '\b(tse\w*|fse\w*|frfse\w*|turbo ?se|rare|blade|propeller|space|cube|fast se|stir|tirm)\b|tse|fse'
+se     = '\b(se|spin ?echo|se2d\w*)\b'
+gre    = '\b(gre|spgr|fspgr|flash\w*|vibe\w*|lava\w*|thrive\w*|fame|fl[23]d\w*|ffe|fgre|grass|medal|tfe|tfl|efgre3d|dix|mdixon\w*|quick ?3d|fast gre|tricks|twist|mprage)\b|spgr|vibe|lava|flash|thrive|mdixon|\bfl[23]d'
+[family_seqname]
+bssfp = 'tfi\d|fisp|fiesta|trufi|btfe'
+ssfse = '^\*?h[ir]?\d|^\*?hr\d|^\*?hir|fase|ssfse'
+tse   = 'tse|^\*?tir|tirm|spc|^fse|^\*?ts[ei]'
+epi   = '^\*?ep|epi'
+gre   = '^\*?f?l[23]?d|^\*?tfl|^fl|ffe|^fe|efgre|^f[23]d|spgr|qtfl|^\*?fl'
+se    = '^\*?se\d|^\*?se2d|^se\b|msse'
+
+[fatsat]
+yes = '\b(fs|fatsat|fat ?sat\w*|spair|spir|spectral|fsat|we|chemsat|fat ?supp?\w*|stir\w*|tirm|qfs|special|sat ?fat|dwi|wats|fs bh|proset)\b|fat ?[/-]? ?sat|stir|t[12]w?fs|spair|\bfs(?!e)|fs\b|lava|thrive|vibrant|supressao'
+no  = '\b(no ?fs|non ?fs|w/?o ?fs|without fat ?sat|nfs|no fat ?sat|non ?fat ?sat)\b'
+
+[contrast]
+post = '\b(post|pos|cm|gd|gad|gado|c\+|\+c|\+ ?c|ce|contrast|with c|art|arterial|ven|venous|portal|pv|delay|delayed|del|equil\w*|late|hbp|hepatobiliary|nephro\w*|excretory|eovist|primovist|postcontrast|post-?gad|dce|enhanced|km|z? ?kontrast\w*|apos|early|\d+ ?(sec|min) ?(post|delay|del)?)\b|c\+|\+c\b|post|\bph\d\b|arter|portal|delay|enhancement|\d+ ?min\b|contrast'
+pre  = '\b(pre|c-|precontrast|pre-?gad|pre-?contrast|without|w/?o|non ?-?contrast|unenhanced|native|nativ|noncon|sem|antes|before|mask|baseline)\b|^pre|\bpre[- ]|c- '
+dynamic = '\b(dyn\w*|dynamic\w*|multi ?phase\w*|multiphase|mph|bh-mph|dce\w*|perf\w*|twist|tricks|\d+ ?measures?|pre-post|pre/post|(?<![\d])[2-9] ?ph(ases?)?|\d+dyn|\d+post)\b|dynamic|multi-?phase|dce|pre/\d'
+tag_negative = '^\s*(none|no|n|0|no gd.*|without.*|w/?o.*|non.?contrast.*|no contrast.*|unenhanced|negative|nil|-)\s*$'
+
+[field_strength]
+# raw value -> nominal tesla. 15000 read as gauss
+gauss_values = [15000.0]
+nominal = [0.36, 0.5, 1.0, 1.5, 3.0, 7.0]
+tolerance = 0.08
+
+[manufacturer]
+GE      = '^ge\b|general electric|signa|discovery mr|optima|genesis'
+Siemens = 'siemens|magnetom|avanto|symphony|espree|aera|skyra|verio|trio|sonata|prisma|vida|sola|altea|essenza|biograph|harmony'
+Philips = 'philips|achieva|ingenia|intera|panorama|gyroscan|multiva'
+Toshiba_Canon = 'toshiba|canon|titan|vantage|mrt200|excelart'
+Hitachi = 'hitachi|airis|oasis|echelon'

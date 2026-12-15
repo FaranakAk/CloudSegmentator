@@ -1,0 +1,13 @@
+sampling_row,provenance,patients,volumes,collections
+abdomen T1 coronal,other_collection,3,3,2
+abdomen T1 coronal,ts_source_collection,3,3,3
+abdomen T2 coronal,other_collection,3,3,2
+abdomen T2 coronal,ts_source_collection,3,3,2
+abdomen pair axial,other_collection,5,10,5
+abdomen pair axial,ts_source_collection,5,10,5
+pelvis T1 sagittal,other_collection,3,3,3
+pelvis T1 sagittal,ts_source_collection,3,3,3
+pelvis T2 sagittal,other_collection,3,3,3
+pelvis T2 sagittal,ts_source_collection,3,3,2
+pelvis pair axial,other_collection,5,10,3
+pelvis pair axial,ts_source_collection,5,10,4

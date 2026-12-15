@@ -1,0 +1,20 @@
+quantity,A,B,C
+name,Single series per patient,Same-study T1/T2 pairs,Hybrid
+patients,48,32,44
+volumes,48,64,64
+same_study_pairs,0,32,20
+axial_volumes,24,40,40
+non_axial_volumes,24,24,24
+from_other_collections,24,15,22
+eligible_patients,355,270,329
+inference_runs_four_models,192,256,256
+minimum_feasible_cap,3,2,3
+cap,5,5,5
+draws,5000,5000,5000
+draws_below_quota,0,0,0
+collections_median,23.0,22.0,22.0
+collections_min,23.0,21.0,22.0
+other_collections_median,10.0,10.0,10.0
+largest_contribution_median,3.0,3.0,4.0
+eay131_median,3.0,2.0,3.0
+eay131_max,5.0,2.0,4.0

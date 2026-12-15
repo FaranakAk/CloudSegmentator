@@ -1,0 +1,9 @@
+population,n_series,n_patient_ids,n_collections,largest_collection,pct_series_largest,patient_ids_largest,constant_tag_only,rest_on_sarcoma_rule,mixed_study_caution
+abdomen,3917,246,19,tcga_lihc,23.2,40,153,0,129
+"pelvis, no inferred prostate focus, not a prostate_* collection",3055,216,21,cptac_ucec,33.2,36,15,0,172
+"same, without reported prostate tag",2926,207,20,cptac_ucec,34.7,36,15,0,88
+neck,17,2,2,cmb_lca,82.4,1,0,0,0
+chest,108,5,4,qin_sarcoma,88.9,1,0,96,0
+upper_limb,303,10,6,qin_sarcoma,78.2,2,0,237,0
+lower_limb,1777,65,9,qin_sarcoma,87.1,10,0,1208,1
+spine,760,54,10,cmb_mml,55.8,22,0,0,0

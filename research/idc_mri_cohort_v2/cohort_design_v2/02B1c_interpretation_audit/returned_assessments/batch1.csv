@@ -1,0 +1,31 @@
+case_id,status,regions,possible_regions,multi_region_type,imaging_focus,main_information,fields_contradict,certainty,comment
+CASE-001,determined,abdomen,pelvis,none,,series_description,yes,medium,ABD denotes abdomen in the localizer name; the parent exam names pelvis.
+CASE-002,determined,pelvis,,none,prostate,combination,no,high,Prostate tag and pelvic exam agree with documented dedicated prostate MRI.
+CASE-003,determined,lower_limb,,none,,body_part_tag,no,medium,LOWERLIMB identifies the region; the series does not specify a joint or segment.
+CASE-004,determined,lower_limb,,none,knee,study_description,no,high,LT KNEE means left knee and refines the nonspecific extremity tag.
+CASE-005,determined,pelvis,,none,bladder,body_part_tag,no,medium,Bladder tag identifies a pelvic organ; neither description is available.
+CASE-006,determined,breast,,none,,combination,yes,high,Bilateral breast exam and dedicated screening protocol outweigh the chest tag.
+CASE-007,determined,pelvis,,none,,combination,no,high,Pelvis tag and exam agree; the series provides no more specific anatomical target.
+CASE-008,determined,abdomen,pelvis,none,,series_description,yes,medium,ABD denotes abdomen in the repeated axial series despite the pelvic exam name.
+CASE-009,determined,pelvis,,none,prostate,combination,no,high,Prostate tag and prostate exam agree with documented dedicated prostate MRI.
+CASE-010,determined,spine,,none,thoracic_spine,study_description,no,high,TSpine means thoracic spine and refines the broader thoracolumbar spine tag.
+CASE-011,determined,upper_limb,,none,shoulder,study_description,no,high,French Gauche Epaule denotes left shoulder and specifies the extremity.
+CASE-012,determined,spine,,none,cervical_spine,combination,no,high,CSPINE means cervical spine and agrees with the explicit cervical spine exam.
+CASE-013,determined,pelvis; lower_limb,,spanning_structure,hip,study_description,no,high,The dedicated hips exam identifies a junctional structure consistent with the pelvic tag.
+CASE-014,not_determinable,,breast; chest,none,,combination,yes,low,Breast tag conflicts with chest exam; the series and collection do not resolve dedicated breast versus general thoracic imaging.
+CASE-015,determined,spine,,none,thoracic_spine,series_description,yes,high,Series explicitly names lower thoracic spine despite CSpine meaning cervical spine in the exam name.
+CASE-016,determined,head,,none,inner_ear_iac,combination,no,high,Documented vestibular schwannoma MRI and the high-resolution T2 series support internal auditory canal targeting.
+CASE-017,determined,abdomen,pelvis,none,,study_description,no,medium,ABD means abdomen; the exam narrows the combined abdomen and pelvis tag.
+CASE-018,determined,breast,,none,,body_part_tag,no,medium,Breast tag identifies the likely region; the derived series name does not specify anatomy.
+CASE-019,determined,lower_limb,pelvis,none,lower_leg,combination,yes,medium,Calf tag and documented calf tumor sites favor lower leg over the conflicting hip protocol name.
+CASE-020,determined,spine,,none,cervical_spine,study_description,no,high,C SPINE denotes cervical spine; the series name supplies no conflicting anatomical target.
+CASE-021,determined,abdomen,,none,biliary,study_description,no,high,Cholangiografia means cholangiography and identifies biliary imaging consistent with the abdomen tag.
+CASE-022,determined,breast,,none,,collection_context,no,high,The named ISPY2 protocol is documented as dedicated breast MRI.
+CASE-023,determined,breast,,none,,combination,no,high,Breast tag and bilateral breast exam agree with the documented breast MRI trial.
+CASE-024,determined,limb_unspecified,,none,,combination,no,medium,Extremity tag and sarcoma imaging context support limb imaging without identifying upper or lower limb.
+CASE-025,determined,upper_limb,,none,arm_hand,study_description,no,high,The exam explicitly names the left hand; the series does not contradict it.
+CASE-026,determined,abdomen,,none,liver,combination,no,high,Liver tag specifies an abdominal organ consistent with the abdominal exam.
+CASE-027,determined,pelvis; lower_limb,,spanning_structure,hip,study_description,no,medium,Hip protocol name specifies a junctional target compatible with the lower limb tag.
+CASE-028,determined,head,,none,inner_ear_iac,combination,no,high,Vestibular schwannoma imaging context and T2 FIESTA (steady-state sequence) support internal auditory canal targeting.
+CASE-029,determined,abdomen,,none,,combination,no,medium,Upper designation in the in-phase and out-of-phase series suggests an upper abdominal station within the combined exam.
+CASE-030,determined,pelvis,abdomen,none,,series_description,yes,medium,The series explicitly names pelvis despite the liver tag and abdominal exam.

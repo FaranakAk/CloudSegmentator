@@ -1,0 +1,639 @@
+{
+  "generated_at_utc": "2026-12-11T19:03:49.623196+00:00",
+  "models_root": "models",
+  "n_plans": 4,
+  "plans": [
+    {
+      "plans_json": "models/mrsegmentator/w120_base/base/plans.json",
+      "plans_json_sha256_current_identity": "cf5854736d759357cb7a88c7f3428f75e60bfa88ae7af0dcb7f22dbca8106fe3",
+      "dataset_json_sha256_current_identity": "019686402ce0335ca90acaa188b8e423585bafcb47fbea1e055635172023efee",
+      "dataset_name": "Dataset050_ukbb_inhouse_nako",
+      "plans_name": "nnUNetPlans",
+      "original_median_spacing_after_transp": [
+        3.0,
+        1.5,
+        1.5
+      ],
+      "transpose_forward": [
+        0,
+        1,
+        2
+      ],
+      "foreground_intensity_properties_per_channel": {
+        "0": {
+          "max": 14416.6142578125,
+          "mean": 71.91462871283315,
+          "median": 82.0,
+          "min": -2611.0,
+          "percentile_00_5": -962.0,
+          "percentile_99_5": 1058.0,
+          "std": 363.40285188479527
+        }
+      },
+      "configurations": {
+        "2d": {
+          "spacing": [
+            1.5,
+            1.5
+          ],
+          "patch_size": [
+            256,
+            320
+          ],
+          "median_image_size_in_voxels": [
+            242.0,
+            297.0
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 35,
+          "data_identifier": "nnUNetPlans_2d"
+        },
+        "3d_lowres": {
+          "spacing": [
+            1.7910784447935002,
+            1.7910784447935002,
+            1.7910784447935002
+          ],
+          "patch_size": [
+            96,
+            128,
+            160
+          ],
+          "median_image_size_in_voxels": [
+            147,
+            203,
+            249
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 2,
+          "data_identifier": "nnUNetPlans_3d_lowres"
+        },
+        "3d_fullres": {
+          "spacing": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "patch_size": [
+            96,
+            128,
+            160
+          ],
+          "median_image_size_in_voxels": [
+            176.0,
+            242.0,
+            297.0
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 2,
+          "data_identifier": "nnUNetPlans_3d_fullres"
+        },
+        "3d_cascade_fullres": {
+          "inherits_from": "3d_fullres"
+        },
+        "3d_fullres_bs4": {
+          "inherits_from": "3d_fullres",
+          "batch_size": 4
+        },
+        "3d_fullres_bs8": {
+          "inherits_from": "3d_fullres",
+          "batch_size": 8
+        }
+      },
+      "channel_names": {
+        "0": "MR"
+      },
+      "numTraining": 3749,
+      "file_ending": ".nii.gz",
+      "n_labels_including_background": 41,
+      "labels": {
+        "background": 0,
+        "spleen": 1,
+        "right_kidney": 2,
+        "left_kidney": 3,
+        "gallbladder": 4,
+        "liver": 5,
+        "stomach": 6,
+        "pancreas": 7,
+        "right_adrenal_gland": 8,
+        "left_adrenal_gland": 9,
+        "left_lung": 10,
+        "right_lung": 11,
+        "heart": 12,
+        "aorta": 13,
+        "inferior_vena_cava": 14,
+        "portal_vein_and_splenic_vein": 15,
+        "left_iliac_artery": 16,
+        "right_iliac_artery": 17,
+        "left_iliac_vena": 18,
+        "right_iliac_vena": 19,
+        "esophagus": 20,
+        "small_bowel": 21,
+        "duodenum": 22,
+        "colon": 23,
+        "urinary_bladder": 24,
+        "spine": 25,
+        "sacrum": 26,
+        "left_hip": 27,
+        "right_hip": 28,
+        "left_femur": 29,
+        "right_femur": 30,
+        "left_autochthonous_muscle": 31,
+        "right_autochthonous_muscle": 32,
+        "left_iliopsoas_muscle": 33,
+        "right_iliopsoas_muscle": 34,
+        "left_gluteus_maximus": 35,
+        "right_gluteus_maximus": 36,
+        "left_gluteus_medius": 37,
+        "right_gluteus_medius": 38,
+        "left_gluteus_minimus": 39,
+        "right_gluteus_minimus": 40
+      },
+      "other_dataset_json_keys": []
+    },
+    {
+      "plans_json": "models/totalsegmentator/c59be95b_v250/nnunet/results/Dataset850_TotalSegMRI_part1_organs_1088subj/nnUNetTrainer_2000epochs_NoMirroring__nnUNetPlans__3d_fullres/plans.json",
+      "plans_json_sha256_current_identity": "2f10bd794515dad704570e2eae5ea709ad9517f3af8f6b0426d0159fbe07a7a3",
+      "dataset_json_sha256_current_identity": "2cea5c15018ab5c6d622c9e65692c7bedeef06e91b959c3d2f79d4d20d80ace6",
+      "dataset_name": "Dataset850_TotalSegMRI_part1_organs_1088subj",
+      "plans_name": "nnUNetPlans",
+      "original_median_spacing_after_transp": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "transpose_forward": [
+        0,
+        1,
+        2
+      ],
+      "foreground_intensity_properties_per_channel": {
+        "0": {
+          "max": 9112.0,
+          "mean": 12.21951469106877,
+          "median": 62.0,
+          "min": -2685.0,
+          "percentile_00_5": -990.0,
+          "percentile_99_5": 1476.0,
+          "std": 471.4011356796335
+        }
+      },
+      "configurations": {
+        "2d": {
+          "spacing": [
+            1.5,
+            1.5
+          ],
+          "patch_size": [
+            192,
+            256
+          ],
+          "median_image_size_in_voxels": [
+            191.0,
+            232.0
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 61,
+          "data_identifier": "nnUNetPlans_2d"
+        },
+        "3d_fullres": {
+          "spacing": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "patch_size": [
+            112,
+            128,
+            160
+          ],
+          "median_image_size_in_voxels": [
+            170.0,
+            191.0,
+            232.0
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 2,
+          "data_identifier": "nnUNetPlans_3d_fullres"
+        }
+      },
+      "channel_names": {
+        "0": "MR"
+      },
+      "numTraining": 1088,
+      "file_ending": ".nii.gz",
+      "n_labels_including_background": 30,
+      "labels": {
+        "background": 0,
+        "spleen": 1,
+        "kidney_right": 2,
+        "kidney_left": 3,
+        "gallbladder": 4,
+        "liver": 5,
+        "stomach": 6,
+        "pancreas": 7,
+        "adrenal_gland_right": 8,
+        "adrenal_gland_left": 9,
+        "lung_left": 10,
+        "lung_right": 11,
+        "esophagus": 12,
+        "small_bowel": 13,
+        "duodenum": 14,
+        "colon": 15,
+        "urinary_bladder": 16,
+        "prostate": 17,
+        "sacrum": 18,
+        "vertebrae": 19,
+        "intervertebral_discs": 20,
+        "spinal_cord": 21,
+        "heart": 22,
+        "aorta": 23,
+        "inferior_vena_cava": 24,
+        "portal_vein_and_splenic_vein": 25,
+        "iliac_artery_left": 26,
+        "iliac_artery_right": 27,
+        "iliac_vena_left": 28,
+        "iliac_vena_right": 29
+      },
+      "other_dataset_json_keys": [
+        "description",
+        "licence",
+        "name",
+        "overwrite_image_reader_writer",
+        "reference",
+        "release"
+      ]
+    },
+    {
+      "plans_json": "models/totalsegmentator/c59be95b_v250/nnunet/results/Dataset851_TotalSegMRI_part2_muscles_1088subj/nnUNetTrainer_2000epochs_NoMirroring__nnUNetPlans__3d_fullres/plans.json",
+      "plans_json_sha256_current_identity": "a0997a711bb428ef7c0192a250462e17d6cfa9ea1a5e20a063e13e946447b663",
+      "dataset_json_sha256_current_identity": "ff9e0e19a366dc5e0b3812b367d0f1de6086ef6fcbb8d260d8867891c210cfd3",
+      "dataset_name": "Dataset851_TotalSegMRI_part2_muscles_1088subj",
+      "plans_name": "nnUNetPlans",
+      "original_median_spacing_after_transp": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "transpose_forward": [
+        0,
+        1,
+        2
+      ],
+      "foreground_intensity_properties_per_channel": {
+        "0": {
+          "max": 15758.0,
+          "mean": 191.97435296480725,
+          "median": 78.0,
+          "min": -8448.0,
+          "percentile_00_5": -122.0,
+          "percentile_99_5": 1789.0,
+          "std": 338.423364118919
+        }
+      },
+      "configurations": {
+        "2d": {
+          "spacing": [
+            1.5,
+            1.5
+          ],
+          "patch_size": [
+            192,
+            256
+          ],
+          "median_image_size_in_voxels": [
+            191.0,
+            232.0
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 62,
+          "data_identifier": "nnUNetPlans_2d"
+        },
+        "3d_fullres": {
+          "spacing": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "patch_size": [
+            112,
+            128,
+            160
+          ],
+          "median_image_size_in_voxels": [
+            170.0,
+            191.0,
+            232.0
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 2,
+          "data_identifier": "nnUNetPlans_3d_fullres"
+        }
+      },
+      "channel_names": {
+        "0": "MR"
+      },
+      "numTraining": 1088,
+      "file_ending": ".nii.gz",
+      "n_labels_including_background": 22,
+      "labels": {
+        "background": 0,
+        "humerus_left": 1,
+        "humerus_right": 2,
+        "scapula_left": 3,
+        "scapula_right": 4,
+        "clavicula_left": 5,
+        "clavicula_right": 6,
+        "femur_left": 7,
+        "femur_right": 8,
+        "hip_left": 9,
+        "hip_right": 10,
+        "gluteus_maximus_left": 11,
+        "gluteus_maximus_right": 12,
+        "gluteus_medius_left": 13,
+        "gluteus_medius_right": 14,
+        "gluteus_minimus_left": 15,
+        "gluteus_minimus_right": 16,
+        "autochthon_left": 17,
+        "autochthon_right": 18,
+        "iliopsoas_left": 19,
+        "iliopsoas_right": 20,
+        "brain": 21
+      },
+      "other_dataset_json_keys": [
+        "description",
+        "licence",
+        "name",
+        "overwrite_image_reader_writer",
+        "reference",
+        "release"
+      ]
+    },
+    {
+      "plans_json": "models/vibesegmentator/d72826e_id100/nnUNet_results/Dataset100/nnUNetTrainerNoMirroring__nnUNetPlannerResEncL__3d_fullres/plans.json",
+      "plans_json_sha256_current_identity": "207add7128958b9913989315cc203e8b2ac1b609fcea46370a49c17d8e96e8d8",
+      "dataset_json_sha256_current_identity": "9440c080bc0faddefe1a32eb33f44eed05851e17999d5d74941a4b15a3d72613",
+      "dataset_name": "Dataset100",
+      "plans_name": "nnUNetPlannerResEncL",
+      "original_median_spacing_after_transp": [
+        3.0,
+        1.40625,
+        1.40625
+      ],
+      "transpose_forward": [
+        0,
+        1,
+        2
+      ],
+      "foreground_intensity_properties_per_channel": {
+        "0": {
+          "max": 3002796.25,
+          "mean": 382.3897061737506,
+          "median": 21.0,
+          "min": -268800.6875,
+          "percentile_00_5": -955.0,
+          "percentile_99_5": 2261.0,
+          "std": 15410.324996783094
+        }
+      },
+      "configurations": {
+        "2d": {
+          "spacing": [
+            1.40625,
+            1.40625
+          ],
+          "patch_size": [
+            320,
+            320
+          ],
+          "median_image_size_in_voxels": [
+            258.0,
+            317.0
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 79,
+          "data_identifier": "nnUNetPlans_2d"
+        },
+        "3d_fullres": {
+          "spacing": [
+            3.0,
+            1.40625,
+            1.40625
+          ],
+          "patch_size": [
+            128,
+            160,
+            224
+          ],
+          "median_image_size_in_voxels": [
+            200.0,
+            258.0,
+            317.0
+          ],
+          "normalization_schemes": [
+            "ZScoreNormalization"
+          ],
+          "use_mask_for_norm": [
+            false
+          ],
+          "resampling_fn_data": "resample_data_or_seg_to_shape",
+          "resampling_fn_data_kwargs": {
+            "is_seg": false,
+            "order": 3,
+            "order_z": 0,
+            "force_separate_z": null
+          },
+          "batch_size": 2,
+          "data_identifier": "nnUNetPlans_3d_fullres"
+        }
+      },
+      "channel_names": {
+        "0": "any"
+      },
+      "numTraining": 8623,
+      "file_ending": ".nii.gz",
+      "n_labels_including_background": 74,
+      "labels": {
+        "spleen": 1,
+        "kidney_right": 2,
+        "kidney_left": 3,
+        "gallbladder": 4,
+        "liver": 5,
+        "stomach": 6,
+        "pancreas": 7,
+        "adrenal_gland_right": 8,
+        "adrenal_gland_left": 9,
+        "lung_upper_lobe_left": 10,
+        "lung_lower_lobe_left": 11,
+        "lung_upper_lobe_right": 12,
+        "lung_middle_lobe_right": 13,
+        "lung_lower_lobe_right": 14,
+        "esophagus": 15,
+        "trachea": 16,
+        "thyroid_gland": 17,
+        "intestine": 18,
+        "duodenum": 19,
+        "rib (ct only)": 20,
+        "urinary_bladder": 21,
+        "prostate": 22,
+        "sacrum": 23,
+        "heart": 24,
+        "aorta": 25,
+        "pulmonary_vein": 26,
+        "brachiocephalic_trunk": 27,
+        "subclavian_artery_right": 28,
+        "subclavian_artery_left": 29,
+        "common_carotid_artery_right": 30,
+        "common_carotid_artery_left": 31,
+        "brachiocephalic_vein_left": 32,
+        "brachiocephalic_vein_right": 33,
+        "atrial_appendage_left": 34,
+        "superior_vena_cava": 35,
+        "inferior_vena_cava": 36,
+        "portal_vein_and_splenic_vein": 37,
+        "iliac_artery_left": 38,
+        "iliac_artery_right": 39,
+        "iliac_vena_left": 40,
+        "iliac_vena_right": 41,
+        "humerus_left": 42,
+        "humerus_right": 43,
+        "scapula_left": 44,
+        "scapula_right": 45,
+        "clavicula_left": 46,
+        "clavicula_right": 47,
+        "femur_left": 48,
+        "femur_right": 49,
+        "hip_left": 50,
+        "hip_right": 51,
+        "spinal_cord": 52,
+        "gluteus_maximus_left": 53,
+        "gluteus_maximus_right": 54,
+        "gluteus_medius_left": 55,
+        "gluteus_medius_right": 56,
+        "gluteus_minimus_left": 57,
+        "gluteus_minimus_right": 58,
+        "autochthon_left": 59,
+        "autochthon_right": 60,
+        "iliopsoas_left": 61,
+        "iliopsoas_right": 62,
+        "sternum": 63,
+        "costal_cartilages": 64,
+        "subcutaneous_fat": 65,
+        "muscle_other": 66,
+        "inner_fat": 67,
+        "IVD": 68,
+        "vertebra_body": 69,
+        "vertebra_posterior_elements": 70,
+        "spinal_channel": 71,
+        "bone_other": 72,
+        "background": 0,
+        "ignore": 73
+      },
+      "other_dataset_json_keys": [
+        "dataset_release",
+        "licence",
+        "orientation",
+        "reference",
+        "regions_class_order",
+        "spacing",
+        "turn_on_mirroring"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+conflict,outcome,n_series,n_studies,n_patient_ids,n_collections,pct_of_series
+BodyPartExamined~StudyDescription:disjoint,"inferred, one or more fields overridden",1141,206,70,13,0.89
+BodyPartExamined~StudyDescription:nested,inferred,333,72,62,6,0.26
+BodyPartExamined~SeriesDescription:disjoint,"inferred, one or more fields overridden",128,47,44,14,0.1
+StudyDescription~SeriesDescription:disjoint,"inferred, one or more fields overridden",125,36,32,14,0.1
+BodyPartExamined~SeriesDescription:nested,inferred,116,29,19,2,0.09
+BodyPartExamined~StudyDescription:disjoint,unresolved,79,16,13,4,0.06
+BodyPartExamined~StudyDescription:nested,unresolved,14,1,1,1,0.01
+BodyPartExamined~StudyDescription:disjoint,inferred,2,1,1,1,0.0
+StudyDescription~SeriesDescription:nested,inferred,1,1,1,1,0.0

@@ -1,0 +1,9 @@
+volume_code,pair_code,sheets_provided,sheets_inspected,observed_region,dedicated_prostate_exam,focus,liver,spleen,kidney_right,kidney_left,stomach,pancreas,gallbladder,inferior_vena_cava,adrenal_glands,duodenum,portal_splenic_vein,aorta,urinary_bladder,sacrum,hip_bones,femurs,gluteal_muscles,iliopsoas,iliac_vessels,bowel,artefact_level,reconstruction_problem,suggestion,confidence,notes
+MR004,PAIR18,MR004_acquired_1.jpg;MR004_acquired_2.jpg;MR004_cross.jpg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MR006,,MR006_acquired_1.jpg;MR006_acquired_2.jpg;MR006_cross.jpg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MR014,PAIR15,MR014_acquired_1.jpg;MR014_acquired_2.jpg;MR014_cross.jpg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MR016,PAIR07,MR016_acquired_1.jpg;MR016_acquired_2.jpg;MR016_cross.jpg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MR023,PAIR19,MR023_acquired_1.jpg;MR023_acquired_2.jpg;MR023_cross.jpg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MR043,PAIR06,MR043_acquired_1.jpg;MR043_acquired_2.jpg;MR043_cross.jpg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MR048,,MR048_acquired_1.jpg;MR048_acquired_2.jpg;MR048_cross.jpg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MR059,,MR059_acquired_1.jpg;MR059_acquired_2.jpg;MR059_acquired_3.jpg;MR059_cross.jpg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

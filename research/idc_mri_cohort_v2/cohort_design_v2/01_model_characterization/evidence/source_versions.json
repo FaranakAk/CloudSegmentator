@@ -1,0 +1,779 @@
+{
+  "queried_at_utc": "2026-12-11T18:56:36.376763+00:00",
+  "sources": {
+    "totalsegmentator": {
+      "github": "wasserth/TotalSegmentator",
+      "pinned_commit": "c59be95b839252dd993e1e32ff3369168d9f4eab",
+      "pypi": "totalsegmentator",
+      "pinned_pypi_version": "2.18.0",
+      "head_commit": "88060518cc3d556fbcf1894d05f1d1e65de52277",
+      "head_commit_date": "2026-11-17T10:32:50Z",
+      "pinned_commit_date": "2026-10-22T13:19:32Z",
+      "pinned_commit_message_first_line": "update readme",
+      "commits_pinned_to_head": 6,
+      "releases": [
+        {
+          "tag": "v3.0.0-weights",
+          "published_at": "2026-09-07T11:52:42Z",
+          "assets": [
+            "Dataset306_body_1830subj.zip",
+            "Dataset307_body_6mm_1830subj.zip",
+            "Dataset622_mri_body_1751subj.zip",
+            "Dataset623_mri_body_6mm_1751subj.zip",
+            "Dataset710_renal_arteries_127subj.zip",
+            "Dataset716_aorta_true_false_lumen_171subj.zip",
+            "Dataset831_TotalSegmentator_part1_organs_1830subj.zip",
+            "Dataset832_TotalSegmentator_part2_vertebrae_1559subj.zip",
+            "Dataset833_TotalSegmentator_part3_cardiac_1830subj.zip",
+            "Dataset834_TotalSegmentator_part4_muscles_1830subj.zip",
+            "Dataset835_TotalSegmentator_part5_ribs_1559subj.zip",
+            "Dataset836_TotalSegmentator_total_3mm_1559subj.zip",
+            "Dataset837_TotalSegmentator_total_6mm_1559subj.zip",
+            "Dataset839_TotalSegmentator_single_model.zip",
+            "Dataset857_TotalSegMRI_thigh_shoulder_1088subj.zip",
+            "Dataset870_TotalSegMRI_part1_organs_1751subj.zip",
+            "Dataset871_TotalSegMRI_part2_muscles_1751subj.zip",
+            "Dataset872_TotalSegMRI_total_3mm_1751subj.zip",
+            "Dataset873_TotalSegMRI_total_6mm_1751subj.zip"
+          ]
+        },
+        {
+          "tag": "v2.5.0-weights",
+          "published_at": "2025-01-15T13:27:22Z",
+          "assets": [
+            "body_stats_models_2026_02_11.zip",
+            "body_stats_models_2026_03_24.zip",
+            "ct_age_splitOrig_2d_ns5_effnetv2_fl1.zip",
+            "ct_age_splitOrig_2d_ns5_effnetv2_fl1_se1.zip",
+            "ct_all_splitOrig_3d_resnet10_fl2_ep40_rtn1_can1.zip",
+            "ct_sex_splitOrig_2d_ns5_effnetv2_fl1.zip",
+            "ct_sex_splitOrig_2d_ns5_effnetv2_fl1_se1.zip",
+            "ct_size_splitOrig_2d_ns5_effnetv2_fl1.zip",
+            "ct_size_splitOrig_2d_ns5_effnetv2_fl1_se1.zip",
+            "ct_weight_splitOrig_2d_ns5_effnetv2_fl1.zip",
+            "ct_weight_splitOrig_2d_ns5_effnetv2_fl1_se1.zip",
+            "Dataset113_ToothFairy3.zip",
+            "Dataset115_mandible.zip",
+            "Dataset117_lung_airways_arteries_veins_282subj.zip",
+            "Dataset305_vertebrae_discs_1559subj.zip",
+            "Dataset343_mediastinum_1786subj.zip",
+            "Dataset527_breasts_1559subj.zip",
+            "Dataset552_ventricle_parts_38subj.zip",
+            "Dataset570_ct_liver_segments.zip",
+            "Dataset576_mri_liver_segments_120subj.zip",
+            "Dataset589_ct_mri_liver_lesions_750subj.zip",
+            "Dataset591_ct_liver_lesions_842subj.zip",
+            "Dataset597_mri_body_139subj.zip",
+            "Dataset598_mri_body_6mm_139subj.zip",
+            "Dataset615_MAXIMUS.zip",
+            "Dataset756_mri_vertebrae_1076subj.zip",
+            "Dataset789_kidney_cyst_501subj.zip",
+            "Dataset803_TotalSegmentator_vertebrae_inner_1559subj.zip",
+            "Dataset850_TotalSegMRI_part1_organs_1088subj.zip",
+            "Dataset851_TotalSegMRI_part2_muscles_1088subj.zip",
+            "Dataset852_TotalSegMRI_total_3mm_1088subj.zip",
+            "Dataset853_TotalSegMRI_total_6mm_1088subj.zip",
+            "Dataset913_lung_nodules.zip",
+            "Dataset952_abdominal_muscles_167subj.zip",
+            "mr_age_splitOrig_2d_ns5_effnetv2_fl1.zip",
+            "mr_age_splitOrig_2d_ns5_effnetv2_fl1_se1.zip",
+            "mr_all_splitOrig_3d_resnet10_fl2_ep40_rtn1_can1.zip",
+            "mr_sex_splitOrig_2d_ns5_effnetv2_fl1.zip",
+            "mr_sex_splitOrig_2d_ns5_effnetv2_fl1_se1.zip",
+            "mr_size_splitOrig_2d_ns5_effnetv2_fl1.zip",
+            "mr_size_splitOrig_2d_ns5_effnetv2_fl1_se1.zip",
+            "mr_weight_splitOrig_2d_ns5_effnetv2_fl1.zip",
+            "mr_weight_splitOrig_2d_ns5_effnetv2_fl1_se1.zip"
+          ]
+        },
+        {
+          "tag": "v2.4.0-weights",
+          "published_at": "2024-07-22T14:02:57Z",
+          "assets": [
+            "Dataset008_HepaticVessel.zip",
+            "Dataset351_oculomotor_muscles_18subj.zip"
+          ]
+        },
+        {
+          "tag": "v2.3.0-weights",
+          "published_at": "2024-07-10T12:26:49Z",
+          "assets": [
+            "Dataset775_head_glands_cavities_492subj.zip",
+            "Dataset776_headneck_bones_vessels_492subj.zip",
+            "Dataset777_head_muscles_492subj.zip",
+            "Dataset778_headneck_muscles_part1_492subj.zip",
+            "Dataset779_headneck_muscles_part2_492subj.zip"
+          ]
+        },
+        {
+          "tag": "v2.2.0-weights",
+          "published_at": "2024-05-28T15:17:16Z",
+          "assets": [
+            "Dataset730_TotalSegmentatorMRI_part1_organs_495subj.zip",
+            "Dataset731_TotalSegmentatorMRI_part2_muscles_495subj.zip",
+            "Dataset732_TotalSegmentatorMRI_total_3mm_495subj.zip",
+            "Dataset733_TotalSegmentatorMRI_total_6mm_495subj.zip"
+          ]
+        },
+        {
+          "tag": "v2.0.4-weights",
+          "published_at": "2023-10-19T09:56:14Z",
+          "assets": [
+            "Dataset297_TotalSegmentator_total_3mm_1559subj_v204.zip"
+          ]
+        },
+        {
+          "tag": "v2.0.0-weights",
+          "published_at": "2023-09-21T08:32:41Z",
+          "assets": [
+            "Dataset150_icb_v0.zip",
+            "Dataset258_lung_vessels_248subj.zip",
+            "Dataset260_hip_implant_71subj.zip",
+            "Dataset291_TotalSegmentator_part1_organs_1559subj.zip",
+            "Dataset292_TotalSegmentator_part2_vertebrae_1532subj.zip",
+            "Dataset293_TotalSegmentator_part3_cardiac_1559subj.zip",
+            "Dataset294_TotalSegmentator_part4_muscles_1559subj.zip",
+            "Dataset295_TotalSegmentator_part5_ribs_1559subj.zip",
+            "Dataset297_TotalSegmentator_total_3mm_1559subj.zip",
+            "Dataset298_TotalSegmentator_total_6mm_1559subj.zip",
+            "Dataset299_body_1559subj.zip",
+            "Dataset300_body_6mm_1559subj.zip",
+            "Dataset302_vertebrae_body_1559subj.zip",
+            "Dataset315_thoraxCT.zip",
+            "Dataset503_cardiac_motion.zip"
+          ]
+        },
+        {
+          "tag": "v1.5.6-weights",
+          "published_at": "2023-09-21T14:22:58Z",
+          "assets": [
+            "Task008_HepaticVessel.zip",
+            "Task150_icb_v0.zip",
+            "Task251_TotalSegmentator_part1_organs_1139subj.zip",
+            "Task252_TotalSegmentator_part2_vertebrae_1139subj.zip",
+            "Task253_TotalSegmentator_part3_cardiac_1139subj.zip",
+            "Task254_TotalSegmentator_part4_muscles_1139subj.zip",
+            "Task255_TotalSegmentator_part5_ribs_1139subj.zip",
+            "Task256_TotalSegmentator_3mm_1139subj.zip",
+            "Task258_lung_vessels_248subj.zip",
+            "Task260_hip_implant_71subj.zip",
+            "Task269_Body_extrem_6mm_1200subj.zip",
+            "Task273_Body_extrem_1259subj.zip",
+            "Task315_thoraxCT.zip",
+            "Task503_cardiac_motion.zip"
+          ]
+        }
+      ],
+      "pypi_latest_version": "2.18.0",
+      "pypi_project_urls": {
+        "Homepage": "https://github.com/wasserth/TotalSegmentator"
+      },
+      "pypi_license": "Apache 2.0",
+      "pypi_release_dates": {
+        "1.0": "2022-08-04T13:53:05.211195Z",
+        "1.1": "2022-08-12T07:24:31.597462Z",
+        "1.2": "2022-08-18T11:52:57.804038Z",
+        "1.3": "2022-09-07T15:02:25.894206Z",
+        "1.4.0": "2022-11-10T12:25:59.970590Z",
+        "1.5.0": "2023-01-09T13:47:08.922869Z",
+        "1.5.2": "2023-01-09T15:21:49.896015Z",
+        "1.5.3": "2023-03-08T14:47:17.872199Z",
+        "1.5.4": "2023-03-27T11:48:06.338620Z",
+        "1.5.5": "2023-03-29T15:38:16.131023Z",
+        "1.5.6": "2023-05-16T14:04:19.708829Z",
+        "1.5.7": "2023-10-17T11:04:25.733329Z",
+        "2.0.0": "2023-09-26T13:14:27.442805Z",
+        "2.0.1": "2023-09-27T09:46:08.570602Z",
+        "2.0.2": "2023-10-04T12:10:29.384812Z",
+        "2.0.3": "2023-10-12T08:55:48.289213Z",
+        "2.0.4": "2023-10-19T09:45:05.318869Z",
+        "2.0.5": "2023-10-20T09:17:44.009939Z",
+        "2.1.0": "2024-02-16T11:45:43.372496Z",
+        "2.10.0": "2025-06-24T09:58:43.819513Z",
+        "2.11.0": "2025-08-22T09:55:10.309467Z",
+        "2.12.0": "2025-12-12T14:42:28.852748Z",
+        "2.13.0": "2026-03-17T16:01:42.252261Z",
+        "2.14.0": "2026-06-10T09:21:10.235500Z",
+        "2.15.0": "2026-07-01T16:20:36.953521Z",
+        "2.16.0": "2026-07-21T14:00:24.813440Z",
+        "2.17.0": "2026-07-29T08:49:33.707652Z",
+        "2.18.0": "2026-08-12T13:15:06.774850Z",
+        "2.2.1": "2024-05-29T13:43:54.337485Z",
+        "2.3.0": "2024-07-10T12:58:13.440235Z",
+        "2.4.0": "2024-07-25T08:32:41.935810Z",
+        "2.5.0": "2025-01-17T09:54:45.400017Z",
+        "2.6.0": "2025-02-03T08:38:42.201753Z",
+        "2.7.0": "2025-02-19T13:20:46.532844Z",
+        "2.8.0": "2025-04-15T15:19:27.381372Z",
+        "2.9.0": "2025-06-02T11:48:00.221766Z"
+      }
+    },
+    "mrsegmentator": {
+      "github": "hhaentze/MRSegmentator",
+      "pinned_commit": "96585773261ce149e743aff5ccf65ee29522e335",
+      "pypi": "mrsegmentator",
+      "pinned_pypi_version": "2.0.0",
+      "pinned_weights": "v1.2.0 (weights.zip, from packaged registry 'base')",
+      "head_commit": "96585773261ce149e743aff5ccf65ee29522e335",
+      "head_commit_date": "2026-09-11T12:19:21Z",
+      "pinned_commit_date": "2026-09-11T12:19:21Z",
+      "pinned_commit_message_first_line": "Update badges in Readme",
+      "commits_pinned_to_head": 0,
+      "releases": [
+        {
+          "tag": "v1.2.0",
+          "published_at": "2024-08-22T18:14:56Z",
+          "assets": [
+            "weights.zip"
+          ]
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2024-05-18T13:24:58Z",
+          "assets": [
+            "weights.zip"
+          ]
+        }
+      ],
+      "pypi_latest_version": "2.0.0",
+      "pypi_project_urls": {
+        "Bug Tracker": "https://github.com/hhaentze/mrsegmentator/issues",
+        "Homepage": "https://github.com/hhaentze/mrsegmentator",
+        "repository": "https://github.com/hhaentze/mrsegmentator"
+      },
+      "pypi_license": null,
+      "pypi_release_dates": {
+        "1.0.0": "2024-04-15T13:52:11.504927Z",
+        "1.0.1": "2024-04-15T14:34:56.508268Z",
+        "1.0.2": "2024-05-12T14:52:37.298759Z",
+        "1.0.3": "2024-05-12T15:11:01.226672Z",
+        "1.0.4": "2024-05-12T16:11:53.648701Z",
+        "1.0.5": "2024-05-13T13:00:20.442611Z",
+        "1.1.0": "2024-05-18T14:03:08.144166Z",
+        "1.1.1": "2024-06-24T14:40:05.164979Z",
+        "1.1.2": "2024-06-24T15:36:47.890151Z",
+        "1.2.0": "2024-08-22T16:53:18.858148Z",
+        "1.2.1": "2024-12-11T14:33:58.224678Z",
+        "1.2.2": "2024-12-11T14:47:44.873286Z",
+        "1.2.3": "2025-02-05T14:58:29.967905Z",
+        "1.3.0": "2025-08-09T14:41:42.197933Z",
+        "1.3.1": "2025-08-11T15:08:44.248615Z",
+        "1.3.2": "2026-05-26T12:27:29.739177Z",
+        "2.0.0": "2026-07-06T06:17:33.127439Z"
+      }
+    },
+    "vibesegmentator": {
+      "github": "robert-graf/VIBESegmentator",
+      "pinned_commit": "d72826eddb5cc4ce3cd84195aeb5fd708941a3ce",
+      "head_commit": "d72826eddb5cc4ce3cd84195aeb5fd708941a3ce",
+      "head_commit_date": "2026-08-28T11:44:32Z",
+      "pinned_commit_date": "2026-08-28T11:44:32Z",
+      "pinned_commit_message_first_line": "add resutls to zip script",
+      "commits_pinned_to_head": 0,
+      "releases": [
+        {
+          "tag": "v1.2.0",
+          "published_at": "2026-06-02T06:51:38Z",
+          "assets": []
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2025-10-30T22:13:38Z",
+          "assets": []
+        },
+        {
+          "tag": "example",
+          "published_at": "2024-10-17T08:16:23Z",
+          "assets": [
+            "example_mri.zip",
+            "tutorial_data_processing.zip"
+          ]
+        },
+        {
+          "tag": "v1.0.0",
+          "published_at": "2024-05-31T06:17:24Z",
+          "assets": [
+            "001.zip",
+            "011.zip",
+            "011_1.zip",
+            "012.zip",
+            "080.zip",
+            "085.zip",
+            "086.zip",
+            "087.zip",
+            "098.zip",
+            "098_1.zip",
+            "099.zip",
+            "099_1.zip",
+            "099_2.zip",
+            "100.zip",
+            "100_1.zip",
+            "100_2.zip",
+            "278.zip",
+            "282.zip",
+            "508.zip",
+            "511.zip",
+            "512.zip",
+            "520.zip",
+            "520_1.zip",
+            "520_2.zip",
+            "524.zip",
+            "524_1.zip",
+            "524_2.zip",
+            "527.zip",
+            "527_1.zip",
+            "527_2.zip",
+            "538.zip",
+            "540.zip",
+            "540_1.zip",
+            "540_2.zip"
+          ]
+        }
+      ]
+    },
+    "tptbox": {
+      "github": "Hendrik-code/TPTBox",
+      "pinned_commit": "72c00d7e0b35afac619839acae8878dc9ea9457e",
+      "pypi": "TPTBox",
+      "pinned_pypi_version": "1.1.0",
+      "head_commit": "e6555819d2595cd9cc24ceaaa1491be0114d3dde",
+      "head_commit_date": "2026-12-07T16:25:36Z",
+      "pinned_commit_date": "2026-10-19T12:13:53Z",
+      "pinned_commit_message_first_line": "Merge pull request #157 from Hendrik-code/robert-pc-pr-stitching-refactor",
+      "commits_pinned_to_head": 92,
+      "releases": [
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-10-19T12:14:15Z",
+          "assets": []
+        },
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-09-07T12:38:11Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.8.2",
+          "published_at": "2026-08-25T07:37:47Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.8.1",
+          "published_at": "2026-08-18T05:41:53Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.8.0",
+          "published_at": "2026-08-17T08:52:15Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.7.6",
+          "published_at": "2026-07-27T14:08:01Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.7.5",
+          "published_at": "2026-07-01T07:44:08Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.7.4",
+          "published_at": "2026-07-01T07:17:04Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.7.3",
+          "published_at": "2026-06-29T09:50:03Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.7.2",
+          "published_at": "2026-05-27T15:55:24Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.7.1",
+          "published_at": "2026-05-27T13:51:11Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.7.0",
+          "published_at": "2026-05-26T18:18:48Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.6.2",
+          "published_at": "2026-05-20T15:29:45Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.6.1",
+          "published_at": "2026-03-03T12:19:19Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.5.2",
+          "published_at": "2026-01-07T15:21:58Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.5.1",
+          "published_at": "2025-12-09T15:01:41Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.5.0",
+          "published_at": "2025-12-01T16:44:11Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.4.2",
+          "published_at": "2025-07-24T08:01:37Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.4.1",
+          "published_at": "2025-06-11T15:14:42Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.4.0",
+          "published_at": "2025-03-19T17:14:22Z",
+          "assets": []
+        },
+        {
+          "tag": "v.0.3.1",
+          "published_at": "2025-03-10T16:01:01Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.3.0",
+          "published_at": "2025-03-07T09:51:16Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.2.5",
+          "published_at": "2025-02-10T14:42:48Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.2.4",
+          "published_at": "2025-01-31T14:49:29Z",
+          "assets": [
+            "spine.nii.gz",
+            "vert.nii.gz"
+          ]
+        },
+        {
+          "tag": "v0.2.3",
+          "published_at": "2025-01-28T12:23:54Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.2.2",
+          "published_at": "2024-12-04T08:47:33Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.2.1",
+          "published_at": "2024-11-14T10:00:59Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.2.0",
+          "published_at": "2024-10-25T08:58:12Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.1.6",
+          "published_at": "2024-09-05T12:55:35Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.1.5",
+          "published_at": "2024-08-22T11:32:35Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.1.4",
+          "published_at": "2024-07-17T08:59:23Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.1.3",
+          "published_at": "2024-06-13T06:38:10Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.1.2",
+          "published_at": "2024-05-28T07:05:27Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.1.1",
+          "published_at": "2024-04-12T05:53:26Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.1.0",
+          "published_at": "2024-04-09T09:33:31Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.0.9",
+          "published_at": "2024-03-21T15:32:41Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.0.8",
+          "published_at": "2024-03-11T13:17:54Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.0.7",
+          "published_at": "2024-03-06T13:09:55Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.0.6",
+          "published_at": "2024-03-01T12:10:30Z",
+          "assets": []
+        },
+        {
+          "tag": "v0.0.0",
+          "published_at": "2024-02-02T14:34:48Z",
+          "assets": []
+        }
+      ],
+      "pypi_latest_version": "1.1.0",
+      "pypi_project_urls": {
+        "Repository": "https://github.com/Hendrik-code/TPTBox"
+      },
+      "pypi_license": "Apache License Version 2.0, January 2004",
+      "pypi_release_dates": {
+        "0.0.0": "2024-02-02T14:35:47.823458Z",
+        "0.0.1": "2024-02-05T08:18:18.913161Z",
+        "0.0.2": "2024-02-05T08:20:46.919128Z",
+        "0.0.3": "2024-02-05T08:55:21.469625Z",
+        "0.0.4": "2024-02-05T15:30:13.240373Z",
+        "0.0.5": "2024-02-08T08:54:59.262081Z",
+        "0.0.6": "2024-03-01T12:11:22.597852Z",
+        "0.0.7": "2024-03-06T13:10:18.057574Z",
+        "0.0.8": "2024-03-11T13:18:20.634952Z",
+        "0.0.9": "2024-03-21T15:33:06.097413Z",
+        "0.1.0": "2024-04-09T09:33:52.271488Z",
+        "0.1.1": "2024-04-12T05:53:47.032162Z",
+        "0.1.2": "2024-05-28T07:05:47.988382Z",
+        "0.1.3": "2024-06-13T06:38:31.572808Z",
+        "0.1.4": "2024-07-17T08:59:47.233522Z",
+        "0.1.5": "2024-08-22T11:32:54.909497Z",
+        "0.1.6": "2024-09-05T12:55:58.351581Z",
+        "0.2.0": "2024-10-25T08:58:33.278213Z",
+        "0.2.1": "2024-11-14T10:01:20.078768Z",
+        "0.2.2": "2024-12-04T08:47:57.758757Z",
+        "0.2.3": "2025-01-28T12:24:18.858000Z",
+        "0.2.4": "2025-01-31T14:49:49.108926Z",
+        "0.2.5": "2025-02-10T14:43:11.603154Z",
+        "0.3.0": "2025-03-07T09:51:37.728294Z",
+        "0.4.0": "2025-03-19T17:14:44.237449Z",
+        "0.4.1": "2025-06-11T15:15:01.120831Z",
+        "0.4.2": "2025-07-24T08:01:58.901296Z",
+        "0.5.0": "2025-12-01T16:44:33.538076Z",
+        "0.5.1": "2025-12-09T15:02:03.174058Z",
+        "0.5.2": "2026-01-07T15:22:17.422213Z",
+        "0.6.0": "2026-03-03T12:04:36.523141Z",
+        "0.6.1": "2026-03-03T12:19:43.619443Z",
+        "0.6.2": "2026-05-20T15:30:08.807606Z",
+        "0.7.0": "2026-05-26T18:19:09.859475Z",
+        "0.7.1": "2026-05-27T13:51:35.199507Z",
+        "0.7.2": "2026-05-27T15:55:46.339213Z",
+        "0.7.3": "2026-06-29T09:50:23.675865Z",
+        "0.7.4": "2026-07-01T07:17:24.473663Z",
+        "0.7.5": "2026-07-01T07:44:30.135710Z",
+        "0.7.6": "2026-07-27T14:08:20.739537Z",
+        "0.8.0": "2026-08-17T08:52:35.734275Z",
+        "0.8.1": "2026-08-18T05:42:17.977168Z",
+        "0.8.2": "2026-08-25T07:38:07.154502Z",
+        "1.0.0": "2026-09-07T12:38:33.782288Z",
+        "1.1.0": "2026-10-19T12:14:35.007133Z"
+      }
+    },
+    "impactseg": {
+      "github": "HEMONCedric/IMPACTSeg",
+      "pypi": "impact-seg-konfai",
+      "pinned_pypi_version": "1.9.0",
+      "huggingface": "HCedric/IMPACTSeg",
+      "pinned_hf_commit": "21c630b7987c70fac1bd5dd4613f5b3bab56a3d8",
+      "head_commit": "066e9df5b4ad6c2fc99ac4f82caade5f4fd59206",
+      "head_commit_date": "2026-11-25T09:06:55Z",
+      "releases": [],
+      "pypi_latest_version": "1.9.0",
+      "pypi_project_urls": {
+        "Homepage": "https://github.com/fideus-labs/KonfAI",
+        "Issues": "https://github.com/fideus-labs/KonfAI/issues",
+        "License": "https://www.apache.org/licenses/LICENSE-2.0",
+        "Repository": "https://github.com/fideus-labs/KonfAI"
+      },
+      "pypi_license": null,
+      "pypi_release_dates": {
+        "1.5.9": "2026-07-06T21:26:53.932170Z",
+        "1.6.0": "2026-07-16T12:34:51.052309Z",
+        "1.7.0": "2026-07-29T18:19:47.339596Z",
+        "1.8.0": "2026-08-07T16:54:45.042386Z",
+        "1.8.1": "2026-08-19T17:58:21.217467Z",
+        "1.8.2": "2026-08-31T09:59:39.805114Z",
+        "1.8.3": "2026-09-02T12:04:32.107089Z",
+        "1.8.4": "2026-09-09T15:42:44.420727Z",
+        "1.8.5": "2026-09-14T12:11:30.165812Z",
+        "1.8.6": "2026-09-23T16:36:05.693410Z",
+        "1.8.7": "2026-10-05T08:12:32.244744Z",
+        "1.8.8": "2026-11-03T12:50:38.280938Z",
+        "1.9.0": "2026-11-26T11:53:32.363420Z"
+      },
+      "hf_head_sha": "aa935610be8f836e43534da1ec287dfebdd15bdc",
+      "hf_last_modified": "2026-12-11T09:02:45.000Z",
+      "hf_license": "apache-2.0",
+      "hf_files": [
+        ".gitattributes",
+        "ImpactSeg.png",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "anatomy_3d.png",
+        "coarse-2.5d/Evaluation.yml",
+        "coarse-2.5d/Prediction.yml",
+        "coarse-2.5d/app.json",
+        "coarse-2.5d/coarse.safetensors",
+        "coarse-2.5d/extension/.gitignore",
+        "coarse-2.5d/extension/Cargo.lock",
+        "coarse-2.5d/extension/Cargo.toml",
+        "coarse-2.5d/extension/src/lib.rs",
+        "coarse-2.5d/fusion.py",
+        "coarse-2.5d/icon.png",
+        "coarse-2.5d/impactseg.wasm",
+        "coarse-2.5d/model.py",
+        "coarse-3d/Evaluation.yml",
+        "coarse-3d/Prediction.yml",
+        "coarse-3d/app.json",
+        "coarse-3d/coarse.safetensors",
+        "coarse-3d/extension/.gitignore",
+        "coarse-3d/extension/Cargo.lock",
+        "coarse-3d/extension/Cargo.toml",
+        "coarse-3d/extension/src/lib.rs",
+        "coarse-3d/fusion.py",
+        "coarse-3d/icon.png",
+        "coarse-3d/impactseg.wasm",
+        "coarse-3d/model.py",
+        "export_edge.py",
+        "fine-2.5d/Evaluation.yml",
+        "fine-2.5d/Prediction.yml",
+        "fine-2.5d/Uncertainty.yml",
+        "fine-2.5d/app.json",
+        "fine-2.5d/extension/.gitignore",
+        "fine-2.5d/extension/Cargo.lock",
+        "fine-2.5d/extension/Cargo.toml",
+        "fine-2.5d/extension/src/lib.rs",
+        "fine-2.5d/fold1.safetensors",
+        "fine-2.5d/fold2.safetensors",
+        "fine-2.5d/fold3.safetensors",
+        "fine-2.5d/fold4.safetensors",
+        "fine-2.5d/fold5.safetensors",
+        "fine-2.5d/fusion.py",
+        "fine-2.5d/icon.png",
+        "fine-2.5d/impactseg.wasm",
+        "fine-2.5d/model.py",
+        "fine-3d/Evaluation.yml",
+        "fine-3d/Prediction.yml",
+        "fine-3d/Uncertainty.yml",
+        "fine-3d/app.json",
+        "fine-3d/extension/.gitignore",
+        "fine-3d/extension/Cargo.lock",
+        "fine-3d/extension/Cargo.toml",
+        "fine-3d/extension/src/lib.rs",
+        "fine-3d/fold1.safetensors",
+        "fine-3d/fold2.safetensors",
+        "fine-3d/fold3.safetensors",
+        "fine-3d/fold4.safetensors",
+        "fine-3d/fold5.safetensors",
+        "fine-3d/fusion.py",
+        "fine-3d/icon.png",
+        "fine-3d/impactseg.wasm",
+        "fine-3d/model.py",
+        "impactseg.mp4",
+        "labels.json",
+        "multimodal.png",
+        "video_poster.jpg"
+      ]
+    },
+    "konfai": {
+      "pypi": "konfai",
+      "pinned_pypi_version": "1.9.0",
+      "pypi_latest_version": "1.9.0",
+      "pypi_project_urls": {
+        "Homepage": "https://github.com/fideus-labs/KonfAI",
+        "Issues": "https://github.com/fideus-labs/KonfAI/issues",
+        "License": "https://www.apache.org/licenses/LICENSE-2.0",
+        "Repository": "https://github.com/fideus-labs/KonfAI"
+      },
+      "pypi_license": null,
+      "pypi_release_dates": {
+        "1.1.1": "2025-06-28T18:13:51.520165Z",
+        "1.1.2": "2025-06-30T15:41:18.768806Z",
+        "1.1.3": "2025-07-04T13:07:22.361429Z",
+        "1.1.4": "2025-07-09T07:40:26.933120Z",
+        "1.1.5": "2025-07-14T08:12:56.643266Z",
+        "1.1.6": "2025-07-14T13:47:42.301914Z",
+        "1.1.7": "2025-07-16T08:35:49.901009Z",
+        "1.1.8": "2025-07-16T09:37:53.221024Z",
+        "1.1.9": "2025-07-18T09:47:48.699544Z",
+        "1.2.0": "2025-08-14T19:04:06.297356Z",
+        "1.2.1": "2025-08-14T19:12:59.980702Z",
+        "1.2.3": "2025-08-15T09:53:12.635465Z",
+        "1.2.4": "2025-08-15T12:11:16.744947Z",
+        "1.2.5": "2025-08-22T00:12:27.358990Z",
+        "1.2.6": "2025-08-29T21:53:58.262252Z",
+        "1.2.7": "2025-09-01T08:49:46.684009Z",
+        "1.2.8": "2025-09-01T08:58:41.811219Z",
+        "1.2.9": "2025-09-01T23:49:29.466229Z",
+        "1.3.0": "2025-11-08T11:28:31.812272Z",
+        "1.3.1": "2025-11-10T11:00:48.030708Z",
+        "1.3.3": "2025-11-12T00:35:31.406447Z",
+        "1.3.4": "2025-11-12T00:50:51.577881Z",
+        "1.3.5": "2025-11-12T01:28:57.655238Z",
+        "1.3.6": "2025-11-13T22:12:08.191658Z",
+        "1.3.9": "2025-11-17T16:23:55.504730Z",
+        "1.4.0": "2025-11-26T15:18:04.352803Z",
+        "1.4.3": "2025-12-05T11:21:45.801981Z",
+        "1.4.4": "2025-12-30T14:40:29.185890Z",
+        "1.4.5": "2025-12-31T11:26:44.246150Z",
+        "1.4.6": "2026-01-02T20:01:33.447480Z",
+        "1.4.7": "2026-01-03T13:01:08.796125Z",
+        "1.4.8": "2026-01-09T14:43:01.002116Z",
+        "1.4.9": "2026-01-13T12:09:41.896956Z",
+        "1.5.0": "2026-01-19T20:04:04.988272Z",
+        "1.5.1": "2026-01-28T13:33:50.064892Z",
+        "1.5.2": "2026-01-29T12:48:15.940811Z",
+        "1.5.3": "2026-02-02T11:01:22.113559Z",
+        "1.5.4": "2026-03-06T12:58:37.808040Z",
+        "1.5.5": "2026-05-21T15:49:45.722221Z",
+        "1.5.6": "2026-05-28T14:15:40.425224Z",
+        "1.5.7": "2026-05-28T16:55:50.668218Z",
+        "1.5.8": "2026-06-01T09:01:42.041683Z",
+        "1.5.9": "2026-07-06T21:26:56.359171Z",
+        "1.6.0": "2026-07-16T12:34:53.231177Z",
+        "1.7.0": "2026-07-29T18:19:49.789541Z",
+        "1.8.0": "2026-08-07T16:54:47.765583Z",
+        "1.8.1": "2026-08-19T17:58:24.022051Z",
+        "1.8.2": "2026-08-31T09:59:42.306095Z",
+        "1.8.3": "2026-09-02T12:04:34.918825Z",
+        "1.8.4": "2026-09-09T15:42:46.737834Z",
+        "1.8.5": "2026-09-14T12:11:32.575313Z",
+        "1.8.6": "2026-09-23T16:36:10.137131Z",
+        "1.8.7": "2026-10-05T08:12:34.417148Z",
+        "1.8.8": "2026-11-03T12:50:41.114561Z",
+        "1.9.0": "2026-11-26T11:53:34.662611Z"
+      }
+    }
+  }
+}

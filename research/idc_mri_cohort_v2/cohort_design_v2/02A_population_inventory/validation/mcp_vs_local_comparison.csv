@@ -1,0 +1,75 @@
+comparison,local,mcp,match
+idc_version,v25,v25,True
+idc_index_data_version,25.1.1,25.1.1,True
+run_sql_totals.series,127798.0,127798,True
+run_sql_totals.series_distinct,127798.0,127798,True
+run_sql_totals.studies,16858.0,16858,True
+run_sql_totals.patients_collection_scoped,8264.0,8264,True
+run_sql_totals.patient_ids_raw,8175.0,8175,True
+run_sql_totals.collections,72.0,72,True
+run_sql_totals.instances,15232506.0,15232506,True
+run_sql_totals.size_MB,4828824.744,4828824.744,True
+run_sql_totals.with_analysis_result_id,0.0,0,True
+run_sql_totals.sop_mr_image,126106.0,126106,True
+run_sql_totals.sop_raw,999.0,999,True
+run_sql_totals.sop_sc,693.0,693,True
+run_sql_totals.mr_index_records,126107.0,126107,True
+run_sql_totals.geometry_records,125219.0,125219,True
+run_sql_totals.contrast_records,48532.0,48532,True
+run_sql_totals.geometry_pass,97242.0,97242,True
+run_sql_totals.geometry_fail,27234.0,27234,True
+run_sql_totals.geometry_indeterminate,743.0,743,True
+run_sql_totals.f_single_orientation,9167.0,9167,True
+run_sql_totals.f_orthogonal_orientation,0.0,0,True
+run_sql_totals.f_unique_slice_positions,20371.0,20371,True
+run_sql_totals.f_consistent_in_plane_row,4926.0,4926,True
+run_sql_totals.f_consistent_in_plane_col,4718.0,4718,True
+run_sql_totals.f_consistent_pixel_spacing,846.0,846,True
+run_sql_totals.f_consistent_image_dimensions,198.0,198,True
+run_sql_totals.f_uniform_slice_spacing,25420.0,25420,True
+run_sql_totals.slice_spacing_available,97242.0,97242,True
+run_sql_totals.bodypart_available,85381.0,85381,True
+run_sql_totals.age_available,68303.0,68303,True
+build_cohort.series,127798,127798,True
+build_cohort.studies,16858,16858,True
+"build_cohort.patients (raw PatientID, not collection-scoped)",8175,8175,True
+build_cohort.instances,15232506,15232506,True
+build_cohort.size_TB (rounded 3 dp),4.829,4.829,True
+geometry_arrays[r=False].n,27234,27234,True
+geometry_arrays[r=False].iop_nonnull,27234,27234,True
+geometry_arrays[r=False].iop_len6,0,0,True
+geometry_arrays[r=False].iop_len0,27234,27234,True
+geometry_arrays[r=False].op_nonnull,27234,27234,True
+geometry_arrays[r=False].op_len3,0,0,True
+geometry_arrays[r=False].ss,0,0,True
+geometry_arrays[r=False].ob,27234,27234,True
+geometry_arrays[r=True].n,97242,97242,True
+geometry_arrays[r=True].iop_nonnull,97242,97242,True
+geometry_arrays[r=True].iop_len6,97242,97242,True
+geometry_arrays[r=True].iop_len0,0,0,True
+geometry_arrays[r=True].op_nonnull,97242,97242,True
+geometry_arrays[r=True].op_len3,97242,97242,True
+geometry_arrays[r=True].ss,97242,97242,True
+geometry_arrays[r=True].ob,97242,97242,True
+geometry_arrays[r=None].n,743,743,True
+geometry_arrays[r=None].iop_nonnull,743,743,True
+geometry_arrays[r=None].iop_len6,0,0,True
+geometry_arrays[r=None].iop_len0,743,743,True
+geometry_arrays[r=None].op_nonnull,743,743,True
+geometry_arrays[r=None].op_len3,0,0,True
+geometry_arrays[r=None].ss,0,0,True
+geometry_arrays[r=None].ob,743,743,True
+series_per_patient.median,8.0,8.0,True
+series_per_patient.p95,54.0,54.0,True
+series_per_patient.max,244.0,244,True
+studies_per_patient.median,1.0,1.0,True
+studies_per_patient.p95,5.0,5.0,True
+studies_per_patient.max,24.0,24,True
+series_per_study.median,5.0,5.0,True
+series_per_study.p95,17.0,17.0,True
+series_per_study.max,116.0,116,True
+PatientIDs in >1 collection,89,89,True
+TS-MRI v2 source collections: series,4902,4902,True
+TS-MRI v2 source collections: patients (collection-scoped),326,326,True
+per-collection: same set of 72 collection_ids,True,True,True
+per-collection: mismatching values (72 x 4),0,0,True

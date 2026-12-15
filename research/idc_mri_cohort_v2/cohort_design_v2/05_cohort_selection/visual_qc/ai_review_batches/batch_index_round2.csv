@@ -1,0 +1,2 @@
+batch,kind,n_items,codes,n_sheets,package,package_bytes,package_sha256,response_template,expected_response_file
+REPL_R2,volumes+pairs,7,MR066 MR067 MR068 MR069 MR070 PAIR21 PAIR22,23,packages/REPL_R2.zip,8874245,1c85afb007220f2e2816a9ca4d83c4054b0f1484f7cdcdb637cad019df01b070,templates/response_REPL_R2_volumes.csv; templates/response_REPL_R2_pairs.csv,responses/response_REPL_R2_volumes.csv; responses/response_REPL_R2_pairs.csv

@@ -1,0 +1,204 @@
+design,region,characteristic,value,expected_pct_of_volumes
+A,abdomen,Dixon component,in_phase,1.1
+A,abdomen,Dixon component,nan,86.9
+A,abdomen,Dixon component,opposed_phase,1.2
+A,abdomen,Dixon component,unknown,3.4
+A,abdomen,Dixon component,water,7.4
+A,abdomen,acquisition,2D,58.9
+A,abdomen,acquisition,3D,40.2
+A,abdomen,acquisition,unknown,1.0
+A,abdomen,contrast,agent_recorded,2.5
+A,abdomen,contrast,dynamic_or_mixed,1.9
+A,abdomen,contrast,post,35.4
+A,abdomen,contrast,pre,9.9
+A,abdomen,contrast,unknown,50.3
+A,abdomen,fat suppression,no,2.3
+A,abdomen,fat suppression,unknown,55.5
+A,abdomen,fat suppression,yes,34.8
+A,abdomen,fat suppression,yes_water_image,7.4
+A,abdomen,field strength,1.0,0.9
+A,abdomen,field strength,1.5,84.9
+A,abdomen,field strength,3.0,14.1
+A,abdomen,field strength,nan,0.1
+A,abdomen,geometry,presumed_recoverable,2.6
+A,abdomen,geometry,strict_index_pass,97.4
+A,abdomen,manufacturer,GE,48.2
+A,abdomen,manufacturer,Philips,12.4
+A,abdomen,manufacturer,Siemens,37.0
+A,abdomen,manufacturer,Toshiba_Canon,2.4
+A,abdomen,sex,F,21.8
+A,abdomen,sex,M,55.8
+A,abdomen,sex,O,21.7
+A,abdomen,sex,nan,0.7
+A,abdomen,slice spacing,4-6 mm,18.2
+A,abdomen,slice spacing,<=4 mm,36.9
+A,abdomen,slice spacing,>6 mm,42.3
+A,abdomen,slice spacing,unknown,2.6
+A,pelvis,Dixon component,in_phase,0.1
+A,pelvis,Dixon component,nan,99.2
+A,pelvis,Dixon component,opposed_phase,0.1
+A,pelvis,Dixon component,water,0.6
+A,pelvis,acquisition,2D,78.9
+A,pelvis,acquisition,3D,7.4
+A,pelvis,acquisition,unknown,13.7
+A,pelvis,contrast,agent_recorded,2.9
+A,pelvis,contrast,dynamic_or_mixed,0.4
+A,pelvis,contrast,post,14.1
+A,pelvis,contrast,pre,2.0
+A,pelvis,contrast,unknown,80.6
+A,pelvis,fat suppression,no,0.2
+A,pelvis,fat suppression,unknown,69.8
+A,pelvis,fat suppression,yes,29.4
+A,pelvis,fat suppression,yes_water_image,0.6
+A,pelvis,field strength,0.36,3.9
+A,pelvis,field strength,1.5,67.5
+A,pelvis,field strength,3.0,16.4
+A,pelvis,field strength,nan,12.2
+A,pelvis,geometry,presumed_recoverable,24.8
+A,pelvis,geometry,strict_index_pass,75.2
+A,pelvis,manufacturer,GE,38.7
+A,pelvis,manufacturer,Philips,14.9
+A,pelvis,manufacturer,Siemens,40.6
+A,pelvis,manufacturer,Toshiba_Canon,2.0
+A,pelvis,manufacturer,Unknown,3.9
+A,pelvis,sex,F,55.0
+A,pelvis,sex,M,17.4
+A,pelvis,sex,O,18.6
+A,pelvis,sex,nan,9.0
+A,pelvis,slice spacing,4-6 mm,37.3
+A,pelvis,slice spacing,<=4 mm,15.8
+A,pelvis,slice spacing,>6 mm,22.1
+A,pelvis,slice spacing,unknown,24.8
+B,abdomen,Dixon component,in_phase,2.4
+B,abdomen,Dixon component,nan,83.2
+B,abdomen,Dixon component,opposed_phase,2.4
+B,abdomen,Dixon component,unknown,3.3
+B,abdomen,Dixon component,water,8.6
+B,abdomen,acquisition,2D,62.2
+B,abdomen,acquisition,3D,37.3
+B,abdomen,acquisition,unknown,0.6
+B,abdomen,contrast,agent_recorded,2.8
+B,abdomen,contrast,dynamic_or_mixed,1.1
+B,abdomen,contrast,post,31.1
+B,abdomen,contrast,pre,8.3
+B,abdomen,contrast,unknown,56.7
+B,abdomen,fat suppression,no,4.8
+B,abdomen,fat suppression,unknown,50.2
+B,abdomen,fat suppression,yes,36.4
+B,abdomen,fat suppression,yes_water_image,8.6
+B,abdomen,field strength,1.0,0.5
+B,abdomen,field strength,1.5,81.3
+B,abdomen,field strength,3.0,18.1
+B,abdomen,geometry,strict_index_pass,100.0
+B,abdomen,manufacturer,GE,44.0
+B,abdomen,manufacturer,Philips,12.4
+B,abdomen,manufacturer,Siemens,41.7
+B,abdomen,manufacturer,Toshiba_Canon,1.9
+B,abdomen,sex,F,16.3
+B,abdomen,sex,M,57.0
+B,abdomen,sex,O,25.9
+B,abdomen,sex,nan,0.8
+B,abdomen,slice spacing,4-6 mm,20.8
+B,abdomen,slice spacing,<=4 mm,34.7
+B,abdomen,slice spacing,>6 mm,44.5
+B,pelvis,Dixon component,in_phase,0.5
+B,pelvis,Dixon component,nan,98.1
+B,pelvis,Dixon component,opposed_phase,0.3
+B,pelvis,Dixon component,water,1.0
+B,pelvis,acquisition,2D,88.0
+B,pelvis,acquisition,3D,9.4
+B,pelvis,acquisition,unknown,2.6
+B,pelvis,contrast,agent_recorded,3.2
+B,pelvis,contrast,post,13.2
+B,pelvis,contrast,pre,2.5
+B,pelvis,contrast,unknown,81.1
+B,pelvis,fat suppression,no,0.9
+B,pelvis,fat suppression,unknown,70.7
+B,pelvis,fat suppression,yes,27.5
+B,pelvis,fat suppression,yes_water_image,1.0
+B,pelvis,field strength,0.36,5.0
+B,pelvis,field strength,1.5,74.4
+B,pelvis,field strength,3.0,20.6
+B,pelvis,geometry,strict_index_pass,100.0
+B,pelvis,manufacturer,GE,19.1
+B,pelvis,manufacturer,Philips,21.7
+B,pelvis,manufacturer,Siemens,51.6
+B,pelvis,manufacturer,Toshiba_Canon,2.6
+B,pelvis,manufacturer,Unknown,5.0
+B,pelvis,sex,F,49.0
+B,pelvis,sex,M,15.7
+B,pelvis,sex,O,21.3
+B,pelvis,sex,nan,14.0
+B,pelvis,slice spacing,4-6 mm,49.0
+B,pelvis,slice spacing,<=4 mm,19.5
+B,pelvis,slice spacing,>6 mm,31.5
+C,abdomen,Dixon component,in_phase,2.2
+C,abdomen,Dixon component,nan,85.8
+C,abdomen,Dixon component,opposed_phase,2.2
+C,abdomen,Dixon component,unknown,3.0
+C,abdomen,Dixon component,water,6.7
+C,abdomen,acquisition,2D,61.2
+C,abdomen,acquisition,3D,38.2
+C,abdomen,acquisition,unknown,0.6
+C,abdomen,contrast,agent_recorded,2.4
+C,abdomen,contrast,dynamic_or_mixed,1.6
+C,abdomen,contrast,post,33.2
+C,abdomen,contrast,pre,10.0
+C,abdomen,contrast,unknown,52.9
+C,abdomen,fat suppression,no,4.5
+C,abdomen,fat suppression,unknown,52.7
+C,abdomen,fat suppression,yes,36.1
+C,abdomen,fat suppression,yes_water_image,6.7
+C,abdomen,field strength,1.0,0.9
+C,abdomen,field strength,1.5,83.8
+C,abdomen,field strength,3.0,15.3
+C,abdomen,field strength,nan,0.1
+C,abdomen,geometry,presumed_recoverable,0.6
+C,abdomen,geometry,strict_index_pass,99.4
+C,abdomen,manufacturer,GE,47.9
+C,abdomen,manufacturer,Philips,11.6
+C,abdomen,manufacturer,Siemens,38.4
+C,abdomen,manufacturer,Toshiba_Canon,2.1
+C,abdomen,sex,F,22.3
+C,abdomen,sex,M,54.8
+C,abdomen,sex,O,22.2
+C,abdomen,sex,nan,0.7
+C,abdomen,slice spacing,4-6 mm,18.0
+C,abdomen,slice spacing,<=4 mm,36.3
+C,abdomen,slice spacing,>6 mm,45.1
+C,abdomen,slice spacing,unknown,0.6
+C,pelvis,Dixon component,in_phase,0.5
+C,pelvis,Dixon component,nan,98.5
+C,pelvis,Dixon component,opposed_phase,0.2
+C,pelvis,Dixon component,water,0.8
+C,pelvis,acquisition,2D,89.1
+C,pelvis,acquisition,3D,8.1
+C,pelvis,acquisition,unknown,2.8
+C,pelvis,contrast,agent_recorded,4.0
+C,pelvis,contrast,dynamic_or_mixed,0.1
+C,pelvis,contrast,post,13.6
+C,pelvis,contrast,pre,1.9
+C,pelvis,contrast,unknown,80.3
+C,pelvis,fat suppression,no,0.7
+C,pelvis,fat suppression,unknown,70.6
+C,pelvis,fat suppression,yes,27.9
+C,pelvis,fat suppression,yes_water_image,0.8
+C,pelvis,field strength,0.36,6.2
+C,pelvis,field strength,1.5,73.5
+C,pelvis,field strength,3.0,20.1
+C,pelvis,field strength,nan,0.3
+C,pelvis,geometry,presumed_recoverable,6.7
+C,pelvis,geometry,strict_index_pass,93.3
+C,pelvis,manufacturer,GE,23.9
+C,pelvis,manufacturer,Philips,18.8
+C,pelvis,manufacturer,Siemens,47.0
+C,pelvis,manufacturer,Toshiba_Canon,4.1
+C,pelvis,manufacturer,Unknown,6.2
+C,pelvis,sex,F,48.0
+C,pelvis,sex,M,18.4
+C,pelvis,sex,O,21.2
+C,pelvis,sex,nan,12.4
+C,pelvis,slice spacing,4-6 mm,43.6
+C,pelvis,slice spacing,<=4 mm,18.1
+C,pelvis,slice spacing,>6 mm,31.6
+C,pelvis,slice spacing,unknown,6.7

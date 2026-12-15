@@ -1,0 +1,70 @@
+attribute,bin,n_series,pct_series
+SliceThickness,"(0.0, 1.0]",11605,9.081
+SliceThickness,"(1.0, 1.5]",11012,8.617
+SliceThickness,"(1.5, 2.0]",20565,16.092
+SliceThickness,"(2.0, 3.0]",39219,30.688
+SliceThickness,"(3.0, 4.0]",21688,16.971
+SliceThickness,"(4.0, 5.0]",12308,9.631
+SliceThickness,"(5.0, 6.0]",1517,1.187
+SliceThickness,"(6.0, 8.0]",3860,3.02
+SliceThickness,"(8.0, 10.0]",2960,2.316
+SliceThickness,"(10.0, inf]",1108,0.867
+SliceThickness,<missing>,1956,1.531
+slice_spacing_mm,"(0.0, 1.0]",9903,7.749
+slice_spacing_mm,"(1.0, 1.5]",15498,12.127
+slice_spacing_mm,"(1.5, 2.0]",13212,10.338
+slice_spacing_mm,"(2.0, 3.0]",18177,14.223
+slice_spacing_mm,"(3.0, 4.0]",23176,18.135
+slice_spacing_mm,"(4.0, 5.0]",11021,8.624
+slice_spacing_mm,"(5.0, 6.0]",3434,2.687
+slice_spacing_mm,"(6.0, 8.0]",1429,1.118
+slice_spacing_mm,"(8.0, 10.0]",530,0.415
+slice_spacing_mm,"(10.0, inf]",862,0.675
+slice_spacing_mm,<missing>,30556,23.91
+PixelSpacing_row_mm,"(0.0, 0.5]",11188,8.754
+PixelSpacing_row_mm,"(0.5, 0.75]",49411,38.663
+PixelSpacing_row_mm,"(0.75, 1.0]",25418,19.889
+PixelSpacing_row_mm,"(1.0, 1.25]",6720,5.258
+PixelSpacing_row_mm,"(1.25, 1.5]",22394,17.523
+PixelSpacing_row_mm,"(1.5, 2.0]",10395,8.134
+PixelSpacing_row_mm,"(2.0, 3.0]",280,0.219
+PixelSpacing_row_mm,"(3.0, inf]",301,0.236
+PixelSpacing_row_mm,<missing>,1691,1.323
+Rows,"(0.0, 128.0]",17963,14.056
+Rows,"(128.0, 192.0]",3443,2.694
+Rows,"(192.0, 256.0]",42037,32.893
+Rows,"(256.0, 320.0]",6281,4.915
+Rows,"(320.0, 384.0]",10085,7.891
+Rows,"(384.0, 448.0]",4470,3.498
+Rows,"(448.0, 512.0]",38955,30.482
+Rows,"(512.0, 768.0]",1151,0.901
+Rows,"(768.0, 1024.0]",1712,1.34
+Rows,"(1024.0, inf]",10,0.008
+Rows,<missing>,1691,1.323
+instanceCount,"(0.0, 1.0]",2231,1.746
+instanceCount,"(1.0, 3.0]",780,0.61
+instanceCount,"(3.0, 10.0]",1955,1.53
+instanceCount,"(10.0, 20.0]",25325,19.816
+instanceCount,"(20.0, 40.0]",16921,13.24
+instanceCount,"(40.0, 80.0]",31349,24.53
+instanceCount,"(80.0, 160.0]",28340,22.176
+instanceCount,"(160.0, 320.0]",11809,9.24
+instanceCount,"(320.0, 640.0]",5531,4.328
+instanceCount,"(640.0, inf]",3557,2.783
+MagneticFieldStrength,"(0.0, 0.5]",5,0.004
+MagneticFieldStrength,"(0.5, 1.0]",194,0.152
+MagneticFieldStrength,"(1.0, 1.4]",5,0.004
+MagneticFieldStrength,"(1.4, 1.6]",65428,51.196
+MagneticFieldStrength,"(1.6, 2.9]",8,0.006
+MagneticFieldStrength,"(2.9, 3.1]",49816,38.98
+MagneticFieldStrength,"(3.1, 7.1]",0,0.0
+MagneticFieldStrength,"(7.1, inf]",9430,7.379
+MagneticFieldStrength,<missing>,2912,2.279
+obliquity_degrees,"(-1e-09, 0.0]",94348,73.826
+obliquity_degrees,"(0.0, 1.0]",4536,3.549
+obliquity_degrees,"(1.0, 5.0]",5152,4.031
+obliquity_degrees,"(5.0, 15.0]",14087,11.023
+obliquity_degrees,"(15.0, 30.0]",6446,5.044
+obliquity_degrees,"(30.0, 45.0]",649,0.508
+obliquity_degrees,"(45.0, 90.0]",1,0.001
+obliquity_degrees,<missing>,2579,2.018

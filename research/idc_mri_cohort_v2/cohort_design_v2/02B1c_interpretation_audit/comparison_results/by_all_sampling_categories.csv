@@ -1,0 +1,27 @@
+all_categories,cases,same,detail_only,reviewer_fewer,reviewer_more,partial_overlap,different,reviewer_undetermined,reviewer_resolves,both_undetermined,disagreements,different_with_high_certainty
+unresolved: several regions in study,6,0,0,0,0,0,0,0,6,0,6,0
+abdomen: any,27,23,0,1,0,0,1,2,0,0,4,0
+non-prostate pelvis: any,27,23,0,1,0,0,0,3,0,0,4,0
+apparently reliable: fields agree,36,33,0,1,0,0,0,2,0,0,3,0
+multi-region: explicitly named,6,3,0,1,0,0,0,2,0,0,3,0
+other collection correction: sarcoma protocol name,7,5,0,0,1,0,0,1,0,0,2,0
+rare region: chest,6,4,0,0,0,0,0,2,0,0,2,0
+unresolved: no evidence,6,0,0,0,0,0,0,0,2,4,2,0
+unresolved: tag and study conflict,5,0,0,0,0,0,0,0,2,3,2,0
+rare region: lower limb,18,17,0,0,1,0,0,0,0,0,1,0
+constant tag only: human,9,8,0,0,0,0,1,0,0,0,1,0
+rare region: upper limb,9,8,0,0,0,0,0,1,0,0,1,0
+other collection correction: upenn spine folder,1,0,0,0,0,0,1,0,0,0,1,0
+collection protocol only: no override,14,14,0,0,0,0,0,0,0,0,0,0
+rare region: spine,9,9,0,0,0,0,0,0,0,0,0,0
+series text over other fields: any,9,9,0,0,0,0,0,0,0,0,0,0
+multi-region: junction structure,7,7,0,0,0,0,0,0,0,0,0,0
+TSPINE override: breast trials,6,6,0,0,0,0,0,0,0,0,0,0
+rare region: neck,3,3,0,0,0,0,0,0,0,0,0,0
+other collection correction: biopsy import label,2,2,0,0,0,0,0,0,0,0,0,0
+other collection correction: ea1141 tag,2,2,0,0,0,0,0,0,0,0,0,0
+other collection correction: biopsy tag,1,1,0,0,0,0,0,0,0,0,0,0
+other collection correction: ispy1 coil name,1,1,0,0,0,0,0,0,0,0,0,0
+other collection correction: ispy1 protocol folder,1,1,0,0,0,0,0,0,0,0,0,0
+other collection correction: upenn CSPINE tag,1,1,0,0,0,0,0,0,0,0,0,0
+unresolved: whole-body station,1,0,0,0,0,0,0,0,0,1,0,0

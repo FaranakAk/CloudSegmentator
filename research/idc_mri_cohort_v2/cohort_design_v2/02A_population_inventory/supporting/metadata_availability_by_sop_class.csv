@@ -1,0 +1,160 @@
+attribute,sop_class_name,n,n_no_index_record,n_record_value_null,n_record_value_empty,n_available,pct_available
+collection_id,MR Image Storage,126106,0,0,0,126106,100.0
+collection_id,Raw Data Storage,999,0,0,0,999,100.0
+collection_id,Secondary Capture Image Storage,693,0,0,0,693,100.0
+PatientID,MR Image Storage,126106,0,0,0,126106,100.0
+PatientID,Raw Data Storage,999,0,0,0,999,100.0
+PatientID,Secondary Capture Image Storage,693,0,0,0,693,100.0
+StudyInstanceUID,MR Image Storage,126106,0,0,0,126106,100.0
+StudyInstanceUID,Raw Data Storage,999,0,0,0,999,100.0
+StudyInstanceUID,Secondary Capture Image Storage,693,0,0,0,693,100.0
+SeriesInstanceUID,MR Image Storage,126106,0,0,0,126106,100.0
+SeriesInstanceUID,Raw Data Storage,999,0,0,0,999,100.0
+SeriesInstanceUID,Secondary Capture Image Storage,693,0,0,0,693,100.0
+StudyDate,MR Image Storage,126106,0,3,0,126103,100.0
+StudyDate,Raw Data Storage,999,0,0,0,999,100.0
+StudyDate,Secondary Capture Image Storage,693,0,0,0,693,100.0
+SeriesDate,MR Image Storage,126106,0,3982,0,122124,96.84
+SeriesDate,Raw Data Storage,999,0,0,0,999,100.0
+SeriesDate,Secondary Capture Image Storage,693,0,14,0,679,97.98
+SeriesNumber,MR Image Storage,126106,0,7,0,126099,99.99
+SeriesNumber,Raw Data Storage,999,0,0,0,999,100.0
+SeriesNumber,Secondary Capture Image Storage,693,0,0,0,693,100.0
+instanceCount,MR Image Storage,126106,0,0,0,126106,100.0
+instanceCount,Raw Data Storage,999,0,0,0,999,100.0
+instanceCount,Secondary Capture Image Storage,693,0,0,0,693,100.0
+series_size_MB,MR Image Storage,126106,0,0,0,126106,100.0
+series_size_MB,Raw Data Storage,999,0,0,0,999,100.0
+series_size_MB,Secondary Capture Image Storage,693,0,0,0,693,100.0
+SOPClassUID,MR Image Storage,126106,0,0,0,126106,100.0
+SOPClassUID,Raw Data Storage,999,0,0,0,999,100.0
+SOPClassUID,Secondary Capture Image Storage,693,0,0,0,693,100.0
+analysis_result_id,MR Image Storage,126106,0,126106,0,0,0.0
+analysis_result_id,Raw Data Storage,999,0,999,0,0,0.0
+analysis_result_id,Secondary Capture Image Storage,693,0,693,0,0,0.0
+source_DOI,MR Image Storage,126106,0,0,0,126106,100.0
+source_DOI,Raw Data Storage,999,0,0,0,999,100.0
+source_DOI,Secondary Capture Image Storage,693,0,0,0,693,100.0
+license_short_name,MR Image Storage,126106,0,0,0,126106,100.0
+license_short_name,Raw Data Storage,999,0,0,0,999,100.0
+license_short_name,Secondary Capture Image Storage,693,0,0,0,693,100.0
+series_init_idc_version,MR Image Storage,126106,0,0,0,126106,100.0
+series_init_idc_version,Raw Data Storage,999,0,0,0,999,100.0
+series_init_idc_version,Secondary Capture Image Storage,693,0,0,0,693,100.0
+BodyPartExamined,MR Image Storage,126106,0,42346,0,83760,66.42
+BodyPartExamined,Raw Data Storage,999,0,60,0,939,93.99
+BodyPartExamined,Secondary Capture Image Storage,693,0,11,0,682,98.41
+StudyDescription,MR Image Storage,126106,0,676,0,125430,99.46
+StudyDescription,Raw Data Storage,999,0,0,0,999,100.0
+StudyDescription,Secondary Capture Image Storage,693,0,0,0,693,100.0
+SeriesDescription,MR Image Storage,126106,0,1601,0,124505,98.73
+SeriesDescription,Raw Data Storage,999,0,0,0,999,100.0
+SeriesDescription,Secondary Capture Image Storage,693,0,18,0,675,97.4
+ImageOrientationPatient,MR Image Storage,126106,888,0,27976,97242,77.11
+ImageOrientationPatient,Raw Data Storage,999,999,0,0,0,0.0
+ImageOrientationPatient,Secondary Capture Image Storage,693,692,0,1,0,0.0
+origin_patient,MR Image Storage,126106,888,0,27976,97242,77.11
+origin_patient,Raw Data Storage,999,999,0,0,0,0.0
+origin_patient,Secondary Capture Image Storage,693,692,0,1,0,0.0
+obliquity_degrees,MR Image Storage,126106,888,0,0,125218,99.3
+obliquity_degrees,Raw Data Storage,999,999,0,0,0,0.0
+obliquity_degrees,Secondary Capture Image Storage,693,692,0,0,1,0.14
+slice_spacing_mm,MR Image Storage,126106,888,27976,0,97242,77.11
+slice_spacing_mm,Raw Data Storage,999,999,0,0,0,0.0
+slice_spacing_mm,Secondary Capture Image Storage,693,692,1,0,0,0.0
+regularly_spaced_3d_volume,MR Image Storage,126106,888,742,0,124476,98.71
+regularly_spaced_3d_volume,Raw Data Storage,999,999,0,0,0,0.0
+regularly_spaced_3d_volume,Secondary Capture Image Storage,693,692,1,0,0,0.0
+MRAcquisitionType,MR Image Storage,126106,0,2085,0,124021,98.35
+MRAcquisitionType,Raw Data Storage,999,999,0,0,0,0.0
+MRAcquisitionType,Secondary Capture Image Storage,693,692,0,0,1,0.14
+SliceThickness,MR Image Storage,126106,0,265,0,125841,99.79
+SliceThickness,Raw Data Storage,999,999,0,0,0,0.0
+SliceThickness,Secondary Capture Image Storage,693,692,0,0,1,0.14
+PixelSpacing_row_mm,MR Image Storage,126106,0,0,0,126106,100.0
+PixelSpacing_row_mm,Raw Data Storage,999,999,0,0,0,0.0
+PixelSpacing_row_mm,Secondary Capture Image Storage,693,692,0,0,1,0.14
+PixelSpacing_col_mm,MR Image Storage,126106,0,0,0,126106,100.0
+PixelSpacing_col_mm,Raw Data Storage,999,999,0,0,0,0.0
+PixelSpacing_col_mm,Secondary Capture Image Storage,693,692,0,0,1,0.14
+Rows,MR Image Storage,126106,0,0,0,126106,100.0
+Rows,Raw Data Storage,999,999,0,0,0,0.0
+Rows,Secondary Capture Image Storage,693,692,0,0,1,0.14
+Columns,MR Image Storage,126106,0,0,0,126106,100.0
+Columns,Raw Data Storage,999,999,0,0,0,0.0
+Columns,Secondary Capture Image Storage,693,692,0,0,1,0.14
+ScanningSequence,MR Image Storage,126106,0,0,40,126066,99.97
+ScanningSequence,Raw Data Storage,999,999,0,0,0,0.0
+ScanningSequence,Secondary Capture Image Storage,693,692,0,0,1,0.14
+SequenceVariant,MR Image Storage,126106,0,0,41,126065,99.97
+SequenceVariant,Raw Data Storage,999,999,0,0,0,0.0
+SequenceVariant,Secondary Capture Image Storage,693,692,0,0,1,0.14
+SequenceName,MR Image Storage,126106,0,60374,0,65732,52.12
+SequenceName,Raw Data Storage,999,999,0,0,0,0.0
+SequenceName,Secondary Capture Image Storage,693,692,0,0,1,0.14
+EchoTime,MR Image Storage,126106,0,0,965,125141,99.23
+EchoTime,Raw Data Storage,999,999,0,0,0,0.0
+EchoTime,Secondary Capture Image Storage,693,692,0,0,1,0.14
+RepetitionTime,MR Image Storage,126106,0,968,0,125138,99.23
+RepetitionTime,Raw Data Storage,999,999,0,0,0,0.0
+RepetitionTime,Secondary Capture Image Storage,693,692,0,0,1,0.14
+InversionTime,MR Image Storage,126106,0,84313,0,41793,33.14
+InversionTime,Raw Data Storage,999,999,0,0,0,0.0
+InversionTime,Secondary Capture Image Storage,693,692,0,0,1,0.14
+FlipAngle,MR Image Storage,126106,0,1191,0,124915,99.06
+FlipAngle,Raw Data Storage,999,999,0,0,0,0.0
+FlipAngle,Secondary Capture Image Storage,693,692,0,0,1,0.14
+EchoTrainLength,MR Image Storage,126106,0,1332,0,124774,98.94
+EchoTrainLength,Raw Data Storage,999,999,0,0,0,0.0
+EchoTrainLength,Secondary Capture Image Storage,693,692,0,0,1,0.14
+PixelBandwidth,MR Image Storage,126106,0,4869,0,121237,96.14
+PixelBandwidth,Raw Data Storage,999,999,0,0,0,0.0
+PixelBandwidth,Secondary Capture Image Storage,693,692,0,0,1,0.14
+DiffusionBValue,MR Image Storage,126106,0,0,118680,7426,5.89
+DiffusionBValue,Raw Data Storage,999,999,0,0,0,0.0
+DiffusionBValue,Secondary Capture Image Storage,693,692,0,1,0,0.0
+NumberOfTemporalPositions,MR Image Storage,126106,0,91244,0,34862,27.64
+NumberOfTemporalPositions,Raw Data Storage,999,999,0,0,0,0.0
+NumberOfTemporalPositions,Secondary Capture Image Storage,693,692,1,0,0,0.0
+ImagedNucleus,MR Image Storage,126106,0,2161,0,123945,98.29
+ImagedNucleus,Raw Data Storage,999,999,0,0,0,0.0
+ImagedNucleus,Secondary Capture Image Storage,693,692,0,0,1,0.14
+ContrastBolusAgent,MR Image Storage,126106,78217,0,7798,40091,31.79
+ContrastBolusAgent,Raw Data Storage,999,999,0,0,0,0.0
+ContrastBolusAgent,Secondary Capture Image Storage,693,50,0,0,643,92.78
+ContrastBolusIngredient,MR Image Storage,126106,78217,0,45613,2276,1.8
+ContrastBolusIngredient,Raw Data Storage,999,999,0,0,0,0.0
+ContrastBolusIngredient,Secondary Capture Image Storage,693,50,0,643,0,0.0
+ContrastBolusRoute,MR Image Storage,126106,78217,0,25425,22464,17.81
+ContrastBolusRoute,Raw Data Storage,999,999,0,0,0,0.0
+ContrastBolusRoute,Secondary Capture Image Storage,693,50,0,0,643,92.78
+MagneticFieldStrength,MR Image Storage,126106,0,1124,0,124982,99.11
+MagneticFieldStrength,Raw Data Storage,999,999,0,0,0,0.0
+MagneticFieldStrength,Secondary Capture Image Storage,693,692,0,0,1,0.14
+ImagingFrequency,MR Image Storage,126106,0,1690,0,124416,98.66
+ImagingFrequency,Raw Data Storage,999,999,0,0,0,0.0
+ImagingFrequency,Secondary Capture Image Storage,693,692,0,0,1,0.14
+Manufacturer,MR Image Storage,126106,0,610,0,125496,99.52
+Manufacturer,Raw Data Storage,999,0,0,0,999,100.0
+Manufacturer,Secondary Capture Image Storage,693,0,25,0,668,96.39
+ManufacturerModelName,MR Image Storage,126106,0,202,0,125904,99.84
+ManufacturerModelName,Raw Data Storage,999,0,0,0,999,100.0
+ManufacturerModelName,Secondary Capture Image Storage,693,0,0,0,693,100.0
+PhotometricInterpretation,MR Image Storage,126106,0,0,0,126106,100.0
+PhotometricInterpretation,Raw Data Storage,999,0,999,0,0,0.0
+PhotometricInterpretation,Secondary Capture Image Storage,693,0,0,0,693,100.0
+PixelRepresentation,MR Image Storage,126106,0,0,0,126106,100.0
+PixelRepresentation,Raw Data Storage,999,0,999,0,0,0.0
+PixelRepresentation,Secondary Capture Image Storage,693,0,0,0,693,100.0
+TransferSyntaxUID,MR Image Storage,126106,0,0,0,126106,100.0
+TransferSyntaxUID,Raw Data Storage,999,0,0,0,999,100.0
+TransferSyntaxUID,Secondary Capture Image Storage,693,0,0,0,693,100.0
+PatientAge,MR Image Storage,126106,0,58486,0,67620,53.62
+PatientAge,Raw Data Storage,999,0,999,0,0,0.0
+PatientAge,Secondary Capture Image Storage,693,0,10,0,683,98.56
+PatientSex,MR Image Storage,126106,0,4742,0,121364,96.24
+PatientSex,Raw Data Storage,999,0,0,0,999,100.0
+PatientSex,Secondary Capture Image Storage,693,0,10,0,683,98.56
+ReceiveCoilName,MR Image Storage,126106,0,56900,0,69206,54.88
+ReceiveCoilName,Raw Data Storage,999,999,0,0,0,0.0
+ReceiveCoilName,Secondary Capture Image Storage,693,692,1,0,0,0.0

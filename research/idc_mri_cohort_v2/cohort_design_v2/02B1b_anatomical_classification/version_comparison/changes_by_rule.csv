@@ -1,0 +1,7 @@
+refinement_rule,collection_id,StudyDescription,inferred_regions_v0.2,decision_rule_v0.2,inferred_regions_v0.3,candidate_regions_v0.3,decision_rule_v0.3,n_series,n_patient_ids
+S-EAY131-ABDOMENPELVIS,eay131,ABDOMEN_PELVIS_AUTO_BH,abdomen; pelvis,D20,,abdomen; pelvis,U1_multi_region_study,22,1
+S-EAY131-ABDOMENPELVIS,eay131,ABDOMEN_PELVIS__NEWPERITONEUM__SEE_NOTE,abdomen; pelvis,D20,,abdomen; pelvis,U1_multi_region_study,16,1
+T-CCRCC-JB,cptac_ccrcc,MR JB,,U5_no_evidence,abdomen,,D32,16,1
+T-PDA-JB,cptac_pda,MR - JB I PRZ. Z,,U5_no_evidence,abdomen,,D32,21,1
+X-KIRC-PE6516,tcga_kirc,pe/6516,abdomen,D31,,abdomen; pelvis,U6_undocumented_exam_code,22,1
+X-LIHC-HE37280,tcga_lihc,he/37280,abdomen,D31,,head; abdomen,U6_undocumented_exam_code,1,1

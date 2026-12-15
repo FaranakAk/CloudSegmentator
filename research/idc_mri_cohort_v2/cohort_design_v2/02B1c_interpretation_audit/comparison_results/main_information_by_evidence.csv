@@ -1,0 +1,10 @@
+evidence_type,body_part_tag,collection_context,combination,none,series_description,study_description
+collection_protocol,0,9,13,0,0,1
+constant_tag_only,5,0,3,0,1,0
+none,4,0,8,5,0,1
+series_text_corroborated,0,0,3,0,6,0
+series_text_over_context,0,0,0,0,9,0
+study_text_only,0,0,14,0,0,17
+tag_and_study_agree,1,0,28,0,0,8
+tag_and_study_partial,1,0,0,0,0,1
+tag_only,3,0,8,0,0,1

@@ -1,0 +1,17 @@
+check,observed,expected,pass
+independent review: series in Breast-labelled collections,85583,85583,True
+independent review: series in Prostate-labelled collections,22741,22741,True
+independent review: geometry failures in Breast-labelled collections,21134,21134,True
+series without a tumor_locations label,0,0,True
+table 1 sums to population: n_series,127798,127798,True
+table 2 Breast + remaining = all: n_series,127798,127798,True
+table 1 sums to population: n_patients,8264,8264,True
+table 2 Breast + remaining = all: n_patients,8264,8264,True
+table 1 sums to population: n_collections,72,72,True
+table 2 Breast + remaining = all: n_collections,72,72,True
+table 2 Breast + remaining = all: n_pass,97242,97242,True
+table 2 Breast + remaining = all: n_fail,27234,27234,True
+table 2 Breast + remaining = all: n_indeterminate,743,743,True
+table 2 Breast + remaining = all: n_no_record,2579,2579,True
+MCP: same set of labels,True,True,True
+MCP: mismatching values (29 labels x 7 counts),0,0,True

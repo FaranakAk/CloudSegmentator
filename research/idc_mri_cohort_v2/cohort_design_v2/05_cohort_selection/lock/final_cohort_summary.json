@@ -1,0 +1,153 @@
+{
+ "by_region": {
+  "abdomen": {
+   "n": 32,
+   "field": {
+    "1.5": 28,
+    "3.0": 4
+   },
+   "manufacturer": {
+    "Siemens": 13,
+    "GE": 13,
+    "Philips": 5,
+    "Toshiba_Canon": 1
+   },
+   "acquisition": {
+    "3D": 13,
+    "2D": 19
+   },
+   "contrast": {
+    "agent_recorded": 1,
+    "unknown": 18,
+    "pre": 3,
+    "post": 10
+   },
+   "spacing": [
+    6.0,
+    1.49999,
+    10.0
+   ],
+   "weighting": {
+    "T1": 16,
+    "T2": 16
+   },
+   "plane": {
+    "axial": 20,
+    "coronal": 12
+   }
+  },
+  "pelvis": {
+   "n": 32,
+   "field": {
+    "1.5": 24,
+    "3.0": 8
+   },
+   "manufacturer": {
+    "Siemens": 14,
+    "Philips": 10,
+    "Toshiba_Canon": 2,
+    "GE": 6
+   },
+   "acquisition": {
+    "3D": 3,
+    "2D": 29
+   },
+   "contrast": {
+    "unknown": 28,
+    "pre": 1,
+    "post": 3
+   },
+   "spacing": [
+    5.2,
+    1.5,
+    8.0
+   ],
+   "weighting": {
+    "T1": 16,
+    "T2": 16
+   },
+   "plane": {
+    "axial": 20,
+    "sagittal": 12
+   }
+  }
+ },
+ "observations": {
+  "impactseg_coverage_below_099": {
+   "MR016": 0.9897,
+   "MR017": 0.9742,
+   "MR041": 0.9768,
+   "MR035": 0.9743,
+   "MR029": 0.9751,
+   "MR003": 0.8482,
+   "MR044": 0.984,
+   "MR050": 0.9848,
+   "MR037": 0.9848,
+   "MR053": 0.9713,
+   "MR040": 0.9714,
+   "MR036": 0.9595,
+   "MR049": 0.8895,
+   "MR002": 0.9654,
+   "MR001": 0.9819,
+   "MR024": 0.9021,
+   "MR009": 0.9883,
+   "MR028": 0.9386,
+   "MR061": 0.959,
+   "MR005": 0.977,
+   "MR066": 0.9852,
+   "MR067": 0.9852,
+   "MR068": 0.8752,
+   "MR069": 0.8409
+  },
+  "vibeseg_max_above_10000": [
+   "MR040",
+   "MR053",
+   "MR061"
+  ],
+  "common_rescale_recorded": [
+   "MR002",
+   "MR020",
+   "MR037",
+   "MR050"
+  ],
+  "max_voxel_displacement_mm": 0.00217,
+  "pair_shared_extent": [
+   0.8826,
+   1.0
+  ],
+  "collections": 22,
+  "collection_patients": {
+   "tcga_blca": 5,
+   "cmb_crc": 4,
+   "cptac_ucec": 3,
+   "tcga_prad": 3,
+   "cmb_brca": 3,
+   "tcga_cesc": 3,
+   "tcga_kirp": 2,
+   "varepop_apollo": 2,
+   "cmb_lca": 2,
+   "eay131": 2,
+   "tcga_kirc": 2,
+   "tcga_ucec": 2,
+   "cc_tumor_heterogeneity": 2,
+   "cptac_pda": 1,
+   "tcga_kich": 1,
+   "tcga_lihc": 1,
+   "cmb_gec": 1,
+   "cptac_ccrcc": 1,
+   "covid_19_ny_sbu": 1,
+   "cptac_sar": 1,
+   "cmb_mml": 1,
+   "cmb_ov": 1
+  },
+  "provenance_patients": {
+   "ts_source_collection": 22,
+   "other_collection": 22
+  },
+  "storage_bytes": {
+   "dicom": 1231215436,
+   "nifti": 558495071
+  },
+  "dicom_files": 3108
+ }
+}

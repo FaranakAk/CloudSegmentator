@@ -1,0 +1,15 @@
+exam,BodyPartExamined,n_series,n_patient_ids
+bone tumor,BREAST,116,2
+bone tumor,KNEE,45,1
+bone tumor,LOWERLIMB,128,1
+bone tumor,THIGH,100,2
+sarcoma hip,BREAST,172,2
+sarcoma hip,CALF,176,1
+sarcoma hip,CHEST,96,1
+sarcoma hip,ELBOW,72,1
+sarcoma hip,KNEE,42,1
+sarcoma hip,LOWERLIMB,64,1
+sarcoma hip,SHOULDER,60,1
+sarcoma hip,THIGH,926,7
+sarcoma in  absence,THIGH,66,1
+sarcoma knee,SHOULDER,105,1

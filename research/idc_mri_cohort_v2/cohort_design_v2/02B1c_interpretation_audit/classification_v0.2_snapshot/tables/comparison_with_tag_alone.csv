@@ -1,0 +1,7 @@
+comparison,n_series,n_studies,n_patient_ids,n_collections,pct_of_series
+same regions as tag,82274,9562,6044,63,64.61
+tag gives no region; region inferred,42031,6321,2177,27,33.01
+tag refined or extended,1275,804,232,11,1.0
+tag region replaced,1100,144,89,16,0.86
+tag gives no region; unresolved,399,87,48,12,0.31
+tag names a region; unresolved,262,27,24,9,0.21

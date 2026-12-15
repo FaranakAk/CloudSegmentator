@@ -1,0 +1,19 @@
+design,region,acquisition,plane,patients,volumes,from_source,from_other,available_source,available_other,available_other_cap
+A,abdomen,T1,axial,6,6,3,3,145,37,20
+A,abdomen,T2,axial,6,6,3,3,146,28,18
+A,abdomen,T1,coronal,6,6,3,3,99,16,11
+A,abdomen,T2,coronal,6,6,3,3,129,16,14
+A,pelvis,T1,axial,6,6,3,3,38,127,27
+A,pelvis,T2,axial,6,6,3,3,37,118,27
+A,pelvis,T1,sagittal,6,6,3,3,20,59,22
+A,pelvis,T2,sagittal,6,6,3,3,28,125,27
+B,abdomen,T1 + T2 pair,axial,10,20,5,5,126,22,18
+B,abdomen,T1 + T2 pair,coronal,6,12,4,2,77,6,6
+B,pelvis,T1 + T2 pair,axial,10,20,5,5,29,86,22
+B,pelvis,T1 + T2 pair,sagittal,6,12,3,3,19,54,21
+C,abdomen,T1 + T2 pair,axial,10,20,5,5,126,22,18
+C,abdomen,T1,coronal,6,6,3,3,99,16,11
+C,abdomen,T2,coronal,6,6,3,3,129,16,14
+C,pelvis,T1 + T2 pair,axial,10,20,5,5,29,86,22
+C,pelvis,T1,sagittal,6,6,3,3,20,59,22
+C,pelvis,T2,sagittal,6,6,3,3,28,125,27

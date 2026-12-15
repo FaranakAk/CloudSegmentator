@@ -1,0 +1,7 @@
+# Minimal set for 05_cohort_selection/scripts/02_convert_and_check.py (DICOM -> NIfTI and automated checks).
+# Versions copied from the environment the lock was made with (environment/totalseg218-cu128 freeze), without torch or model packages.
+# Derived for this package; not itself tested in a fresh environment.
+numpy==1.26.4
+pydicom==3.0.2
+simpleitk==2.5.7
+nibabel==5.4.2

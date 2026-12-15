@@ -1,0 +1,21 @@
+domain,training_source,n_series,n_studies,n_patient_ids,n_collections,n_patient_ids_conventional_regular
+abdomen,documented,2834,205,154,9,151
+abdomen,inferred,245,21,18,2,17
+abdomen,not a source collection,814,80,75,8,45
+"pelvis, non-prostate",documented,497,53,45,9,44
+"pelvis, non-prostate",inferred,45,11,11,2,10
+"pelvis, non-prostate",not a source collection,2346,232,151,9,134
+"pelvis, prostate only reported",not a source collection,129,9,9,1,9
+chest,inferred,2,1,1,1,1
+chest,not a source collection,106,5,4,3,3
+"unresolved, abdomen/pelvis/chest candidate",documented,153,11,11,4,10
+"unresolved, abdomen/pelvis/chest candidate",inferred,16,1,1,1,1
+"unresolved, abdomen/pelvis/chest candidate",not a source collection,199,19,19,5,13
+"unresolved, no region evidence",documented,56,4,3,3,3
+"unresolved, no region evidence",inferred,22,2,2,1,2
+"unresolved, no region evidence",not a source collection,80,8,5,1,5
+"pelvis, prostate focus",documented,9,3,3,2,3
+"pelvis, prostate focus",not a source collection,22527,1631,1418,9,1411
+spine,documented,551,73,33,5,32
+spine,inferred,2,1,1,1,1
+spine,not a source collection,207,31,20,4,15

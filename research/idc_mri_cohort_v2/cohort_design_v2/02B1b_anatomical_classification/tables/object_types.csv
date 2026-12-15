@@ -1,0 +1,9 @@
+object_type,represented_object,n_series,n_studies,n_patient_ids,n_collections,pct_of_series
+human,,124177,15537,7805,58,97.17
+mouse,,2490,1197,378,9,1.95
+canine,,650,58,57,1,0.51
+synthetic,simulated brain tumour perfusion,364,31,3,1,0.28
+physical_phantom,gel tubes in a head coil,45,13,10,1,0.04
+synthetic,synthetic human head and neck MRI,40,16,8,1,0.03
+human_cadaver,,24,2,2,1,0.02
+physical_phantom,porcine phantom in a head and neck set-up,8,4,1,1,0.01

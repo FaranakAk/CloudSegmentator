@@ -1,0 +1,31 @@
+case_id,status,regions,possible_regions,multi_region_type,imaging_focus,main_information,fields_contradict,certainty,comment
+CASE-061,determined,abdomen,,none,,combination,no,high,Abdomen tag and abdominal contrast exam agree; the axial series does not establish a particular organ.
+CASE-062,determined,pelvis,,none,,study_description,no,high,Pelvic exam identifies the region; diffusion imaging and ovarian cancer context do not establish an organ-specific target.
+CASE-063,determined,upper_limb,,none,arm_hand,study_description,no,high,Explicit forearm protocol refines the extremity tag.
+CASE-064,determined,breast,,none,,combination,no,high,Breast tag and breast exam agree with documented dynamic contrast-enhanced breast MRI.
+CASE-065,determined,pelvis,,none,prostate,combination,no,high,Prostate tag identifies an organ within the named pelvic exam and agrees with collection context.
+CASE-066,not_determinable,,abdomen; pelvis,none,,combination,no,low,Both tag and exam name abdomen and pelvis; the dynamic series does not establish its anatomical coverage.
+CASE-067,not_determinable,,,none,,none,no,low,STN 3 means station three; no station-to-anatomy mapping is supplied for this whole-body exam.
+CASE-068,determined,lower_limb,,none,,study_description,no,high,Exam explicitly specifies right lower extremity without joint targeting; no segment is established.
+CASE-069,determined,pelvis,,none,prostate,combination,no,high,Dutch prostaat means prostate; the tag and documented transversal T2 prostate protocol agree.
+CASE-070,determined,pelvis,abdomen,none,,series_description,yes,medium,P suffix in the liver-pelvis axial series likely denotes pelvis despite the kidney tag.
+CASE-071,determined,pelvis,,none,,combination,no,high,Pelvis tag and pelvic exam agree; lung cancer context does not imply thoracic imaging.
+CASE-072,determined,breast,,none,,combination,yes,high,Documented ISPY2 unilateral breast crops explain the derived series despite TSPINE meaning thoracic spine in the tag.
+CASE-073,determined,abdomen,pelvis,none,kidney,body_part_tag,no,medium,Kidney tag favors abdominal renal imaging within the combined exam; PJN provides no interpretable anatomical localization.
+CASE-074,determined,head,,none,brain,collection_context,no,high,Intraop means intraoperative; the documented brain resection MRI protocol establishes brain imaging.
+CASE-075,determined,pelvis; lower_limb,,spanning_structure,hip,body_part_tag,no,medium,Hip tag specifies a junctional target compatible with the pelvic exam; the coronal series is nonspecific.
+CASE-076,determined,abdomen,,none,kidney,combination,no,high,Kidney tag and abdominal exam agree with renal cancer context; the series names no alternative target.
+CASE-077,determined,pelvis,,none,,study_description,no,high,Explicit pelvic exam establishes the region; uterine cancer context alone does not establish organ-specific imaging.
+CASE-078,determined,head,,none,brain,combination,yes,high,Brain tumor exam and documented brain MRI collection outweigh CSPINE meaning cervical spine in the tag.
+CASE-079,determined,abdomen,,none,kidney,body_part_tag,no,medium,Kidney tag is the only interpretable anatomical metadata; the projection and collection context do not establish another target.
+CASE-080,not_determinable,,abdomen; pelvis,none,,combination,no,low,Liver-pelvis scout names the combined protocol but its actual coverage cannot be resolved from the kidney tag.
+CASE-081,determined,pelvis,abdomen,none,bladder,body_part_tag,no,medium,Bladder tag favors a pelvic target within the ABD/PEL (abdomen and pelvis) exam; series description is missing.
+CASE-082,determined,abdomen,,none,liver,body_part_tag,no,medium,Liver tag identifies the likely target; the comparison exam and postcontrast series do not specify another region.
+CASE-083,determined,abdomen,,none,,combination,no,high,Abdomen tag and abdominal exam agree; bolus tracking does not establish a particular organ target.
+CASE-084,determined,upper_limb,,none,arm_hand,study_description,no,high,Arm exam refines the generic extremity tag; the sagittal sequence supplies no conflicting site.
+CASE-085,determined,abdomen,pelvis,none,kidney,body_part_tag,no,medium,Kidney tag favors abdomen within the combined exam; PJN is anatomically unclear and the test collection does not resolve location.
+CASE-086,not_determinable,,abdomen; pelvis,none,,combination,yes,low,Kidney tag conflicts with pelvic exam; large-field coronal imaging and renal cancer context do not resolve the region.
+CASE-087,determined,pelvis,abdomen,none,,series_description,yes,medium,Series explicitly names pelvis despite the abdominal exam; uterine cancer context is compatible with pelvic imaging.
+CASE-088,determined,abdomen,,none,kidney,body_part_tag,no,medium,Kidney tag is the only explicit anatomical label; comparison exam and displayed series do not identify another site.
+CASE-089,determined,upper_limb,,none,shoulder,study_description,no,high,L Shoulder means left shoulder and refines the nonspecific extremity tag.
+CASE-090,determined,breast,pelvis,none,,combination,yes,medium,BR BI means bilateral breast; breast tag and documented sagittal breast protocol outweigh the conflicting pelvic series label.

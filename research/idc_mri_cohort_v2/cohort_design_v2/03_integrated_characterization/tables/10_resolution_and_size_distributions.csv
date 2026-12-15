@@ -1,0 +1,841 @@
+domain,weighting,plane,variable,n_series,p5,p25,p50,p75,p95
+abdomen,all,all,in_plane_mm,2049,0.68,0.78,1.04,1.41,1.64
+abdomen,all,all,slice_spacing_mm,1927,2.0,3.0,6.0,7.5,10.4
+abdomen,all,all,slice_thickness_mm,2049,2.7,4.0,5.0,6.0,8.0
+abdomen,all,all,gap_ratio,1927,0.5,1.0,1.0,1.2,1.3
+abdomen,all,all,anisotropy,1927,1.8,2.76,4.49,6.98,10.91
+abdomen,all,all,instance_count,2049,20.0,30.0,43.0,80.0,120.0
+abdomen,all,all,slab_mm,1927,134.88,204.0,240.0,264.0,312.0
+abdomen,all,all,grid_extent_LR_mm,1927,320.0,375.5,400.0,420.0,460.0
+abdomen,all,all,grid_extent_AP_mm,1927,168.0,270.0,333.1,400.0,440.0
+abdomen,all,all,grid_extent_SI_mm,1927,168.0,224.0,264.0,350.0,427.67
+abdomen,all,all,voxels_million,1927,1.38,2.6,6.4,11.53,29.1
+abdomen,all,all,obliquity_degrees,2049,0.0,0.0,0.0,0.0,2.29
+chest,all,all,in_plane_mm,100,1.12,1.12,1.12,1.12,1.12
+chest,all,all,slice_spacing_mm,100,5.0,5.0,5.0,5.0,5.0
+chest,all,all,slice_thickness_mm,100,5.0,5.0,5.0,5.0,5.0
+chest,all,all,gap_ratio,100,1.0,1.0,1.0,1.0,1.0
+chest,all,all,anisotropy,100,4.44,4.44,4.44,4.44,4.44
+chest,all,all,instance_count,100,32.0,32.0,32.0,36.0,36.0
+chest,all,all,slab_mm,100,160.0,160.0,160.0,180.0,180.0
+chest,all,all,grid_extent_LR_mm,100,360.0,360.0,360.0,360.0,360.0
+chest,all,all,grid_extent_AP_mm,100,292.5,292.5,292.5,315.0,315.0
+chest,all,all,grid_extent_SI_mm,100,160.0,160.0,170.0,180.0,180.0
+chest,all,all,voxels_million,100,2.66,2.66,2.66,3.23,3.23
+chest,all,all,obliquity_degrees,100,0.0,0.0,0.0,0.0,0.0
+"pelvis, non-prostate",all,all,in_plane_mm,1849,0.39,0.55,0.78,0.94,1.25
+"pelvis, non-prostate",all,all,slice_spacing_mm,1616,1.3,3.3,5.0,5.2,8.0
+"pelvis, non-prostate",all,all,slice_thickness_mm,1849,2.0,3.0,4.0,5.0,6.0
+"pelvis, non-prostate",all,all,gap_ratio,1616,1.0,1.0,1.2,1.3,1.33
+"pelvis, non-prostate",all,all,anisotropy,1616,1.27,3.68,6.15,8.53,14.93
+"pelvis, non-prostate",all,all,instance_count,1849,21.0,29.0,35.0,51.0,121.0
+"pelvis, non-prostate",all,all,slab_mm,1616,99.75,145.0,176.0,203.1,288.0
+"pelvis, non-prostate",all,all,grid_extent_LR_mm,1616,129.9,198.32,280.05,350.0,420.6
+"pelvis, non-prostate",all,all,grid_extent_AP_mm,1616,175.3,207.3,258.9,302.2,363.8
+"pelvis, non-prostate",all,all,grid_extent_SI_mm,1616,159.6,191.0,234.4,288.0,405.35
+"pelvis, non-prostate",all,all,voxels_million,1616,1.88,3.15,5.75,9.41,29.86
+"pelvis, non-prostate",all,all,obliquity_degrees,1849,0.0,0.06,1.55,3.43,36.71
+"pelvis, prostate focus",all,all,in_plane_mm,18496,0.56,1.5,1.5,1.5,1.5
+"pelvis, prostate focus",all,all,slice_spacing_mm,18443,1.5,3.0,3.5,4.0,4.5
+"pelvis, prostate focus",all,all,slice_thickness_mm,18496,1.5,3.0,3.5,4.0,4.5
+"pelvis, prostate focus",all,all,gap_ratio,18443,1.0,1.0,1.0,1.0,1.0
+"pelvis, prostate focus",all,all,anisotropy,18443,2.0,2.26,2.33,2.67,6.0
+"pelvis, prostate focus",all,all,instance_count,18496,15.0,16.0,16.0,16.0,60.0
+"pelvis, prostate focus",all,all,slab_mm,18443,48.0,54.0,57.0,64.0,90.0
+"pelvis, prostate focus",all,all,grid_extent_LR_mm,18443,170.0,192.0,192.0,192.0,230.0
+"pelvis, prostate focus",all,all,grid_extent_AP_mm,18443,170.0,197.0,198.7,201.3,230.0
+"pelvis, prostate focus",all,all,grid_extent_SI_mm,18443,66.0,84.7,94.8,117.6,173.59
+"pelvis, prostate focus",all,all,voxels_million,18443,0.26,0.26,0.26,0.26,3.93
+"pelvis, prostate focus",all,all,obliquity_degrees,18496,0.0,6.3,9.6,15.7,23.3
+"pelvis, prostate only reported",all,all,in_plane_mm,74,0.27,0.43,0.55,1.41,1.58
+"pelvis, prostate only reported",all,all,slice_spacing_mm,61,2.0,3.0,4.0,7.0,7.0
+"pelvis, prostate only reported",all,all,slice_thickness_mm,74,3.0,4.0,4.0,6.0,7.17
+"pelvis, prostate only reported",all,all,gap_ratio,61,0.5,1.0,1.0,1.0,1.2
+"pelvis, prostate only reported",all,all,anisotropy,61,4.27,4.65,5.27,10.97,14.63
+"pelvis, prostate only reported",all,all,instance_count,74,21.3,26.0,32.5,44.0,52.0
+"pelvis, prostate only reported",all,all,slab_mm,61,80.0,104.0,104.0,252.0,308.0
+"pelvis, prostate only reported",all,all,grid_extent_LR_mm,61,84.0,140.0,220.0,340.0,410.0
+"pelvis, prostate only reported",all,all,grid_extent_AP_mm,61,134.8,147.5,227.3,340.0,410.0
+"pelvis, prostate only reported",all,all,grid_extent_SI_mm,61,111.0,120.6,146.9,252.0,336.0
+"pelvis, prostate only reported",all,all,voxels_million,61,1.7,2.62,3.15,7.6,13.63
+"pelvis, prostate only reported",all,all,obliquity_degrees,74,0.0,0.0,1.83,6.2,19.79
+spine,all,all,in_plane_mm,537,0.35,0.41,0.55,0.7,1.06
+spine,all,all,slice_spacing_mm,446,3.3,3.6,4.8,5.0,5.5
+spine,all,all,slice_thickness_mm,537,3.0,3.0,4.0,4.0,5.0
+spine,all,all,gap_ratio,446,1.0,1.1,1.25,1.25,1.33
+spine,all,all,anisotropy,446,3.87,5.7,7.84,9.6,14.17
+spine,all,all,instance_count,537,14.0,15.0,18.0,31.0,50.8
+spine,all,all,slab_mm,446,49.5,68.0,77.0,123.2,225.0
+spine,all,all,grid_extent_LR_mm,446,56.5,72.53,90.6,181.7,223.62
+spine,all,all,grid_extent_AP_mm,446,165.4,200.0,277.4,320.0,350.0
+spine,all,all,grid_extent_SI_mm,446,150.3,223.92,282.85,320.15,354.32
+spine,all,all,voxels_million,446,1.54,2.56,3.93,6.21,12.55
+spine,all,all,obliquity_degrees,537,0.0,0.56,1.66,4.96,17.22
+"unresolved, abdomen/pelvis/chest candidate",all,all,in_plane_mm,181,0.62,0.83,1.38,1.46,1.72
+"unresolved, abdomen/pelvis/chest candidate",all,all,slice_spacing_mm,173,1.5,2.5,3.8,7.26,10.0
+"unresolved, abdomen/pelvis/chest candidate",all,all,slice_thickness_mm,181,1.8,3.0,4.0,6.0,8.0
+"unresolved, abdomen/pelvis/chest candidate",all,all,gap_ratio,173,0.5,1.0,1.0,1.2,1.25
+"unresolved, abdomen/pelvis/chest candidate",all,all,anisotropy,173,1.28,1.8,3.41,5.97,8.26
+"unresolved, abdomen/pelvis/chest candidate",all,all,instance_count,181,20.0,32.0,52.0,88.0,155.0
+"unresolved, abdomen/pelvis/chest candidate",all,all,slab_mm,173,136.0,200.0,232.2,259.2,366.72
+"unresolved, abdomen/pelvis/chest candidate",all,all,grid_extent_LR_mm,173,300.0,360.0,390.0,420.2,460.0
+"unresolved, abdomen/pelvis/chest candidate",all,all,grid_extent_AP_mm,173,150.6,234.4,308.8,373.8,420.8
+"unresolved, abdomen/pelvis/chest candidate",all,all,grid_extent_SI_mm,173,200.0,233.2,290.7,404.0,450.2
+"unresolved, abdomen/pelvis/chest candidate",all,all,voxels_million,173,1.57,2.62,5.32,8.02,38.43
+"unresolved, abdomen/pelvis/chest candidate",all,all,obliquity_degrees,181,0.0,0.0,0.0,0.14,3.3
+"unresolved, no region evidence",all,all,in_plane_mm,80,0.47,0.73,0.88,0.99,1.46
+"unresolved, no region evidence",all,all,slice_spacing_mm,79,2.13,4.0,5.08,7.08,9.15
+"unresolved, no region evidence",all,all,slice_thickness_mm,80,2.45,4.0,5.0,6.0,8.0
+"unresolved, no region evidence",all,all,gap_ratio,79,0.97,1.0,1.0,1.3,1.45
+"unresolved, no region evidence",all,all,anisotropy,79,1.95,4.41,5.46,8.7,13.38
+"unresolved, no region evidence",all,all,instance_count,80,12.95,22.75,39.5,50.0,80.6
+"unresolved, no region evidence",all,all,slab_mm,79,70.36,136.0,193.2,237.41,299.1
+"unresolved, no region evidence",all,all,grid_extent_LR_mm,79,164.7,281.0,367.4,380.0,500.0
+"unresolved, no region evidence",all,all,grid_extent_AP_mm,79,205.0,248.75,281.2,300.0,392.0
+"unresolved, no region evidence",all,all,grid_extent_SI_mm,79,136.0,191.5,246.3,341.0,455.0
+"unresolved, no region evidence",all,all,voxels_million,79,1.39,3.08,4.72,9.34,13.66
+"unresolved, no region evidence",all,all,obliquity_degrees,80,0.0,0.0,0.0,5.8,38.17
+abdomen,all,axial,in_plane_mm,1448,0.67,0.78,1.02,1.39,1.64
+abdomen,all,axial,slice_spacing_mm,1411,2.0,3.0,5.0,7.26,10.4
+abdomen,all,axial,slice_thickness_mm,1448,2.7,3.5,5.0,6.0,8.0
+abdomen,all,axial,gap_ratio,1411,0.5,1.0,1.0,1.2,1.3
+abdomen,all,axial,anisotropy,1411,1.81,2.67,4.27,7.14,10.97
+abdomen,all,axial,instance_count,1448,20.0,32.0,50.0,88.0,120.0
+abdomen,all,axial,slab_mm,1411,160.0,211.2,240.0,264.0,320.0
+abdomen,all,axial,grid_extent_LR_mm,1411,330.0,370.0,400.0,410.0,453.4
+abdomen,all,axial,grid_extent_AP_mm,1411,276.2,315.0,360.0,400.0,450.0
+abdomen,all,axial,grid_extent_SI_mm,1411,160.0,211.2,240.0,270.0,324.15
+abdomen,all,axial,voxels_million,1411,1.47,3.09,6.97,12.49,31.46
+abdomen,all,axial,obliquity_degrees,1448,0.0,0.0,0.0,0.0,1.3
+abdomen,all,coronal,in_plane_mm,502,0.68,0.82,1.25,1.56,1.72
+abdomen,all,coronal,slice_spacing_mm,489,2.0,3.5,6.0,8.0,10.24
+abdomen,all,coronal,slice_thickness_mm,502,2.6,4.0,5.0,7.0,8.0
+abdomen,all,coronal,gap_ratio,489,0.5,1.0,1.14,1.2,1.3
+abdomen,all,coronal,anisotropy,489,1.65,3.2,4.96,6.46,10.29
+abdomen,all,coronal,instance_count,502,19.0,26.0,35.0,52.0,111.9
+abdomen,all,coronal,slab_mm,489,96.6,171.6,217.6,252.0,300.0
+abdomen,all,coronal,grid_extent_LR_mm,489,340.0,380.0,400.0,420.0,480.0
+abdomen,all,coronal,grid_extent_AP_mm,489,120.0,180.0,220.0,253.0,300.6
+abdomen,all,coronal,grid_extent_SI_mm,489,310.48,380.0,400.0,420.0,480.0
+abdomen,all,coronal,voxels_million,489,1.31,1.97,4.66,9.01,19.32
+abdomen,all,coronal,obliquity_degrees,502,0.0,0.0,0.0,0.13,5.84
+abdomen,all,oblique,in_plane_mm,6,0.7,0.74,0.76,0.9,0.94
+abdomen,all,oblique,slice_spacing_mm,6,0.97,2.0,3.5,3.85,3.99
+abdomen,all,oblique,slice_thickness_mm,6,1.95,3.0,3.25,3.5,3.88
+abdomen,all,oblique,gap_ratio,6,0.5,0.62,1.0,1.0,1.24
+abdomen,all,oblique,anisotropy,6,1.38,2.45,3.73,4.77,5.28
+abdomen,all,oblique,instance_count,6,18.5,20.0,21.5,47.75,140.0
+abdomen,all,oblique,slab_mm,6,70.0,70.5,78.0,89.31,123.57
+abdomen,all,oblique,grid_extent_LR_mm,6,318.8,344.7,390.75,433.35,460.5
+abdomen,all,oblique,grid_extent_AP_mm,6,222.22,274.3,310.9,333.7,348.7
+abdomen,all,oblique,grid_extent_SI_mm,6,272.68,357.5,390.0,460.0,480.0
+abdomen,all,oblique,voxels_million,6,4.76,4.98,5.24,12.32,36.7
+abdomen,all,oblique,obliquity_degrees,6,21.65,24.8,28.79,39.01,41.39
+abdomen,all,sagittal,in_plane_mm,22,0.51,0.8,1.11,1.37,1.46
+abdomen,all,sagittal,slice_spacing_mm,21,3.6,6.0,7.2,9.6,10.8
+abdomen,all,sagittal,slice_thickness_mm,22,3.07,5.0,6.0,7.75,8.95
+abdomen,all,sagittal,gap_ratio,21,1.0,1.2,1.2,1.2,1.25
+abdomen,all,sagittal,anisotropy,21,4.1,5.76,6.86,7.75,11.82
+abdomen,all,sagittal,instance_count,22,18.1,21.0,28.0,34.75,60.95
+abdomen,all,sagittal,slab_mm,21,120.0,129.6,240.0,272.0,320.0
+abdomen,all,sagittal,grid_extent_LR_mm,21,138.0,141.4,240.0,272.0,327.3
+abdomen,all,sagittal,grid_extent_AP_mm,21,260.0,276.2,327.9,350.0,400.0
+abdomen,all,sagittal,grid_extent_SI_mm,21,260.0,285.6,344.3,350.0,400.0
+abdomen,all,sagittal,voxels_million,21,0.96,1.7,2.29,5.51,10.96
+abdomen,all,sagittal,obliquity_degrees,22,0.0,0.0,0.0,1.92,8.11
+abdomen,all,unknown,in_plane_mm,71,0.72,0.76,0.82,0.82,1.56
+abdomen,all,unknown,slice_thickness_mm,71,3.0,3.5,5.0,5.4,6.0
+abdomen,all,unknown,instance_count,71,33.0,80.0,88.0,112.0,124.0
+abdomen,all,unknown,obliquity_degrees,71,0.06,0.15,0.37,0.74,0.89
+chest,all,axial,in_plane_mm,98,1.12,1.12,1.12,1.12,1.12
+chest,all,axial,slice_spacing_mm,98,5.0,5.0,5.0,5.0,5.0
+chest,all,axial,slice_thickness_mm,98,5.0,5.0,5.0,5.0,5.0
+chest,all,axial,gap_ratio,98,1.0,1.0,1.0,1.0,1.0
+chest,all,axial,anisotropy,98,4.44,4.44,4.44,4.44,4.44
+chest,all,axial,instance_count,98,32.0,32.0,32.0,36.0,36.0
+chest,all,axial,slab_mm,98,160.0,160.0,160.0,180.0,180.0
+chest,all,axial,grid_extent_LR_mm,98,360.0,360.0,360.0,360.0,360.0
+chest,all,axial,grid_extent_AP_mm,98,292.5,292.5,292.5,315.0,315.0
+chest,all,axial,grid_extent_SI_mm,98,160.0,160.0,160.0,180.0,180.0
+chest,all,axial,voxels_million,98,2.66,2.66,2.66,3.23,3.23
+chest,all,axial,obliquity_degrees,98,0.0,0.0,0.0,0.0,0.0
+chest,all,coronal,in_plane_mm,2,0.66,0.87,1.12,1.38,1.59
+chest,all,coronal,slice_spacing_mm,2,1.16,2.18,3.45,4.73,5.75
+chest,all,coronal,slice_thickness_mm,2,1.96,2.6,3.4,4.2,4.84
+chest,all,coronal,gap_ratio,2,0.54,0.68,0.85,1.03,1.17
+chest,all,coronal,anisotropy,2,1.59,2.03,2.57,3.11,3.55
+chest,all,coronal,instance_count,2,30.2,59.0,95.0,131.0,159.8
+chest,all,coronal,slab_mm,2,138.62,141.08,144.15,147.23,149.69
+chest,all,coronal,grid_extent_LR_mm,2,377.44,386.4,397.6,408.8,417.76
+chest,all,coronal,grid_extent_AP_mm,2,151.51,173.55,201.1,228.65,250.69
+chest,all,coronal,grid_extent_SI_mm,2,382.98,391.32,401.75,412.18,420.52
+chest,all,coronal,voxels_million,2,4.2,14.98,28.46,41.93,52.71
+chest,all,coronal,obliquity_degrees,2,1.74,4.3,7.49,10.68,13.24
+"pelvis, non-prostate",all,axial,in_plane_mm,933,0.39,0.59,0.78,0.93,1.37
+"pelvis, non-prostate",all,axial,slice_spacing_mm,819,2.0,3.0,5.2,6.0,9.0
+"pelvis, non-prostate",all,axial,slice_thickness_mm,933,2.0,3.0,4.0,5.0,7.0
+"pelvis, non-prostate",all,axial,gap_ratio,819,1.0,1.0,1.17,1.3,1.33
+"pelvis, non-prostate",all,axial,anisotropy,819,2.24,3.56,6.4,10.67,14.93
+"pelvis, non-prostate",all,axial,instance_count,933,25.0,30.0,40.0,60.0,88.0
+"pelvis, non-prostate",all,axial,slab_mm,819,132.0,171.6,182.0,220.0,330.0
+"pelvis, non-prostate",all,axial,grid_extent_LR_mm,819,200.0,269.4,302.2,360.0,430.57
+"pelvis, non-prostate",all,axial,grid_extent_AP_mm,819,193.46,214.8,263.2,320.0,380.0
+"pelvis, non-prostate",all,axial,grid_extent_SI_mm,819,152.54,179.4,194.3,233.45,336.06
+"pelvis, non-prostate",all,axial,voxels_million,819,1.94,4.09,6.15,9.04,26.14
+"pelvis, non-prostate",all,axial,obliquity_degrees,933,0.0,0.0,0.9,2.5,11.92
+"pelvis, non-prostate",all,coronal,in_plane_mm,283,0.46,0.78,0.94,1.04,1.24
+"pelvis, non-prostate",all,coronal,slice_spacing_mm,255,1.0,1.0,4.0,5.2,6.29
+"pelvis, non-prostate",all,coronal,slice_thickness_mm,283,1.0,1.0,4.0,4.0,5.41
+"pelvis, non-prostate",all,coronal,gap_ratio,255,1.0,1.0,1.1,1.3,1.33
+"pelvis, non-prostate",all,coronal,anisotropy,255,0.96,0.96,5.69,6.66,9.28
+"pelvis, non-prostate",all,coronal,instance_count,283,20.0,31.5,40.0,176.0,256.0
+"pelvis, non-prostate",all,coronal,slab_mm,255,96.18,160.6,182.0,224.0,264.0
+"pelvis, non-prostate",all,coronal,grid_extent_LR_mm,255,200.0,261.4,361.5,414.2,427.88
+"pelvis, non-prostate",all,coronal,grid_extent_AP_mm,255,119.94,174.25,202.9,231.7,293.9
+"pelvis, non-prostate",all,coronal,grid_extent_SI_mm,255,206.55,257.55,360.4,410.3,427.08
+"pelvis, non-prostate",all,coronal,voxels_million,255,1.97,3.58,5.75,28.84,37.75
+"pelvis, non-prostate",all,coronal,obliquity_degrees,283,0.0,0.4,1.4,3.2,10.89
+"pelvis, non-prostate",all,oblique,in_plane_mm,224,0.3,0.45,0.68,0.81,0.89
+"pelvis, non-prostate",all,oblique,slice_spacing_mm,181,2.0,3.3,3.99,5.0,5.2
+"pelvis, non-prostate",all,oblique,slice_thickness_mm,224,2.0,3.0,3.0,4.0,4.94
+"pelvis, non-prostate",all,oblique,gap_ratio,181,0.5,1.0,1.15,1.25,1.33
+"pelvis, non-prostate",all,oblique,anisotropy,181,2.24,4.65,6.15,8.05,11.73
+"pelvis, non-prostate",all,oblique,instance_count,224,20.0,28.0,33.0,40.0,88.0
+"pelvis, non-prostate",all,oblique,slab_mm,181,79.2,115.5,159.6,176.0,207.0
+"pelvis, non-prostate",all,oblique,grid_extent_LR_mm,181,177.1,220.0,260.0,278.6,328.6
+"pelvis, non-prostate",all,oblique,grid_extent_AP_mm,181,186.2,224.8,266.1,300.7,347.8
+"pelvis, non-prostate",all,oblique,grid_extent_SI_mm,181,194.8,234.2,264.9,300.3,331.1
+"pelvis, non-prostate",all,oblique,voxels_million,181,2.26,3.28,4.72,6.55,17.84
+"pelvis, non-prostate",all,oblique,obliquity_degrees,224,21.12,29.48,35.1,41.28,44.56
+"pelvis, non-prostate",all,sagittal,in_plane_mm,405,0.39,0.43,0.73,0.88,1.17
+"pelvis, non-prostate",all,sagittal,slice_spacing_mm,361,2.3,4.0,5.0,5.2,6.0
+"pelvis, non-prostate",all,sagittal,slice_thickness_mm,405,3.0,4.0,4.0,4.0,5.0
+"pelvis, non-prostate",all,sagittal,gap_ratio,361,0.5,1.1,1.25,1.3,1.3
+"pelvis, non-prostate",all,sagittal,anisotropy,361,3.41,5.55,6.66,9.85,15.36
+"pelvis, non-prostate",all,sagittal,instance_count,405,20.0,25.0,29.0,31.0,68.0
+"pelvis, non-prostate",all,sagittal,slab_mm,361,99.0,120.0,135.0,150.8,224.0
+"pelvis, non-prostate",all,sagittal,grid_extent_LR_mm,361,103.1,132.5,148.4,158.0,225.5
+"pelvis, non-prostate",all,sagittal,grid_extent_AP_mm,361,180.0,221.9,258.9,300.0,355.5
+"pelvis, non-prostate",all,sagittal,grid_extent_SI_mm,361,180.0,220.0,258.5,300.0,353.3
+"pelvis, non-prostate",all,sagittal,voxels_million,361,1.64,2.56,3.07,7.86,20.48
+"pelvis, non-prostate",all,sagittal,obliquity_degrees,405,0.0,0.0,1.3,2.83,5.76
+"pelvis, non-prostate",all,unknown,in_plane_mm,4,0.33,0.54,0.63,0.7,0.89
+"pelvis, non-prostate",all,unknown,slice_thickness_mm,4,3.0,3.0,3.5,4.0,4.0
+"pelvis, non-prostate",all,unknown,instance_count,4,25.2,78.0,100.0,101.0,103.4
+"pelvis, non-prostate",all,unknown,obliquity_degrees,4,0.39,0.69,0.84,1.13,1.78
+"pelvis, prostate focus",all,axial,in_plane_mm,15508,0.66,1.5,1.5,1.5,1.5
+"pelvis, prostate focus",all,axial,slice_spacing_mm,15470,1.5,3.0,3.5,4.0,4.7
+"pelvis, prostate focus",all,axial,slice_thickness_mm,15508,1.5,3.0,3.5,4.0,4.5
+"pelvis, prostate focus",all,axial,gap_ratio,15470,1.0,1.0,1.0,1.0,1.0
+"pelvis, prostate focus",all,axial,anisotropy,15470,2.0,2.26,2.33,2.67,4.98
+"pelvis, prostate focus",all,axial,instance_count,15508,12.0,16.0,16.0,16.0,60.0
+"pelvis, prostate focus",all,axial,slab_mm,15470,48.0,54.0,57.0,64.0,90.0
+"pelvis, prostate focus",all,axial,grid_extent_LR_mm,15470,170.0,192.0,192.0,192.0,230.0
+"pelvis, prostate focus",all,axial,grid_extent_AP_mm,15470,170.0,197.1,198.8,201.3,230.0
+"pelvis, prostate focus",all,axial,grid_extent_SI_mm,15470,65.2,83.4,90.5,104.0,125.8
+"pelvis, prostate focus",all,axial,voxels_million,15470,0.26,0.26,0.26,0.26,3.93
+"pelvis, prostate focus",all,axial,obliquity_degrees,15508,0.0,6.3,8.9,13.6,17.9
+"pelvis, prostate focus",all,coronal,in_plane_mm,438,0.39,0.6,0.6,0.6,0.7
+"pelvis, prostate focus",all,coronal,slice_spacing_mm,436,3.0,3.0,3.0,3.0,3.75
+"pelvis, prostate focus",all,coronal,slice_thickness_mm,438,3.0,3.0,3.0,3.0,3.0
+"pelvis, prostate focus",all,coronal,gap_ratio,436,1.0,1.0,1.0,1.0,1.07
+"pelvis, prostate focus",all,coronal,anisotropy,436,4.27,5.0,5.0,5.0,9.67
+"pelvis, prostate focus",all,coronal,instance_count,438,15.0,15.0,17.0,22.0,28.0
+"pelvis, prostate focus",all,coronal,slab_mm,436,45.0,45.0,51.0,72.0,90.0
+"pelvis, prostate focus",all,coronal,grid_extent_LR_mm,436,140.0,180.0,192.0,192.0,197.05
+"pelvis, prostate focus",all,coronal,grid_extent_AP_mm,436,61.42,72.82,85.8,100.8,119.15
+"pelvis, prostate focus",all,coronal,grid_extent_SI_mm,436,147.17,180.0,195.8,197.2,201.5
+"pelvis, prostate focus",all,coronal,voxels_million,436,1.38,1.54,1.57,1.84,3.51
+"pelvis, prostate focus",all,coronal,obliquity_degrees,438,0.79,6.3,9.1,13.19,17.9
+"pelvis, prostate focus",all,oblique,in_plane_mm,2101,0.6,1.5,1.5,1.5,1.8
+"pelvis, prostate focus",all,oblique,slice_spacing_mm,2093,3.0,3.5,3.5,4.0,4.5
+"pelvis, prostate focus",all,oblique,slice_thickness_mm,2101,3.0,3.5,3.5,4.0,4.5
+"pelvis, prostate focus",all,oblique,gap_ratio,2093,1.0,1.0,1.0,1.0,1.0
+"pelvis, prostate focus",all,oblique,anisotropy,2093,2.0,2.33,2.33,2.67,5.33
+"pelvis, prostate focus",all,oblique,instance_count,2101,12.0,16.0,16.0,16.0,19.0
+"pelvis, prostate focus",all,oblique,slab_mm,2093,48.0,56.0,56.0,64.0,72.0
+"pelvis, prostate focus",all,oblique,grid_extent_LR_mm,2093,192.0,192.0,192.0,192.0,230.0
+"pelvis, prostate focus",all,oblique,grid_extent_AP_mm,2093,191.1,197.5,199.3,203.2,230.4
+"pelvis, prostate focus",all,oblique,grid_extent_SI_mm,2093,119.1,125.5,133.3,145.4,155.8
+"pelvis, prostate focus",all,oblique,voxels_million,2093,0.2,0.26,0.26,0.26,1.95
+"pelvis, prostate focus",all,oblique,obliquity_degrees,2101,20.12,21.3,23.06,25.4,31.9
+"pelvis, prostate focus",all,sagittal,in_plane_mm,448,0.27,0.56,0.56,0.56,0.93
+"pelvis, prostate focus",all,sagittal,slice_spacing_mm,444,3.0,3.6,3.6,3.6,6.27
+"pelvis, prostate focus",all,sagittal,slice_thickness_mm,448,3.0,3.0,3.0,3.0,4.65
+"pelvis, prostate focus",all,sagittal,gap_ratio,444,1.0,1.2,1.2,1.2,1.3
+"pelvis, prostate focus",all,sagittal,anisotropy,444,5.33,6.4,6.4,6.4,10.97
+"pelvis, prostate focus",all,sagittal,instance_count,448,18.0,19.0,19.0,19.0,24.0
+"pelvis, prostate focus",all,sagittal,slab_mm,444,57.0,68.4,68.4,68.4,97.24
+"pelvis, prostate focus",all,sagittal,grid_extent_LR_mm,444,57.0,68.4,68.4,70.9,100.73
+"pelvis, prostate focus",all,sagittal,grid_extent_AP_mm,444,140.0,180.0,180.0,180.0,331.17
+"pelvis, prostate focus",all,sagittal,grid_extent_SI_mm,444,140.0,180.0,180.0,180.0,335.96
+"pelvis, prostate focus",all,sagittal,voxels_million,444,1.57,1.95,1.95,1.95,5.24
+"pelvis, prostate focus",all,sagittal,obliquity_degrees,448,0.0,0.0,0.0,0.0,2.79
+"pelvis, prostate focus",all,unknown,in_plane_mm,1,1.6,1.6,1.6,1.6,1.6
+"pelvis, prostate focus",all,unknown,slice_thickness_mm,1,3.0,3.0,3.0,3.0,3.0
+"pelvis, prostate focus",all,unknown,instance_count,1,38.0,38.0,38.0,38.0,38.0
+"pelvis, prostate focus",all,unknown,obliquity_degrees,1,2.47,2.47,2.47,2.47,2.47
+"pelvis, prostate only reported",all,axial,in_plane_mm,51,0.27,0.43,0.55,1.41,1.6
+"pelvis, prostate only reported",all,axial,slice_spacing_mm,45,2.0,3.0,4.0,7.0,7.0
+"pelvis, prostate only reported",all,axial,slice_thickness_mm,51,4.0,4.0,4.0,7.0,7.5
+"pelvis, prostate only reported",all,axial,gap_ratio,45,0.5,1.0,1.0,1.0,1.2
+"pelvis, prostate only reported",all,axial,anisotropy,45,4.27,4.65,4.98,7.31,14.63
+"pelvis, prostate only reported",all,axial,instance_count,51,26.0,30.0,40.0,48.0,52.0
+"pelvis, prostate only reported",all,axial,slab_mm,45,104.0,104.0,104.0,276.0,330.4
+"pelvis, prostate only reported",all,axial,grid_extent_LR_mm,45,140.0,140.0,220.0,360.0,410.0
+"pelvis, prostate only reported",all,axial,grid_extent_AP_mm,45,143.22,162.7,239.8,360.0,410.0
+"pelvis, prostate only reported",all,axial,grid_extent_SI_mm,45,111.0,115.5,159.0,276.0,330.4
+"pelvis, prostate only reported",all,axial,voxels_million,45,1.7,2.62,2.88,6.82,13.63
+"pelvis, prostate only reported",all,axial,obliquity_degrees,51,0.0,0.0,1.83,5.32,15.48
+"pelvis, prostate only reported",all,coronal,in_plane_mm,9,0.36,0.55,0.55,0.55,1.06
+"pelvis, prostate only reported",all,coronal,slice_spacing_mm,2,4.0,4.0,4.0,4.0,4.0
+"pelvis, prostate only reported",all,coronal,slice_thickness_mm,9,3.4,4.0,4.0,4.0,4.9
+"pelvis, prostate only reported",all,coronal,gap_ratio,2,1.0,1.0,1.0,1.0,1.0
+"pelvis, prostate only reported",all,coronal,anisotropy,2,7.31,7.31,7.31,7.31,7.31
+"pelvis, prostate only reported",all,coronal,instance_count,9,20.0,20.0,22.0,24.0,26.0
+"pelvis, prostate only reported",all,coronal,slab_mm,2,80.4,82.0,84.0,86.0,87.6
+"pelvis, prostate only reported",all,coronal,grid_extent_LR_mm,2,141.3,141.33,141.35,141.38,141.4
+"pelvis, prostate only reported",all,coronal,grid_extent_AP_mm,2,99.64,104.6,110.8,117.0,121.96
+"pelvis, prostate only reported",all,coronal,grid_extent_SI_mm,2,146.44,149.0,152.2,155.4,157.96
+"pelvis, prostate only reported",all,coronal,voxels_million,2,1.32,1.34,1.38,1.41,1.44
+"pelvis, prostate only reported",all,coronal,obliquity_degrees,9,3.91,4.13,6.2,13.65,17.3
+"pelvis, prostate only reported",all,oblique,in_plane_mm,4,0.3,0.39,0.43,0.46,0.53
+"pelvis, prostate only reported",all,oblique,slice_spacing_mm,4,2.0,2.0,3.0,4.0,4.0
+"pelvis, prostate only reported",all,oblique,slice_thickness_mm,4,4.0,4.0,4.0,4.0,4.0
+"pelvis, prostate only reported",all,oblique,gap_ratio,4,0.5,0.5,0.75,1.0,1.0
+"pelvis, prostate only reported",all,oblique,anisotropy,4,4.65,4.65,5.98,9.14,13.53
+"pelvis, prostate only reported",all,oblique,instance_count,4,26.0,26.0,39.0,52.0,52.0
+"pelvis, prostate only reported",all,oblique,slab_mm,4,104.0,104.0,104.0,104.0,104.0
+"pelvis, prostate only reported",all,oblique,grid_extent_LR_mm,4,140.0,140.0,180.0,220.0,220.0
+"pelvis, prostate only reported",all,oblique,grid_extent_AP_mm,4,167.8,167.8,205.2,242.6,242.6
+"pelvis, prostate only reported",all,oblique,grid_extent_SI_mm,4,146.9,146.9,161.1,175.3,175.3
+"pelvis, prostate only reported",all,oblique,voxels_million,4,2.47,5.54,10.22,13.63,13.63
+"pelvis, prostate only reported",all,oblique,obliquity_degrees,4,20.79,20.79,20.79,20.79,20.79
+"pelvis, prostate only reported",all,sagittal,in_plane_mm,10,0.25,0.27,0.27,0.27,1.03
+"pelvis, prostate only reported",all,sagittal,slice_spacing_mm,10,3.0,3.0,3.0,3.0,7.5
+"pelvis, prostate only reported",all,sagittal,slice_thickness_mm,10,3.0,3.0,3.0,3.0,6.0
+"pelvis, prostate only reported",all,sagittal,gap_ratio,10,1.0,1.0,1.0,1.0,1.25
+"pelvis, prostate only reported",all,sagittal,anisotropy,10,8.04,10.97,10.97,10.97,12.12
+"pelvis, prostate only reported",all,sagittal,instance_count,10,24.0,26.25,28.0,32.0,40.0
+"pelvis, prostate only reported",all,sagittal,slab_mm,10,72.0,78.75,84.0,96.0,300.0
+"pelvis, prostate only reported",all,sagittal,grid_extent_LR_mm,10,72.0,79.5,85.05,96.5,300.0
+"pelvis, prostate only reported",all,sagittal,grid_extent_AP_mm,10,129.06,140.0,140.0,147.93,340.0
+"pelvis, prostate only reported",all,sagittal,grid_extent_SI_mm,10,129.82,140.0,140.0,147.2,340.0
+"pelvis, prostate only reported",all,sagittal,voxels_million,10,4.27,6.42,7.21,7.54,9.66
+"pelvis, prostate only reported",all,sagittal,obliquity_degrees,10,0.0,0.0,0.0,0.0,1.58
+spine,all,axial,in_plane_mm,168,0.35,0.39,0.42,0.62,0.78
+spine,all,axial,slice_spacing_mm,129,3.3,4.4,5.0,5.0,6.8
+spine,all,axial,slice_thickness_mm,168,3.0,4.0,4.0,4.0,5.0
+spine,all,axial,gap_ratio,129,1.0,1.14,1.25,1.25,1.38
+spine,all,axial,anisotropy,129,5.82,7.84,9.6,11.64,14.98
+spine,all,axial,instance_count,168,21.35,31.0,39.0,44.0,60.0
+spine,all,axial,slab_mm,129,108.0,152.0,180.0,221.0,280.8
+spine,all,axial,grid_extent_LR_mm,129,154.4,181.7,200.1,208.1,224.78
+spine,all,axial,grid_extent_AP_mm,129,165.7,175.8,198.6,205.4,228.74
+spine,all,axial,grid_extent_SI_mm,129,140.8,178.4,207.8,230.0,284.94
+spine,all,axial,voxels_million,129,1.9,3.4,4.87,8.26,13.1
+spine,all,axial,obliquity_degrees,168,0.47,1.81,4.96,9.35,17.23
+spine,all,coronal,in_plane_mm,16,0.44,0.5,0.54,0.57,1.07
+spine,all,coronal,slice_spacing_mm,15,4.29,5.0,5.0,5.0,5.5
+spine,all,coronal,slice_thickness_mm,16,3.75,4.0,4.0,4.0,4.0
+spine,all,coronal,gap_ratio,15,1.21,1.25,1.25,1.25,1.37
+spine,all,coronal,anisotropy,15,6.59,8.41,9.11,10.3,12.19
+spine,all,coronal,instance_count,16,14.75,15.0,17.0,18.5,24.5
+spine,all,coronal,slab_mm,15,75.0,75.0,85.0,99.0,119.65
+spine,all,coronal,grid_extent_LR_mm,15,230.45,277.25,283.2,292.35,344.32
+spine,all,coronal,grid_extent_AP_mm,15,76.42,92.1,109.3,133.3,147.6
+spine,all,coronal,grid_extent_SI_mm,15,235.98,283.2,290.1,299.45,348.38
+spine,all,coronal,voxels_million,15,2.92,3.93,3.93,5.02,9.03
+spine,all,coronal,obliquity_degrees,16,0.0,0.24,4.76,7.19,10.01
+spine,all,oblique,in_plane_mm,17,0.32,0.35,0.39,0.47,0.59
+spine,all,oblique,slice_spacing_mm,6,4.0,4.1,4.7,5.0,5.0
+spine,all,oblique,slice_thickness_mm,17,2.8,3.0,3.0,4.0,4.0
+spine,all,oblique,gap_ratio,6,1.14,1.25,1.25,1.31,1.33
+spine,all,oblique,anisotropy,6,8.57,8.89,10.13,11.38,20.3
+spine,all,oblique,instance_count,17,10.0,15.0,25.0,38.0,54.4
+spine,all,oblique,slab_mm,6,67.5,75.0,94.7,142.6,152.0
+spine,all,oblique,grid_extent_LR_mm,6,180.0,180.0,180.0,200.18,227.52
+spine,all,oblique,grid_extent_AP_mm,6,164.1,179.35,225.1,227.35,231.92
+spine,all,oblique,grid_extent_SI_mm,6,127.6,142.8,191.4,206.25,210.2
+spine,all,oblique,voxels_million,6,1.25,1.89,6.9,9.96,12.71
+spine,all,oblique,obliquity_degrees,17,20.42,22.99,24.88,33.81,35.42
+spine,all,sagittal,in_plane_mm,336,0.35,0.47,0.59,0.81,1.06
+spine,all,sagittal,slice_spacing_mm,296,3.3,3.5,4.0,5.0,5.0
+spine,all,sagittal,slice_thickness_mm,336,3.0,3.0,3.5,4.0,4.0
+spine,all,sagittal,gap_ratio,296,1.0,1.1,1.2,1.25,1.33
+spine,all,sagittal,anisotropy,296,3.39,5.28,6.59,9.01,11.78
+spine,all,sagittal,instance_count,336,14.0,15.0,17.0,18.0,24.0
+spine,all,sagittal,slab_mm,296,49.5,61.2,72.9,80.0,90.0
+spine,all,sagittal,grid_extent_LR_mm,296,53.88,69.7,77.3,90.3,107.2
+spine,all,sagittal,grid_extent_AP_mm,296,200.0,277.4,300.0,331.12,356.6
+spine,all,sagittal,grid_extent_SI_mm,296,220.0,280.9,302.3,340.32,361.48
+spine,all,sagittal,voxels_million,296,1.54,2.21,3.93,5.67,12.4
+spine,all,sagittal,obliquity_degrees,336,0.0,0.46,1.12,2.08,5.29
+"unresolved, abdomen/pelvis/chest candidate",all,axial,in_plane_mm,107,0.63,0.81,1.25,1.44,1.67
+"unresolved, abdomen/pelvis/chest candidate",all,axial,slice_spacing_mm,103,0.9,3.0,4.0,7.26,10.0
+"unresolved, abdomen/pelvis/chest candidate",all,axial,slice_thickness_mm,107,1.8,3.5,5.0,6.0,8.0
+"unresolved, abdomen/pelvis/chest candidate",all,axial,gap_ratio,103,0.5,1.0,1.0,1.2,1.25
+"unresolved, abdomen/pelvis/chest candidate",all,axial,anisotropy,103,1.37,2.46,4.0,5.84,7.97
+"unresolved, abdomen/pelvis/chest candidate",all,axial,instance_count,107,24.0,40.0,52.0,80.0,258.0
+"unresolved, abdomen/pelvis/chest candidate",all,axial,slab_mm,103,196.0,224.0,240.0,280.0,391.2
+"unresolved, abdomen/pelvis/chest candidate",all,axial,grid_extent_LR_mm,103,300.0,360.0,394.8,427.4,460.0
+"unresolved, abdomen/pelvis/chest candidate",all,axial,grid_extent_AP_mm,103,234.4,325.0,360.0,400.0,420.8
+"unresolved, abdomen/pelvis/chest candidate",all,axial,grid_extent_SI_mm,103,196.0,224.0,240.0,290.4,391.77
+"unresolved, abdomen/pelvis/chest candidate",all,axial,voxels_million,103,1.73,2.52,5.2,9.32,105.68
+"unresolved, abdomen/pelvis/chest candidate",all,axial,obliquity_degrees,107,0.0,0.0,0.0,0.14,3.3
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,in_plane_mm,60,0.74,1.25,1.46,1.56,1.76
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,slice_spacing_mm,60,2.0,2.0,3.25,5.62,9.62
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,slice_thickness_mm,60,2.0,2.0,3.8,5.0,8.0
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,gap_ratio,60,0.97,1.0,1.0,1.12,1.25
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,anisotropy,60,1.28,1.37,2.74,5.65,7.09
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,instance_count,60,18.0,32.0,64.0,96.0,120.0
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,slab_mm,60,111.2,174.5,200.0,243.2,301.8
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,grid_extent_LR_mm,60,338.3,362.5,385.3,418.72,460.0
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,grid_extent_AP_mm,60,123.9,174.5,208.0,249.0,302.56
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,grid_extent_SI_mm,60,379.0,397.3,420.0,450.0,460.03
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,voxels_million,60,1.3,3.84,6.35,7.91,12.07
+"unresolved, abdomen/pelvis/chest candidate",all,coronal,obliquity_degrees,60,0.0,0.0,0.0,0.42,2.2
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,in_plane_mm,1,0.47,0.47,0.47,0.47,0.47
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,slice_spacing_mm,1,6.0,6.0,6.0,6.0,6.0
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,slice_thickness_mm,1,5.0,5.0,5.0,5.0,5.0
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,gap_ratio,1,1.2,1.2,1.2,1.2,1.2
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,anisotropy,1,12.8,12.8,12.8,12.8,12.8
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,instance_count,1,20.0,20.0,20.0,20.0,20.0
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,slab_mm,1,120.0,120.0,120.0,120.0,120.0
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,grid_extent_LR_mm,1,240.0,240.0,240.0,240.0,240.0
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,grid_extent_AP_mm,1,251.9,251.9,251.9,251.9,251.9
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,grid_extent_SI_mm,1,257.1,257.1,257.1,257.1,257.1
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,voxels_million,1,5.24,5.24,5.24,5.24,5.24
+"unresolved, abdomen/pelvis/chest candidate",all,oblique,obliquity_degrees,1,43.25,43.25,43.25,43.25,43.25
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,in_plane_mm,13,0.48,0.7,0.7,1.17,1.31
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,slice_spacing_mm,9,3.2,4.0,6.0,8.0,8.4
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,slice_thickness_mm,13,3.0,3.0,4.0,5.0,7.0
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,gap_ratio,9,1.0,1.0,1.2,1.2,1.2
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,anisotropy,9,3.05,5.91,6.09,7.07,13.9
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,instance_count,13,12.0,12.0,27.0,34.0,91.6
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,slab_mm,9,103.2,162.0,224.0,285.6,360.36
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,grid_extent_LR_mm,9,103.2,162.0,224.0,306.3,363.48
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,grid_extent_AP_mm,9,240.0,243.8,260.6,380.0,430.0
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,grid_extent_SI_mm,9,240.0,260.0,280.0,398.1,431.56
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,voxels_million,9,1.24,1.77,3.69,7.34,25.6
+"unresolved, abdomen/pelvis/chest candidate",all,sagittal,obliquity_degrees,13,0.0,0.0,0.0,0.04,1.82
+"unresolved, no region evidence",all,axial,in_plane_mm,50,0.47,0.73,0.78,0.94,1.46
+"unresolved, no region evidence",all,axial,slice_spacing_mm,50,2.34,4.0,5.0,8.0,8.81
+"unresolved, no region evidence",all,axial,slice_thickness_mm,50,3.0,4.0,5.0,6.5,8.0
+"unresolved, no region evidence",all,axial,gap_ratio,50,0.73,1.0,1.0,1.0,1.3
+"unresolved, no region evidence",all,axial,anisotropy,50,2.56,5.33,5.46,10.24,13.08
+"unresolved, no region evidence",all,axial,instance_count,50,17.0,26.5,40.5,53.0,94.2
+"unresolved, no region evidence",all,axial,slab_mm,50,131.6,147.6,197.5,248.46,300.0
+"unresolved, no region evidence",all,axial,grid_extent_LR_mm,50,240.0,282.2,375.0,380.0,500.0
+"unresolved, no region evidence",all,axial,grid_extent_AP_mm,50,240.0,271.3,281.2,300.0,500.0
+"unresolved, no region evidence",all,axial,grid_extent_SI_mm,50,131.6,158.8,209.2,260.77,307.15
+"unresolved, no region evidence",all,axial,voxels_million,50,2.4,3.34,5.36,9.44,16.13
+"unresolved, no region evidence",all,axial,obliquity_degrees,50,0.0,0.0,0.0,0.2,11.88
+"unresolved, no region evidence",all,coronal,in_plane_mm,15,0.65,0.88,0.94,0.98,1.57
+"unresolved, no region evidence",all,coronal,slice_spacing_mm,15,3.83,5.0,6.5,7.0,7.89
+"unresolved, no region evidence",all,coronal,slice_thickness_mm,15,3.5,4.5,5.0,6.0,6.6
+"unresolved, no region evidence",all,coronal,gap_ratio,15,0.92,1.08,1.17,1.3,1.45
+"unresolved, no region evidence",all,coronal,anisotropy,15,3.77,5.4,6.4,7.17,8.89
+"unresolved, no region evidence",all,coronal,instance_count,15,12.0,29.0,40.0,41.0,56.2
+"unresolved, no region evidence",all,coronal,slab_mm,15,85.8,182.7,205.0,280.0,285.7
+"unresolved, no region evidence",all,coronal,grid_extent_LR_mm,15,240.0,353.7,400.8,475.0,500.0
+"unresolved, no region evidence",all,coronal,grid_extent_AP_mm,15,85.8,207.7,233.5,280.0,297.85
+"unresolved, no region evidence",all,coronal,grid_extent_SI_mm,15,240.0,373.6,410.2,475.0,500.0
+"unresolved, no region evidence",all,coronal,voxels_million,15,2.31,3.08,5.31,10.49,13.81
+"unresolved, no region evidence",all,coronal,obliquity_degrees,15,0.0,0.0,0.0,5.66,10.72
+"unresolved, no region evidence",all,oblique,in_plane_mm,5,0.91,1.41,1.41,1.41,1.41
+"unresolved, no region evidence",all,oblique,slice_spacing_mm,5,1.5,1.5,1.5,1.5,4.3
+"unresolved, no region evidence",all,oblique,slice_thickness_mm,5,1.5,1.5,1.5,1.5,3.5
+"unresolved, no region evidence",all,oblique,gap_ratio,5,1.0,1.0,1.0,1.0,1.2
+"unresolved, no region evidence",all,oblique,anisotropy,5,1.07,1.07,1.07,1.07,5.33
+"unresolved, no region evidence",all,oblique,instance_count,5,22.4,56.0,56.0,56.0,56.0
+"unresolved, no region evidence",all,oblique,slab_mm,5,72.8,84.0,84.0,84.0,84.0
+"unresolved, no region evidence",all,oblique,grid_extent_LR_mm,5,240.72,358.4,358.4,358.4,358.4
+"unresolved, no region evidence",all,oblique,grid_extent_AP_mm,5,227.26,374.3,374.3,374.3,374.3
+"unresolved, no region evidence",all,oblique,grid_extent_SI_mm,5,234.42,368.1,368.1,368.1,368.1
+"unresolved, no region evidence",all,oblique,voxels_million,5,1.4,3.33,3.33,3.33,3.33
+"unresolved, no region evidence",all,oblique,obliquity_degrees,5,39.02,43.53,43.53,43.53,43.53
+"unresolved, no region evidence",all,sagittal,in_plane_mm,9,0.48,0.73,1.04,1.17,1.32
+"unresolved, no region evidence",all,sagittal,slice_spacing_mm,9,4.76,5.08,5.2,7.5,11.1
+"unresolved, no region evidence",all,sagittal,slice_thickness_mm,9,3.5,3.5,4.0,5.0,8.0
+"unresolved, no region evidence",all,sagittal,gap_ratio,9,1.3,1.3,1.35,1.45,1.5
+"unresolved, no region evidence",all,sagittal,anisotropy,9,3.66,4.44,4.87,8.0,22.99
+"unresolved, no region evidence",all,sagittal,instance_count,9,10.8,13.0,22.0,39.0,40.8
+"unresolved, no region evidence",all,sagittal,slab_mm,9,64.48,67.6,165.0,191.1,197.93
+"unresolved, no region evidence",all,sagittal,grid_extent_LR_mm,9,68.74,71.8,165.0,192.1,199.0
+"unresolved, no region evidence",all,sagittal,grid_extent_AP_mm,9,240.0,260.3,300.0,312.6,344.6
+"unresolved, no region evidence",all,sagittal,grid_extent_SI_mm,9,240.0,254.3,300.9,361.2,409.6
+"unresolved, no region evidence",all,sagittal,voxels_million,9,0.81,1.44,2.62,4.31,5.34
+"unresolved, no region evidence",all,sagittal,obliquity_degrees,9,0.0,0.13,0.13,0.8,3.19
+"unresolved, no region evidence",all,unknown,in_plane_mm,1,0.55,0.55,0.55,0.55,0.55
+"unresolved, no region evidence",all,unknown,slice_thickness_mm,1,3.0,3.0,3.0,3.0,3.0
+"unresolved, no region evidence",all,unknown,instance_count,1,22.0,22.0,22.0,22.0,22.0
+"unresolved, no region evidence",all,unknown,obliquity_degrees,1,9.83,9.83,9.83,9.83,9.83
+abdomen,T1,all,in_plane_mm,1202,0.68,0.78,0.99,1.37,1.64
+abdomen,T1,all,slice_spacing_mm,1117,1.75,2.5,3.0,6.0,10.8
+abdomen,T1,all,slice_thickness_mm,1202,2.5,3.0,4.4,6.0,9.0
+abdomen,T1,all,gap_ratio,1117,0.5,0.5,1.0,1.1,1.3
+abdomen,T1,all,anisotropy,1117,1.71,2.4,3.23,5.6,9.96
+abdomen,T1,all,instance_count,1202,20.0,40.0,76.0,92.0,128.0
+abdomen,T1,all,slab_mm,1117,149.0,210.0,240.0,264.0,308.0
+abdomen,T1,all,grid_extent_LR_mm,1117,329.6,377.0,400.0,419.7,460.0
+abdomen,T1,all,grid_extent_AP_mm,1117,184.64,285.0,337.5,400.0,440.0
+abdomen,T1,all,grid_extent_SI_mm,1117,179.2,224.0,256.0,304.0,420.0
+abdomen,T1,all,voxels_million,1117,1.44,4.48,7.34,17.83,32.51
+abdomen,T1,all,obliquity_degrees,1202,0.0,0.0,0.0,0.0,1.92
+abdomen,T2,all,in_plane_mm,666,0.68,0.78,1.19,1.48,1.64
+abdomen,T2,all,slice_spacing_mm,648,4.0,6.0,7.0,8.0,10.0
+abdomen,T2,all,slice_thickness_mm,666,4.0,5.0,6.0,7.0,8.0
+abdomen,T2,all,gap_ratio,648,1.0,1.12,1.2,1.2,1.33
+abdomen,T2,all,anisotropy,648,3.2,4.72,6.14,8.53,11.7
+abdomen,T2,all,instance_count,666,18.0,27.0,33.0,40.0,50.0
+abdomen,T2,all,slab_mm,648,128.0,197.2,234.0,264.0,318.0
+abdomen,T2,all,grid_extent_LR_mm,648,320.0,370.0,400.0,420.0,460.0
+abdomen,T2,all,grid_extent_AP_mm,648,157.4,240.0,324.5,387.6,440.0
+abdomen,T2,all,grid_extent_SI_mm,648,156.66,234.0,280.9,380.0,434.92
+abdomen,T2,all,voxels_million,648,1.31,1.97,3.28,7.86,11.96
+abdomen,T2,all,obliquity_degrees,666,0.0,0.0,0.0,0.0,2.52
+abdomen,T2*,all,in_plane_mm,2,1.41,1.45,1.48,1.52,1.55
+abdomen,T2*,all,slice_spacing_mm,2,6.05,6.26,6.51,6.77,6.97
+abdomen,T2*,all,slice_thickness_mm,2,5.05,5.25,5.5,5.75,5.95
+abdomen,T2*,all,gap_ratio,2,1.17,1.18,1.19,1.19,1.2
+abdomen,T2*,all,anisotropy,2,4.28,4.32,4.38,4.44,4.48
+abdomen,T2*,all,instance_count,2,30.0,30.0,30.0,30.0,30.0
+abdomen,T2*,all,slab_mm,2,181.53,187.65,195.3,202.95,209.07
+abdomen,T2*,all,grid_extent_LR_mm,2,362.0,370.0,380.0,390.0,398.0
+abdomen,T2*,all,grid_extent_AP_mm,2,271.5,277.5,285.0,292.5,298.5
+abdomen,T2*,all,grid_extent_SI_mm,2,181.53,187.65,195.3,202.95,209.07
+abdomen,T2*,all,voxels_million,2,1.47,1.47,1.47,1.47,1.47
+abdomen,T2*,all,obliquity_degrees,2,0.0,0.0,0.0,0.0,0.0
+abdomen,T2/T1,all,in_plane_mm,116,0.7,0.78,0.86,1.48,1.64
+abdomen,T2/T1,all,slice_spacing_mm,103,3.0,5.0,6.0,7.5,9.0
+abdomen,T2/T1,all,slice_thickness_mm,116,3.0,5.0,5.5,6.62,8.0
+abdomen,T2/T1,all,gap_ratio,103,0.6,1.0,1.14,1.2,1.3
+abdomen,T2/T1,all,anisotropy,103,2.04,4.96,6.72,8.08,10.95
+abdomen,T2/T1,all,instance_count,116,21.0,29.5,36.0,49.25,71.25
+abdomen,T2/T1,all,slab_mm,103,120.6,192.0,228.0,256.0,307.6
+abdomen,T2/T1,all,grid_extent_LR_mm,103,350.0,380.35,400.0,420.0,461.35
+abdomen,T2/T1,all,grid_extent_AP_mm,103,141.7,245.0,350.0,400.0,445.94
+abdomen,T2/T1,all,grid_extent_SI_mm,103,179.46,224.5,256.0,316.5,439.0
+abdomen,T2/T1,all,voxels_million,103,1.39,3.47,6.4,9.04,13.34
+abdomen,T2/T1,all,obliquity_degrees,116,0.0,0.0,0.0,0.24,3.96
+abdomen,unknown,all,in_plane_mm,63,0.66,0.95,1.08,1.39,1.95
+abdomen,unknown,all,slice_spacing_mm,57,2.0,2.2,3.5,7.8,10.0
+abdomen,unknown,all,slice_thickness_mm,63,4.0,4.4,5.0,6.0,8.0
+abdomen,unknown,all,gap_ratio,57,0.5,0.5,1.0,1.2,1.3
+abdomen,unknown,all,anisotropy,57,2.03,2.04,3.33,6.14,9.16
+abdomen,unknown,all,instance_count,63,19.1,27.0,35.0,100.0,131.7
+abdomen,unknown,all,slab_mm,57,104.0,220.0,242.0,263.9,300.48
+abdomen,unknown,all,grid_extent_LR_mm,57,316.0,360.0,391.8,414.0,450.92
+abdomen,unknown,all,grid_extent_AP_mm,57,168.0,330.0,380.0,400.0,435.36
+abdomen,unknown,all,grid_extent_SI_mm,57,149.96,221.8,250.0,297.9,432.0
+abdomen,unknown,all,voxels_million,57,0.95,1.84,9.18,12.39,21.29
+abdomen,unknown,all,obliquity_degrees,63,0.0,0.0,0.2,0.21,1.91
+chest,T1,all,in_plane_mm,97,1.12,1.12,1.12,1.12,1.12
+chest,T1,all,slice_spacing_mm,97,5.0,5.0,5.0,5.0,5.0
+chest,T1,all,slice_thickness_mm,97,5.0,5.0,5.0,5.0,5.0
+chest,T1,all,gap_ratio,97,1.0,1.0,1.0,1.0,1.0
+chest,T1,all,anisotropy,97,4.44,4.44,4.44,4.44,4.44
+chest,T1,all,instance_count,97,32.0,32.0,32.0,36.0,36.0
+chest,T1,all,slab_mm,97,160.0,160.0,160.0,180.0,180.0
+chest,T1,all,grid_extent_LR_mm,97,360.0,360.0,360.0,360.0,360.0
+chest,T1,all,grid_extent_AP_mm,97,292.5,292.5,292.5,315.0,315.0
+chest,T1,all,grid_extent_SI_mm,97,160.0,160.0,160.0,180.0,180.0
+chest,T1,all,voxels_million,97,2.66,2.66,2.66,3.23,3.23
+chest,T1,all,obliquity_degrees,97,0.0,0.0,0.0,0.0,0.0
+chest,T2,all,in_plane_mm,3,0.59,0.6,0.61,1.12,1.54
+chest,T2,all,slice_spacing_mm,3,1.41,3.45,6.0,6.13,6.23
+chest,T2,all,slice_thickness_mm,3,2.12,3.4,5.0,5.0,5.0
+chest,T2,all,gap_ratio,3,0.57,0.85,1.2,1.23,1.25
+chest,T2,all,anisotropy,3,1.7,2.57,3.66,7.16,9.97
+chest,T2,all,instance_count,3,23.7,26.5,30.0,98.5,153.3
+chest,T2,all,slab_mm,3,139.23,144.15,150.3,168.9,183.78
+chest,T2,all,grid_extent_LR_mm,3,307.52,337.6,375.2,397.6,415.52
+chest,T2,all,grid_extent_AP_mm,3,157.02,201.1,256.2,262.35,267.27
+chest,T2,all,grid_extent_SI_mm,3,208.55,285.15,380.9,401.75,418.43
+chest,T2,all,voxels_million,3,2.06,4.26,7.0,31.21,50.57
+chest,T2,all,obliquity_degrees,3,0.47,0.75,1.1,7.49,12.6
+"pelvis, non-prostate",PD,all,in_plane_mm,13,0.38,0.39,0.47,0.62,1.28
+"pelvis, non-prostate",PD,all,slice_spacing_mm,12,3.89,4.0,5.0,5.0,6.22
+"pelvis, non-prostate",PD,all,slice_thickness_mm,13,3.0,4.0,4.0,5.0,5.0
+"pelvis, non-prostate",PD,all,gap_ratio,12,1.0,1.0,1.22,1.26,1.33
+"pelvis, non-prostate",PD,all,anisotropy,12,4.89,6.4,9.81,12.2,13.44
+"pelvis, non-prostate",PD,all,instance_count,13,20.4,25.0,32.0,40.0,47.0
+"pelvis, non-prostate",PD,all,slab_mm,12,101.0,123.5,151.0,163.12,231.75
+"pelvis, non-prostate",PD,all,grid_extent_LR_mm,12,141.2,153.57,200.0,230.62,367.0
+"pelvis, non-prostate",PD,all,grid_extent_AP_mm,12,153.56,161.88,187.35,237.42,292.2
+"pelvis, non-prostate",PD,all,grid_extent_SI_mm,12,160.0,215.0,229.35,235.58,318.21
+"pelvis, non-prostate",PD,all,voxels_million,12,2.49,2.61,5.77,8.78,11.65
+"pelvis, non-prostate",PD,all,obliquity_degrees,13,0.0,0.0,2.69,13.2,32.21
+"pelvis, non-prostate",T1,all,in_plane_mm,997,0.39,0.59,0.86,0.94,1.25
+"pelvis, non-prostate",T1,all,slice_spacing_mm,915,1.0,2.0,5.0,5.2,7.07
+"pelvis, non-prostate",T1,all,slice_thickness_mm,997,1.0,2.0,4.0,5.0,6.0
+"pelvis, non-prostate",T1,all,gap_ratio,915,0.5,1.0,1.17,1.3,1.33
+"pelvis, non-prostate",T1,all,anisotropy,915,0.96,2.24,5.55,7.09,14.3
+"pelvis, non-prostate",T1,all,instance_count,997,23.8,30.0,40.0,88.0,208.0
+"pelvis, non-prostate",T1,all,slab_mm,915,130.0,159.6,176.0,208.0,288.0
+"pelvis, non-prostate",T1,all,grid_extent_LR_mm,915,144.0,250.0,290.5,365.95,421.4
+"pelvis, non-prostate",T1,all,grid_extent_AP_mm,915,183.1,210.5,259.8,300.7,363.0
+"pelvis, non-prostate",T1,all,grid_extent_SI_mm,915,159.91,185.3,221.1,292.6,411.8
+"pelvis, non-prostate",T1,all,voxels_million,915,2.0,4.13,6.15,12.7,33.03
+"pelvis, non-prostate",T1,all,obliquity_degrees,997,0.0,0.05,1.15,2.98,31.1
+"pelvis, non-prostate",T2,all,in_plane_mm,821,0.3,0.47,0.78,0.88,1.17
+"pelvis, non-prostate",T2,all,slice_spacing_mm,673,3.3,4.0,5.0,5.2,8.05
+"pelvis, non-prostate",T2,all,slice_thickness_mm,821,3.0,3.5,4.0,4.5,7.0
+"pelvis, non-prostate",T2,all,gap_ratio,673,1.0,1.1,1.2,1.3,1.33
+"pelvis, non-prostate",T2,all,anisotropy,673,3.41,5.71,6.66,9.31,15.65
+"pelvis, non-prostate",T2,all,instance_count,821,20.0,28.0,31.0,40.0,53.0
+"pelvis, non-prostate",T2,all,slab_mm,673,82.5,123.2,156.0,192.0,277.7
+"pelvis, non-prostate",T2,all,grid_extent_LR_mm,673,113.8,159.6,250.0,302.2,400.0
+"pelvis, non-prostate",T2,all,grid_extent_AP_mm,673,156.06,203.6,256.9,303.5,362.16
+"pelvis, non-prostate",T2,all,grid_extent_SI_mm,673,157.6,200.0,243.6,286.2,350.0
+"pelvis, non-prostate",T2,all,voxels_million,673,1.7,2.87,3.58,7.34,23.74
+"pelvis, non-prostate",T2,all,obliquity_degrees,821,0.0,0.1,1.91,9.05,39.3
+"pelvis, non-prostate",T2*,all,in_plane_mm,1,0.74,0.74,0.74,0.74,0.74
+"pelvis, non-prostate",T2*,all,slice_thickness_mm,1,8.0,8.0,8.0,8.0,8.0
+"pelvis, non-prostate",T2*,all,instance_count,1,58.0,58.0,58.0,58.0,58.0
+"pelvis, non-prostate",T2*,all,obliquity_degrees,1,3.03,3.03,3.03,3.03,3.03
+"pelvis, non-prostate",T2/T1,all,in_plane_mm,10,1.03,1.43,1.48,1.48,1.73
+"pelvis, non-prostate",T2/T1,all,slice_spacing_mm,9,5.7,9.0,9.0,9.0,9.36
+"pelvis, non-prostate",T2/T1,all,slice_thickness_mm,10,5.72,8.0,8.0,8.0,8.0
+"pelvis, non-prostate",T2/T1,all,gap_ratio,9,1.0,1.12,1.12,1.13,1.17
+"pelvis, non-prostate",T2/T1,all,anisotropy,9,4.82,6.06,6.06,6.14,6.4
+"pelvis, non-prostate",T2/T1,all,instance_count,10,22.8,25.0,25.5,29.75,39.6
+"pelvis, non-prostate",T2/T1,all,slab_mm,9,189.54,225.0,225.0,234.0,270.0
+"pelvis, non-prostate",T2/T1,all,grid_extent_LR_mm,9,360.0,360.9,380.0,404.3,449.92
+"pelvis, non-prostate",T2/T1,all,grid_extent_AP_mm,9,218.9,292.5,380.0,404.3,449.72
+"pelvis, non-prostate",T2/T1,all,grid_extent_SI_mm,9,216.78,225.0,225.0,270.0,325.86
+"pelvis, non-prostate",T2/T1,all,voxels_million,9,1.22,1.64,1.64,1.97,4.58
+"pelvis, non-prostate",T2/T1,all,obliquity_degrees,10,0.0,0.0,0.0,0.0,1.6
+"pelvis, non-prostate",unknown,all,in_plane_mm,7,0.49,0.54,0.59,1.36,1.67
+"pelvis, non-prostate",unknown,all,slice_spacing_mm,7,5.6,6.8,8.0,8.0,9.4
+"pelvis, non-prostate",unknown,all,slice_thickness_mm,7,6.0,6.5,7.0,9.6,11.2
+"pelvis, non-prostate",unknown,all,gap_ratio,7,0.5,0.82,1.14,1.29,1.33
+"pelvis, non-prostate",unknown,all,anisotropy,7,4.82,6.73,11.47,12.56,13.65
+"pelvis, non-prostate",unknown,all,instance_count,7,18.6,20.0,20.0,24.5,28.5
+"pelvis, non-prostate",unknown,all,slab_mm,7,112.0,136.0,180.0,196.0,228.0
+"pelvis, non-prostate",unknown,all,grid_extent_LR_mm,7,157.15,276.0,300.0,349.3,431.59
+"pelvis, non-prostate",unknown,all,grid_extent_AP_mm,7,169.63,221.55,252.2,348.4,429.51
+"pelvis, non-prostate",unknown,all,grid_extent_SI_mm,7,137.09,195.0,252.0,277.05,300.07
+"pelvis, non-prostate",unknown,all,voxels_million,7,1.32,1.8,5.24,5.24,5.98
+"pelvis, non-prostate",unknown,all,obliquity_degrees,7,0.0,0.02,1.04,1.15,1.15
+"pelvis, prostate focus",T1,all,in_plane_mm,15475,1.5,1.5,1.5,1.5,1.8
+"pelvis, prostate focus",T1,all,slice_spacing_mm,15461,3.0,3.5,3.5,4.0,4.5
+"pelvis, prostate focus",T1,all,slice_thickness_mm,15475,3.0,3.5,3.5,4.0,4.5
+"pelvis, prostate focus",T1,all,gap_ratio,15461,1.0,1.0,1.0,1.0,1.0
+"pelvis, prostate focus",T1,all,anisotropy,15461,2.0,2.23,2.33,2.67,3.0
+"pelvis, prostate focus",T1,all,instance_count,15475,12.0,16.0,16.0,16.0,16.0
+"pelvis, prostate focus",T1,all,slab_mm,15461,48.0,48.0,56.0,64.0,72.0
+"pelvis, prostate focus",T1,all,grid_extent_LR_mm,15461,192.0,192.0,192.0,192.0,230.0
+"pelvis, prostate focus",T1,all,grid_extent_AP_mm,15461,195.5,197.8,199.1,201.5,231.4
+"pelvis, prostate focus",T1,all,grid_extent_SI_mm,15461,65.3,84.7,94.2,113.3,138.4
+"pelvis, prostate focus",T1,all,voxels_million,15461,0.2,0.26,0.26,0.26,0.26
+"pelvis, prostate focus",T1,all,obliquity_degrees,15475,3.58,6.3,10.7,16.3,23.49
+"pelvis, prostate focus",T2,all,in_plane_mm,2660,0.31,0.5,0.6,0.66,0.67
+"pelvis, prostate focus",T2,all,slice_spacing_mm,2622,1.5,1.5,3.0,3.0,3.96
+"pelvis, prostate focus",T2,all,slice_thickness_mm,2660,1.5,1.5,3.0,3.0,3.0
+"pelvis, prostate focus",T2,all,gap_ratio,2622,1.0,1.0,1.0,1.0,1.2
+"pelvis, prostate focus",T2,all,anisotropy,2622,2.26,2.26,5.0,6.0,9.82
+"pelvis, prostate focus",T2,all,instance_count,2660,15.0,19.0,24.0,60.0,60.0
+"pelvis, prostate focus",T2,all,slab_mm,2622,45.0,63.0,75.0,90.0,98.0
+"pelvis, prostate focus",T2,all,grid_extent_LR_mm,2622,68.4,162.9,170.0,192.0,199.97
+"pelvis, prostate focus",T2,all,grid_extent_AP_mm,2622,76.4,170.0,170.0,181.08,202.6
+"pelvis, prostate focus",T2,all,grid_extent_SI_mm,2622,80.0,90.0,106.5,180.0,198.6
+"pelvis, prostate focus",T2,all,voxels_million,2622,1.54,1.95,3.1,3.93,6.08
+"pelvis, prostate focus",T2,all,obliquity_degrees,2660,0.0,0.0,1.0,9.11,20.7
+"pelvis, prostate focus",T2/T1,all,in_plane_mm,1,1.56,1.56,1.56,1.56,1.56
+"pelvis, prostate focus",T2/T1,all,slice_spacing_mm,1,2.0,2.0,2.0,2.0,2.0
+"pelvis, prostate focus",T2/T1,all,slice_thickness_mm,1,2.0,2.0,2.0,2.0,2.0
+"pelvis, prostate focus",T2/T1,all,gap_ratio,1,1.0,1.0,1.0,1.0,1.0
+"pelvis, prostate focus",T2/T1,all,anisotropy,1,1.28,1.28,1.28,1.28,1.28
+"pelvis, prostate focus",T2/T1,all,instance_count,1,48.0,48.0,48.0,48.0,48.0
+"pelvis, prostate focus",T2/T1,all,slab_mm,1,96.0,96.0,96.0,96.0,96.0
+"pelvis, prostate focus",T2/T1,all,grid_extent_LR_mm,1,200.0,200.0,200.0,200.0,200.0
+"pelvis, prostate focus",T2/T1,all,grid_extent_AP_mm,1,200.0,200.0,200.0,200.0,200.0
+"pelvis, prostate focus",T2/T1,all,grid_extent_SI_mm,1,96.0,96.0,96.0,96.0,96.0
+"pelvis, prostate focus",T2/T1,all,voxels_million,1,0.79,0.79,0.79,0.79,0.79
+"pelvis, prostate focus",T2/T1,all,obliquity_degrees,1,0.0,0.0,0.0,0.0,0.0
+"pelvis, prostate focus",ambiguous,all,in_plane_mm,350,1.5,1.5,1.5,1.5,1.8
+"pelvis, prostate focus",ambiguous,all,slice_spacing_mm,350,3.0,3.5,3.5,4.0,4.5
+"pelvis, prostate focus",ambiguous,all,slice_thickness_mm,350,3.0,3.5,3.5,4.0,4.5
+"pelvis, prostate focus",ambiguous,all,gap_ratio,350,1.0,1.0,1.0,1.0,1.0
+"pelvis, prostate focus",ambiguous,all,anisotropy,350,2.0,2.23,2.33,2.67,3.0
+"pelvis, prostate focus",ambiguous,all,instance_count,350,12.0,16.0,16.0,16.0,16.0
+"pelvis, prostate focus",ambiguous,all,slab_mm,350,48.0,48.0,56.0,64.0,72.0
+"pelvis, prostate focus",ambiguous,all,grid_extent_LR_mm,350,192.0,192.0,192.0,192.0,230.0
+"pelvis, prostate focus",ambiguous,all,grid_extent_AP_mm,350,195.6,197.8,199.25,201.68,233.91
+"pelvis, prostate focus",ambiguous,all,grid_extent_SI_mm,350,64.98,83.82,93.75,113.18,136.99
+"pelvis, prostate focus",ambiguous,all,voxels_million,350,0.2,0.26,0.26,0.26,0.26
+"pelvis, prostate focus",ambiguous,all,obliquity_degrees,350,3.77,6.3,10.7,16.38,23.4
+"pelvis, prostate focus",unknown,all,in_plane_mm,10,0.78,0.78,1.31,1.88,2.37
+"pelvis, prostate focus",unknown,all,slice_spacing_mm,9,3.0,3.0,4.5,7.0,7.0
+"pelvis, prostate focus",unknown,all,slice_thickness_mm,10,3.0,3.0,3.75,5.0,5.0
+"pelvis, prostate focus",unknown,all,gap_ratio,9,1.0,1.0,1.2,1.4,1.4
+"pelvis, prostate focus",unknown,all,anisotropy,9,1.53,1.66,2.95,8.96,8.96
+"pelvis, prostate focus",unknown,all,instance_count,10,18.0,18.0,20.0,27.5,34.4
+"pelvis, prostate focus",unknown,all,slab_mm,9,64.8,90.0,90.0,126.0,126.0
+"pelvis, prostate focus",unknown,all,grid_extent_LR_mm,9,200.0,200.0,201.0,260.0,329.66
+"pelvis, prostate focus",unknown,all,grid_extent_AP_mm,9,200.0,200.0,201.0,260.0,270.46
+"pelvis, prostate focus",unknown,all,grid_extent_SI_mm,9,82.68,90.0,126.0,126.0,162.96
+"pelvis, prostate focus",unknown,all,voxels_million,9,0.24,0.44,1.18,1.18,1.26
+"pelvis, prostate focus",unknown,all,obliquity_degrees,10,0.0,0.0,0.0,2.23,18.98
+"pelvis, prostate only reported",T1,all,in_plane_mm,18,0.54,0.55,1.33,1.44,1.61
+"pelvis, prostate only reported",T1,all,slice_spacing_mm,15,3.7,4.0,4.0,7.0,7.15
+"pelvis, prostate only reported",T1,all,slice_thickness_mm,18,3.85,4.0,6.5,7.0,7.5
+"pelvis, prostate only reported",T1,all,gap_ratio,15,1.0,1.0,1.0,1.0,1.08
+"pelvis, prostate only reported",T1,all,anisotropy,15,4.34,5.12,6.4,7.31,7.31
+"pelvis, prostate only reported",T1,all,instance_count,18,26.0,26.0,30.0,40.0,44.6
+"pelvis, prostate only reported",T1,all,slab_mm,15,101.6,104.0,104.0,280.0,316.4
+"pelvis, prostate only reported",T1,all,grid_extent_LR_mm,15,134.0,140.0,145.8,350.0,413.0
+"pelvis, prostate only reported",T1,all,grid_extent_AP_mm,15,140.75,148.3,167.8,350.0,413.0
+"pelvis, prostate only reported",T1,all,grid_extent_SI_mm,15,110.43,115.9,146.9,280.0,337.2
+"pelvis, prostate only reported",T1,all,voxels_million,15,1.7,1.7,2.1,2.62,2.96
+"pelvis, prostate only reported",T1,all,obliquity_degrees,18,0.0,0.0,1.03,5.09,16.28
+"pelvis, prostate only reported",T2,all,in_plane_mm,42,0.24,0.27,0.55,1.41,1.56
+"pelvis, prostate only reported",T2,all,slice_spacing_mm,34,3.0,3.25,4.0,6.87,7.0
+"pelvis, prostate only reported",T2,all,slice_thickness_mm,42,3.0,4.0,4.0,5.38,7.0
+"pelvis, prostate only reported",T2,all,gap_ratio,34,1.0,1.0,1.0,1.13,1.22
+"pelvis, prostate only reported",T2,all,anisotropy,34,4.23,4.52,9.14,12.42,14.63
+"pelvis, prostate only reported",T2,all,instance_count,42,20.0,26.0,28.0,40.0,45.9
+"pelvis, prostate only reported",T2,all,slab_mm,34,75.9,90.0,104.0,267.75,317.8
+"pelvis, prostate only reported",T2,all,grid_extent_LR_mm,34,75.9,125.0,143.55,360.0,403.5
+"pelvis, prostate only reported",T2,all,grid_extent_AP_mm,34,122.12,140.72,166.45,360.0,403.5
+"pelvis, prostate only reported",T2,all,grid_extent_SI_mm,34,113.32,140.0,154.1,267.75,336.0
+"pelvis, prostate only reported",T2,all,voxels_million,34,1.78,2.65,4.72,6.82,8.48
+"pelvis, prostate only reported",T2,all,obliquity_degrees,42,0.0,0.0,0.0,5.09,15.42
+"pelvis, prostate only reported",unknown,all,in_plane_mm,14,0.43,0.43,0.43,0.43,0.43
+"pelvis, prostate only reported",unknown,all,slice_spacing_mm,12,2.0,2.0,2.0,2.0,2.0
+"pelvis, prostate only reported",unknown,all,slice_thickness_mm,14,4.0,4.0,4.0,4.0,4.0
+"pelvis, prostate only reported",unknown,all,gap_ratio,12,0.5,0.5,0.5,0.5,0.5
+"pelvis, prostate only reported",unknown,all,anisotropy,12,4.65,4.65,4.65,4.65,4.65
+"pelvis, prostate only reported",unknown,all,instance_count,14,52.0,52.0,52.0,52.0,52.0
+"pelvis, prostate only reported",unknown,all,slab_mm,12,104.0,104.0,104.0,104.0,104.0
+"pelvis, prostate only reported",unknown,all,grid_extent_LR_mm,12,220.0,220.0,220.0,220.0,220.0
+"pelvis, prostate only reported",unknown,all,grid_extent_AP_mm,12,223.2,225.2,228.0,239.8,242.6
+"pelvis, prostate only reported",unknown,all,grid_extent_SI_mm,12,111.0,115.5,122.3,159.0,175.3
+"pelvis, prostate only reported",unknown,all,voxels_million,12,13.63,13.63,13.63,13.63,13.63
+"pelvis, prostate only reported",unknown,all,obliquity_degrees,14,1.83,3.39,5.32,13.42,20.79
+spine,T1,all,in_plane_mm,254,0.35,0.39,0.56,0.82,1.06
+spine,T1,all,slice_spacing_mm,207,3.3,3.5,4.88,5.0,5.41
+spine,T1,all,slice_thickness_mm,254,3.0,3.0,4.0,4.0,4.5
+spine,T1,all,gap_ratio,207,1.0,1.1,1.25,1.25,1.33
+spine,T1,all,anisotropy,207,3.5,5.27,7.27,9.39,14.35
+spine,T1,all,instance_count,254,14.0,15.0,19.0,34.0,54.0
+spine,T1,all,slab_mm,207,49.5,67.75,79.2,155.0,233.82
+spine,T1,all,grid_extent_LR_mm,207,56.65,72.3,92.5,181.7,222.4
+spine,T1,all,grid_extent_AP_mm,207,169.8,200.8,280.0,320.0,350.0
+spine,T1,all,grid_extent_SI_mm,207,178.4,223.9,282.2,321.7,356.42
+spine,T1,all,voxels_million,207,1.42,1.95,3.93,7.13,12.58
+spine,T1,all,obliquity_degrees,254,0.0,0.57,1.67,5.14,18.29
+spine,T2,all,in_plane_mm,279,0.35,0.43,0.55,0.67,0.94
+spine,T2,all,slice_spacing_mm,235,3.3,3.7,4.8,5.0,5.5
+spine,T2,all,slice_thickness_mm,279,3.0,3.0,4.0,4.0,5.0
+spine,T2,all,gap_ratio,235,1.0,1.1,1.25,1.25,1.33
+spine,T2,all,anisotropy,235,3.99,6.3,8.0,9.85,12.8
+spine,T2,all,instance_count,279,14.0,15.0,18.0,26.0,50.0
+spine,T2,all,slab_mm,235,49.5,68.2,76.0,105.0,222.2
+spine,T2,all,grid_extent_LR_mm,235,56.85,72.85,90.0,181.7,248.45
+spine,T2,all,grid_extent_AP_mm,235,146.7,200.0,277.4,320.0,342.24
+spine,T2,all,grid_extent_SI_mm,235,147.64,230.0,284.5,320.0,351.34
+spine,T2,all,voxels_million,235,1.83,3.32,3.95,6.14,12.23
+spine,T2,all,obliquity_degrees,279,0.0,0.56,1.66,4.96,17.17
+spine,ambiguous,all,in_plane_mm,3,0.47,0.48,0.48,0.51,0.52
+spine,ambiguous,all,slice_spacing_mm,3,3.8,3.8,3.8,4.4,4.88
+spine,ambiguous,all,slice_thickness_mm,3,3.0,3.0,3.0,3.5,3.9
+spine,ambiguous,all,gap_ratio,3,1.25,1.26,1.27,1.27,1.27
+spine,ambiguous,all,anisotropy,3,7.87,7.98,8.11,8.79,9.34
+spine,ambiguous,all,instance_count,3,18.4,28.0,40.0,40.0,40.0
+spine,ambiguous,all,slab_mm,3,87.2,116.0,152.0,152.0,152.0
+spine,ambiguous,all,grid_extent_LR_mm,3,100.69,123.45,151.9,154.4,156.4
+spine,ambiguous,all,grid_extent_AP_mm,3,150.9,152.9,155.4,212.7,258.54
+spine,ambiguous,all,grid_extent_SI_mm,3,154.21,154.25,154.3,214.15,262.03
+spine,ambiguous,all,voxels_million,3,4.1,4.1,4.1,4.15,4.18
+spine,ambiguous,all,obliquity_degrees,3,0.73,0.73,0.73,1.98,2.97
+spine,unknown,all,in_plane_mm,1,0.31,0.31,0.31,0.31,0.31
+spine,unknown,all,slice_spacing_mm,1,3.5,3.5,3.5,3.5,3.5
+spine,unknown,all,slice_thickness_mm,1,3.18,3.18,3.18,3.18,3.18
+spine,unknown,all,gap_ratio,1,1.1,1.1,1.1,1.1,1.1
+spine,unknown,all,anisotropy,1,11.2,11.2,11.2,11.2,11.2
+spine,unknown,all,instance_count,1,15.0,15.0,15.0,15.0,15.0
+spine,unknown,all,slab_mm,1,52.5,52.5,52.5,52.5,52.5
+spine,unknown,all,grid_extent_LR_mm,1,56.5,56.5,56.5,56.5,56.5
+spine,unknown,all,grid_extent_AP_mm,1,201.3,201.3,201.3,201.3,201.3
+spine,unknown,all,grid_extent_SI_mm,1,201.6,201.6,201.6,201.6,201.6
+spine,unknown,all,voxels_million,1,6.14,6.14,6.14,6.14,6.14
+spine,unknown,all,obliquity_degrees,1,0.84,0.84,0.84,0.84,0.84
+"unresolved, abdomen/pelvis/chest candidate",T1,all,in_plane_mm,120,0.64,0.86,1.39,1.46,1.76
+"unresolved, abdomen/pelvis/chest candidate",T1,all,slice_spacing_mm,116,0.9,2.0,3.5,4.0,9.15
+"unresolved, abdomen/pelvis/chest candidate",T1,all,slice_thickness_mm,120,1.8,2.75,3.5,5.0,7.05
+"unresolved, abdomen/pelvis/chest candidate",T1,all,gap_ratio,116,0.5,1.0,1.0,1.0,1.25
+"unresolved, abdomen/pelvis/chest candidate",T1,all,anisotropy,116,1.28,1.42,2.49,4.04,6.42
+"unresolved, abdomen/pelvis/chest candidate",T1,all,instance_count,120,26.9,51.0,80.0,96.0,258.0
+"unresolved, abdomen/pelvis/chest candidate",T1,all,slab_mm,116,170.0,208.0,232.2,255.25,348.48
+"unresolved, abdomen/pelvis/chest candidate",T1,all,grid_extent_LR_mm,116,300.0,360.0,390.0,420.2,460.0
+"unresolved, abdomen/pelvis/chest candidate",T1,all,grid_extent_AP_mm,116,170.0,234.4,319.4,373.8,420.8
+"unresolved, abdomen/pelvis/chest candidate",T1,all,grid_extent_SI_mm,116,206.0,233.2,290.4,404.0,450.0
+"unresolved, abdomen/pelvis/chest candidate",T1,all,voxels_million,116,1.97,5.12,6.03,9.32,105.68
+"unresolved, abdomen/pelvis/chest candidate",T1,all,obliquity_degrees,120,0.0,0.0,0.0,0.14,1.98
+"unresolved, abdomen/pelvis/chest candidate",T2,all,in_plane_mm,56,0.47,0.82,1.19,1.44,1.72
+"unresolved, abdomen/pelvis/chest candidate",T2,all,slice_spacing_mm,52,3.78,5.38,7.35,8.4,10.0
+"unresolved, abdomen/pelvis/chest candidate",T2,all,slice_thickness_mm,56,3.0,4.75,6.0,7.0,8.0
+"unresolved, abdomen/pelvis/chest candidate",T2,all,gap_ratio,52,1.0,1.1,1.2,1.2,1.25
+"unresolved, abdomen/pelvis/chest candidate",T2,all,anisotropy,52,2.78,4.41,6.11,7.07,12.8
+"unresolved, abdomen/pelvis/chest candidate",T2,all,instance_count,56,17.25,27.75,32.0,40.0,60.0
+"unresolved, abdomen/pelvis/chest candidate",T2,all,slab_mm,52,104.8,168.0,229.5,268.97,366.96
+"unresolved, abdomen/pelvis/chest candidate",T2,all,grid_extent_LR_mm,52,171.9,350.0,384.3,433.7,460.0
+"unresolved, abdomen/pelvis/chest candidate",T2,all,grid_extent_AP_mm,52,126.16,226.35,302.0,378.58,443.67
+"unresolved, abdomen/pelvis/chest candidate",T2,all,grid_extent_SI_mm,52,166.6,240.0,300.0,391.42,451.17
+"unresolved, abdomen/pelvis/chest candidate",T2,all,voxels_million,52,1.18,1.97,2.69,5.51,10.95
+"unresolved, abdomen/pelvis/chest candidate",T2,all,obliquity_degrees,56,0.0,0.0,0.0,0.9,4.01
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,in_plane_mm,5,0.74,0.74,0.78,0.94,1.38
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,slice_spacing_mm,5,5.38,8.0,9.0,9.0,9.8
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,slice_thickness_mm,5,4.8,8.0,8.0,8.0,8.0
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,gap_ratio,5,1.03,1.12,1.12,1.18,1.24
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,anisotropy,5,6.12,6.36,9.6,10.78,12.4
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,instance_count,5,16.0,24.0,26.0,28.0,44.0
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,slab_mm,5,99.66,234.0,240.0,252.0,357.6
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,grid_extent_LR_mm,5,380.0,380.0,385.8,400.0,470.8
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,grid_extent_AP_mm,5,106.58,268.5,380.0,380.0,396.0
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,grid_extent_SI_mm,5,235.2,240.0,380.0,389.7,461.94
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,voxels_million,5,2.1,3.67,6.29,7.34,11.53
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,all,obliquity_degrees,5,0.0,0.0,0.0,0.87,1.77
+"unresolved, no region evidence",PD,all,in_plane_mm,1,1.48,1.48,1.48,1.48,1.48
+"unresolved, no region evidence",PD,all,slice_spacing_mm,1,6.5,6.5,6.5,6.5,6.5
+"unresolved, no region evidence",PD,all,slice_thickness_mm,1,5.0,5.0,5.0,5.0,5.0
+"unresolved, no region evidence",PD,all,gap_ratio,1,1.3,1.3,1.3,1.3,1.3
+"unresolved, no region evidence",PD,all,anisotropy,1,4.38,4.38,4.38,4.38,4.38
+"unresolved, no region evidence",PD,all,instance_count,1,46.0,46.0,46.0,46.0,46.0
+"unresolved, no region evidence",PD,all,slab_mm,1,299.0,299.0,299.0,299.0,299.0
+"unresolved, no region evidence",PD,all,grid_extent_LR_mm,1,385.3,385.3,385.3,385.3,385.3
+"unresolved, no region evidence",PD,all,grid_extent_AP_mm,1,339.5,339.5,339.5,339.5,339.5
+"unresolved, no region evidence",PD,all,grid_extent_SI_mm,1,409.4,409.4,409.4,409.4,409.4
+"unresolved, no region evidence",PD,all,voxels_million,1,3.01,3.01,3.01,3.01,3.01
+"unresolved, no region evidence",PD,all,obliquity_degrees,1,5.66,5.66,5.66,5.66,5.66
+"unresolved, no region evidence",T1,all,in_plane_mm,52,0.47,0.73,0.78,0.98,1.43
+"unresolved, no region evidence",T1,all,slice_spacing_mm,52,1.5,3.0,4.0,7.04,8.2
+"unresolved, no region evidence",T1,all,slice_thickness_mm,52,1.5,3.5,4.0,5.12,8.0
+"unresolved, no region evidence",T1,all,gap_ratio,52,0.63,1.0,1.0,1.17,1.45
+"unresolved, no region evidence",T1,all,anisotropy,52,1.07,3.43,5.46,8.14,12.79
+"unresolved, no region evidence",T1,all,instance_count,52,17.0,28.25,40.5,56.0,93.8
+"unresolved, no region evidence",T1,all,slab_mm,52,84.0,136.0,186.0,221.0,283.6
+"unresolved, no region evidence",T1,all,grid_extent_LR_mm,52,199.0,282.2,375.0,380.0,450.0
+"unresolved, no region evidence",T1,all,grid_extent_AP_mm,52,205.0,253.12,281.2,300.0,376.86
+"unresolved, no region evidence",T1,all,grid_extent_SI_mm,52,132.4,173.12,232.0,326.77,450.0
+"unresolved, no region evidence",T1,all,voxels_million,52,2.41,3.33,4.92,9.29,18.73
+"unresolved, no region evidence",T1,all,obliquity_degrees,52,0.0,0.0,0.0,0.55,43.53
+"unresolved, no region evidence",T2,all,in_plane_mm,26,0.47,0.73,0.96,1.06,1.44
+"unresolved, no region evidence",T2,all,slice_spacing_mm,26,4.66,5.05,6.0,7.75,10.2
+"unresolved, no region evidence",T2,all,slice_thickness_mm,26,3.62,4.25,6.0,6.38,8.0
+"unresolved, no region evidence",T2,all,gap_ratio,26,1.0,1.0,1.2,1.3,1.3
+"unresolved, no region evidence",T2,all,anisotropy,26,3.54,5.58,6.4,9.48,13.71
+"unresolved, no region evidence",T2,all,instance_count,26,12.25,19.75,32.0,41.0,50.0
+"unresolved, no region evidence",T2,all,slab_mm,26,67.6,137.0,194.1,266.5,300.0
+"unresolved, no region evidence",T2,all,grid_extent_LR_mm,26,71.58,218.48,346.65,437.7,500.0
+"unresolved, no region evidence",T2,all,grid_extent_AP_mm,26,210.6,245.08,280.0,298.58,500.0
+"unresolved, no region evidence",T2,all,grid_extent_SI_mm,26,180.0,239.85,295.25,315.82,487.5
+"unresolved, no region evidence",T2,all,voxels_million,26,0.84,2.56,3.85,8.91,13.11
+"unresolved, no region evidence",T2,all,obliquity_degrees,26,0.0,0.0,0.16,6.07,15.97
+"unresolved, no region evidence",unknown,all,in_plane_mm,1,0.55,0.55,0.55,0.55,0.55
+"unresolved, no region evidence",unknown,all,slice_thickness_mm,1,3.0,3.0,3.0,3.0,3.0
+"unresolved, no region evidence",unknown,all,instance_count,1,22.0,22.0,22.0,22.0,22.0
+"unresolved, no region evidence",unknown,all,obliquity_degrees,1,9.83,9.83,9.83,9.83,9.83

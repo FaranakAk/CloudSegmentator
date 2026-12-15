@@ -1,0 +1,12 @@
+check,observed,expected,pass
+regular_true_but_not_all_pass,0,0.0,True
+regular_false_without_false_check,0,0.0,True
+indeterminate_with_false_check,0,0.0,True
+indeterminate_with_nonnull_uniform_spacing,0,0.0,True
+regular_missing_geometry_values,0,0.0,True
+nonregular_with_geometry_values,0,0.0,True
+record_with_NULL_arrays,0,0.0,True
+record_on_non_MR_image_storage_sop,1,,informative
+PatientID normalisation (upper/trim) changes distinct count,0,0.0,True
+collection-scoped patient key normalisation changes distinct count,0,0.0,True
+StudyInstanceUID spanning >1 patient or collection,0,0.0,True

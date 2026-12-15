@@ -1,0 +1,19 @@
+region,characteristic,frame_pct_of_patients,design_C_pct_of_patients
+abdomen,training-source collection,78,50
+abdomen,any T1 axial,90,45
+abdomen,any T1 coronal,57,27
+abdomen,any T1 sagittal,1,0
+abdomen,any T1 oblique,0,0
+abdomen,any T2 axial,86,45
+abdomen,any T2 coronal,71,27
+abdomen,any T2 sagittal,4,0
+abdomen,any T2 oblique,1,0
+pelvis,training-source collection,24,50
+pelvis,any T1 axial,94,45
+pelvis,any T1 coronal,24,0
+pelvis,any T1 sagittal,45,27
+pelvis,any T1 oblique,10,0
+pelvis,any T2 axial,89,45
+pelvis,any T2 coronal,55,0
+pelvis,any T2 sagittal,87,27
+pelvis,any T2 oblique,36,0

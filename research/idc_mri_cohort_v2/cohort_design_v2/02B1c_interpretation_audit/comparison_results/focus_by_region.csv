@@ -1,0 +1,15 @@
+inferred_regions,both_none,only_classifier,only_reviewer,same
+abdomen,9,0,8,7
+abdomen; pelvis,1,2,0,0
+breast,23,0,0,0
+chest,5,0,0,0
+head,0,1,4,6
+head; neck,2,0,0,0
+limb_unspecified,2,0,0,0
+lower_limb,4,0,1,6
+neck; chest,0,0,0,1
+pelvis,13,0,4,8
+pelvis; lower_limb,0,0,0,7
+spine,0,1,1,7
+unresolved,13,0,5,0
+upper_limb,1,1,0,7

@@ -1,0 +1,230 @@
+file,volume_code,pair_code,title
+images/MR055_acquired_1.jpg,MR055,,"MR055   axial slices as acquired, sheet 1 of 2   (24 of 96 slices; spacing 2.5 mm)"
+images/MR055_acquired_2.jpg,MR055,,"MR055   axial slices as acquired, sheet 2 of 2   (24 of 96 slices; spacing 2.5 mm)"
+images/MR055_cross.jpg,MR055,,MR055   reconstructed cross-sections (steps between slices are expected)
+images/MR033_acquired_1.jpg,MR033,,"MR033   axial slices as acquired, sheet 1 of 2   (24 of 76 slices; spacing 3.0 mm)"
+images/MR033_acquired_2.jpg,MR033,,"MR033   axial slices as acquired, sheet 2 of 2   (24 of 76 slices; spacing 3.0 mm)"
+images/MR033_cross.jpg,MR033,,MR033   reconstructed cross-sections (steps between slices are expected)
+images/MR065_acquired_1.jpg,MR065,,"MR065   axial slices as acquired, sheet 1 of 2   (24 of 29 slices; spacing 10.0 mm)"
+images/MR065_acquired_2.jpg,MR065,,"MR065   axial slices as acquired, sheet 2 of 2   (24 of 29 slices; spacing 10.0 mm)"
+images/MR065_cross.jpg,MR065,,MR065   reconstructed cross-sections (steps between slices are expected)
+images/MR022_acquired_1.jpg,MR022,,"MR022   axial slices as acquired, sheet 1 of 2   (24 of 28 slices; spacing 10.0 mm)"
+images/MR022_acquired_2.jpg,MR022,,"MR022   axial slices as acquired, sheet 2 of 2   (24 of 28 slices; spacing 10.0 mm)"
+images/MR022_cross.jpg,MR022,,MR022   reconstructed cross-sections (steps between slices are expected)
+images/MR026_acquired_1.jpg,MR026,,"MR026   axial slices as acquired, sheet 1 of 2   (24 of 100 slices; spacing 2.2 mm)"
+images/MR026_acquired_2.jpg,MR026,,"MR026   axial slices as acquired, sheet 2 of 2   (24 of 100 slices; spacing 2.2 mm)"
+images/MR026_cross.jpg,MR026,,MR026   reconstructed cross-sections (steps between slices are expected)
+images/MR016_acquired_1.jpg,MR016,,"MR016   axial slices as acquired, sheet 1 of 2   (24 of 40 slices; spacing 6.6 mm)"
+images/MR016_acquired_2.jpg,MR016,,"MR016   axial slices as acquired, sheet 2 of 2   (24 of 40 slices; spacing 6.6 mm)"
+images/MR016_cross.jpg,MR016,,MR016   reconstructed cross-sections (steps between slices are expected)
+images/MR046_acquired_1.jpg,MR046,,"MR046   axial slices as acquired, sheet 1 of 2   (24 of 28 slices; spacing 7.0 mm)"
+images/MR046_acquired_2.jpg,MR046,,"MR046   axial slices as acquired, sheet 2 of 2   (24 of 28 slices; spacing 7.0 mm)"
+images/MR046_cross.jpg,MR046,,MR046   reconstructed cross-sections (steps between slices are expected)
+images/MR031_acquired_1.jpg,MR031,,"MR031   axial slices as acquired, sheet 1 of 2   (24 of 30 slices; spacing 7.0 mm)"
+images/MR031_acquired_2.jpg,MR031,,"MR031   axial slices as acquired, sheet 2 of 2   (24 of 30 slices; spacing 7.0 mm)"
+images/MR031_cross.jpg,MR031,,MR031   reconstructed cross-sections (steps between slices are expected)
+images/MR015_acquired_1.jpg,MR015,,"MR015   axial slices as acquired, sheet 1 of 2   (24 of 88 slices; spacing 3.0 mm)"
+images/MR015_acquired_2.jpg,MR015,,"MR015   axial slices as acquired, sheet 2 of 2   (24 of 88 slices; spacing 3.0 mm)"
+images/MR015_cross.jpg,MR015,,MR015   reconstructed cross-sections (steps between slices are expected)
+images/MR032_acquired_1.jpg,MR032,,"MR032   axial slices as acquired, sheet 1 of 2   (24 of 35 slices; spacing 8.4 mm)"
+images/MR032_acquired_2.jpg,MR032,,"MR032   axial slices as acquired, sheet 2 of 2   (24 of 35 slices; spacing 8.4 mm)"
+images/MR032_cross.jpg,MR032,,MR032   reconstructed cross-sections (steps between slices are expected)
+images/MR017_acquired_1.jpg,MR017,,"MR017   axial slices as acquired, sheet 1 of 2   (24 of 80 slices; spacing 3.0 mm)"
+images/MR017_acquired_2.jpg,MR017,,"MR017   axial slices as acquired, sheet 2 of 2   (24 of 80 slices; spacing 3.0 mm)"
+images/MR017_cross.jpg,MR017,,MR017   reconstructed cross-sections (steps between slices are expected)
+images/MR041_acquired_1.jpg,MR041,,"MR041   axial slices as acquired, sheet 1 of 2   (24 of 44 slices; spacing 6.0 mm)"
+images/MR041_acquired_2.jpg,MR041,,"MR041   axial slices as acquired, sheet 2 of 2   (24 of 44 slices; spacing 6.0 mm)"
+images/MR041_cross.jpg,MR041,,MR041   reconstructed cross-sections (steps between slices are expected)
+images/MR008_acquired_1.jpg,MR008,,"MR008   axial slices as acquired, sheet 1 of 2   (24 of 84 slices; spacing 2.0 mm)"
+images/MR008_acquired_2.jpg,MR008,,"MR008   axial slices as acquired, sheet 2 of 2   (24 of 84 slices; spacing 2.0 mm)"
+images/MR008_cross.jpg,MR008,,MR008   reconstructed cross-sections (steps between slices are expected)
+images/MR014_acquired_1.jpg,MR014,,"MR014   axial slices as acquired, sheet 1 of 2   (24 of 40 slices; spacing 4.4 mm)"
+images/MR014_acquired_2.jpg,MR014,,"MR014   axial slices as acquired, sheet 2 of 2   (24 of 40 slices; spacing 4.4 mm)"
+images/MR014_cross.jpg,MR014,,MR014   reconstructed cross-sections (steps between slices are expected)
+images/MR021_acquired_1.jpg,MR021,,"MR021   axial slices as acquired, sheet 1 of 2   (24 of 88 slices; spacing 3.0 mm)"
+images/MR021_acquired_2.jpg,MR021,,"MR021   axial slices as acquired, sheet 2 of 2   (24 of 88 slices; spacing 3.0 mm)"
+images/MR021_cross.jpg,MR021,,MR021   reconstructed cross-sections (steps between slices are expected)
+images/MR043_acquired_1.jpg,MR043,,"MR043   axial slices as acquired, sheet 1 of 2   (24 of 39 slices; spacing 6.0 mm)"
+images/MR043_acquired_2.jpg,MR043,,"MR043   axial slices as acquired, sheet 2 of 2   (24 of 39 slices; spacing 6.0 mm)"
+images/MR043_cross.jpg,MR043,,MR043   reconstructed cross-sections (steps between slices are expected)
+images/MR056_acquired_1.jpg,MR056,,"MR056   axial slices as acquired, sheet 1 of 2   (24 of 36 slices; spacing 7.0 mm)"
+images/MR056_acquired_2.jpg,MR056,,"MR056   axial slices as acquired, sheet 2 of 2   (24 of 36 slices; spacing 7.0 mm)"
+images/MR056_cross.jpg,MR056,,MR056   reconstructed cross-sections (steps between slices are expected)
+images/MR030_acquired_1.jpg,MR030,,"MR030   axial slices as acquired, sheet 1 of 2   (24 of 36 slices; spacing 7.0 mm)"
+images/MR030_acquired_2.jpg,MR030,,"MR030   axial slices as acquired, sheet 2 of 2   (24 of 36 slices; spacing 7.0 mm)"
+images/MR030_cross.jpg,MR030,,MR030   reconstructed cross-sections (steps between slices are expected)
+images/MR035_acquired_1.jpg,MR035,,"MR035   axial slices as acquired, sheet 1 of 2   (24 of 181 slices; spacing 1.5 mm)"
+images/MR035_acquired_2.jpg,MR035,,"MR035   axial slices as acquired, sheet 2 of 2   (24 of 181 slices; spacing 1.5 mm)"
+images/MR035_cross.jpg,MR035,,MR035   reconstructed cross-sections (steps between slices are expected)
+images/MR029_acquired_1.jpg,MR029,,"MR029   axial slices as acquired, sheet 1 of 2   (24 of 43 slices; spacing 6.0 mm)"
+images/MR029_acquired_2.jpg,MR029,,"MR029   axial slices as acquired, sheet 2 of 2   (24 of 43 slices; spacing 6.0 mm)"
+images/MR029_cross.jpg,MR029,,MR029   reconstructed cross-sections (steps between slices are expected)
+images/MR025_acquired_1.jpg,MR025,,"MR025   coronal slices as acquired, sheet 1 of 2   (24 of 112 slices; spacing 2.2 mm)"
+images/MR025_acquired_2.jpg,MR025,,"MR025   coronal slices as acquired, sheet 2 of 2   (24 of 112 slices; spacing 2.2 mm)"
+images/MR025_cross.jpg,MR025,,MR025   reconstructed cross-sections (steps between slices are expected)
+images/MR020_acquired_1.jpg,MR020,,"MR020   coronal slices as acquired, sheet 1 of 2   (24 of 57 slices; spacing 4.0 mm)"
+images/MR020_acquired_2.jpg,MR020,,"MR020   coronal slices as acquired, sheet 2 of 2   (24 of 57 slices; spacing 4.0 mm)"
+images/MR020_cross.jpg,MR020,,MR020   reconstructed cross-sections (steps between slices are expected)
+images/MR003_acquired_1.jpg,MR003,,"MR003   coronal slices as acquired, sheet 1 of 2   (24 of 96 slices; spacing 2.0 mm)"
+images/MR003_acquired_2.jpg,MR003,,"MR003   coronal slices as acquired, sheet 2 of 2   (24 of 96 slices; spacing 2.0 mm)"
+images/MR003_cross.jpg,MR003,,MR003   reconstructed cross-sections (steps between slices are expected)
+images/MR018_acquired_1.jpg,MR018,,"MR018   coronal slices as acquired, sheet 1 of 3   (all slices; spacing 3.0 mm)"
+images/MR018_acquired_2.jpg,MR018,,"MR018   coronal slices as acquired, sheet 2 of 3   (all slices; spacing 3.0 mm)"
+images/MR018_acquired_3.jpg,MR018,,"MR018   coronal slices as acquired, sheet 3 of 3   (all slices; spacing 3.0 mm)"
+images/MR018_cross.jpg,MR018,,MR018   reconstructed cross-sections (steps between slices are expected)
+images/MR047_acquired_1.jpg,MR047,,"MR047   coronal slices as acquired, sheet 1 of 2   (24 of 88 slices; spacing 3.0 mm)"
+images/MR047_acquired_2.jpg,MR047,,"MR047   coronal slices as acquired, sheet 2 of 2   (24 of 88 slices; spacing 3.0 mm)"
+images/MR047_cross.jpg,MR047,,MR047   reconstructed cross-sections (steps between slices are expected)
+images/MR051_acquired_1.jpg,MR051,,"MR051   coronal slices as acquired, sheet 1 of 2   (24 of 52 slices; spacing 4.0 mm)"
+images/MR051_acquired_2.jpg,MR051,,"MR051   coronal slices as acquired, sheet 2 of 2   (24 of 52 slices; spacing 4.0 mm)"
+images/MR051_cross.jpg,MR051,,MR051   reconstructed cross-sections (steps between slices are expected)
+images/MR044_acquired_1.jpg,MR044,,"MR044   coronal slices as acquired, sheet 1 of 2   (24 of 44 slices; spacing 6.0 mm)"
+images/MR044_acquired_2.jpg,MR044,,"MR044   coronal slices as acquired, sheet 2 of 2   (24 of 44 slices; spacing 6.0 mm)"
+images/MR044_cross.jpg,MR044,,MR044   reconstructed cross-sections (steps between slices are expected)
+images/MR006_acquired_1.jpg,MR006,,"MR006   coronal slices as acquired, sheet 1 of 2   (all slices; spacing 8.0 mm)"
+images/MR006_acquired_2.jpg,MR006,,"MR006   coronal slices as acquired, sheet 2 of 2   (all slices; spacing 8.0 mm)"
+images/MR006_cross.jpg,MR006,,MR006   reconstructed cross-sections (steps between slices are expected)
+images/MR039_acquired_1.jpg,MR039,,"MR039   coronal slices as acquired, sheet 1 of 2   (24 of 36 slices; spacing 6.0 mm)"
+images/MR039_acquired_2.jpg,MR039,,"MR039   coronal slices as acquired, sheet 2 of 2   (24 of 36 slices; spacing 6.0 mm)"
+images/MR039_cross.jpg,MR039,,MR039   reconstructed cross-sections (steps between slices are expected)
+images/MR019_acquired_1.jpg,MR019,,"MR019   coronal slices as acquired, sheet 1 of 2   (24 of 32 slices; spacing 7.0 mm)"
+images/MR019_acquired_2.jpg,MR019,,"MR019   coronal slices as acquired, sheet 2 of 2   (24 of 32 slices; spacing 7.0 mm)"
+images/MR019_cross.jpg,MR019,,MR019   reconstructed cross-sections (steps between slices are expected)
+images/MR045_acquired_1.jpg,MR045,,"MR045   coronal slices as acquired, sheet 1 of 2   (24 of 30 slices; spacing 8.5 mm)"
+images/MR045_acquired_2.jpg,MR045,,"MR045   coronal slices as acquired, sheet 2 of 2   (24 of 30 slices; spacing 8.5 mm)"
+images/MR045_cross.jpg,MR045,,MR045   reconstructed cross-sections (steps between slices are expected)
+images/MR011_acquired_1.jpg,MR011,,"MR011   coronal slices as acquired, sheet 1 of 2   (24 of 26 slices; spacing 8.5 mm)"
+images/MR011_acquired_2.jpg,MR011,,"MR011   coronal slices as acquired, sheet 2 of 2   (24 of 26 slices; spacing 8.5 mm)"
+images/MR011_cross.jpg,MR011,,MR011   reconstructed cross-sections (steps between slices are expected)
+images/MR058_acquired_1.jpg,MR058,,"MR058   axial slices as acquired, sheet 1 of 5   (all slices; spacing 2.5 mm)"
+images/MR058_acquired_2.jpg,MR058,,"MR058   axial slices as acquired, sheet 2 of 5   (all slices; spacing 2.5 mm)"
+images/MR058_acquired_3.jpg,MR058,,"MR058   axial slices as acquired, sheet 3 of 5   (all slices; spacing 2.5 mm)"
+images/MR058_acquired_4.jpg,MR058,,"MR058   axial slices as acquired, sheet 4 of 5   (all slices; spacing 2.5 mm)"
+images/MR058_acquired_5.jpg,MR058,,"MR058   axial slices as acquired, sheet 5 of 5   (all slices; spacing 2.5 mm)"
+images/MR058_cross.jpg,MR058,,MR058   reconstructed cross-sections (steps between slices are expected)
+images/MR012_acquired_1.jpg,MR012,,"MR012   axial slices as acquired, sheet 1 of 2   (24 of 35 slices; spacing 7.8 mm)"
+images/MR012_acquired_2.jpg,MR012,,"MR012   axial slices as acquired, sheet 2 of 2   (24 of 35 slices; spacing 7.8 mm)"
+images/MR012_cross.jpg,MR012,,MR012   reconstructed cross-sections (steps between slices are expected)
+images/MR064_acquired_1.jpg,MR064,,"MR064   axial slices as acquired, sheet 1 of 2   (24 of 63 slices; spacing 5.2 mm)"
+images/MR064_acquired_2.jpg,MR064,,"MR064   axial slices as acquired, sheet 2 of 2   (24 of 63 slices; spacing 5.2 mm)"
+images/MR064_cross.jpg,MR064,,MR064   reconstructed cross-sections (steps between slices are expected)
+images/MR023_acquired_1.jpg,MR023,,"MR023   axial slices as acquired, sheet 1 of 2   (24 of 55 slices; spacing 6.5 mm)"
+images/MR023_acquired_2.jpg,MR023,,"MR023   axial slices as acquired, sheet 2 of 2   (24 of 55 slices; spacing 6.5 mm)"
+images/MR023_cross.jpg,MR023,,MR023   reconstructed cross-sections (steps between slices are expected)
+images/MR038_acquired_1.jpg,MR038,,"MR038   axial slices as acquired, sheet 1 of 2   (all slices; spacing 8.8 mm)"
+images/MR038_acquired_2.jpg,MR038,,"MR038   axial slices as acquired, sheet 2 of 2   (all slices; spacing 8.8 mm)"
+images/MR038_cross.jpg,MR038,,MR038   reconstructed cross-sections (steps between slices are expected)
+images/MR054_acquired_1.jpg,MR054,,"MR054   axial slices as acquired, sheet 1 of 2   (all slices; spacing 8.8 mm)"
+images/MR054_acquired_2.jpg,MR054,,"MR054   axial slices as acquired, sheet 2 of 2   (all slices; spacing 8.8 mm)"
+images/MR054_cross.jpg,MR054,,MR054   reconstructed cross-sections (steps between slices are expected)
+images/MR050_acquired_1.jpg,MR050,,"MR050   axial slices as acquired, sheet 1 of 3   (all slices; spacing 7.0 mm)"
+images/MR050_acquired_2.jpg,MR050,,"MR050   axial slices as acquired, sheet 2 of 3   (all slices; spacing 7.0 mm)"
+images/MR050_acquired_3.jpg,MR050,,"MR050   axial slices as acquired, sheet 3 of 3   (all slices; spacing 7.0 mm)"
+images/MR050_cross.jpg,MR050,,MR050   reconstructed cross-sections (steps between slices are expected)
+images/MR037_acquired_1.jpg,MR037,,"MR037   axial slices as acquired, sheet 1 of 3   (all slices; spacing 7.0 mm)"
+images/MR037_acquired_2.jpg,MR037,,"MR037   axial slices as acquired, sheet 2 of 3   (all slices; spacing 7.0 mm)"
+images/MR037_acquired_3.jpg,MR037,,"MR037   axial slices as acquired, sheet 3 of 3   (all slices; spacing 7.0 mm)"
+images/MR037_cross.jpg,MR037,,MR037   reconstructed cross-sections (steps between slices are expected)
+images/MR053_acquired_1.jpg,MR053,,"MR053   axial slices as acquired, sheet 1 of 2   (24 of 40 slices; spacing 6.0 mm)"
+images/MR053_acquired_2.jpg,MR053,,"MR053   axial slices as acquired, sheet 2 of 2   (24 of 40 slices; spacing 6.0 mm)"
+images/MR053_cross.jpg,MR053,,MR053   reconstructed cross-sections (steps between slices are expected)
+images/MR040_acquired_1.jpg,MR040,,"MR040   axial slices as acquired, sheet 1 of 2   (24 of 40 slices; spacing 6.0 mm)"
+images/MR040_acquired_2.jpg,MR040,,"MR040   axial slices as acquired, sheet 2 of 2   (24 of 40 slices; spacing 6.0 mm)"
+images/MR040_cross.jpg,MR040,,MR040   reconstructed cross-sections (steps between slices are expected)
+images/MR063_acquired_1.jpg,MR063,,"MR063   axial slices as acquired, sheet 1 of 2   (24 of 43 slices; spacing 5.0 mm)"
+images/MR063_acquired_2.jpg,MR063,,"MR063   axial slices as acquired, sheet 2 of 2   (24 of 43 slices; spacing 5.0 mm)"
+images/MR063_cross.jpg,MR063,,MR063   reconstructed cross-sections (steps between slices are expected)
+images/MR004_acquired_1.jpg,MR004,,"MR004   axial slices as acquired, sheet 1 of 2   (24 of 43 slices; spacing 5.0 mm)"
+images/MR004_acquired_2.jpg,MR004,,"MR004   axial slices as acquired, sheet 2 of 2   (24 of 43 slices; spacing 5.0 mm)"
+images/MR004_cross.jpg,MR004,,MR004   reconstructed cross-sections (steps between slices are expected)
+images/MR007_acquired_1.jpg,MR007,,"MR007   axial slices as acquired, sheet 1 of 3   (all slices; spacing 5.0 mm)"
+images/MR007_acquired_2.jpg,MR007,,"MR007   axial slices as acquired, sheet 2 of 3   (all slices; spacing 5.0 mm)"
+images/MR007_acquired_3.jpg,MR007,,"MR007   axial slices as acquired, sheet 3 of 3   (all slices; spacing 5.0 mm)"
+images/MR007_cross.jpg,MR007,,MR007   reconstructed cross-sections (steps between slices are expected)
+images/MR036_acquired_1.jpg,MR036,,"MR036   axial slices as acquired, sheet 1 of 3   (all slices; spacing 5.0 mm)"
+images/MR036_acquired_2.jpg,MR036,,"MR036   axial slices as acquired, sheet 2 of 3   (all slices; spacing 5.0 mm)"
+images/MR036_acquired_3.jpg,MR036,,"MR036   axial slices as acquired, sheet 3 of 3   (all slices; spacing 5.0 mm)"
+images/MR036_cross.jpg,MR036,,MR036   reconstructed cross-sections (steps between slices are expected)
+images/MR027_acquired_1.jpg,MR027,,"MR027   axial slices as acquired, sheet 1 of 2   (24 of 34 slices; spacing 8.0 mm)"
+images/MR027_acquired_2.jpg,MR027,,"MR027   axial slices as acquired, sheet 2 of 2   (24 of 34 slices; spacing 8.0 mm)"
+images/MR027_cross.jpg,MR027,,MR027   reconstructed cross-sections (steps between slices are expected)
+images/MR034_acquired_1.jpg,MR034,,"MR034   axial slices as acquired, sheet 1 of 2   (24 of 34 slices; spacing 8.0 mm)"
+images/MR034_acquired_2.jpg,MR034,,"MR034   axial slices as acquired, sheet 2 of 2   (24 of 34 slices; spacing 8.0 mm)"
+images/MR034_cross.jpg,MR034,,MR034   reconstructed cross-sections (steps between slices are expected)
+images/MR062_acquired_1.jpg,MR062,,"MR062   axial slices as acquired, sheet 1 of 2   (24 of 40 slices; spacing 5.5 mm)"
+images/MR062_acquired_2.jpg,MR062,,"MR062   axial slices as acquired, sheet 2 of 2   (24 of 40 slices; spacing 5.5 mm)"
+images/MR062_cross.jpg,MR062,,MR062   reconstructed cross-sections (steps between slices are expected)
+images/MR057_acquired_1.jpg,MR057,,"MR057   axial slices as acquired, sheet 1 of 2   (24 of 55 slices; spacing 5.5 mm)"
+images/MR057_acquired_2.jpg,MR057,,"MR057   axial slices as acquired, sheet 2 of 2   (24 of 55 slices; spacing 5.5 mm)"
+images/MR057_cross.jpg,MR057,,MR057   reconstructed cross-sections (steps between slices are expected)
+images/MR060_acquired_1.jpg,MR060,,"MR060   axial slices as acquired, sheet 1 of 2   (24 of 35 slices; spacing 5.5 mm)"
+images/MR060_acquired_2.jpg,MR060,,"MR060   axial slices as acquired, sheet 2 of 2   (24 of 35 slices; spacing 5.5 mm)"
+images/MR060_cross.jpg,MR060,,MR060   reconstructed cross-sections (steps between slices are expected)
+images/MR049_acquired_1.jpg,MR049,,"MR049   axial slices as acquired, sheet 1 of 4   (all slices; spacing 3.3 mm)"
+images/MR049_acquired_2.jpg,MR049,,"MR049   axial slices as acquired, sheet 2 of 4   (all slices; spacing 3.3 mm)"
+images/MR049_acquired_3.jpg,MR049,,"MR049   axial slices as acquired, sheet 3 of 4   (all slices; spacing 3.3 mm)"
+images/MR049_acquired_4.jpg,MR049,,"MR049   axial slices as acquired, sheet 4 of 4   (all slices; spacing 3.3 mm)"
+images/MR049_cross.jpg,MR049,,MR049   reconstructed cross-sections (steps between slices are expected)
+images/MR002_acquired_1.jpg,MR002,,"MR002   sagittal slices as acquired, sheet 1 of 2   (24 of 54 slices; spacing 6.0 mm)"
+images/MR002_acquired_2.jpg,MR002,,"MR002   sagittal slices as acquired, sheet 2 of 2   (24 of 54 slices; spacing 6.0 mm)"
+images/MR002_cross.jpg,MR002,,MR002   reconstructed cross-sections (steps between slices are expected)
+images/MR001_acquired_1.jpg,MR001,,"MR001   sagittal slices as acquired, sheet 1 of 2   (24 of 76 slices; spacing 2.0 mm)"
+images/MR001_acquired_2.jpg,MR001,,"MR001   sagittal slices as acquired, sheet 2 of 2   (24 of 76 slices; spacing 2.0 mm)"
+images/MR001_cross.jpg,MR001,,MR001   reconstructed cross-sections (steps between slices are expected)
+images/MR013_acquired_1.jpg,MR013,,"MR013   sagittal slices as acquired, sheet 1 of 2   (all slices; spacing 6.0 mm)"
+images/MR013_acquired_2.jpg,MR013,,"MR013   sagittal slices as acquired, sheet 2 of 2   (all slices; spacing 6.0 mm)"
+images/MR013_cross.jpg,MR013,,MR013   reconstructed cross-sections (steps between slices are expected)
+images/MR059_acquired_1.jpg,MR059,,"MR059   sagittal slices as acquired, sheet 1 of 3   (all slices; spacing 5.0 mm)"
+images/MR059_acquired_2.jpg,MR059,,"MR059   sagittal slices as acquired, sheet 2 of 3   (all slices; spacing 5.0 mm)"
+images/MR059_acquired_3.jpg,MR059,,"MR059   sagittal slices as acquired, sheet 3 of 3   (all slices; spacing 5.0 mm)"
+images/MR059_cross.jpg,MR059,,MR059   reconstructed cross-sections (steps between slices are expected)
+images/MR024_acquired_1.jpg,MR024,,"MR024   sagittal slices as acquired, sheet 1 of 3   (all slices; spacing 5.0 mm)"
+images/MR024_acquired_2.jpg,MR024,,"MR024   sagittal slices as acquired, sheet 2 of 3   (all slices; spacing 5.0 mm)"
+images/MR024_acquired_3.jpg,MR024,,"MR024   sagittal slices as acquired, sheet 3 of 3   (all slices; spacing 5.0 mm)"
+images/MR024_cross.jpg,MR024,,MR024   reconstructed cross-sections (steps between slices are expected)
+images/MR009_acquired_1.jpg,MR009,,"MR009   sagittal slices as acquired, sheet 1 of 3   (all slices; spacing 5.2 mm)"
+images/MR009_acquired_2.jpg,MR009,,"MR009   sagittal slices as acquired, sheet 2 of 3   (all slices; spacing 5.2 mm)"
+images/MR009_acquired_3.jpg,MR009,,"MR009   sagittal slices as acquired, sheet 3 of 3   (all slices; spacing 5.2 mm)"
+images/MR009_cross.jpg,MR009,,MR009   reconstructed cross-sections (steps between slices are expected)
+images/MR028_acquired_1.jpg,MR028,,"MR028   sagittal slices as acquired, sheet 1 of 4   (all slices; spacing 4.0 mm)"
+images/MR028_acquired_2.jpg,MR028,,"MR028   sagittal slices as acquired, sheet 2 of 4   (all slices; spacing 4.0 mm)"
+images/MR028_acquired_3.jpg,MR028,,"MR028   sagittal slices as acquired, sheet 3 of 4   (all slices; spacing 4.0 mm)"
+images/MR028_acquired_4.jpg,MR028,,"MR028   sagittal slices as acquired, sheet 4 of 4   (all slices; spacing 4.0 mm)"
+images/MR028_cross.jpg,MR028,,MR028   reconstructed cross-sections (steps between slices are expected)
+images/MR010_acquired_1.jpg,MR010,,"MR010   sagittal slices as acquired, sheet 1 of 2   (all slices; spacing 6.0 mm)"
+images/MR010_acquired_2.jpg,MR010,,"MR010   sagittal slices as acquired, sheet 2 of 2   (all slices; spacing 6.0 mm)"
+images/MR010_cross.jpg,MR010,,MR010   reconstructed cross-sections (steps between slices are expected)
+images/MR048_acquired_1.jpg,MR048,,"MR048   sagittal slices as acquired, sheet 1 of 2   (24 of 64 slices; spacing 6.0 mm)"
+images/MR048_acquired_2.jpg,MR048,,"MR048   sagittal slices as acquired, sheet 2 of 2   (24 of 64 slices; spacing 6.0 mm)"
+images/MR048_cross.jpg,MR048,,MR048   reconstructed cross-sections (steps between slices are expected)
+images/MR042_acquired_1.jpg,MR042,,"MR042   sagittal slices as acquired, sheet 1 of 3   (all slices; spacing 3.8 mm)"
+images/MR042_acquired_2.jpg,MR042,,"MR042   sagittal slices as acquired, sheet 2 of 3   (all slices; spacing 3.8 mm)"
+images/MR042_acquired_3.jpg,MR042,,"MR042   sagittal slices as acquired, sheet 3 of 3   (all slices; spacing 3.8 mm)"
+images/MR042_cross.jpg,MR042,,MR042   reconstructed cross-sections (steps between slices are expected)
+images/MR061_acquired_1.jpg,MR061,,"MR061   sagittal slices as acquired, sheet 1 of 2   (24 of 65 slices; spacing 5.0 mm)"
+images/MR061_acquired_2.jpg,MR061,,"MR061   sagittal slices as acquired, sheet 2 of 2   (24 of 65 slices; spacing 5.0 mm)"
+images/MR061_cross.jpg,MR061,,MR061   reconstructed cross-sections (steps between slices are expected)
+images/MR005_acquired_1.jpg,MR005,,"MR005   sagittal slices as acquired, sheet 1 of 3   (all slices; spacing 5.2 mm)"
+images/MR005_acquired_2.jpg,MR005,,"MR005   sagittal slices as acquired, sheet 2 of 3   (all slices; spacing 5.2 mm)"
+images/MR005_acquired_3.jpg,MR005,,"MR005   sagittal slices as acquired, sheet 3 of 3   (all slices; spacing 5.2 mm)"
+images/MR005_cross.jpg,MR005,,MR005   reconstructed cross-sections (steps between slices are expected)
+images/PAIR01_matched.jpg,,PAIR01,"PAIR01   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR02_matched.jpg,,PAIR02,"PAIR02   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR03_matched.jpg,,PAIR03,"PAIR03   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR04_matched.jpg,,PAIR04,"PAIR04   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR05_matched.jpg,,PAIR05,"PAIR05   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR06_matched.jpg,,PAIR06,"PAIR06   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR07_matched.jpg,,PAIR07,"PAIR07   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR08_matched.jpg,,PAIR08,"PAIR08   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR09_matched.jpg,,PAIR09,"PAIR09   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR10_matched.jpg,,PAIR10,"PAIR10   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR11_matched.jpg,,PAIR11,"PAIR11   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR12_matched.jpg,,PAIR12,"PAIR12   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR13_matched.jpg,,PAIR13,"PAIR13   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR14_matched.jpg,,PAIR14,"PAIR14   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR15_matched.jpg,,PAIR15,"PAIR15   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR16_matched.jpg,,PAIR16,"PAIR16   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR17_matched.jpg,,PAIR17,"PAIR17   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR18_matched.jpg,,PAIR18,"PAIR18   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR19_matched.jpg,,PAIR19,"PAIR19   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"
+images/PAIR20_matched.jpg,,PAIR20,"PAIR20   T1 (upper row) and T2 (lower row) at the same levels, same scale; mm above the lowest shared level"

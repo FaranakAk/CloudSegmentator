@@ -1,0 +1,4 @@
+torch==2.14.0+cu126
+konfai==1.9.0
+konfai-apps==1.9.0
+impact-seg-konfai==1.9.0

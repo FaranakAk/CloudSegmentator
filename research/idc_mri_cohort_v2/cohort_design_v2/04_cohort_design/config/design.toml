@@ -1,0 +1,47 @@
+# Working eligibility, design quotas and selection settings. Proposal, not a locked cohort.
+version = "1.0-proposal"
+
+[eligibility]
+min_slices = 8
+weightings = ["T1", "T2"]
+planes = ["axial", "coronal", "sagittal", "oblique"]
+dixon_excluded = ["fat"]
+dixon_conditional = ["in_and_opposed_in_one_series", "several_in_one_series"]
+
+[pairing]
+# fraction of the shorter volume that the two axial volumes must share head to foot; needs index geometry for both
+min_shared_extent = 0.8
+
+[selection]
+collection_cap = 5
+simulation_draws = 5000
+# seed of the feasibility simulation only. The selection seed is fixed at approval and must differ.
+simulation_seed = 20261214
+
+# Quotas are patients: [from training-source collections, from other collections]
+[designs.A]
+name = "Single series per patient"
+"abdomen T1 axial" = [3, 3]
+"abdomen T2 axial" = [3, 3]
+"abdomen T1 coronal" = [3, 3]
+"abdomen T2 coronal" = [3, 3]
+"pelvis T1 axial" = [3, 3]
+"pelvis T2 axial" = [3, 3]
+"pelvis T1 sagittal" = [3, 3]
+"pelvis T2 sagittal" = [3, 3]
+
+[designs.B]
+name = "Same-study T1/T2 pairs"
+"abdomen pair axial" = [5, 5]
+"abdomen pair coronal" = [4, 2]
+"pelvis pair axial" = [5, 5]
+"pelvis pair sagittal" = [3, 3]
+
+[designs.C]
+name = "Hybrid"
+"abdomen pair axial" = [5, 5]
+"abdomen T1 coronal" = [3, 3]
+"abdomen T2 coronal" = [3, 3]
+"pelvis pair axial" = [5, 5]
+"pelvis T1 sagittal" = [3, 3]
+"pelvis T2 sagittal" = [3, 3]

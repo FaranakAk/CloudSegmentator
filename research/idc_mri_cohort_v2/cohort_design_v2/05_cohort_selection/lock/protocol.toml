@@ -1,0 +1,35 @@
+# Frozen settings of the approved design C. Read by draw.py and by the retrieval and QC scripts of Step 5.
+version = "1.0"
+design = "C"
+idc_version = "v25"
+frame_sha256 = "45c549a18516f9b2bed48fbdde0851359bf87822ffa9c030d4d2ca072d38f49c"
+
+[selection]
+# SHA-256 of "IDC MRI cohort, design C|" + frame_sha256. Derived, so it could not be chosen for its result. Used once.
+seed = "a1dfcd3d85b5d27d2fad841a31d57190186d20290bf40afa0f717f7c7495820f"
+collection_cap = 5
+min_shared_extent = 0.8
+
+[geometry]
+# IDC volume geometry checks: spacing range below 1% of spacing, in-plane drift below 0.1 mm
+max_spacing_range_fraction = 0.01
+max_in_plane_drift_mm = 0.1
+# IDC requires identical orientation text. Differences up to this angle are rounding: 0.04 mm at 250 mm from the centre
+max_orientation_difference_deg = 0.01
+# Deviation of row and column direction from unit length and right angle that may be removed by orthonormalization
+max_direction_error = 1e-3
+# Largest distance between a voxel centre in DICOM and in NIfTI. One third of the finest model grid (1.5 mm)
+max_voxel_displacement_mm = 0.5
+# Above this distance the volume passes but is marked as approximated
+note_voxel_displacement_mm = 0.05
+min_slices = 8
+oblique_deg = 20
+
+[header]
+# A whole ImageType value that confirms an excluded image type
+excluded_image_type_tokens = ["LOCALIZER", "SUBTRACT", "SUBTRACTION", "SUB", "MIP", "MINIP", "MIN IP", "MAX_IP", "PROJECTION IMAGE", "ADC", "ADC_UNSPECIFIED", "TRACEW", "DIFFUSION", "MPR", "REFORMATTED", "F", "FAT", "FF", "FAT_FRACTION", "P", "PHASE", "PHASE MAP", "P_FFE", "SCREEN SAVE"]
+# Attributes that must be constant within one volume
+constant = ["Modality", "SOPClassUID", "PatientID", "StudyInstanceUID", "SeriesInstanceUID", "FrameOfReferenceUID", "Rows", "Columns", "PixelSpacing", "EchoTime", "BitsAllocated", "PixelRepresentation", "PhotometricInterpretation", "SamplesPerPixel"]
+# Contradictions between the sampled weighting and echo time (spin echo families) are flagged for visual QC, not rejected
+t1_max_echo_time_ms = 30
+t2_min_echo_time_ms = 50

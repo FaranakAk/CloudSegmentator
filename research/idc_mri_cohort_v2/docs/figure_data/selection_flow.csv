@@ -1,0 +1,7 @@
+count,stage,details
+"127,798",All IDC MR series,72 collections
+"124,177",Non-cadaver human series,"7,805 collection-scoped patient IDs"
+"7,105",Abdominal / non-prostate pelvic candidates,Includes unresolved candidate regions
+"4,382",Candidate sampling frame,403 patient IDs; 26 collections
+"3,362",Primary series,"356 patient IDs; 3,099 strict geometry passes"
+64,Final locked MRI volumes,44 patient IDs; 22 collections; 20 axial pairs

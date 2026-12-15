@@ -1,0 +1,141 @@
+stratum,SeriesInstanceUID,collection,description,n,full,n_orientation_strings,max_angle_deg,n_positions,frames_per_position_min,frames_per_position_max,n_grids,n_volumes,max_spacing_deviation,explanation,n_spacing_jumps
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.6354.4022.456603546535746727497935976905,tcga_cesc,DIFUSAO 3mm,70,True,1,0.0,35,2,2,1,2.0,,splits into regular volumes by b,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.9203.4004.125517699864219533093733261970,tcga_kirc,Axial T1 in-phase,56,True,1,0.0,28,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.317758024602036373011013919884653596848,cc_tumor_heterogeneity,WATER:  5CC PER SEC SAG DCE multi phase,400,False,1,0.0,20,15,27,1,60.0,,splits into regular volumes by tpi but with uneven spacing or missing slices,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.7085.2626.246031983542451054741424327302,cptac_ccrcc,T1 FLASH AX BH - IN & OUT ABD,76,True,1,0.0,38,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.1620.1226.285072564114399135679764668200,eay131,AX_POST_0_45_90,159,True,1,0.0,64,2,3,1,3.0,,splits into regular volumes by tpi but with uneven spacing or missing slices,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.1357.4010.718989301806597018422572927466,tcga_kirp,THRIVE AX PRE POST X3,400,False,1,0.0,127,1,4,1,4.0,,splits into regular volumes by tpi but with uneven spacing or missing slices,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.1620.1226.335663506120291676125891419066,eay131,AX_IN_OPP,59,True,1,0.0,30,1,2,1,2.0,,splits into regular volumes by te but with uneven spacing or missing slices,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.9203.4004.323269000868150202081090679814,tcga_kirc,Axial T1 in-phase,56,True,1,0.0,28,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.7085.2626.248729191633478119983946494794,cptac_ccrcc,T1_fl2d_opp-in_tra_p2_bh new,74,True,1,0.0,37,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.8421.4004.227461106626130070595035361762,tcga_kirc,t1_fl2d_in-opp_tra_p2_mbh,60,True,1,0.0,30,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.98696677604640634858368555837987504544,cc_tumor_heterogeneity,WATER: SAG DCE,400,False,1,0.0,20,14,27,1,62.0,,splits into regular volumes by tpi but with uneven spacing or missing slices,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.99.1071.17388172878860580544764140390086,covid_19_ny_sbu,DIXON,224,True,1,0.0,56,4,4,1,4.0,,splits into regular volumes by it,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.3671.4004.205486426054732081444380325138,tcga_kirc,AX FSPGR T1 DUALECHO,66,True,1,0.0,33,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.1.18436921766332875876712047009064655174,cmb_crc,WATER: POST DYNAMIC AX LAVA-FLEX BH,384,True,1,0.0,96,4,4,1,4.0,,splits into regular volumes by tpi,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.212663535523736630758631921349267282079,cc_tumor_heterogeneity,WATER:  5CC PER SEC SAG DCE multi phase,400,False,1,0.0,20,13,27,1,62.0,,splits into regular volumes by tpi but with uneven spacing or missing slices,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.6354.4022.200608799767086751652143294847,tcga_cesc,DIN AXIAL,400,False,1,0.0,121,1,5,1,5.0,,splits into regular volumes by tpi but with uneven spacing or missing slices,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.1357.4010.273884794445150353564275482778,tcga_kirp,IN/OUT PHASE-AX-BH,70,True,1,0.0,35,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.1357.4010.917699914666853860730309906437,tcga_kirp,T1 AX GRE IP-OP SENSE,70,True,1,0.0,35,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.51270064714288625669388336214753863596,varepop_apollo,AX IN/OUT PHASE,80,True,1,0.0,40,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.315787997865969319881041052888,tcga_lihc,improved IP/OP,60,True,1,0.0,30,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.100511766968230333800369157442,tcga_lihc,ax IP/OP,68,True,1,0.0,34,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.332090099702825151415844898961173296140,cc_tumor_heterogeneity,SAG Diffusion 0 100 600 1000,80,True,1,0.0,20,4,4,1,4.0,,splits into regular volumes by b,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.9203.4004.222255479424971716325269039059,tcga_kirc,Ax Dualecho FSPGR BH Asset,52,True,1,0.0,26,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.131291031330711026563043066196905555786,cmb_lca,AX IN OUT PHASE FLASH,70,True,1,0.0,35,2,2,1,2.0,,splits into regular volumes by te,
+repeated_with_indicator,1.3.6.1.4.1.14519.5.2.1.3983.4008.184265801162356134793491674658,tcga_lihc,(44675/14/1)-(44675/13/1),360,True,2,0.0,120,3,3,1,3.0,,splits into regular volumes by tpi,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.1620.1226.168894825664730764725494256952,eay131,ep2d_diff_b0_50_400_800_p2_TRACEW,99,True,1,0.0,35,1,4,1,4.0,,splits into regular volumes by sn but with uneven spacing or missing slices,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.404593429587719263004373791600,tcga_lihc,lava3d post,372,True,3,0.0,124,3,3,1,3.0,,splits into regular volumes by at,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.145675614329879561820802807610,tcga_lihc,lava3d post,248,True,3,0.0,124,2,2,1,2.0,,splits into regular volumes by acq,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.183718189829126184081498270929140093501,cc_tumor_heterogeneity,sag diffusion,72,True,1,0.0,18,4,4,1,4.0,,splits into regular volumes by sn,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.86225588528868748871380224175542684033,cc_tumor_heterogeneity,SAG DWI B100/600/1000,96,True,2,0.0,24,4,4,1,4.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.265060456984170737637093923590112557189,cc_tumor_heterogeneity,sag FLASH FLIP20 TR 7 Dynamic,400,False,1,0.0,18,12,32,1,50.0,,splits into regular volumes by acq but with uneven spacing or missing slices,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.230605685902492675176368044674093662994,cc_tumor_heterogeneity,sag diffusion,80,True,1,0.0,20,4,4,1,4.0,,splits into regular volumes by sn,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3983.4006.268219418886805177793331646530,tcga_prad,Ax DWI B400,52,True,1,0.0,26,2,2,1,2.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.1706.4004.563136008022079430610974059365,tcga_kirc,SC:3D DYNAMIC,336,True,1,0.0,84,4,4,1,4.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.307480562412294806054832316440,tcga_lihc,lava3d,336,True,2,0.0,112,3,3,1,3.0,,splits into regular volumes by at,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.6354.4022.835537317483920126035360214630,tcga_cesc,Ax DWI  b800,54,True,1,0.0,27,2,2,1,2.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.9203.4004.132855489367423889685283598073,tcga_kirc,Axial diffusion 500,44,True,1,0.0,22,2,2,1,2.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.1501.4016.218787422797813780946908304873,tcga_blca,fl2d1,3,True,3,90.0,2,1,2,1,,,"several orientations, not separable",
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3983.4006.896792014748945590725364571174,tcga_prad,Ax DWI B400,64,True,1,0.0,32,2,2,1,2.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.315096169381780626293781722206,tcga_lihc,ep2d_diff_b50_400_800 FREE BREATHE,102,True,1,0.0,34,3,3,1,3.0,,splits into regular volumes by sn,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4004.304577743657306389303345321326,tcga_kirc,lava post,300,True,3,0.0,100,3,3,1,3.0,,splits into regular volumes by at,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.309780988296834122097102435714,tcga_lihc,"Ax LAVA +C Multiphase 15,35,65",288,True,1,0.0,96,3,3,1,3.0,,splits into regular volumes by trig,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.6464273709289059579114940466767616336,cc_tumor_heterogeneity,sag FLASH FLIP20 TR 7 Dynamic,400,False,1,0.0,18,17,28,1,50.0,,splits into regular volumes by acq but with uneven spacing or missing slices,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.1501.4016.566254127384730444150953352005,tcga_blca,*fl2d1,5,True,3,90.0,4,1,2,1,,,"several orientations, not separable",
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3320.3273.894206304260294309067206283486,cptac_ucec,t1_fl3d_tra fs_dyn CM_SUB_MIP_COR,5,True,1,0.0,1,5,5,1,,,"repeated positions, no key found",
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.6450.4004.346592115588216580490442116092,tcga_kirc,FAME Thin slice,240,True,1,0.0,80,3,3,1,3.0,,splits into regular volumes by trig,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4004.235006574927990345000480609869,tcga_kirc,cor/spgr/bolus,291,True,1,0.0,97,3,3,1,6.0,,splits into regular volumes by at but with uneven spacing or missing slices,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.16516890506520405157687414584163172316,cc_tumor_heterogeneity,sag FLASH FLIP20 TR 7 Dynamic,400,False,1,0.0,18,16,28,1,67.0,,splits into regular volumes by acq+block but with uneven spacing or missing slices,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.1501.4016.301112443951335321384768079701,tcga_blca,*fl2d1,3,True,3,90.0,2,1,2,1,,,"several orientations, not separable",
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.1620.1226.297012648406337972579404924936,eay131,Ax_DWI_FB_b800,48,True,1,0.0,36,1,2,1,2.0,,splits into regular volumes by at but with uneven spacing or missing slices,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.299903693758663618549153794559,tcga_lihc,20SEC/1MIN POST LAVA AX F/S,208,True,1,0.0,104,2,2,1,2.0,,splits into regular volumes by acq,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3320.3273.527313489099238101814292460399,cptac_ucec,ep2d_diff_b 50 400 800 1200_TRACEW,140,True,1,0.0,35,4,4,1,4.0,,splits into regular volumes by sn,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.1620.1226.297639537028627898116094154716,eay131,Ax_DWI_RT_Multi_bValue,16,True,2,0.0,14,1,2,1,2.0,,splits into regular volumes by b but with uneven spacing or missing slices,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.6354.4016.182010924004413599375032783567,tcga_blca,Ax DWI  b800,86,True,10,0.0,43,2,2,1,2.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4008.128589484214930872218157810021,tcga_lihc,Ax spgr/g,152,True,1,0.0,38,4,4,1,5.0,,splits into regular volumes by at,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3344.4004.281417747017168681180207567809,tcga_kirc,ax 3D post,204,True,1,0.0,68,3,3,1,4.0,,splits into regular volumes by at,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.9203.4004.113573600074961603779189907344,tcga_kirc,Axial diffusion 500,48,True,1,0.0,24,2,2,1,2.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.9203.4016.324733737693479283725615627701,tcga_blca,Axial diffusion B-400,56,True,4,0.0,28,2,2,1,2.0,,splits into regular volumes by block,
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.1620.1226.280977747277702006914211381789,eay131,BOLUS,27,True,1,0.0,1,27,27,1,,,"repeated positions, no key found",
+repeated_without_indicator,1.3.6.1.4.1.14519.5.2.1.3320.3273.169593854585445940113745148528,cptac_ucec,ep2d_diff_b 50 400 800 1200_TRACEW,112,True,1,0.0,28,4,4,1,4.0,,splits into regular volumes by sn,
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.305882544384507076982561022745,eay131,AX_VIBE_11S_POST_X_4,62,True,1,0.0,62,1,1,1,,2.9782608695652746,gaps that are multiples of the spacing (missing slices),12.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.157744208389824787798921956152,eay131,Ax_T2_FRFSE_BH_FatSat_ASSET,35,True,1,0.0,35,1,1,1,,1.3720898831010493,gaps that are multiples of the spacing (missing slices),7.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.191333780372119411904080946165,eay131,t1_vibe_fs_tra_p2_320_bh_5_MIN_SUB,7,True,1,0.0,7,1,1,1,,4.25,gaps that are multiples of the spacing (missing slices),1.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.272239507878251710484916026139,eay131,,107,True,1,0.0,107,1,1,1,,1.8648707306935517,gaps that are multiples of the spacing (missing slices),4.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.105605343059005541558657715121,eay131,AX_T2_FS_JET,30,True,1,0.0,30,1,1,1,,2.8666666666666667,gaps that are multiples of the spacing (missing slices),5.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.308447234374180124677424738982,eay131,MR,51,True,1,0.0,51,1,1,1,,6.377049949191806,gaps that are multiples of the spacing (missing slices),3.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.458678184900464453316544254309,eay131,COR_T2_HASTE_KIDNEYS,35,True,1,0.0,35,1,1,1,,0.4468091711733456,gaps that are multiples of the spacing (missing slices),13.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.145154574264881345864787389030,eay131,WATER_Ph2_Ax_LAVA_Flex_Multiphase,74,True,1,0.0,74,1,1,1,,4.567789532470934,gaps that are multiples of the spacing (missing slices),12.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.119928717116001167735135115706,eay131,COR_T2_OBL_RECTUM_HI_RES,50,True,9,0.0,50,1,1,1,,0.8490906750885671,gaps that are multiples of the spacing (missing slices),4.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.141141510729326330306824436949,eay131,COR_T2_C_A_P,29,True,1,0.0,29,1,1,1,,0.6969698243493415,gaps that are multiples of the spacing (missing slices),5.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.140934315970892262507629508230,eay131,POST_T1_FS_AX_20_MIN,36,True,1,0.0,36,1,1,1,,4.617283950617283,gaps that are multiples of the spacing (missing slices),10.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.175682218065685144171611958502,eay131,AX_T1_vibe_fs_bh_dyn_POST,45,True,1,0.0,45,1,1,1,,12.968253968253869,gaps that are multiples of the spacing (missing slices),1.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.267799275234909674911907933662,eay131,T2W_TSE_Cor_BH,17,True,1,0.0,17,1,1,1,,0.9200003051757962,gaps that are multiples of the spacing (missing slices),5.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.459498023940306291297275097641,eay131,AX_PRE_FAME,79,True,1,0.0,79,1,1,1,2.0,13.054052534697025,splits into regular volumes by at but with uneven spacing or missing slices,
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.296974420116204732574950610080,eay131,WATER__Liver_Pancreas_Ax_LAVA_ARC_Multiphase,18,True,1,0.0,18,1,1,1,,6.192294512089316,gaps that are multiples of the spacing (missing slices),5.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.435582005849723866441630703356,eay131,AX_T1_FS_3D_PRE,36,True,1,0.0,36,1,1,1,,17.239435475917503,gaps that are multiples of the spacing (missing slices),1.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.3344.4004.151759528903251753935056989619,tcga_kirc,obl 3D pre,72,True,1,0.0,72,1,1,1,,0.02277607925114975,"one volume, spacing varies by 1-5 %",
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.331122240758714707743146632102,eay131,T1_AX,10,True,1,0.0,10,1,1,1,,1.1891891948986635,uneven spacing,8.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.116571774605978406357417257053,eay131,ax_t1_in_phase_bh,15,True,1,0.0,15,1,1,1,,0.33333345948080306,uneven spacing,14.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.111708305384310858682406263356,eay131,Cor_T2_SSFSE_BH_ASSET_ABD,21,True,2,0.0,21,1,1,1,,1.1052717419380016,uneven spacing,14.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.284741468614942485150691187963,eay131,AX_MPR,38,True,1,0.0,38,1,1,1,,2.3636363636364437,gaps that are multiples of the spacing (missing slices),16.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.272100799442411510954762628013,eay131,AX_T1_fSPGR_FS_C_ABD_5_MIN,23,True,1,0.0,23,1,1,1,,0.5714460939866346,gaps that are multiples of the spacing (missing slices),6.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.149500069226916461636363406696,eay131,COR_LAVA_C_3MIN_BH,12,True,1,0.0,12,1,1,1,,1.7499998732623687,uneven spacing,9.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.591400769287998317512305801939,eay131,AX_IN_OUT_PHASE_GRE,13,True,1,0.0,13,1,1,1,,3.173913189566148,gaps that are multiples of the spacing (missing slices),5.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.596079003303755631070426780320,eay131,AX_T1_ARTERIAL,153,True,1,0.0,153,1,1,1,2.0,0.9016457667964815,splits into regular volumes by at,
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.304163082105114504439864883276,eay131,SAG_LAVA_XV,17,True,1,0.0,17,1,1,1,,12.69230964867266,gaps that are multiples of the spacing (missing slices),1.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.287316005647375967723830444801,eay131,WATER_Ax_LAVA_Flex,55,True,1,0.0,55,1,1,1,,9.687500000000004,gaps that are multiples of the spacing (missing slices),4.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.216049277257399042843320802728,eay131,CORONAL_LAVA_XV,63,True,1,0.0,63,1,1,1,,4.786693304886536,gaps that are multiples of the spacing (missing slices),5.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.179740432333253891050321265407,eay131,AXIAL_CAIPI_DYNAMIC_3MIN,53,True,1,0.0,53,1,1,1,,7.047619047619047,gaps that are multiples of the spacing (missing slices),6.0
+irregular_spacing,1.3.6.1.4.1.14519.5.2.1.1620.1226.308445634496872012615476231909,eay131,Ax_LAVA_ARC_10_Min,86,True,1,0.0,86,1,1,1,,13.54957351493436,gaps that are multiples of the spacing (missing slices),2.0
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.6354.4022.223927518787320828137169928828,tcga_cesc,AX T2 FRFSE,55,True,6,0.0,55,1,1,1,,0.00014532463092654024,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.6450.4006.236442968616827670504168629430,tcga_prad,T2 CORONAL,26,True,2,0.0,26,1,1,1,,6.890398320545748e-07,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.9203.4004.188159339410828748638993381346,tcga_kirc,Reformatted,32,True,9,0.0,32,1,1,1,,5.836728106689661e-06,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.3671.4004.293531507594038794626761003758,tcga_kirc,(19200/10/177)-(19200/9/1),88,True,2,0.0,88,1,1,1,,0.0001952397215086028,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.6354.4022.251672248662515312760626928871,tcga_cesc,SAG T2 FRFSE,30,True,5,0.0,30,1,1,1,,3.631629112775619e-05,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.3320.3273.332318135833806751334202027839,cptac_pda,Ph3/bh-MPh +c Ax T1  LAVA,84,True,4,0.0,84,1,1,1,,8.945096794447519e-05,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.190879369341328997685771319959802595584,cc_tumor_heterogeneity,COR T2,44,True,2,0.0,44,1,1,1,,2.3112803775597134e-05,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.6354.4022.168720368974300578625711960301,tcga_cesc,SAG T2 FRFSE,30,True,2,0.0,30,1,1,1,,2.1983967231696296e-05,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.3344.4020.137013312268735822394725753779,tcga_ucec,cor obl t1 /fat post gad,36,True,3,0.0,36,1,1,1,,0.00015491888975181512,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.48551697849634779646126884527949138781,cmb_crc,ADC (10e-6 mm_/s),34,True,15,0.0,34,1,1,1,,2.609495980427479e-06,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.3344.4008.267430819730945847812912381636,tcga_lihc,lava3d pre,112,True,3,0.0,112,1,1,1,,0.0006131949805885795,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.6354.4022.300013161438305179070279995045,tcga_cesc,COR T2 FRFSE,30,True,3,0.0001,30,1,1,1,,2.6560581906097455e-05,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.6354.4022.376630600872603957034652537810,tcga_cesc,AX FSE T1,40,True,11,0.0,40,1,1,1,,6.396169331927197e-05,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.6354.4022.343210425814239243081358239258,tcga_cesc,AX FSE T1,40,True,6,0.0,40,1,1,1,,4.9477870922314655e-05,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.6354.4016.171711622569981425078720423620,tcga_blca,AX T2 FRFSE,60,True,5,0.0,60,1,1,1,,0.0001502416739860155,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.3671.4004.295876319531988106186099104468,tcga_kirc,COR FAME COPY INFUSION NO BH,72,True,5,0.0,72,1,1,1,,0.00010436058723186803,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.332437172213910477317639205248211060692,cc_tumor_heterogeneity,COR T2,53,True,2,0.0,53,1,1,1,,0.0001322495406213188,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.5168.1900.248651241073318412327493263601,soft_tissue_sarcoma,AXIAL FSE T1 PELVIS,42,True,4,0.0,42,1,1,1,,0.00014777948930579915,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.1427.3273.139780704970411428898532506351,cptac_pda,Ph4/+C Ax LAVA MULTI HEMANGIOMA,120,True,2,0.0,120,1,1,1,,0.0003329265582934048,"one regular volume, orientation stored with tiny differences",
+orientation_differs_only,1.3.6.1.4.1.14519.5.2.1.3344.4008.159564196925320696223415778964,tcga_lihc,lava pre,120,True,3,0.0,120,1,1,1,,0.00017169744626646172,"one regular volume, orientation stored with tiny differences",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.3344.4008.305112690600197037152742289119,tcga_lihc,realtime,3,True,3,90.0,2,1,2,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.309218173864532791682869610457838397737,cmb_brca,RADIALS,6,True,6,90.0,6,1,1,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.6450.4004.285714007313307360898477687505,tcga_kirc,MIPSeries0021_____11171626,30,True,30,86.91,27,1,2,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.7085.2626.634846608895542198184028031740,cptac_pda,,4,True,4,60.0,4,1,1,1,,0.5318773983580147,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.90150385389663639384481298972895004125,cmb_lca,Resp gate 3D MRCP,19,True,19,90.0,19,1,1,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.3344.4008.599311336737691599210872707471,tcga_lihc,realtime,3,True,3,90.0,2,1,2,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.3344.4004.135978214434087076177324790517,tcga_kirc,realtime,18,True,3,90.0,2,2,16,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.32303283014489252532891418781005090257,cmb_crc,ROTATE MRCP,19,True,19,84.0,10,1,2,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.250374997495156074461230526106740370766,cptac_ccrcc,2D_,9,True,9,26.0,9,1,1,1,,0.26870230514081755,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.169548527038070547788295569800005302083,cmb_crc,COR T2 FS 4 SLAB THICKS (BH),4,True,4,59.6,4,1,1,1,,0.951781131009883,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.3344.4008.195547467681691881208755037833,tcga_lihc,realtime,37,True,3,90.0,2,3,34,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.3344.4008.231491102753608587378819888740,tcga_lihc,THICK SLAB,6,True,6,49.9997,6,1,1,1,,0.1954517639618811,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.1501.4016.287208604292802621055093080083,tcga_blca,,11,True,3,90.0,9,1,3,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.4801.5885.294720055227807756838759501163,cptac_ccrcc,SSh_MRCP_rad,5,True,5,36.0,5,1,1,1,,0.08986151646748444,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.3320.3273.653853515098080345522525034569,cptac_pda,,15,True,3,90.0,9,1,7,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.99.1071.43137929483593096158242393676965,covid_19_ny_sbu,MRCP2D THICK RADIAL,13,True,13,30.0,13,1,1,1,,0.0714305701693944,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.3671.4004.125440432438462908181777237886,tcga_kirc,Reformatted,101,True,20,90.0,101,1,1,1,,73.79898858876166,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.325369366990845471661019190786082660991,cmb_crc,radial,9,True,9,80.0,8,1,2,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.7085.2626.652243783153378707049048650585,cptac_ccrcc,tfi2d_msl_bh,7,True,3,90.0,4,1,3,1,,,"several orientations, not separable",
+several_orientations,1.3.6.1.4.1.14519.5.2.1.3344.4008.162834916597845464830243406415,tcga_lihc,realtime,39,True,3,90.0,2,5,34,1,,,"several orientations, not separable",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.1620.1226.302458342984471508032290684224,eay131,STIR_COR,62,True,2,90.0,62,1,1,2,,3.676394510602718,"several orientations, not separable",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.3671.4004.135751739373436967044964235203,tcga_kirc,Reformatted,92,True,48,90.0,92,1,1,2,,52.43916885222792,"several orientations, not separable",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.1079.4008.270933898955884600947697859690,tcga_lihc,Summary Series,5,True,1,0.0,5,1,1,2,,1.2838498047347973,"repeated positions, no key found",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.1501.4016.190212805414486743155851946147,tcga_blca,fl2d1,2,True,2,90.0,2,1,1,2,,0.0,"several orientations, not separable",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.3344.4008.248761044007692385104284749808,tcga_lihc,COR MPR ARTERIAL,110,True,2,90.0,110,1,1,2,,19.19329524766305,"several orientations, not separable",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.1079.4008.308358798450389535482248194853,tcga_lihc,SAG MPR PG,300,True,2,90.0,300,1,1,2,,6.91372884868239e-12,"several orientations, not separable",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.1079.4008.124693956726874509791409039750,tcga_lihc,COR VIBE MPR,193,True,2,90.0,193,1,1,2,,47.35514289859086,"several orientations, not separable",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.3671.4004.815864332571009337594749218631,tcga_kirc,Reformatted,96,True,2,90.0,96,1,1,2,,7.397319487481332,"several orientations, not separable",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.3320.3273.328091431354033331581406892498,cptac_ucec,Results MR Abdomen Reading,12,True,1,0.0,7,1,2,5,,,"repeated positions, no key found",
+mixed_grid,1.3.6.1.4.1.14519.5.2.1.1079.4008.265965065226486664387438963969,tcga_lihc,SAG MPR,83,True,2,90.0,83,1,1,2,,7.245509009774616,"several orientations, not separable",

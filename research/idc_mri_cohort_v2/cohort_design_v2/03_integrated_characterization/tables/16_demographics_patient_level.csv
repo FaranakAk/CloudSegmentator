@@ -1,0 +1,9 @@
+domain,n_patient_ids,n_age_known,age_median,age_min,age_max,n_female,n_male,n_sex_other_or_missing
+abdomen,247,207,61.0,23.0,88.0,85,137,25
+"pelvis, non-prostate",207,121,59.0,26.0,87.0,150,28,29
+"pelvis, prostate only reported",9,9,60.0,54.0,68.0,0,9,0
+chest,5,4,63.5,43.0,65.0,3,1,1
+"unresolved, abdomen/pelvis/chest candidate",31,23,63.0,34.0,81.0,13,14,4
+"unresolved, no region evidence",10,6,59.0,43.0,81.0,4,4,2
+"pelvis, prostate focus",1421,1267,65.0,35.0,90.0,0,1416,5
+spine,54,12,60.0,26.0,79.0,9,5,40

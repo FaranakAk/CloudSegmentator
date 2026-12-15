@@ -1,0 +1,46 @@
+domain,subset,n_series,n_studies,n_patient_ids,n_collections
+abdomen,all series,3893,306,247,19
+abdomen,conventional anatomical,2732,297,240,18
+abdomen,"conventional, one regular volume",2049,270,213,18
+abdomen,"conventional, several volumes suspected",351,209,175,15
+abdomen,"conventional, regular, weak-tag excluded",1955,260,206,18
+"pelvis, non-prostate",all series,2888,296,207,20
+"pelvis, non-prostate",conventional anatomical,2130,284,206,20
+"pelvis, non-prostate","conventional, one regular volume",1849,260,188,20
+"pelvis, non-prostate","conventional, several volumes suspected",116,97,50,7
+"pelvis, non-prostate","conventional, regular, weak-tag excluded",1836,258,187,20
+"pelvis, prostate only reported",all series,129,9,9,1
+"pelvis, prostate only reported",conventional anatomical,81,9,9,1
+"pelvis, prostate only reported","conventional, one regular volume",74,9,9,1
+"pelvis, prostate only reported","conventional, several volumes suspected",7,7,7,1
+"pelvis, prostate only reported","conventional, regular, weak-tag excluded",74,9,9,1
+chest,all series,108,6,5,4
+chest,conventional anatomical,105,6,5,4
+chest,"conventional, one regular volume",100,5,4,4
+chest,"conventional, several volumes suspected",0,0,0,0
+chest,"conventional, regular, weak-tag excluded",100,5,4,4
+"unresolved, abdomen/pelvis/chest candidate",all series,368,31,31,10
+"unresolved, abdomen/pelvis/chest candidate",conventional anatomical,261,31,31,10
+"unresolved, abdomen/pelvis/chest candidate","conventional, one regular volume",181,24,24,9
+"unresolved, abdomen/pelvis/chest candidate","conventional, several volumes suspected",22,16,16,7
+"unresolved, abdomen/pelvis/chest candidate","conventional, regular, weak-tag excluded",181,24,24,9
+"unresolved, no region evidence",all series,158,14,10,5
+"unresolved, no region evidence",conventional anatomical,133,14,10,5
+"unresolved, no region evidence","conventional, one regular volume",80,14,10,5
+"unresolved, no region evidence","conventional, several volumes suspected",9,6,4,3
+"unresolved, no region evidence","conventional, regular, weak-tag excluded",80,14,10,5
+"pelvis, prostate focus",all series,22536,1634,1421,11
+"pelvis, prostate focus",conventional anatomical,18719,1615,1420,11
+"pelvis, prostate focus","conventional, one regular volume",18496,1608,1414,11
+"pelvis, prostate focus","conventional, several volumes suspected",206,177,162,6
+"pelvis, prostate focus","conventional, regular, weak-tag excluded",18496,1608,1414,11
+spine,all series,760,105,54,10
+spine,conventional anatomical,647,104,53,10
+spine,"conventional, one regular volume",537,99,48,10
+spine,"conventional, several volumes suspected",4,4,2,2
+spine,"conventional, regular, weak-tag excluded",537,99,48,10
+ALL PRIMARY (deduplicated),all series,7373,588,429,29
+ALL PRIMARY (deduplicated),conventional anatomical,5298,573,426,29
+ALL PRIMARY (deduplicated),"conventional, one regular volume",4242,532,395,29
+ALL PRIMARY (deduplicated),"conventional, several volumes suspected",496,328,243,20
+ALL PRIMARY (deduplicated),"conventional, regular, weak-tag excluded",4135,520,387,29

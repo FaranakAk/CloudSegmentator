@@ -1,0 +1,5 @@
+collection_id,StudyDescription,SeriesDescription,n_series,n_patient_ids
+tcga_kirc,ab/5589,Ax spgr abd,2,1
+tcga_kirc,ab/5589,t1 pelvis,1,1
+tcga_kirc,ab/5589,t2 pelvis,1,1
+tcga_kirc,pe/6516,pelvis scout,1,1

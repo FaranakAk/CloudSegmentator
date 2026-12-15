@@ -1,0 +1,32 @@
+derived_object,analysis_result_id,derived_object_collection_id,seg_algorithm_type,n_derived_series,n_mr_series_referenced
+SEG,(no analysis_result_id),ispy2,SEMIAUTOMATIC,2688,2688
+SEG,(no analysis_result_id),ispy1,SEMIAUTOMATIC,2568,1992
+SEG,bamf_aimi_annotations,upenn_gbm,AUTOMATIC,2164,2164
+SEG,prostate_mri_us_biopsy_dicom_annotations,prostate_mri_us_biopsy,MANUAL,1311,1014
+SEG,(no analysis_result_id),acrin_6698,SEMIAUTOMATIC,1110,1110
+SEG,(no analysis_result_id),acrin_6698,MANUAL,1103,1103
+SEG,prostate_mri_us_biopsy_dicom_annotations,prostate_mri_us_biopsy,SEMIAUTOMATIC,1017,1017
+SEG,bamf_aimi_annotations,prostate_mri_us_biopsy,AUTOMATIC,817,817
+SEG,bamf_aimi_annotations,duke_breast_cancer_mri,AUTOMATIC,805,805
+SEG,(no analysis_result_id),breast_mri_nact_pilot,SEMIAUTOMATIC,754,565
+RTSTRUCT,(no analysis_result_id),vestibular_schwannoma_seg,,484,484
+RTSTRUCT,cptac_ucec_tumor_annotations,cptac_ucec,,428,157
+SEG,bamf_aimi_annotations,prostatex,AUTOMATIC,344,344
+RTSTRUCT,eay131_tumor_annotations,eay131,,278,82
+SEG,bamf_aimi_annotations,upenn_gbm,"AUTOMATIC,SEMIAUTOMATIC",214,214
+RTSTRUCT,(no analysis_result_id),soft_tissue_sarcoma,,204,204
+SEG,(no analysis_result_id),duke_breast_cancer_mri,MANUAL,127,127
+SEG,(no analysis_result_id),advanced_mri_breast_lesions,SEMIAUTOMATIC,99,99
+SEG,prostatex_seg_zones,prostatex,MANUAL,98,98
+SEG,bamf_aimi_annotations,duke_breast_cancer_mri,SEMIAUTOMATIC,92,92
+SEG,(no analysis_result_id),qin_prostate_repeatability,MANUAL,90,90
+SEG,bamf_aimi_annotations,prostate_mri_us_biopsy,SEMIAUTOMATIC,81,81
+RTSTRUCT,cptac_pda_tumor_annotations,cptac_pda,,71,31
+RTSTRUCT,(no analysis_result_id),cc_tumor_heterogeneity,,68,68
+SEG,prostatex_seg_hires,prostatex,MANUAL,66,66
+SEG,bamf_aimi_annotations,tcga_lihc,AUTOMATIC,65,65
+RTSTRUCT,cptac_ccrcc_tumor_annotations,cptac_ccrcc,,61,22
+SEG,eay131_tumor_annotations,eay131,AUTOMATIC,21,9
+RTSTRUCT,(no analysis_result_id),mri_dir,,8,8
+SEG,bamf_aimi_annotations,tcga_lihc,SEMIAUTOMATIC,8,4
+SEG,bamf_aimi_annotations,upenn_gbm,SEMIAUTOMATIC,6,6

@@ -1,0 +1,80 @@
+inferred_imaging_focus,inferred_imaging_focus_source,n_series,n_studies,n_patient_ids,n_collections,pct_of_series
+<none named>,,95293,10914,5770,52,74.57
+prostate,BodyPartExamined + StudyDescription,20046,936,907,8,15.69
+brain,StudyDescription,3391,2598,570,10,2.65
+brain,collection protocol,1415,905,275,2,1.11
+prostate,StudyDescription,1201,576,498,3,0.94
+thigh,BodyPartExamined,1092,18,7,1,0.85
+prostate,SeriesDescription,992,952,791,5,0.78
+prostate,collection protocol,200,89,70,1,0.16
+inner_ear_iac,StudyDescription,188,163,111,1,0.15
+lower_leg,BodyPartExamined,176,3,1,1,0.14
+shoulder,BodyPartExamined,165,3,1,1,0.13
+brain,BodyPartExamined + StudyDescription,139,90,35,9,0.11
+brain,SeriesDescription,132,40,18,4,0.1
+kidney,StudyDescription,132,11,11,4,0.1
+lumbar_spine,BodyPartExamined + StudyDescription,118,20,16,8,0.09
+biliary,SeriesDescription,115,51,45,11,0.09
+liver,StudyDescription,104,7,7,4,0.08
+liver,SeriesDescription,92,29,27,8,0.07
+prostate,BodyPartExamined,92,25,17,2,0.07
+knee,BodyPartExamined,87,2,1,1,0.07
+lumbar_spine,StudyDescription,84,12,12,5,0.07
+liver,BodyPartExamined,82,7,5,4,0.06
+thoracic_spine,SeriesDescription,82,19,10,7,0.06
+lumbar_spine,SeriesDescription,78,18,12,7,0.06
+kidney,SeriesDescription,75,27,26,8,0.06
+arm_hand,BodyPartExamined,72,2,1,1,0.06
+thoracic_spine,BodyPartExamined + StudyDescription,70,15,9,4,0.05
+cervical_spine,BodyPartExamined and StudyDescription differ,69,12,4,2,0.05
+thoracic_spine,BodyPartExamined and StudyDescription differ,66,12,9,4,0.05
+cervical_spine,BodyPartExamined + StudyDescription,61,10,6,3,0.05
+cervical_spine,StudyDescription,61,10,7,5,0.05
+pancreas,BodyPartExamined,57,4,4,1,0.04
+thoracic_spine,StudyDescription,57,11,10,3,0.04
+lumbar_spine,BodyPartExamined and StudyDescription differ,55,10,7,4,0.04
+thigh,StudyDescription,52,26,26,2,0.04
+brain,BodyPartExamined,51,46,26,4,0.04
+axilla,SeriesDescription,50,47,45,2,0.04
+arm_hand,StudyDescription,44,6,5,4,0.03
+inner_ear_iac,SeriesDescription,44,44,35,1,0.03
+biliary,StudyDescription,43,3,3,3,0.03
+cervical_spine,SeriesDescription,37,12,10,7,0.03
+bladder,StudyDescription,36,4,4,1,0.03
+brain,BodyPartExamined and StudyDescription differ,34,25,24,1,0.03
+inner_ear_iac,BodyPartExamined and StudyDescription differ,34,25,24,1,0.03
+kidney,BodyPartExamined,26,4,4,2,0.02
+cervical_spine,BodyPartExamined,20,7,2,2,0.02
+biliary,BodyPartExamined and StudyDescription differ,19,1,1,1,0.01
+liver,BodyPartExamined and StudyDescription differ,19,1,1,1,0.01
+pancreas,BodyPartExamined and StudyDescription differ,19,1,1,1,0.01
+hip,StudyDescription,18,6,6,3,0.01
+rectum_anus,StudyDescription,17,2,2,2,0.01
+thigh,BodyPartExamined + StudyDescription,16,1,1,1,0.01
+rectum_anus,SeriesDescription,12,5,5,2,0.01
+shoulder,StudyDescription,12,2,2,2,0.01
+pancreas,SeriesDescription,11,9,9,3,0.01
+hip,BodyPartExamined,10,1,1,1,0.01
+hip,SeriesDescription,10,3,3,2,0.01
+thigh,SeriesDescription,10,4,4,3,0.01
+inner_ear_iac,BodyPartExamined,9,9,9,1,0.01
+inner_ear_iac,BodyPartExamined + StudyDescription,8,7,7,1,0.01
+uterus_cervix_ovary,SeriesDescription,8,2,2,2,0.01
+hip,BodyPartExamined + StudyDescription,7,1,1,1,0.01
+lower_leg,StudyDescription,7,4,4,1,0.01
+lumbar_spine,BodyPartExamined,7,1,1,1,0.01
+ankle_foot,BodyPartExamined and StudyDescription differ,6,1,1,1,0.0
+bladder,SeriesDescription,6,2,2,2,0.0
+pancreas,StudyDescription,6,1,1,1,0.0
+thigh,BodyPartExamined and StudyDescription differ,6,1,1,1,0.0
+liver,BodyPartExamined + StudyDescription,5,1,1,1,0.0
+lower_leg,SeriesDescription,5,3,3,2,0.0
+prostate,BodyPartExamined and StudyDescription differ,5,1,1,1,0.0
+rectum_anus,BodyPartExamined and StudyDescription differ,5,1,1,1,0.0
+thoracic_spine,BodyPartExamined,5,1,1,1,0.0
+ankle_foot,SeriesDescription,4,2,2,1,0.0
+knee,SeriesDescription,4,2,2,2,0.0
+knee,StudyDescription,4,2,2,1,0.0
+brachial_plexus,StudyDescription,3,1,1,1,0.0
+orbit_optic,BodyPartExamined,1,1,1,1,0.0
+thyroid,SeriesDescription,1,1,1,1,0.0

@@ -1,0 +1,12 @@
+domains,n_patient_ids
+abdomen,195
+"pelvis, non-prostate",159
+"abdomen + pelvis, non-prostate",31
+"unresolved, abdomen/pelvis/chest candidate",10
+"abdomen + pelvis, non-prostate + unresolved, abdomen/pelvis/chest candidate",9
+"pelvis, non-prostate + unresolved, abdomen/pelvis/chest candidate",7
+"abdomen + pelvis, prostate only reported",7
+"abdomen + unresolved, abdomen/pelvis/chest candidate",4
+chest,4
+"pelvis, prostate only reported",2
+"abdomen + pelvis, non-prostate + chest + unresolved, abdomen/pelvis/chest candidate",1

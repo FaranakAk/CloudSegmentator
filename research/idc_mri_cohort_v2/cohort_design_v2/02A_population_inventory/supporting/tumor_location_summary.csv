@@ -1,0 +1,30 @@
+tumor_locations,n_collections,n_series,pct_series,n_patients,pct_patients,collections
+Breast,14,85583,66.97,4653,56.3,acrin_6698;acrin_contralateral_breast_mr;advanced_mri_breast_lesions;breast_mri_nact_pilot;cmb_brca;duke_breast_cancer_mri;ea1141;ispy1;ispy2;qin_breast;qin_breast_02;qin_breast_dce_mri;rider_breast_mri;tcga_brca
+Prostate,9,22741,17.79,1430,17.3,cmb_pca;prostate_3t;prostate_diagnosis;prostate_fused_mri_pathology;prostate_mri;prostate_mri_us_biopsy;prostatex;qin_prostate_repeatability;tcga_prad
+Brain,5,5685,4.45,1149,13.9,gbm_dsc_mri_dro;remind;upenn_gbm;vestibular_schwannoma_mc_rc;vestibular_schwannoma_seg
+"breast, calf, chest, elbow, knee, leg, shoulder, thigh",1,2168,1.7,15,0.18,qin_sarcoma
+Kidney,4,1468,1.15,96,1.16,cptac_ccrcc;tcga_kich;tcga_kirc;tcga_kirp
+Uterus,2,1164,0.91,44,0.53,cptac_ucec;tcga_ucec
+Various,3,1111,0.87,111,1.34,cmb_mel;eay131;pseudo_phi_dicom_data
+"Arm, Bladder, Buttock, Colon, Liver, Myometrium, Pancreas, Rectum, Shoulder, Scapula",1,1028,0.8,175,2.12,pdmr_texture_analysis
+Cervix,2,1011,0.79,77,0.93,cc_tumor_heterogeneity;tcga_cesc
+Abdomen,5,941,0.74,112,1.36,mouse_mammary;pdmr_292921_168_r;pdmr_425362_245_t;pdmr_521955_158_r4;pdmr_833975_119_r
+Head,2,936,0.73,105,1.27,icdc_glioma;mouse_astrocytoma
+Liver,1,910,0.71,40,0.48,tcga_lihc
+Colon,2,593,0.46,39,0.47,cmb_crc;pdmr_997537_175_t
+"Blood, Bone",1,511,0.4,30,0.36,cmb_mml
+Lung,4,425,0.33,37,0.45,acrin_nsclc_fdg_pet;cmb_lca;covid_19_ny_sbu;cptac_luad
+Bladder,2,418,0.33,39,0.47,pdmr_bl0293_f563;tcga_blca
+Pancreas,1,365,0.29,17,0.21,cptac_pda
+Extremities,1,204,0.16,51,0.62,soft_tissue_sarcoma
+"Abdomen, Arm, Bladder, Chest, Head-Neck, Kidney, Leg, Retroperitoneum, Stomach, Uterus",1,135,0.11,11,0.13,cptac_sar
+"Esophagus, Head-Neck, Lung, Pancreas, Rectum, Thymus",1,108,0.08,4,0.05,varepop_apollo
+Skin,1,78,0.06,1,0.01,cptac_cm
+Head-Neck,1,48,0.04,9,0.11,mri_dir
+Not Applicable,1,45,0.04,10,0.12,rider_phantom_mri
+Ovary,2,34,0.03,2,0.02,cmb_ov;tcga_ov
+Rectum,1,27,0.02,1,0.01,tcga_read
+Whole Body,1,24,0.02,2,0.02,nlm_visible_human_project
+"Chest-Abdomen-Pelvis, Leg, TSpine",1,20,0.02,2,0.02,tcga_sarc
+Esophagus,1,14,0.01,1,0.01,cmb_gec
+Blood,1,3,0.0,1,0.01,cmb_aml

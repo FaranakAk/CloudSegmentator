@@ -1,0 +1,24 @@
+object_group,region,n_series_all,n_series_without_constant_tag_only,n_series_constant_tag_only,n_patient_ids_all,n_patient_ids_without_constant_tag_only,n_collections_all,n_collections_without_constant_tag_only
+human,<any region>,123629,123112,517,7788,7777,57,57
+human,head,5549,5549,0,1198,1198,14,14
+human,neck,17,17,0,2,2,2,2
+human,spine,760,760,0,54,54,10,10
+human,breast,85632,85362,270,4644,4641,15,15
+human,chest,108,108,0,5,5,4,4
+human,abdomen,3893,3763,130,247,240,19,19
+human,pelvis,25553,25538,15,1636,1635,28,28
+human,upper_limb,303,303,0,10,10,6,6
+human,lower_limb,1777,1777,0,65,65,9,9
+human,limb_unspecified,112,10,102,51,5,1,1
+human cadaver,<any region>,19,19,0,2,2,1,1
+human cadaver,neck,3,3,0,2,2,1,1
+human cadaver,chest,5,5,0,2,2,1,1
+human cadaver,pelvis,3,3,0,2,2,1,1
+human cadaver,lower_limb,8,8,0,2,2,1,1
+animal: mouse,<any region>,2369,286,2083,363,48,9,1
+animal: mouse,head,286,286,0,48,48,1,1
+animal: mouse,abdomen,2083,0,2083,315,0,8,0
+animal: canine,<any region>,639,639,0,57,57,1,1
+animal: canine,head,549,549,0,51,51,1,1
+animal: canine,neck,1,1,0,1,1,1,1
+animal: canine,spine,89,89,0,8,8,1,1

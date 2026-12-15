@@ -1,0 +1,81 @@
+domain,collection_id,n_series,n_studies,n_patient_ids,n_collections,n_conventional,n_conventional_regular,n_conventional_irregular_spacing,n_patient_ids_conventional_regular,training_source,manufacturers
+abdomen,tcga_lihc,906,72,40,1,653,538,0,40,True,GE; Siemens; Philips
+abdomen,tcga_kirc,764,62,55,1,524,423,12,54,True,GE; Siemens; Philips
+abdomen,eay131,582,58,57,1,431,98,264,28,False,Siemens; GE; Philips
+abdomen,cptac_pda,365,17,17,1,240,196,1,17,True,GE; Siemens
+abdomen,cmb_crc,343,20,12,1,221,209,0,12,True,Philips; Siemens; Toshiba_Canon
+abdomen,cptac_ccrcc,232,15,14,1,185,155,4,14,True,Siemens; GE; Philips
+abdomen,tcga_kirp,197,17,14,1,147,128,0,13,True,Siemens; GE; Philips
+abdomen,cmb_lca,159,8,6,1,102,97,0,6,True,Toshiba_Canon; Siemens; Philips
+abdomen,cmb_brca,88,6,2,1,61,59,0,2,False,Philips; Siemens
+abdomen,covid_19_ny_sbu,48,4,4,1,30,19,2,4,True,Siemens; GE
+abdomen,varepop_apollo,42,2,2,1,26,24,0,2,False,Siemens; GE
+abdomen,tcga_kich,40,3,3,1,28,25,0,3,True,Siemens; GE
+abdomen,tcga_ucec,33,3,3,1,16,14,0,3,False,GE
+abdomen,tcga_prad,29,7,7,1,22,22,0,7,False,GE
+abdomen,cptac_ucec,21,2,2,1,17,16,0,2,False,Siemens; GE
+abdomen,tcga_blca,17,4,3,1,14,12,0,3,True,GE
+abdomen,cmb_gec,14,1,1,1,9,8,0,1,False,Siemens
+abdomen,pseudo_phi_dicom_data,8,4,4,1,6,6,0,2,True,Siemens; GE
+abdomen,tcga_ov,5,1,1,1,0,0,0,0,False,Siemens
+chest,qin_sarcoma,96,2,1,1,96,96,0,1,False,Siemens
+chest,eay131,9,2,2,1,6,1,4,1,False,GE; Philips
+chest,soft_tissue_sarcoma,2,1,1,1,2,2,0,1,True,Siemens
+chest,ea1141,1,1,1,1,1,1,0,1,False,Siemens
+"pelvis, non-prostate",cptac_ucec,1014,36,36,1,671,667,4,36,False,Siemens; GE
+"pelvis, non-prostate",cc_tumor_heterogeneity,523,100,23,1,391,322,1,23,False,Siemens; GE; Philips
+"pelvis, non-prostate",tcga_cesc,488,57,54,1,353,345,5,54,False,Philips; GE; Siemens
+"pelvis, non-prostate",tcga_blca,246,22,20,1,200,143,1,20,True,Siemens; Philips; GE
+"pelvis, non-prostate",eay131,213,28,27,1,173,51,111,10,False,GE; Siemens; Philips
+"pelvis, non-prostate",cmb_crc,105,7,5,1,85,85,0,5,True,Siemens; Philips
+"pelvis, non-prostate",tcga_ucec,69,7,7,1,60,51,0,7,False,GE; Philips
+"pelvis, non-prostate",tcga_kirc,45,11,8,1,38,32,0,7,True,GE; Siemens
+"pelvis, non-prostate",cptac_sar,38,3,3,1,27,27,0,3,True,Siemens; Unknown
+"pelvis, non-prostate",tcga_kirp,25,1,1,1,22,20,0,1,True,GE
+"pelvis, non-prostate",cptac_ccrcc,22,2,1,1,17,17,0,1,True,Siemens
+"pelvis, non-prostate",cmb_mml,20,3,3,1,18,18,0,3,True,Philips; Siemens; GE
+"pelvis, non-prostate",soft_tissue_sarcoma,20,10,10,1,20,18,0,9,True,GE; Siemens
+"pelvis, non-prostate",cmb_lca,14,2,2,1,11,11,0,2,True,Siemens; Toshiba_Canon
+"pelvis, non-prostate",cmb_ov,11,1,1,1,9,9,0,1,False,Siemens
+"pelvis, non-prostate",cmb_pca,11,1,1,1,11,11,0,1,False,Philips
+"pelvis, non-prostate",cmb_brca,9,1,1,1,9,9,0,1,False,GE
+"pelvis, non-prostate",varepop_apollo,8,1,1,1,8,6,0,1,False,GE
+"pelvis, non-prostate",pseudo_phi_dicom_data,4,2,2,1,4,4,0,2,True,Siemens
+"pelvis, non-prostate",tcga_lihc,3,1,1,1,3,3,0,1,True,GE
+"pelvis, prostate focus",prostatex,18321,349,346,1,16789,16780,7,346,False,Siemens
+"pelvis, prostate focus",prostate_mri_us_biopsy,3057,1037,842,1,1026,1018,8,835,False,Siemens; GE; Philips
+"pelvis, prostate focus",prostate_diagnosis,368,92,92,1,368,277,0,92,False,Philips
+"pelvis, prostate focus",prostate_fused_mri_pathology,324,28,28,1,236,178,0,28,False,Siemens
+"pelvis, prostate focus",prostate_mri,182,26,26,1,130,104,0,26,False,Philips
+"pelvis, prostate focus",qin_prostate_repeatability,150,30,15,1,60,30,0,15,False,GE
+"pelvis, prostate focus",prostate_3t,64,64,64,1,64,64,0,64,False,Siemens
+"pelvis, prostate focus",cmb_pca,45,4,4,1,28,28,0,4,False,GE; Siemens
+"pelvis, prostate focus",tcga_prad,16,1,1,1,12,12,0,1,False,GE
+"pelvis, prostate focus",cmb_lca,7,1,1,1,4,3,0,1,True,Toshiba_Canon
+"pelvis, prostate focus",pseudo_phi_dicom_data,2,2,2,1,2,2,0,2,True,Siemens
+"pelvis, prostate only reported",tcga_prad,129,9,9,1,81,74,0,9,False,GE
+spine,cmb_mml,424,57,22,1,366,310,3,21,True,Siemens; Philips; GE
+spine,cmb_brca,85,12,5,1,73,64,0,5,False,GE; Philips
+spine,cmb_lca,73,9,7,1,66,54,0,7,True,Philips; GE; Toshiba_Canon
+spine,cmb_pca,45,4,3,1,28,28,0,3,False,Siemens; Toshiba_Canon; Philips
+spine,varepop_apollo,41,6,3,1,34,32,0,3,False,Siemens; GE
+spine,cmb_crc,37,5,2,1,31,31,0,2,True,Toshiba_Canon; GE
+spine,eay131,36,9,9,1,34,4,26,4,False,Siemens; GE; Toshiba_Canon
+spine,tcga_sarc,11,1,1,1,8,7,0,1,True,GE
+spine,cptac_luad,6,1,1,1,5,5,0,1,True,Philips
+spine,soft_tissue_sarcoma,2,1,1,1,2,2,0,1,True,Philips
+"unresolved, abdomen/pelvis/chest candidate",tcga_kirc,111,6,6,1,72,61,1,6,True,GE; Siemens
+"unresolved, abdomen/pelvis/chest candidate",eay131,100,9,9,1,61,3,55,3,False,GE; Siemens
+"unresolved, abdomen/pelvis/chest candidate",cmb_brca,33,2,2,1,23,20,0,2,False,Philips
+"unresolved, abdomen/pelvis/chest candidate",tcga_read,27,1,1,1,26,24,0,1,False,Siemens
+"unresolved, abdomen/pelvis/chest candidate",tcga_blca,24,2,2,1,15,12,1,2,True,GE
+"unresolved, abdomen/pelvis/chest candidate",cptac_ucec,21,6,6,1,21,21,0,6,False,Siemens
+"unresolved, abdomen/pelvis/chest candidate",tcga_ov,18,1,1,1,13,12,0,1,False,Siemens
+"unresolved, abdomen/pelvis/chest candidate",cmb_mml,17,2,2,1,15,15,0,2,True,Siemens; GE
+"unresolved, abdomen/pelvis/chest candidate",tcga_kirp,16,1,1,1,14,13,0,1,True,Siemens
+"unresolved, abdomen/pelvis/chest candidate",tcga_lihc,1,1,1,1,1,0,0,0,True,GE
+"unresolved, no region evidence",eay131,80,8,5,1,76,28,43,5,False,Siemens; GE
+"unresolved, no region evidence",acrin_nsclc_fdg_pet,26,2,1,1,14,10,1,1,True,Unknown
+"unresolved, no region evidence",tcga_kirp,22,2,2,1,22,21,0,2,True,Siemens
+"unresolved, no region evidence",cptac_sar,16,1,1,1,13,13,0,1,True,Siemens
+"unresolved, no region evidence",cmb_mml,14,1,1,1,8,8,0,1,True,GE

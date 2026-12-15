@@ -1,0 +1,375 @@
+ts_mri_image_id,tsmri_field_strength,tsmri_manufacturer,tsmri_scanning_sequence,tsmri_source,tsmri_split,tsmri_study_type,impactseg_fold1,impactseg_fold2,impactseg_fold3,impactseg_fold4,impactseg_fold5,in_tsmri_v200_meta
+s0001,1.50,ge,GR,idc,train,unkown,train,validation,train,train,train,True
+s0002,1.50,ge,SE,idc,test,unkown,train,train,train,test,train,True
+s0004,1.50,ge,SE,idc,train,unkown,train,train,validation,train,train,True
+s0005,1.50,ge,SE,idc,train,unkown,train,train,train,train,validation,True
+s0006,1.50,ge,SE,idc,train,unkown,train,train,train,train,validation,True
+s0007,1.50,ge,GR,idc,train,unkown,train,test,train,train,train,True
+s0008,1.50,ge,SE,idc,train,unkown,train,validation,train,train,train,True
+s0009,1.50,ge,GR,idc,train,unkown,train,train,train,validation,train,True
+s0010,1.50,ge,GR,idc,train,unkown,train,validation,train,train,train,True
+s0011,1.50,ge,GR,idc,train,unkown,train,train,train,train,validation,True
+s0012,1.50,ge,RM,idc,train,unkown,train,train,validation,train,train,True
+s0014,1.50,ge,GR,idc,train,unkown,train,validation,train,train,train,True
+s0015,1.50,ge,RM,idc,test,unkown,train,train,validation,train,train,True
+s0016,1.50,ge,GR,idc,test,unkown,train,train,train,validation,train,True
+s0017,1.50,ge,GR,idc,train,unkown,train,validation,train,train,train,True
+s0018,1.50,ge,GR,idc,train,unkown,train,train,validation,train,train,True
+s0019,3.00,philips,GR,idc,train,unkown,validation,train,train,train,train,True
+s0020,1.50,ge,GR,idc,train,unkown,train,train,train,validation,train,True
+s0021,1.50,ge,GR,idc,train,unkown,train,train,train,validation,train,True
+s0022,1.50,ge,GR,idc,train,unkown,train,validation,train,train,train,True
+s0023,1.50,ge,GR,idc,train,unkown,train,train,train,train,validation,True
+s0025,1.50,ge,RM,idc,train,unkown,train,train,validation,train,train,True
+s0028,1.50,ge,RM,idc,train,unkown,train,train,validation,train,train,True
+s0029,1.50,philips,GR,idc,train,unkown,train,train,validation,train,train,True
+s0030,1.50,ge,GR,idc,train,unkown,train,train,train,train,validation,True
+s0032,1.50,ge,RM,idc,train,unkown,validation,train,train,train,train,True
+s0033,3.00,philips,GR,idc,train,unkown,train,train,train,train,validation,True
+s0034,3.00,ge,EP\SE,idc,train,unkown,train,train,train,validation,train,True
+s0036,1.50,philips,GR,idc,train,unkown,validation,train,train,train,train,True
+s0037,1.50,philips,GR,idc,train,unkown,train,train,train,train,test,True
+s0038,1.50,philips,GR,idc,test,unkown,validation,train,train,train,train,True
+s0041,1.50,ge,GR,idc,train,unkown,validation,train,train,train,train,True
+s0042,1.50,ge,GR,idc,test,unkown,validation,train,train,train,train,True
+s0044,1.50,ge,SE,idc,train,unkown,train,train,test,train,train,True
+s0045,1.50,ge,GR,idc,train,unkown,train,train,test,train,train,True
+s0046,1.50,ge,SE,idc,train,unkown,train,train,validation,train,train,True
+s0049,1.50,siemens,SE,usb,train,mri cervical spine,test,train,train,train,train,True
+s0051,1.50,siemens,"['SE', 'IR']",usb,train,mri knee,test,train,train,train,train,True
+s0052,3.00,siemens,GR,usb,train,mri breast,validation,train,train,train,train,True
+s0053,1.50,siemens,"['SE', 'IR']",usb,train,mri knee,train,train,train,validation,train,True
+s0054,3.00,siemens,SE,usb,train,mri head,test,train,train,train,train,True
+s0055,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,train,train,train,validation,True
+s0059,3.00,siemens,GR,usb,train,mri aorta,train,train,train,train,validation,True
+s0060,3.00,siemens,SE,usb,train,mri hip,validation,train,train,train,train,True
+s0061,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,train,train,train,test,True
+s0064,3.00,siemens,GR,usb,train,mri plexus lumbalis,train,train,train,train,validation,True
+s0065,3.00,siemens,SE,usb,train,mri cervical spine,train,train,train,train,validation,True
+s0076,3.00,siemens,SE,usb,train,mri elbow,train,train,validation,train,train,True
+s0079,1.50,siemens,SE,usb,train,mri lower limb,train,train,validation,train,train,True
+s0085,1.50,siemens,SE,usb,train,mri upper leg,train,train,validation,train,train,True
+s0092,3.00,siemens,SE,usb,train,mri heart,validation,train,train,train,train,True
+s0096,1.50,siemens,GR,usb,train,mri heart,train,train,test,train,train,True
+s0106,3.00,siemens,SE,usb,train,mri hip,train,train,train,validation,train,True
+s0112,1.50,siemens,SE,usb,train,mri lower limbs bds,train,train,train,train,test,True
+s0113,1.50,siemens,SE,usb,train,mri lower leg,train,train,train,validation,train,True
+s0114,1.50,siemens,"['SE', 'IR']",usb,test,mri lower limb,train,train,validation,train,train,True
+s0116,1.00,philips,SE,usb,train,mri jaw,train,train,train,train,test,True
+s0125,1.50,siemens,SE,usb,train,mri thoracic spine,train,train,train,train,validation,True
+s0126,3.00,siemens,GR,usb,train,mri heart,train,train,test,train,train,True
+s0128,3.00,siemens,GR,usb,train,mri heart,train,train,train,validation,train,True
+s0131,1.50,siemens,SE,usb,train,mri thoracic spine,train,train,train,validation,train,True
+s0132,1.50,siemens,GR,usb,train,mri lumbar spine,train,validation,train,train,train,True
+s0135,1.50,siemens,SE,usb,train,mri head-neck,train,validation,train,train,train,True
+s0137,3.00,ge,SE,usb,train,mri sacrum-isg,test,train,train,train,train,True
+s0138,1.50,siemens,SE,usb,train,mri spine,train,train,validation,train,train,True
+s0139,1.50,siemens,GR,usb,train,mri heart,train,validation,train,train,train,True
+s0142,1.50,siemens,SE,usb,test,mri thoracic spine,train,train,train,train,validation,True
+s0143,3.00,siemens,GR,usb,test,mri abdomen pelvis,train,train,train,train,validation,True
+s0147,3.00,siemens,GR,usb,train,mri heart,train,train,validation,train,train,True
+s0148,1.50,siemens,GR,usb,train,mri abdomen pelvis,train,train,train,train,test,True
+s0149,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,train,train,train,test,True
+s0151,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,validation,train,train,train,True
+s0153,3.00,siemens,GR,usb,train,mri heart,train,train,train,train,validation,True
+s0154,3.00,siemens,SE,usb,train,mri elbow,train,train,train,train,test,True
+s0155,1.50,siemens,GR,usb,train,mri abdomen,train,train,train,test,train,True
+s0157,1.50,siemens,SE,usb,train,mri thoracic spine,test,train,train,train,train,True
+s0158,1.50,siemens,GR,usb,train,mri abdomen,train,train,train,test,train,True
+s0159,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,validation,train,True
+s0160,0.55,siemens,SE,usb,train,mri pelvis,train,validation,train,train,train,True
+s0161,1.50,siemens,GR,usb,train,mri pelvis leg angio,train,train,test,train,train,True
+s0162,1.50,siemens,SE,usb,train,mri chest-abdomen,train,train,train,train,test,True
+s0163,1.50,siemens,GR,usb,train,mri abdomen,train,train,train,validation,train,True
+s0166,3.00,siemens,GR,usb,train,mri abdomen,validation,train,train,train,train,True
+s0167,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,train,validation,True
+s0168,3.00,siemens,GR,usb,train,mri abdomen,train,test,train,train,train,True
+s0169,0.55,siemens,SE,usb,train,mri pelvis,train,train,train,train,test,True
+s0170,1.50,siemens,GR,usb,train,mri abdomen,train,validation,train,train,train,True
+s0171,1.50,siemens,GR,usb,train,mri abdomen,train,train,train,validation,train,True
+s0173,3.00,siemens,SE,usb,train,mri abdomen,train,train,validation,train,train,True
+s0174,0.55,siemens,SE,usb,train,mri pelvis,train,validation,train,train,train,True
+s0175,1.50,siemens,GR,usb,test,mri whole body,train,test,train,train,train,True
+s0176,3.00,siemens,GR,usb,train,mri pelvis,test,train,train,train,train,True
+s0178,1.50,siemens,SE,usb,train,mri pelvis,validation,train,train,train,train,True
+s0180,1.50,siemens,GR,usb,train,mri abdomen,train,train,test,train,train,True
+s0181,1.50,siemens,GR,usb,train,mri abdomen,train,test,train,train,train,True
+s0182,3.00,siemens,GR,usb,train,mri abdomen,train,train,validation,train,train,True
+s0183,1.50,siemens,SE,usb,train,mri pelvis,validation,train,train,train,train,True
+s0184,1.50,siemens,GR,usb,train,mri abdomen,validation,train,train,train,train,True
+s0185,1.50,siemens,GR,usb,train,mri abdomen-pelvis,validation,train,train,train,train,True
+s0186,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,test,train,True
+s0187,3.00,siemens,GR,usb,train,mri abdomen-pelvis,train,train,train,train,test,True
+s0188,3.00,siemens,GR,usb,train,mri abdomen,train,validation,train,train,train,True
+s0189,1.50,siemens,GR,usb,train,mri abdomen,validation,train,train,train,train,True
+s0190,1.50,siemens,"['SE', 'IR']",usb,train,mri whole body,train,train,validation,train,train,True
+s0191,3.00,siemens,SE,usb,train,mri pelvis,train,train,validation,train,train,True
+s0193,1.50,siemens,SE,usb,train,mri abdomen-pelvis,train,train,train,train,validation,True
+s0194,1.50,siemens,SE,usb,train,mri chest-abdomen,train,train,train,test,train,True
+s0195,1.50,siemens,GR,usb,train,mri abdomen,validation,train,train,train,train,True
+s0197,1.50,siemens,GR,usb,train,mri abdomen,train,train,validation,train,train,True
+s0199,3.00,siemens,GR,usb,train,mri abdomen,train,test,train,train,train,True
+s0201,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,validation,train,True
+s0202,1.50,siemens,SE,usb,train,mri chest,train,train,train,validation,train,True
+s0203,1.50,siemens,GR,usb,train,mri abdomen,train,train,train,train,validation,True
+s0204,1.50,siemens,GR,usb,train,mri abdomen,train,train,test,train,train,True
+s0207,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,test,train,True
+s0208,3.00,siemens,SE,usb,train,mri pelvis,test,train,train,train,train,True
+s0210,0.55,siemens,SE,usb,train,mri pelvis,train,train,train,test,train,True
+s0213,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,validation,train,True
+s0214,1.50,siemens,SE,usb,train,mri pelvis,train,train,train,test,train,True
+s0215,1.50,siemens,GR,usb,train,mri heart,test,train,train,train,train,True
+s0216,3.00,siemens,GR,usb,test,mri abdomen,train,train,train,train,test,True
+s0217,1.50,siemens,SE,usb,train,mri pelvis hip,train,train,train,train,test,True
+s0218,3.00,siemens,SE,usb,train,mri pelvis,train,validation,train,train,train,True
+s0219,3.00,siemens,SE,usb,train,mri abdomen,train,train,test,train,train,True
+s0220,3.00,siemens,SE,usb,train,mri pelvis hip,train,train,train,test,train,True
+s0222,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,train,validation,True
+s0223,1.50,siemens,GR,usb,train,mri abdomen-pelvis,test,train,train,train,train,True
+s0224,1.50,siemens,SE,usb,train,mri chest,train,train,train,test,train,True
+s0225,1.50,siemens,SE,usb,train,mri pelvis,train,test,train,train,train,True
+s0226,1.50,siemens,GR,usb,train,mri chest,train,validation,train,train,train,True
+s0227,1.50,siemens,SE,usb,train,mri pelvis,test,train,train,train,train,True
+s0228,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,train,validation,True
+s0230,1.50,siemens,SE,usb,train,mri pelvis,train,train,train,train,test,True
+s0232,1.50,siemens,SE,usb,train,mri pelvis,train,train,train,validation,train,True
+s0233,1.50,siemens,GR,usb,train,mri abdomen-pelvis,train,train,train,validation,train,True
+s0234,3.00,siemens,SE,usb,train,mri pelvis,train,test,train,train,train,True
+s0235,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,train,validation,True
+s0236,1.50,siemens,GR,usb,train,mri whole body,test,train,train,train,train,True
+s0237,3.00,siemens,GR,usb,train,mri abdomen-pelvis,train,train,train,test,train,True
+s0238,1.50,siemens,GR,usb,train,mri abdomen,train,train,test,train,train,True
+s0241,3.00,siemens,GR,usb,train,mri abdomen,validation,train,train,train,train,True
+s0242,3.00,siemens,GR,usb,train,mri abdomen,validation,train,train,train,train,True
+s0244,3.00,siemens,SE,usb,train,mri abdomen,train,train,test,train,train,True
+s0245,1.50,ge,"['GR', 'IR']",usb,train,mri abdomen,train,train,train,train,test,True
+s0246,3.00,siemens,GR,usb,train,mri abdomen,train,validation,train,train,train,True
+s0248,1.50,siemens,GR,usb,train,mri abdomen,train,test,train,train,train,True
+s0249,1.50,siemens,SE,usb,train,mri whole body,validation,train,train,train,train,True
+s0250,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,validation,train,True
+s0251,3.00,siemens,GR,usb,train,mri abdomen-pelvis,train,train,train,train,test,True
+s0252,3.00,siemens,GR,usb,train,mri abdomen,train,train,test,train,train,True
+s0253,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,train,validation,True
+s0254,3.00,siemens,GR,usb,train,mri abdomen,train,test,train,train,train,True
+s0255,1.50,siemens,SE,usb,train,mri head,train,train,train,train,test,True
+s0256,3.00,siemens,SE,usb,train,mri abdomen,train,train,train,test,train,True
+s0257,1.50,siemens,SE,usb,train,mri pelvis hip,train,train,validation,train,train,True
+s0260,3.00,siemens,GR,usb,train,mri abdomen,train,train,validation,train,train,True
+s0261,0.55,siemens,SE,usb,train,mri pelvis,train,train,train,train,validation,True
+s0262,1.50,siemens,SE,usb,train,mri abdomen-pelvis,train,train,train,test,train,True
+s0263,1.50,siemens,GR,usb,train,mri abdomen,train,train,train,train,validation,True
+s0265,1.50,siemens,GR,usb,train,mri abdomen,test,train,train,train,train,True
+s0267,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,train,validation,True
+s0268,1.50,siemens,SE,usb,train,mri cervical spine,train,validation,train,train,train,True
+s0270,1.50,siemens,GR,usb,train,mri abdomen,train,test,train,train,train,True
+s0271,3.00,siemens,GR,usb,train,mri abdomen,train,test,train,train,train,True
+s0272,1.50,siemens,GR,usb,train,mri abdomen,train,train,test,train,train,True
+s0273,3.00,siemens,SE,usb,train,mri pelvis,validation,train,train,train,train,True
+s0274,3.00,philips,SE,usb,train,mri chest,train,validation,train,train,train,True
+s0275,3.00,siemens,GR,usb,train,mri pelvis,train,test,train,train,train,True
+s0276,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,test,train,train,train,True
+s0278,1.50,siemens,GR,usb,train,mri abdomen,train,test,train,train,train,True
+s0280,1.50,siemens,GR,usb,test,mri whole body,train,validation,train,train,train,True
+s0281,3.00,siemens,GR,usb,train,mri abdomen,train,train,train,validation,train,True
+s0282,1.50,siemens,GR,usb,train,mri whole body,train,train,train,train,test,True
+s0284,3.00,siemens,GR,usb,test,mri pelvis,train,train,train,train,validation,True
+s0286,1.50,siemens,GR,usb,test,mri whole body,train,train,train,validation,train,True
+s0287,3.00,siemens,GR,usb,test,mri abdomen,train,train,train,train,test,True
+s0288,1.50,siemens,GR,usb,train,mri chest,test,train,train,train,train,True
+s0289,3.00,siemens,GR,usb,train,mri abdomen,train,train,validation,train,train,True
+s0291,0.55,siemens,GR,usb,train,mri lumbar spine,train,train,train,train,validation,True
+s0293,3.00,siemens,GR,usb,test,mri abdomen,train,train,test,train,train,True
+s0294,1.50,siemens,GR,usb,train,mri thoracic spine,train,train,train,train,validation,True
+s0295,1.50,siemens,GR,usb,train,mri abdomen,train,train,validation,train,train,True
+s0297,1.50,siemens,SE,usb,train,mri lumbar spine,validation,train,train,train,train,True
+s0299,,,,,train,,train,train,train,train,test,True
+s0301,1.50,ge,SE,idc,train,unkown,train,test,train,train,train,True
+s0303,1.50,ge,SE,idc,train,unkown,train,train,test,train,train,True
+s0304,1.50,ge,GR,idc,train,unkown,test,train,train,train,train,True
+s0305,1.50,ge,GR,idc,train,unkown,train,train,validation,train,train,True
+s0307,1.50,ge,SE,idc,train,unkown,validation,train,train,train,train,True
+s0308,1.50,ge,GR,idc,train,unkown,train,test,train,train,train,True
+s0309,1.50,ge,GR,idc,test,unkown,train,train,test,train,train,True
+s0310,,unkown,unkown,idc,train,unkown,train,train,train,validation,train,True
+s0311,1.50,ge,EP\SE,idc,train,unkown,validation,train,train,train,train,True
+s0312,1.50,ge,RM,idc,train,unkown,train,test,train,train,train,True
+s0313,1.50,ge,RM,idc,train,unkown,train,validation,train,train,train,True
+s0314,1.50,ge,RM,idc,train,unkown,validation,train,train,train,train,True
+s0315,1.50,ge,GR,idc,train,unkown,train,test,train,train,train,True
+s0317,1.50,ge,RM,idc,train,unkown,train,train,train,train,validation,True
+s0318,1.50,ge,GR,idc,train,unkown,train,train,train,train,test,True
+s0319,1.50,ge,GR,idc,train,unkown,train,train,train,validation,train,True
+s0320,1.50,ge,GR,idc,train,unkown,validation,train,train,train,train,True
+s0321,1.50,ge,RM,idc,train,unkown,train,train,test,train,train,True
+s0322,1.50,ge,SE,idc,train,unkown,test,train,train,train,train,True
+s0323,1.50,ge,GR,idc,test,unkown,train,test,train,train,train,True
+s0324,1.50,ge,RM,idc,train,unkown,train,validation,train,train,train,True
+s0325,1.50,ge,GR,idc,train,unkown,train,test,train,train,train,True
+s0326,1.50,ge,GR,idc,train,unkown,train,train,train,test,train,True
+s0328,1.50,ge,RM,idc,train,unkown,train,train,train,test,train,True
+s0329,1.50,ge,RM,idc,train,unkown,train,train,validation,train,train,True
+s0331,3.00,ge,RM,idc,train,unkown,train,train,train,train,validation,True
+s0333,1.50,ge,RM,idc,train,unkown,test,train,train,train,train,True
+s0334,1.50,ge,GR,idc,train,unkown,train,test,train,train,train,True
+s0342,1.50,ge,GR,idc,test,unkown,validation,train,train,train,train,True
+s0343,1.50,philips,GR,idc,train,unkown,train,validation,train,train,train,True
+s0344,1.50,ge,GR,idc,train,unkown,validation,train,train,train,train,True
+s0345,1.50,philips,GR,idc,train,unkown,train,train,train,test,train,True
+s0347,1.50,ge,GR,idc,train,unkown,train,train,test,train,train,True
+s0348,1.50,philips,SE,idc,test,unkown,validation,train,train,train,train,True
+s0349,1.50,ge,GR,idc,train,unkown,train,train,train,validation,train,True
+s0350,1.50,ge,GR,idc,train,unkown,train,validation,train,train,train,True
+s0351,1.50,philips,GR,idc,train,unkown,train,train,train,validation,train,True
+s0353,1.50,ge,GR,idc,train,unkown,validation,train,train,train,train,True
+s0354,1.50,ge,SE,idc,train,unkown,train,train,train,test,train,True
+s0355,1.50,philips,GR,idc,test,unkown,train,train,train,train,test,True
+s0356,3.00,philips,SE,idc,train,unkown,test,train,train,train,train,True
+s0357,1.50,ge,RM,idc,train,unkown,train,train,validation,train,train,True
+s0358,1.50,philips,GR,idc,train,unkown,test,train,train,train,train,True
+s0359,1.50,ge,GR,idc,train,unkown,train,train,validation,train,train,True
+s0360,1.50,ge,GR,idc,train,unkown,train,train,train,validation,train,True
+s0361,3.00,ge,SE,idc,train,unkown,train,validation,train,train,train,True
+s0363,3.00,ge,GR,idc,train,unkown,train,validation,train,train,train,True
+s0364,1.50,ge,GR,idc,train,unkown,train,train,test,train,train,True
+s0365,1.50,ge,EP\SE,idc,train,unkown,train,train,train,test,train,True
+s0366,3.00,ge,EP\SE,idc,train,unkown,train,train,test,train,train,True
+s0367,,unkown,unkown,idc,test,unkown,train,train,train,validation,train,True
+s0368,1.50,siemens,"['GR', 'IR']",usb,train,mri head,train,train,train,train,validation,True
+s0370,1.50,siemens,SE,usb,train,mri cervical spine,train,test,train,train,train,True
+s0371,1.50,siemens,SE,usb,train,mri neck,train,validation,train,train,train,True
+s0372,1.50,siemens,SE,usb,train,mri breast,train,train,train,train,validation,True
+s0373,1.50,siemens,SE,usb,train,mri breast,train,train,train,train,test,True
+s0375,1.50,siemens,SE,usb,train,mri lumbar spine,train,train,train,validation,train,True
+s0377,1.50,siemens,SE,usb,train,mri cervical spine,train,train,train,train,validation,True
+s0378,1.50,siemens,SE,usb,train,mri neck,train,train,validation,train,train,True
+s0382,1.50,siemens,"['SE', 'IR']",usb,train,mri sacrum-isg,train,validation,train,train,train,True
+s0383,3.00,siemens,SE,usb,train,mri cervical spine,train,test,train,train,train,True
+s0384,1.50,siemens,GR,usb,train,mri lower limb both,train,train,test,train,train,True
+s0385,1.50,siemens,SE,usb,test,mri spine,validation,train,train,train,train,True
+s0387,1.50,siemens,SE,usb,train,mri cervical spine,train,train,train,train,validation,True
+s0388,1.50,siemens,SE,usb,train,mri head,train,test,train,train,train,True
+s0390,3.00,siemens,SE,usb,train,mri sacrum-isg,train,train,train,validation,train,True
+s0391,3.00,siemens,SE,usb,train,mri knee,test,train,train,train,train,True
+s0392,3.00,siemens,SE,usb,train,mri knee,train,train,validation,train,train,True
+s0393,1.50,siemens,SE,usb,train,mri neck,train,train,validation,train,train,True
+s0394,3.00,siemens,SE,usb,train,mri spine,train,train,train,validation,train,True
+s0396,1.50,siemens,"['SE', 'IR']",usb,train,mri knee,train,train,train,validation,train,True
+s0397,1.50,siemens,SE,usb,test,mri neck,train,train,test,train,train,True
+s0399,3.00,siemens,SE,usb,train,mri thoracic spine,validation,train,train,train,train,True
+s0400,3.00,siemens,SE,usb,train,mri lumbar spine,train,train,validation,train,train,True
+s0401,1.50,siemens,SE,usb,train,mri spine,train,train,validation,train,train,True
+s0402,1.50,siemens,SE,usb,train,mri head,train,test,train,train,train,True
+s0403,1.50,siemens,SE,usb,train,mri spine,validation,train,train,train,train,True
+s0404,3.00,siemens,SE,usb,train,mri breast,train,train,train,train,test,True
+s0407,1.50,siemens,"['GR', 'IR']",usb,train,mri head,train,validation,train,train,train,True
+s0408,1.50,siemens,SE,usb,train,mri upper leg both,train,train,validation,train,train,True
+s0409,1.50,siemens,"['SE', 'IR']",usb,train,mri lumbar spine,train,train,test,train,train,True
+s0411,3.00,siemens,SE,usb,train,mri spine,test,train,train,train,train,True
+s0414,1.50,siemens,SE,usb,test,mri spine,train,train,train,validation,train,True
+s0417,3.00,siemens,SE,usb,train,mri cervical spine,validation,train,train,train,train,True
+s0421,1.50,siemens,SE,usb,train,mri cervical spine,test,train,train,train,train,True
+s0423,,unkown,unkown,idc,train,mri heart,test,train,train,train,train,True
+s0424,3.00,siemens,SE,usb,train,mri lumbar spine,validation,train,train,train,train,True
+s0425,1.50,siemens,"['GR', 'IR']",usb,train,mri head,train,validation,train,train,train,True
+s0426,1.00,philips,SE,usb,train,mri lower leg,train,train,validation,train,train,True
+s0428,3.00,siemens,SE,usb,train,mri cervical spine,train,train,test,train,train,True
+s0430,3.00,siemens,SE,usb,train,mri hip,train,train,train,train,validation,True
+s0433,1.50,siemens,SE,usb,train,mri spine,train,train,train,validation,train,True
+s0434,,unkown,unkown,idc,train,mri heart,train,train,validation,train,train,True
+s0435,,unkown,unkown,idc,train,mri heart,train,train,test,train,train,True
+s0436,1.50,siemens,SE,usb,train,mri lower limb,train,train,train,test,train,True
+s0440,1.50,siemens,SE,usb,train,mri knee,train,train,train,train,test,True
+s0441,1.50,siemens,SE,usb,train,mri lower leg,test,train,train,train,train,True
+s0442,3.00,siemens,GR,usb,train,mri knee,train,validation,train,train,train,True
+s0444,1.50,siemens,"['SE', 'IR']",usb,train,mri knee,validation,train,train,train,train,True
+s0445,1.50,siemens,SE,usb,train,mri cervical spine,train,validation,train,train,train,True
+s0448,3.00,ge,"['SE', 'IR']",usb,train,mri thoracic spine,train,train,train,train,test,True
+s0451,1.50,siemens,SE,usb,train,mri head-neck,train,train,train,validation,train,True
+s0452,1.50,siemens,SE,usb,train,mri upper limb,train,validation,train,train,train,True
+s0453,,unkown,unkown,idc,train,mri heart,train,train,train,validation,train,True
+s0459,3.00,siemens,SE,usb,test,mri sacrum-isg,validation,train,train,train,train,True
+s0462,1.50,siemens,SE,usb,train,mri lumbar spine,train,train,validation,train,train,True
+s0463,3.00,philips,SE,usb,train,mri upper leg,train,validation,train,train,train,True
+s0464,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,train,validation,train,train,True
+s0466,1.50,siemens,SE,usb,train,mri heart,train,train,train,test,train,True
+s0467,3.00,siemens,"['GR', 'IR']",usb,train,mri head,validation,train,train,train,train,True
+s0468,,unkown,unkown,idc,train,mri heart,train,train,train,train,test,True
+s0469,1.50,siemens,GR,usb,train,mri heart,train,train,train,test,train,True
+s0471,,unkown,unkown,idc,train,mri heart,train,train,train,train,validation,True
+s0474,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,train,train,train,validation,True
+s0477,1.50,siemens,SE,usb,train,mri cervical spine,train,train,train,validation,train,True
+s0478,1.50,siemens,GR,usb,train,mri heart,train,train,train,test,train,True
+s0479,3.00,siemens,GR,usb,train,mri heart,train,train,train,train,validation,True
+s0484,3.00,siemens,SE,usb,train,mri thoracic spine,train,train,train,test,train,True
+s0485,1.50,siemens,GR,usb,train,mri heart,train,validation,train,train,train,True
+s0487,1.50,siemens,SE,usb,train,mri spine,train,train,train,test,train,True
+s0489,1.50,siemens,SE,usb,train,mri sacrum-isg,train,train,train,validation,train,True
+s0491,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,test,train,train,train,True
+s0492,1.50,siemens,SE,usb,train,mri cervical spine,test,train,train,train,train,True
+s0493,1.50,siemens,SE,usb,train,mri spine,validation,train,train,train,train,True
+s0494,3.00,siemens,SE,usb,train,mri cervical spine,train,train,validation,train,train,True
+s0495,1.50,siemens,SE,usb,train,mri spine,train,train,train,train,validation,True
+s0498,1.50,siemens,GR,usb,train,mri heart,validation,train,train,train,train,True
+s0499,1.50,siemens,SE,usb,train,mri lumbar spine,train,train,train,train,validation,True
+s0500,1.50,siemens,SE,usb,train,mri thoracic spine,validation,train,train,train,train,True
+s0501,3.00,siemens,SE,usb,test,mri cervical spine,train,train,train,validation,train,True
+s0504,1.50,siemens,GR,usb,train,mri heart,train,train,train,train,validation,True
+s0506,3.00,ge,SE,usb,train,mri cervical spine,train,validation,train,train,train,True
+s0509,1.50,siemens,SE,usb,train,mri spine,train,train,train,test,train,True
+s0512,1.50,siemens,SE,usb,train,mri cervical spine,train,train,train,train,test,True
+s0515,3.00,siemens,GR,usb,test,mri heart,train,train,validation,train,train,True
+s0517,3.00,siemens,GR,usb,train,mri heart,train,train,train,test,train,True
+s0518,1.50,siemens,GR,usb,train,mri heart,validation,train,train,train,train,True
+s0519,1.50,siemens,SE,usb,train,mri cervical spine,train,train,train,validation,train,True
+s0520,1.50,siemens,GR,usb,train,mri heart,train,train,validation,train,train,True
+s0521,1.50,siemens,SE,usb,train,mri lumbar spine,train,train,train,test,train,True
+s0525,1.50,philips,SE,usb,test,mri upper leg,validation,train,train,train,train,True
+s0526,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,train,train,validation,train,True
+s0531,3.00,siemens,"['GR', 'IR']",usb,train,mri head ohne angio,validation,train,train,train,train,True
+s0532,1.50,siemens,SE,usb,train,mri spine,train,validation,train,train,train,True
+s0533,1.50,siemens,SE,usb,train,mri spine,train,train,validation,train,train,True
+s0538,1.50,siemens,GR,usb,train,mri thoracic spine,train,train,train,train,validation,True
+s0539,1.50,siemens,SE,usb,train,mri spine,train,train,train,train,validation,True
+s0545,1.50,siemens,SE,usb,test,mri knee,train,train,train,validation,train,True
+s0546,3.00,siemens,SE,usb,train,mri cervical spine,test,train,train,train,train,True
+s0547,1.50,siemens,GR,usb,test,mri heart,train,train,validation,train,train,True
+s0549,3.00,ge,SE,usb,train,mri lumbar spine,train,train,validation,train,train,True
+s0550,1.50,siemens,SE,usb,train,mri spine,train,train,train,train,validation,True
+s0551,1.50,siemens,SE,usb,train,mri spine,train,train,train,train,validation,True
+s0552,3.00,ge,SE,usb,train,mri lumbar spine,train,train,train,validation,train,True
+s0555,3.00,siemens,SE,usb,train,mri plexus lumbalis,train,validation,train,train,train,True
+s0557,1.50,siemens,SE,usb,train,mri hip,test,train,train,train,train,True
+s0558,1.50,siemens,GR,usb,train,mri heart,train,validation,train,train,train,True
+s0561,1.50,siemens,"['GR', 'IR']",usb,train,mri head ohne angio,train,validation,train,train,train,True
+s0564,3.00,siemens,SE,usb,train,mri cervical spine,train,train,validation,train,train,True
+s0566,3.00,siemens,SE,usb,train,mri cervical spine,validation,train,train,train,train,True
+s0568,1.50,siemens,GR,usb,train,mri heart,train,train,train,train,test,True
+s0570,1.50,siemens,SE,usb,train,mri spine,train,validation,train,train,train,True
+s0571,3.00,siemens,SE,usb,train,mri breast,train,train,train,train,validation,True
+s0572,1.50,siemens,SE,usb,train,mri head,validation,train,train,train,train,True
+s0573,1.50,siemens,SE,usb,train,mri thoracic spine,train,train,test,train,train,True
+s0574,1.50,siemens,SE,usb,train,mri knee,train,train,validation,train,train,True
+s0575,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,validation,train,train,train,True
+s0578,,unkown,unkown,idc,train,mri spine,train,validation,train,train,train,True
+s0581,1.50,siemens,SE,usb,train,mri upper leg,train,train,test,train,train,True
+s0583,1.50,siemens,GR,usb,train,mri heart,train,train,train,train,validation,True
+s0585,1.50,siemens,SE,usb,train,mri thoracic spine,test,train,train,train,train,True
+s0586,1.50,siemens,SE,usb,train,mri spine,train,train,train,validation,train,True
+s0588,3.00,siemens,SE,usb,train,mri cervical spine,train,train,train,validation,train,True
+s0589,1.50,siemens,GR,usb,train,mri heart,train,validation,train,train,train,True
+s0590,3.00,siemens,SE,usb,train,mri head head-neck angio,train,validation,train,train,train,True
+s0591,,unkown,unkown,idc,train,mri lumbar spine,train,validation,train,train,train,True
+s0592,1.50,siemens,SE,usb,test,mri lumbar spine,train,test,train,train,train,True
+s0594,3.00,siemens,"['GR', 'IR']",usb,test,mri head ohne angio,train,test,train,train,train,True
+s0596,1.50,siemens,SE,usb,train,mri heart,train,train,train,test,train,True
+s0597,3.00,siemens,SE,usb,train,mri plexus lumbalis,train,train,train,train,validation,True
+s0598,3.00,siemens,"['GR', 'IR']",usb,train,mri head-neck,train,train,test,train,train,True
+s0600,3.00,siemens,SE,usb,train,mri head,train,train,train,validation,train,True
+s0601,3.00,siemens,"['GR', 'IR']",usb,train,mri head,test,train,train,train,train,True
+s0603,1.50,siemens,SE,usb,train,mri thoracic spine,train,train,train,validation,train,True
+s0606,1.50,siemens,"['GR', 'IR']",usb,train,mri head,train,train,train,validation,train,True
+s0610,3.00,siemens,"['GR', 'IR']",usb,train,mri head,train,train,test,train,train,True
+s0613,1.50,siemens,GR,usb,train,mri heart,train,train,validation,train,train,True
+s0614,3.00,ge,"['SE', 'IR']",usb,test,mri head,train,train,validation,train,train,True
+s0615,3.00,siemens,SE,usb,test,mri head,train,validation,train,train,train,True
+s0616,1.50,siemens,SE,usb,train,mri upper leg,validation,train,train,train,train,True

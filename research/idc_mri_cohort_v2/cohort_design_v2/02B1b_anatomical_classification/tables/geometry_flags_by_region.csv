@@ -1,0 +1,46 @@
+inferred_regions,flag,n_series,n_studies,n_patient_ids,n_collections,pct_of_series
+breast,none,61634,8531,4538,14,48.23
+pelvis,none,23570,1857,1587,26,18.44
+breast,not assessed: no regular 3D grid,23182,7250,3427,12,18.14
+head,none,4213,3447,1167,13,3.3
+abdomen,none,2326,279,221,19,1.82
+abdomen,not assessed: object type,2083,1088,315,8,1.63
+pelvis,not assessed: no regular 3D grid,1919,802,721,24,1.5
+lower_limb,none,1598,48,32,5,1.25
+abdomen,not assessed: no regular 3D grid,1552,286,238,19,1.21
+head,not assessed: no regular 3D grid,1301,840,653,12,1.02
+head,not assessed: object type,835,100,99,2,0.65
+,not assessed: object type,594,128,51,9,0.46
+spine,none,483,94,46,10,0.38
+breast,thin_slab,413,406,226,2,0.32
+breast,breast_longer_than_expected,403,369,193,7,0.32
+,none,319,41,36,11,0.25
+spine,not assessed: no regular 3D grid,267,76,42,9,0.21
+upper_limb,none,252,9,6,5,0.2
+,not assessed: no regular 3D grid,229,44,37,12,0.18
+lower_limb,not assessed: no regular 3D grid,134,31,31,6,0.1
+limb_unspecified,none,102,52,49,1,0.08
+chest,none,99,4,3,3,0.08
+spine,not assessed: object type,89,8,8,1,0.07
+upper_limb,not assessed: no regular 3D grid,51,8,7,5,0.04
+pelvis; lower_limb,none,25,6,6,4,0.02
+pelvis; lower_limb,not assessed: no regular 3D grid,20,8,8,5,0.02
+head,head_wider_than_expected,19,15,12,1,0.01
+head; neck,none,14,1,1,1,0.01
+abdomen; pelvis,none,10,4,4,3,0.01
+limb_unspecified,small_inplane,10,6,6,1,0.01
+spine,spine_axial_wider_than_expected,9,7,4,3,0.01
+lower_limb,not assessed: object type,8,2,2,1,0.01
+chest,not assessed: no regular 3D grid,6,1,1,1,0.0
+chest,not assessed: object type,5,2,2,1,0.0
+head,head_longer_than_expected,4,3,3,1,0.0
+neck,not assessed: object type,4,3,3,2,0.0
+pelvis,pelvis_longer_than_expected,4,3,3,3,0.0
+abdomen; pelvis,not assessed: no regular 3D grid,3,2,2,2,0.0
+pelvis,not assessed: object type,3,2,2,1,0.0
+neck; chest,none,2,1,1,1,0.0
+pelvis,small_inplane,2,1,1,1,0.0
+abdomen,thin_slab,1,1,1,1,0.0
+abdomen,very_large,1,1,1,1,0.0
+neck; chest,not assessed: no regular 3D grid,1,1,1,1,0.0
+spine,very_large,1,1,1,1,0.0

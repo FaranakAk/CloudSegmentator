@@ -1,0 +1,23 @@
+## **Methodological documentation**
+
+**Assessment procedure.** The 150 MRI metadata cases were assessed individually by ChatGPT in five consecutive batches of 30 cases. Each assessment aimed to identify the most probable anatomical region imaged by the individual MRI series, rather than simply identifying the disease location or the anatomical coverage of the parent examination.
+
+**Information sources.** The assessments were based exclusively on the five supplied files:
+
+- `01_instructions.md` — assessment instructions and decision criteria.
+- `02_taxonomy.md` — permitted anatomical region and imaging focus identifiers.
+- `03_cases.csv` — original metadata, including BodyPartExamined, StudyDescription and SeriesDescription.
+- `04_collection_context.csv` — supplementary collection-specific information.
+- `05_response_template.csv` — required output structure.
+
+The model's existing anatomical knowledge, MRI terminology knowledge and language interpretation capabilities were used to interpret the supplied metadata.
+
+**Tools and automation.** No external web searches, literature searches or external anatomical databases were used. Classification was performed through individual model-based reasoning rather than programmed keyword matching, automated classification rules or scripted anatomical interpretation. Python use was limited to CSV output generation and formatting validation.
+
+**Handling of ambiguity.** Metadata fields and collection context were weighed individually without a predetermined hierarchy of evidence. Conflicting anatomical descriptions, nonspecific sequence names, abbreviations, foreign-language terminology and potentially incorrect DICOM tags were considered. Plausible alternative regions were recorded in `possible_regions`, and certainty was expressed using the supplied high, medium and low categories. Where the evidence was considered insufficient, `not_determinable` was assigned. Overall, 136 cases were classified as determined and 14 as not determinable.
+
+**Deviations from the instructions.** No intentional procedural deviations were made. However, a retrospective inconsistency was identified in the application of `fields_contradict`: CASE-015 treated conflicting spinal levels as a contradiction, whereas CASE-127 did not, because both levels belong to the same broad anatomical region. This inconsistency was disclosed after the final batch. Neither assessment was revised.
+
+**Limitations.** The assessments were based on metadata alone, without access to MRI images, full DICOM headers or independently verified anatomical ground truth. Collection context may describe the disease location rather than the actual region imaged. Abbreviation interpretation and the relative weighting of conflicting evidence involved subjective model judgment. Certainty categories represent qualitative assessments rather than calibrated probabilities. No independent reviewer, inter-rater agreement assessment or repeated classification was used to establish reliability. Repeating the task may therefore produce different classifications, even with identical input files and instructions.
+
+**Preservation of results.** All 150 original assessments remain unchanged. No cases were reassessed or reclassified during the preparation of this methodological documentation.

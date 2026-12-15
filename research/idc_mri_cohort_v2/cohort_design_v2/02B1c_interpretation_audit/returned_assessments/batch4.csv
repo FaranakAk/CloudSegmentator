@@ -1,0 +1,31 @@
+case_id,status,regions,possible_regions,multi_region_type,imaging_focus,main_information,fields_contradict,certainty,comment
+CASE-091,determined,limb_unspecified,,none,,combination,no,medium,Extremity tag and documented extremity sarcoma imaging support limb imaging; the aligned series does not identify upper or lower limb.
+CASE-092,determined,spine,upper_limb,none,cervical_spine,study_description,yes,medium,Explicit cervical spine MRI exam favors spine over the shoulder tag; the axial postcontrast series does not resolve the conflict independently.
+CASE-093,not_determinable,,upper_limb; lower_limb,none,,combination,yes,low,Shoulder tag conflicts with knee protocol; both are documented tumor sites and the sequence supplies no anatomical distinction.
+CASE-094,not_determinable,,,none,,none,no,low,The sequence has no anatomical designation; the collection lists diverse sarcoma sites without a specific imaging protocol.
+CASE-095,determined,spine,,none,lumbar_spine,combination,no,high,LSPINE means lumbar spine and agrees with the explicit lumbar spine exam.
+CASE-096,determined,abdomen,,none,,combination,no,medium,Resp denotes respiratory triggering; axial diffusion imaging with renal cancer context favors abdomen without establishing kidney-specific targeting.
+CASE-097,determined,lower_limb,pelvis,none,thigh,series_description,yes,medium,Series explicitly names lower femurs despite the uterine tag and pelvic exam.
+CASE-098,determined,pelvis,spine,none,prostate,combination,yes,high,Explicit prostate MRI and documented biopsy imaging protocol outweigh TSPINE meaning thoracic spine in the tag.
+CASE-099,determined,abdomen,,none,,study_description,no,high,Explicit abdominal contrast exam establishes the region; the out-of-phase sequence does not identify an organ.
+CASE-100,determined,pelvis,abdomen,none,rectum_anus,body_part_tag,no,medium,Rectum tag favors a pelvic target within the combined abdominal and pelvic exam; coronal series location is not explicit.
+CASE-101,determined,spine,head,none,,study_description,no,medium,CTL denotes cervical thoracic lumbar spine; the sagittal sequence supports spine imaging despite brain MRI context but does not establish individual levels.
+CASE-102,determined,spine,,none,lumbar_spine,combination,no,high,LSSPINE likely denotes lumbosacral spine; the explicit lumbar spinal canal exam identifies the likely survey target.
+CASE-103,not_determinable,,abdomen; pelvis,none,,combination,yes,low,Polish MIEDNICA means pelvis and conflicts with the abdomen tag; the coronal sequence and uterine cancer context do not resolve location.
+CASE-104,determined,breast,,none,,collection_context,no,high,Documented abbreviated breast MRI screening protocol identifies the likely region of this otherwise anatomically unspecified contrast series.
+CASE-105,not_determinable,,chest,none,,none,no,low,No anatomical metadata are available; the lung cancer PET/CT trial does not document MRI location.
+CASE-106,determined,lower_limb,,none,,combination,no,high,Lower limb tag and lower extremity exam agree; imaging through the mass does not identify a particular segment.
+CASE-107,determined,abdomen,,none,,combination,no,high,Polish BRZUCH means abdomen and agrees with both the tag and the explicit abdominal series description.
+CASE-108,determined,head,,none,inner_ear_iac,combination,no,high,GK denotes Gamma Knife; documented vestibular schwannoma treatment MRI supports internal auditory canal targeting.
+CASE-109,determined,breast,,none,,combination,yes,high,Named ISPY2 dynamic breast MRI protocol outweighs TSPINE meaning thoracic spine in the tag.
+CASE-110,determined,abdomen,pelvis,none,kidney,series_description,yes,high,Series explicitly specifies kidney imaging despite the pelvic exam name.
+CASE-111,not_determinable,,abdomen,none,,none,no,low,Renal cancer context suggests abdomen but the comparison exam and generic axial sequence do not establish anatomy.
+CASE-112,determined,pelvis,abdomen,none,prostate,collection_context,no,medium,Documented prostate biopsy diffusion MRI uses a pelvic window; ABD means abdomen in the nonspecific imported exam label.
+CASE-113,determined,upper_limb,pelvis; lower_limb,none,arm_hand,combination,yes,medium,Elbow tag matches a documented sarcoma site; hip protocol name is less persuasive given the collection's tumor-directed imaging.
+CASE-114,determined,lower_limb,pelvis,none,thigh,combination,no,medium,Thigh tag matches a documented sarcoma site and is compatible with adjacent hip imaging; the dynamic series supplies no narrower location.
+CASE-115,determined,chest,breast,none,,series_description,yes,medium,Coronal series explicitly names chest despite the dedicated breast exam and tag; it may be a separate thoracic overview.
+CASE-116,determined,breast,,none,,combination,no,high,UNI denotes unilateral breast imaging; breast tag and documented neoadjuvant breast MRI agree with the exam.
+CASE-117,determined,upper_limb,,none,arm_hand,study_description,no,high,French IRM BRAS GAUCHE means left arm MRI and refines the extremity tag.
+CASE-118,determined,abdomen,,none,liver,study_description,no,high,Explicit liver exam and compatible water-only sequence support hepatic imaging despite the renal cancer collection.
+CASE-119,determined,head,,none,brain,collection_context,no,high,Preop means preoperative; documented brain resection MRI identifies the likely anatomical target.
+CASE-120,determined,head,,none,inner_ear_iac,combination,no,high,Three-dimensional T2 series and documented vestibular schwannoma MRI support internal auditory canal targeting.

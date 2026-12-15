@@ -1,0 +1,52 @@
+domain,manufacturer_group,field_strength_T,n_series,n_studies,n_patient_ids,n_collections,largest_collection,pct_patients_in_largest
+abdomen,GE,1.5,794,127,101,15,tcga_kirc,37.6
+abdomen,Siemens,1.5,721,83,68,13,tcga_lihc,30.9
+abdomen,Philips,1.5,195,23,19,7,cmb_crc,26.3
+abdomen,Siemens,3.0,123,12,11,8,eay131,27.3
+abdomen,Toshiba_Canon,1.5,90,10,5,3,cmb_lca,40.0
+abdomen,GE,3.0,69,7,7,6,tcga_lihc,28.6
+abdomen,Philips,3.0,30,4,4,4,cptac_ccrcc,25.0
+abdomen,Philips,1.0,14,2,2,2,cptac_ccrcc,50.0
+abdomen,Toshiba_Canon,,13,2,2,1,tcga_kirc,100.0
+chest,Siemens,3.0,96,2,1,1,qin_sarcoma,100.0
+chest,Siemens,,2,1,1,1,soft_tissue_sarcoma,100.0
+chest,Philips,3.0,1,1,1,1,eay131,100.0
+chest,Siemens,1.5,1,1,1,1,ea1141,100.0
+"pelvis, non-prostate",Siemens,1.5,1014,103,75,13,cptac_ucec,42.7
+"pelvis, non-prostate",GE,1.5,441,93,61,11,tcga_cesc,36.1
+"pelvis, non-prostate",Philips,3.0,155,25,25,2,tcga_cesc,96.0
+"pelvis, non-prostate",Philips,1.5,110,16,12,7,tcga_blca,41.7
+"pelvis, non-prostate",Siemens,3.0,73,6,4,2,cmb_crc,75.0
+"pelvis, non-prostate",GE,3.0,26,2,2,2,tcga_kirp,50.0
+"pelvis, non-prostate",GE,,20,11,8,2,soft_tissue_sarcoma,87.5
+"pelvis, non-prostate",Siemens,,4,2,2,1,soft_tissue_sarcoma,100.0
+"pelvis, non-prostate",Unknown,0.36,4,1,1,1,cptac_sar,100.0
+"pelvis, non-prostate",Toshiba_Canon,3.0,2,1,1,1,cmb_lca,100.0
+"pelvis, prostate focus",Siemens,3.0,17968,1379,1211,6,prostate_mri_us_biopsy,63.6
+"pelvis, prostate focus",Philips,1.5,277,92,92,1,prostate_diagnosis,100.0
+"pelvis, prostate focus",Philips,3.0,112,34,34,2,prostate_mri,76.5
+"pelvis, prostate focus",GE,3.0,58,54,38,2,prostate_mri_us_biopsy,60.5
+"pelvis, prostate focus",Siemens,1.5,41,41,35,1,prostate_mri_us_biopsy,100.0
+"pelvis, prostate focus",GE,1.5,37,7,7,3,cmb_pca,42.9
+"pelvis, prostate focus",Toshiba_Canon,3.0,3,1,1,1,cmb_lca,100.0
+"pelvis, prostate only reported",GE,1.5,74,9,9,1,tcga_prad,100.0
+spine,Philips,1.5,166,31,14,5,cmb_mml,42.9
+spine,GE,1.5,158,28,17,7,cmb_mml,47.1
+spine,Siemens,1.5,136,22,8,4,cmb_mml,62.5
+spine,Siemens,3.0,20,4,3,3,cmb_pca,33.3
+spine,Toshiba_Canon,3.0,19,4,3,3,cmb_crc,33.3
+spine,Hitachi,1.5,15,4,1,1,cmb_mml,100.0
+spine,GE,3.0,7,2,2,2,cmb_mml,50.0
+spine,Philips,3.0,7,1,1,1,cmb_mml,100.0
+spine,Toshiba_Canon,1.5,7,2,2,2,cmb_crc,50.0
+spine,Philips,,2,1,1,1,soft_tissue_sarcoma,100.0
+"unresolved, abdomen/pelvis/chest candidate",Siemens,1.5,96,12,12,7,cptac_ucec,50.0
+"unresolved, abdomen/pelvis/chest candidate",GE,1.5,65,10,10,4,tcga_kirc,50.0
+"unresolved, abdomen/pelvis/chest candidate",Philips,1.5,10,1,1,1,cmb_brca,100.0
+"unresolved, abdomen/pelvis/chest candidate",Philips,3.0,10,1,1,1,cmb_brca,100.0
+"unresolved, no region evidence",Siemens,1.5,43,6,4,2,eay131,50.0
+"unresolved, no region evidence",Siemens,3.0,15,3,2,2,cptac_sar,50.0
+"unresolved, no region evidence",GE,3.0,11,2,2,2,cmb_mml,50.0
+"unresolved, no region evidence",Unknown,1.5,5,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",Unknown,3.0,5,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",GE,1.5,1,1,1,1,eay131,100.0

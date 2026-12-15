@@ -1,0 +1,145 @@
+domain,requirement,n_patient_ids,n_collections
+abdomen,any regular conventional,213,18
+abdomen,axial T1,192,18
+abdomen,axial T2,183,18
+abdomen,axial T1 and axial T2,167,18
+abdomen,axial and coronal,183,17
+abdomen,axial and sagittal,14,8
+abdomen,"axial, coronal and sagittal",12,7
+abdomen,axial T1 named post-contrast,127,17
+abdomen,axial T1 named pre and post,53,12
+abdomen,Dixon water,28,13
+abdomen,"Dixon water, in- and opposed-phase",21,12
+abdomen,bSSFP,71,13
+abdomen,slice spacing <= 4 mm,155,16
+abdomen,3 T,22,9
+abdomen,1.5 T,189,17
+abdomen,Philips,25,8
+abdomen,GE,108,15
+abdomen,Siemens,78,15
+chest,any regular conventional,4,4
+chest,axial T1,2,2
+chest,axial T2,1,1
+chest,axial T1 and axial T2,1,1
+chest,axial and coronal,0,0
+chest,axial and sagittal,0,0
+chest,"axial, coronal and sagittal",0,0
+chest,axial T1 named post-contrast,1,1
+chest,axial T1 named pre and post,0,0
+chest,Dixon water,0,0
+chest,"Dixon water, in- and opposed-phase",0,0
+chest,bSSFP,0,0
+chest,slice spacing <= 4 mm,1,1
+chest,3 T,2,2
+chest,1.5 T,1,1
+chest,Philips,1,1
+chest,GE,0,0
+chest,Siemens,3,3
+"pelvis, non-prostate",any regular conventional,188,20
+"pelvis, non-prostate",axial T1,176,18
+"pelvis, non-prostate",axial T2,167,19
+"pelvis, non-prostate",axial T1 and axial T2,160,17
+"pelvis, non-prostate",axial and coronal,108,17
+"pelvis, non-prostate",axial and sagittal,160,18
+"pelvis, non-prostate","axial, coronal and sagittal",105,17
+"pelvis, non-prostate",axial T1 named post-contrast,64,13
+"pelvis, non-prostate",axial T1 named pre and post,7,5
+"pelvis, non-prostate",Dixon water,29,3
+"pelvis, non-prostate","Dixon water, in- and opposed-phase",28,3
+"pelvis, non-prostate",bSSFP,8,3
+"pelvis, non-prostate",slice spacing <= 4 mm,112,12
+"pelvis, non-prostate",3 T,32,7
+"pelvis, non-prostate",1.5 T,147,18
+"pelvis, non-prostate",Philips,37,7
+"pelvis, non-prostate",GE,70,13
+"pelvis, non-prostate",Siemens,81,14
+"pelvis, prostate focus",any regular conventional,1414,11
+"pelvis, prostate focus",axial T1,432,6
+"pelvis, prostate focus",axial T2,1349,10
+"pelvis, prostate focus",axial T1 and axial T2,427,6
+"pelvis, prostate focus",axial and coronal,426,5
+"pelvis, prostate focus",axial and sagittal,346,5
+"pelvis, prostate focus","axial, coronal and sagittal",337,4
+"pelvis, prostate focus",axial T1 named post-contrast,361,5
+"pelvis, prostate focus",axial T1 named pre and post,3,3
+"pelvis, prostate focus",Dixon water,4,1
+"pelvis, prostate focus","Dixon water, in- and opposed-phase",0,0
+"pelvis, prostate focus",bSSFP,1,1
+"pelvis, prostate focus",slice spacing <= 4 mm,1388,11
+"pelvis, prostate focus",3 T,1283,9
+"pelvis, prostate focus",1.5 T,134,4
+"pelvis, prostate focus",Philips,126,3
+"pelvis, prostate focus",GE,45,4
+"pelvis, prostate focus",Siemens,1243,6
+"pelvis, prostate only reported",any regular conventional,9,1
+"pelvis, prostate only reported",axial T1,9,1
+"pelvis, prostate only reported",axial T2,9,1
+"pelvis, prostate only reported",axial T1 and axial T2,9,1
+"pelvis, prostate only reported",axial and coronal,9,1
+"pelvis, prostate only reported",axial and sagittal,9,1
+"pelvis, prostate only reported","axial, coronal and sagittal",9,1
+"pelvis, prostate only reported",axial T1 named post-contrast,7,1
+"pelvis, prostate only reported",axial T1 named pre and post,0,0
+"pelvis, prostate only reported",Dixon water,0,0
+"pelvis, prostate only reported","Dixon water, in- and opposed-phase",0,0
+"pelvis, prostate only reported",bSSFP,0,0
+"pelvis, prostate only reported",slice spacing <= 4 mm,8,1
+"pelvis, prostate only reported",3 T,0,0
+"pelvis, prostate only reported",1.5 T,9,1
+"pelvis, prostate only reported",Philips,0,0
+"pelvis, prostate only reported",GE,9,1
+"pelvis, prostate only reported",Siemens,0,0
+spine,any regular conventional,48,10
+spine,axial T1,31,10
+spine,axial T2,33,8
+spine,axial T1 and axial T2,28,8
+spine,axial and coronal,9,4
+spine,axial and sagittal,34,8
+spine,"axial, coronal and sagittal",9,4
+spine,axial T1 named post-contrast,18,7
+spine,axial T1 named pre and post,4,3
+spine,Dixon water,0,0
+spine,"Dixon water, in- and opposed-phase",0,0
+spine,bSSFP,0,0
+spine,slice spacing <= 4 mm,25,8
+spine,3 T,9,6
+spine,1.5 T,41,9
+spine,Philips,15,6
+spine,GE,19,7
+spine,Siemens,11,5
+"unresolved, abdomen/pelvis/chest candidate",any regular conventional,24,9
+"unresolved, abdomen/pelvis/chest candidate",axial T1,14,7
+"unresolved, abdomen/pelvis/chest candidate",axial T2,15,7
+"unresolved, abdomen/pelvis/chest candidate",axial T1 and axial T2,14,7
+"unresolved, abdomen/pelvis/chest candidate",axial and coronal,13,7
+"unresolved, abdomen/pelvis/chest candidate",axial and sagittal,9,6
+"unresolved, abdomen/pelvis/chest candidate","axial, coronal and sagittal",7,4
+"unresolved, abdomen/pelvis/chest candidate",axial T1 named post-contrast,9,5
+"unresolved, abdomen/pelvis/chest candidate",axial T1 named pre and post,2,2
+"unresolved, abdomen/pelvis/chest candidate",Dixon water,8,3
+"unresolved, abdomen/pelvis/chest candidate","Dixon water, in- and opposed-phase",8,3
+"unresolved, abdomen/pelvis/chest candidate",bSSFP,5,4
+"unresolved, abdomen/pelvis/chest candidate",slice spacing <= 4 mm,19,7
+"unresolved, abdomen/pelvis/chest candidate",3 T,1,1
+"unresolved, abdomen/pelvis/chest candidate",1.5 T,23,9
+"unresolved, abdomen/pelvis/chest candidate",Philips,2,1
+"unresolved, abdomen/pelvis/chest candidate",GE,10,4
+"unresolved, abdomen/pelvis/chest candidate",Siemens,12,7
+"unresolved, no region evidence",any regular conventional,10,5
+"unresolved, no region evidence",axial T1,8,4
+"unresolved, no region evidence",axial T2,8,5
+"unresolved, no region evidence",axial T1 and axial T2,7,4
+"unresolved, no region evidence",axial and coronal,6,5
+"unresolved, no region evidence",axial and sagittal,3,3
+"unresolved, no region evidence","axial, coronal and sagittal",2,2
+"unresolved, no region evidence",axial T1 named post-contrast,3,3
+"unresolved, no region evidence",axial T1 named pre and post,2,2
+"unresolved, no region evidence",Dixon water,1,1
+"unresolved, no region evidence","Dixon water, in- and opposed-phase",0,0
+"unresolved, no region evidence",bSSFP,0,0
+"unresolved, no region evidence",slice spacing <= 4 mm,6,4
+"unresolved, no region evidence",3 T,5,4
+"unresolved, no region evidence",1.5 T,6,3
+"unresolved, no region evidence",Philips,0,0
+"unresolved, no region evidence",GE,3,2
+"unresolved, no region evidence",Siemens,6,3

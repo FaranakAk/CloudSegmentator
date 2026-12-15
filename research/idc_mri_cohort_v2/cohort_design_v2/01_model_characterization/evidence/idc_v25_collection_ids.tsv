@@ -1,0 +1,181 @@
+# IDC release v25 (idc-index-data 25.1.1), from idc MCP list_collections, queried 2026-12-11; collection-level metadata only
+collection_id	collection_name	cancer_types	tumor_locations	species
+4d_lung	4D-Lung	Non-small Cell Lung Cancer	Lung	Human
+acrin_6698	ACRIN-6698	Breast Cancer	Breast	Human
+acrin_contralateral_breast_mr	ACRIN-Contralateral-Breast-MR	Breast Cancer	Breast	Human
+acrin_flt_breast	ACRIN-FLT-Breast	Breast Cancer	Breast	Human
+acrin_nsclc_fdg_pet	ACRIN-NSCLC-FDG-PET	Non-small Cell Lung Cancer	Lung	Human
+adrenal_acc_ki67_seg	Adrenal-ACC-Ki67-Seg	Adrenocortical Carcinoma	Adrenal	Human
+advanced_mri_breast_lesions	Advanced-MRI-Breast-Lesions	Breast Cancer	Breast	Human
+anti_pd_1_lung	Anti-PD-1_Lung	Lung Cancer	Lung	Human
+b_mode_and_ceus_liver	B-mode-and-CEUS-Liver	Liver Cancer	Liver	Human
+bonemarrowwsi_pediatricleukemia	BoneMarrowWSI-PediatricLeukemia	Leukemia	Bone Marrow	Human
+breast_cancer_screening_dbt	Breast-Cancer-Screening-DBT	Breast Cancer, Non-Cancer	Breast	Human
+breast_diagnosis	BREAST-DIAGNOSIS	Breast Cancer	Breast	Human
+breast_mri_nact_pilot	Breast-MRI-NACT-Pilot	Breast Cancer	Breast	Human
+c4kc_kits	C4KC-KiTS	Kidney Cancer	Kidney	Human
+catch	CATCH	Melanoma, Squamous Cell Carcinoma, Malignant Peripheral Nerve Sheath Tumor, Skin Fibrous Histiocytoma	skin of body	Canine
+cbis_ddsm	CBIS-DDSM	Breast Cancer, Non-Cancer	Breast	Human
+cc_radiomics_phantom	CC-Radiomics-Phantom	Not Applicable	Not Applicable	Physical Phantom
+cc_radiomics_phantom_2	CC-Radiomics-Phantom-2	Not Applicable	Not Applicable	Physical Phantom
+cc_radiomics_phantom_3	CC-Radiomics-Phantom-3	Not Applicable	Not Applicable	Physical Phantom
+cc_tumor_heterogeneity	CC-Tumor-Heterogeneity	Cervical Cancer	Cervix	Human
+ccdi_mci	CCDI-MCI	Various	Various	Human
+cddp_eagle_1	CDDP-EAGLE-1	Lung Adenocarcinoma	lung	Human
+cgci_blgsp	CGCI-BLGSP	Burkitt Lymphoma	Various	Human
+cgci_htmcp_cc	CGCI-HTMCP-CC	Cervical Squamous Cell Carcinoma	uterine cervix	Human
+cgci_htmcp_dlbcl	CGCI-HTMCP-DLBCL	Diffuse Large B-Cell Lymphoma, Not Otherwise Specified	Various	Human
+cgci_htmcp_lc	CGCI-HTMCP-LC	Non-Small Cell Carcinoma	lung	Human
+cmb_aml	CMB-AML	Acute Myeloid Leukemia	Blood	Human
+cmb_brca	CMB-BRCA	Breast Invasive Carcinoma	Breast	Human
+cmb_crc	CMB-CRC	Colorectal Cancer	Colon	Human
+cmb_gec	CMB-GEC	Gastroesophageal Cancer	Esophagus	Human
+cmb_lca	CMB-LCA	Lung Cancer	Lung	Human
+cmb_mel	CMB-MEL	Melanoma	Various	Human
+cmb_mml	CMB-MML	Multiple Myeloma	Blood, Bone	Human
+cmb_ov	CMB-OV	Ovarian Cancer	Ovary	Human
+cmb_pca	CMB-PCA	Prostate Cancer	Prostate	Human
+cmmd	CMMD	Breast Cancer	Breast	Human
+colorectal_liver_metastases	Colorectal-Liver-Metastases	Colorectal Cancer	Colon	Human
+covid_19_ar	COVID-19-AR	COVID-19 (non-cancer)	Lung	Human
+covid_19_ny_sbu	COVID-19-NY-SBU	COVID-19 (non-cancer)	Lung	Human
+cptac_aml	CPTAC-AML	Acute Myeloid Leukemia	Marrow, Blood	Human
+cptac_brca	CPTAC-BRCA	Breast Cancer	Breast	Human
+cptac_ccrcc	CPTAC-CCRCC	Clear Cell Carcinoma	Kidney	Human
+cptac_cm	CPTAC-CM	Cutaneous Melanoma	Skin	Human
+cptac_coad	CPTAC-COAD	Colon Cancer	Colon	Human
+cptac_gbm	CPTAC-GBM	Glioblastoma Multiforme	Brain	Human
+cptac_hnscc	CPTAC-HNSCC	Head and Neck Cancer	Head-Neck	Human
+cptac_lscc	CPTAC-LSCC	Squamous Cell Carcinoma	Lung	Human
+cptac_luad	CPTAC-LUAD	Lung Adenocarcinoma	Lung	Human
+cptac_ov	CPTAC-OV	Ovarian Cancer	Ovary	Human
+cptac_pda	CPTAC-PDA	Ductal Adenocarcinoma	Pancreas	Human
+cptac_sar	CPTAC-SAR	Sarcomas	Abdomen, Arm, Bladder, Chest, Head-Neck, Kidney, Leg, Retroperitoneum, Stomach, Uterus	Human
+cptac_stad	CPTAC-STAD	Stomach Adenocarcinoma	Stomach	Human
+cptac_ucec	CPTAC-UCEC	Corpus Endometrial Carcinoma	Uterus	Human
+ct4harmonization_multicentric	CT4Harmonization-Multicentric	Not Applicable	Liver	Physical Phantom
+ct_colonography	CT COLONOGRAPHY	Colon Cancer	Colon	Human
+ct_lymph_nodes	CT Lymph Nodes	Lymphadenopathy (non-cancer)	Abdomen, Mediastinum	Human
+ct_phantom4radiomics	CT-Phantom4Radiomics	Not Applicable	Not Applicable	Physical Phantom
+ct_vs_pet_ventilation_imaging	CT-vs-PET-Ventilation-Imaging	Lung Cancer	Lung	Human
+ctpred_sunitinib_pannet	CTpred-Sunitinib-panNET	Pancreas Cancer	Pancreas	Human
+dro_toolkit	DRO-Toolkit	Not Applicable	Not Applicable	Computational Phantom
+duke_breast_cancer_mri	Duke-Breast-Cancer-MRI	Breast Cancer	Breast	Human
+ea1141	EA1141	Breast Cancer	Breast	Human
+eay131	EAY131	Adenocarcinoma, Adrenocortical Carcinoma, Anal Cancer, Anal Squamous Cell Carcinoma, Astrocytoma, Bladder Cancer, Brain Cancer, Breast Cancer, Cervical Cancer, Cervical Squamous Cell Carcinoma, Cholangiocarcinoma, Colorectal Cancer, Esophageal Carcinoma, Ewing sarcoma - Peripheral PNET, Gastrointestinal Stromal Tumor, Glioblastoma Multiforme, Glioma, Head and Neck Cancer, Head and Neck Squamous Cell Carcinoma, Hodgkin Lymphoma, Kidney Cancer, Leukemia, Liver Cancer, Lung Adenocarcinoma, Lung Cancer, Lung Squamous Cell Carcinoma, Lymphoma, Melanoma, Mesothelioma, Multiple Myeloma, Nasopharyngeal Cancer, Neuroendocrine cancer (NOS), Non-small Cell Lung Cancer, Osteosarcoma, Ovarian Cancer, Pancreatic Cancer, Prostate Cancer, Sarcomas, Skin Cancer, Small Cell Lung Cancer, Squamous Cell Carcinoma, Thyroid Cancer, Thymoma, Urothelial - bladder cancer (NOS), Uveal Melanoma, Wilms Tumor	Various	Human
+fdg_pet_ct_lesions	FDG-PET-CT-Lesions	Lymphoma, Melanoma, Non-small Cell Lung Cancer	lung, lymph node, skin of body	Human
+gbm_dsc_mri_dro	GBM-DSC-MRI-DRO	Glioblastoma	Brain	Computational Phantom
+gtex	GTEx	Non-diseased	Various	Human
+hcc_tace_seg	HCC-TACE-Seg	Hepatocellular carcinoma	Liver	Human
+hcmi_cmdc	HCMI-CMDC	Adenocarcinoma, Breast Ductal Carcinoma, Glioblastoma, Melanoma, Breast Lobular Carcinoma, Mucinous Adenocarcinoma, Squamous Cell Carcinoma	colon, pancreas, esophagus, breast, rectum, brain, skin of body, lung, stomach, ovary, bladder organ, body of uterus, kidney, liver	Human
+htan_hms	HTAN-HMS	Adenocarcinoma	Colon	Human
+htan_ohsu	HTAN-OHSU	Breast Cancer	Breast	Human
+htan_tnp_sardana	HTAN-TNP-SARDANA	Colon Mucinous Adenocarcinoma	colon	Human
+htan_vanderbilt	HTAN-VANDERBILT	Colon Precancer	Colon	Human
+htan_wustl	HTAN-WUSTL	Ductal adenocarcinoma	Pancreas	Human
+icdc_glioma	ICDC-Glioma	Glioma	Head	Canine
+ispy1	ISPY1	Breast Cancer	Breast	Human
+ispy2	ISPY2	Breast Cancer	Breast	Human
+lctsc	LCTSC	Lung Cancer	Lung	Human
+ldct_and_projection_data	LDCT-and-Projection-data	Lung Cancer	Lung, abdomen	Human, Physical Phantom
+lidc_idri	LIDC-IDRI	Lung Cancer, Non-Cancer, Metastatic disease	Chest	Human
+lung_fused_ct_pathology	Lung-Fused-CT-Pathology	Lung Cancer	Lung	Human
+lung_pet_ct_dx	Lung-PET-CT-Dx	Lung Cancer	Lung	Human
+lung_phantom	Lung Phantom	Not Applicable	Lung	Physical Phantom
+lungct_diagnosis	LungCT-Diagnosis	Lung Cancer	Lung	Human
+mediastinal_lymph_node_seg	Mediastinal-Lymph-Node-SEG	Breast Cancer, Non-small Cell Lung Cancer, Hodgkin Lymphoma, Small Cell Lung Cancer, Thyroid Cancer, Adenocarcinoma, Melanoma, Head and Neck Cancer, Prostate Cancer, Mesothelioma, Ovarian Cancer, Colon Cancer	Lymph Node	Human
+midrc_ricord_1a	MIDRC-RICORD-1A	COVID-19 (non-cancer)	Lung	Human
+midrc_ricord_1b	MIDRC-RICORD-1B	COVID-19 (non-cancer)	Lung	Human
+midrc_ricord_1c	MIDRC-RICORD-1C	COVID-19 (non-cancer)	Lung	Human
+mouse_astrocytoma	Mouse-Astrocytoma	Glioblastoma Multiforme	Head	Mouse
+mouse_mammary	Mouse-Mammary	Breast Cancer	Abdomen	Mouse
+mri_dir	MRI-DIR	Head and Neck Squamous Cell Carcinoma	Head-Neck	Computational Phantom, Physical Phantom
+naf_prostate	NaF PROSTATE	Prostate Cancer	Prostate	Human
+nlm_visible_human_project	NLM-Visible-Human-Project	Normal (non-cancer)	Whole Body	Human
+nlst	NLST	Lung Cancer, Non-Cancer	Chest	Human
+nsclc_radiogenomics	NSCLC Radiogenomics	Non-small Cell Lung Cancer	Chest	Human
+nsclc_radiomics	NSCLC-Radiomics	Lung Cancer	Lung	Human
+nsclc_radiomics_genomics	NSCLC-Radiomics-Genomics	Lung Cancer	Lung	Human
+nsclc_radiomics_interobserver1	NSCLC-Radiomics-Interobserver1	Non-small Cell Lung Cancer	Lung	Human
+pancreas_ct	Pancreas-CT	Healthy Controls (non-cancer)	Pancreas	Human
+pancreatic_ct_cbct_seg	Pancreatic-CT-CBCT-SEG	Pancreatic Cancer	Pancreas	Human
+pdmr_292921_168_r	PDMR-292921-168-R	Pancreatic Adenocarcinoma	Abdomen	Mouse
+pdmr_425362_245_t	PDMR-425362-245-T	Melanoma	Abdomen	Mouse
+pdmr_521955_158_r4	PDMR-521955-158-R4	Pancreatic Adenocarcinoma	Abdomen	Mouse
+pdmr_833975_119_r	PDMR-833975-119-R	Pancreatic Ductal Adenocarcinoma	Abdomen	Mouse
+pdmr_997537_175_t	PDMR-997537-175-T	Colon adenocarcinoma	Colon	Mouse
+pdmr_bl0293_f563	PDMR-BL0293-F563	Bladder Cancer	Bladder	Mouse
+pdmr_texture_analysis	PDMR-Texture-Analysis	Ewing sarcoma - Peripheral PNET, Melanoma, Neuroendocrine cancer (NOS), Osteosarcoma, Anal Squamous Cell Carcinoma, Urothelial - bladder cancer (NOS), Pancreatic Adenocarcinoma, Rectal Adenocarcinoma, Colon adenocarcinoma, Lung Squamous Cell Carcinoma	Arm, Bladder, Buttock, Colon, Liver, Myometrium, Pancreas, Rectum, Shoulder, Scapula	Mouse
+pdxnet	PDXNet	Acinar Cell Carcinoma, Adrenal Cortical Carcinoma, Carcinosarcoma, Chondrosarcoma, Colon Adenocarcinoma, Ewing Sarcoma, Gastrointestinal Stromal Tumor, Head and Neck Squamous Cell Carcinoma, Invasive Breast Carcinoma, Invasive Breast Carcinoma of No Special Type, Leiomyosarcoma, Lung Adenocarcinoma, Lung Squamous Cell Carcinoma, Malignant Peripheral Nerve Sheath Tumor, Melanoma, Merkel Cell Carcinoma, Mesothelial Neoplasm, Mucoepidermoid Carcinoma, Myxofibrosarcoma, Neuroendocrine Carcinoma, Non-Small Cell Carcinoma, Osteosarcoma, Pancreatic Adenocarcinoma, Renal Cell Carcinoma, Not Otherwise Specified, Rhabdomyosarcoma, Spindle Cell Sarcoma, Synovial Sarcoma, Transitional Cell Carcinoma, Urothelial Carcinoma	adrenal gland, bladder organ, bone element, breast, colon, gallbladder, genitourinary system, larynx, lip, oral cavity, lung, ovary, pancreas, peripheral nervous system, prostate gland, rectum, skin of body, small intestine, thyroid gland, uterine cervix, uterus, stomach, vagina	Human, Mouse
+pediatric_ct_seg	Pediatric-CT-SEG	Non-Cancer	Various	Human
+pelvic_reference_data	Pelvic-Reference-Data	Prostate Cancer, Anal Cancer	Pelvis, Prostate, Anus	Human
+phantom_fda	Phantom FDA	Not Applicable	Lung	Physical Phantom
+prostate_3t	Prostate-3T	Prostate Cancer	Prostate	Human
+prostate_anatomical_edge_cases	Prostate-Anatomical-Edge-Cases	Prostate Cancer	Prostate	Human
+prostate_diagnosis	PROSTATE-DIAGNOSIS	Prostate Cancer	Prostate	Human
+prostate_fused_mri_pathology	Prostate Fused-MRI-Pathology	Prostate Cancer	Prostate	Human
+prostate_mri	PROSTATE-MRI	Prostate Cancer	Prostate	Human
+prostate_mri_us_biopsy	Prostate-MRI-US-Biopsy	Prostate Cancer	Prostate	Human
+prostatex	PROSTATEx	Prostate Cancer, Non-Cancer	Prostate	Human
+pseudo_phi_dicom_data	Pseudo-PHI-DICOM-Data	Various	Various	Human
+psma_pet_ct_lesions	PSMA-PET-CT-Lesions	Prostate Cancer	prostate gland	Human
+qiba_ct_1c	QIBA CT-1C	Not Applicable	Not Applicable	Physical Phantom
+qiba_ct_liver_phantom	QIBA-CT-Liver-Phantom	Not Applicable	Liver	Physical Phantom
+qin_breast	QIN-BREAST	Breast Cancer	Breast	Human
+qin_breast_02	QIN-BREAST-02	Breast Cancer	Breast	Human
+qin_breast_dce_mri	QIN Breast DCE-MRI	Breast Cancer	Breast	Human
+qin_lung_ct	QIN LUNG CT	Non-small Cell Lung Cancer	Lung	Human
+qin_pet_phantom	QIN PET Phantom	Not Applicable	Not Applicable	Physical Phantom
+qin_prostate_repeatability	QIN-PROSTATE-Repeatability	Prostate Cancer	Prostate	Human
+qin_sarcoma	QIN-SARCOMA	Sarcomas	breast, calf, chest, elbow, knee, leg, shoulder, thigh	Human
+remind	ReMIND	Brain Cancer	Brain	Human
+rider_breast_mri	RIDER Breast MRI	Breast Cancer	Breast	Human
+rider_lung_ct	RIDER Lung CT	Lung Cancer	Chest	Human
+rider_lung_pet_ct	RIDER Lung PET-CT	Lung Cancer	Lung	Human
+rider_phantom_mri	RIDER PHANTOM MRI	Not Applicable	Not Applicable	Physical Phantom
+rider_phantom_pet_ct	RIDER PHANTOM PET-CT	Not Applicable	Not Applicable	Physical Phantom
+rider_pilot	RIDER Pilot	Lung Cancer	Lung	Human
+rms_mutation_prediction	RMS-Mutation-Prediction	Rhabdomyosarcoma	Various	Human
+soft_tissue_sarcoma	Soft-tissue-Sarcoma	Soft-tissue Sarcoma	Extremities	Human
+spie_aapm_lung_ct_challenge	SPIE-AAPM Lung CT Challenge	Lung Cancer	Lung	Human
+spinal_multiple_myeloma_seg	Spinal-Multiple-Myeloma-SEG	Multiple Myeloma	Marrow, TSpine, LSpine, Bone	Human
+spine_mets_ct_seg	Spine-Mets-CT-SEG	Metastatic disease, Bladder Cancer, Breast Cancer, Colon Cancer, Kidney Cancer, Lung Cancer, Prostate Cancer, Soft-tissue Sarcoma, Skin Cancer	Bone	Human
+stageii_colorectal_ct	StageII-Colorectal-CT	Colorectal Cancer	Abdomen, Pelvis	Human
+tcga_acc	TCGA-ACC	Adrenocortical Carcinoma	Adrenal Glands	Human
+tcga_blca	TCGA-BLCA	Bladder Endothelial Carcinoma	Bladder	Human
+tcga_brca	TCGA-BRCA	Breast Cancer	Breast	Human
+tcga_cesc	TCGA-CESC	Cervical Squamous Cell Carcinoma, Endocervical Adenocarcinoma	Cervix	Human
+tcga_chol	TCGA-CHOL	Cholangiocarcinoma	Bile Duct	Human
+tcga_coad	TCGA-COAD	Colon adenocarcinoma	Colon	Human
+tcga_dlbc	TCGA-DLBC	Lymphoid Neoplasm Diffuse Large B-cell Lymphoma	Various	Human
+tcga_esca	TCGA-ESCA	Esophageal Carcinoma	Esophagus	Human
+tcga_gbm	TCGA-GBM	Glioblastoma Multiforme	Brain	Human
+tcga_hnsc	TCGA-HNSC	Head and Neck Squamous Cell Carcinoma	Head-Neck	Human
+tcga_kich	TCGA-KICH	Kidney Chromophobe	Kidney	Human
+tcga_kirc	TCGA-KIRC	Kidney Renal Clear Cell Carcinoma	Kidney	Human
+tcga_kirp	TCGA-KIRP	Kidney Renal Papillary Cell Carcinoma	Kidney	Human
+tcga_lgg	TCGA-LGG	Low Grade GLioma	Brain	Human
+tcga_lihc	TCGA-LIHC	Liver Hepatocellular Carcinoma	Liver	Human
+tcga_luad	TCGA-LUAD	Lung Adenocarcinoma	Chest	Human
+tcga_lusc	TCGA-LUSC	Lung Squamous Cell Carcinoma	Lung	Human
+tcga_meso	TCGA-MESO	Mesothelioma	Mesothelium	Human
+tcga_ov	TCGA-OV	Ovarian Serous Cystadenocarcinoma	Ovary	Human
+tcga_paad	TCGA-PAAD	Pancreatic ductal adenocarcinoma	Pancreas	Human
+tcga_pcpg	TCGA-PCPG	Paraganglioma, Pheochromocytoma	Adrenal Glands	Human
+tcga_prad	TCGA-PRAD	Prostate Cancer	Prostate	Human
+tcga_read	TCGA-READ	Rectal Adenocarcinoma	Rectum	Human
+tcga_sarc	TCGA-SARC	Sarcomas	Chest-Abdomen-Pelvis, Leg, TSpine	Human
+tcga_skcm	TCGA-SKCM	Cutaneous Melanoma	Skin	Human
+tcga_stad	TCGA-STAD	Stomach Adenocarcinoma	Stomach	Human
+tcga_tgct	TCGA-TGCT	Testicular Germ Cell	Testicles	Human
+tcga_thca	TCGA-THCA	Thyroid Cancer	Thyroid	Human
+tcga_thym	TCGA-THYM	Thymoma	Thymus	Human
+tcga_ucec	TCGA-UCEC	Uterine Corpus Endometrial Carcinoma	Uterus	Human
+tcga_ucs	TCGA-UCS	Uterine Carcinosarcoma	Uterus	Human
+tcga_uvm	TCGA-UVM	Uveal Melanoma	Intraocular	Human
+upenn_gbm	UPENN-GBM	Glioblastoma	Brain	Human
+uw_cirp_mouse_pet_ct_nsclc	UW-CIRP-Mouse-PET-CT-NSCLC	Lung Squamous Cell Carcinoma	lung	Mouse
+varepop_apollo	VAREPOP-APOLLO	Esophageal Carcinoma, Head and Neck Squamous Cell Carcinoma, Lung Adenocarcinoma, Lung Squamous Cell Carcinoma, Lung Other, Pancreatic Adenocarcinoma, Thymoma, Colon adenocarcinoma	Esophagus, Head-Neck, Lung, Pancreas, Rectum, Thymus	Human
+vestibular_schwannoma_mc_rc	Vestibular-Schwannoma-MC-RC	Vestibular Schwannoma (non-cancer)	Brain	Human
+vestibular_schwannoma_seg	Vestibular-Schwannoma-SEG	Vestibular Schwannoma (non-cancer)	Brain	Human
+victre	VICTRE	Breast Cancer	Breast	Computational Phantom

@@ -1,0 +1,334 @@
+# How each metadata field is read, independently of the other fields (PROVISIONAL, Step 2B.1b).
+# A term only records what the text says. It does not establish that the term is correct.
+
+version = "0.3-provisional"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Text terms for StudyDescription and SeriesDescription.
+# Text is lower-cased, accents removed, every non-alphanumeric character replaced by one space.
+# regions: regions named by the term. junction = true: one structure spans all listed regions.
+# options: an ambiguous term; only used if another field or the same field supports one option.
+# scope: reported exam scope (whole body). object: names a test object, not anatomy.
+# ---------------------------------------------------------------------------------------------
+[[term]]
+id = "brain"
+regions = ["head"]
+target = "brain"
+regex = '''brain|cerebr|crani|\bgbm\b|\bk ?9 srs\b|temporal lobe'''
+
+[[term]]
+id = "head"
+regions = ["head"]
+regex = '''\b(aa|routine)?head(?! (coil|mrcp)|room|er\b|ing\b)|\bskull\b(?! ?mid)|\bhd wow\b'''
+note = "HEAD COIL is hardware. HEAD MRCP is an MRCP planned towards the (pancreatic) head."
+
+[[term]]
+id = "inner_ear_iac"
+regions = ["head"]
+target = "inner_ear_iac"
+regex = '''\bi ?a ?c\b|\biams?\b|\biam s\b|\bear\b|trigeminal'''
+
+[[term]]
+id = "orbit_optic"
+regions = ["head"]
+target = "orbit_optic"
+regex = '''optic ?canal|orbit(?!al plane)'''
+
+[[term]]
+id = "neck"
+regions = ["neck"]
+regex = '''\bneck\b(?! spine)|headneck'''
+
+[[term]]
+id = "thyroid"
+regions = ["neck"]
+target = "thyroid"
+regex = '''thyroid'''
+
+[[term]]
+id = "brachial_plexus"
+regions = ["neck", "chest"]
+junction = true
+target = "brachial_plexus"
+regex = '''brachial ?plexus'''
+
+[[term]]
+id = "cervical_spine"
+regions = ["spine"]
+target = "cervical_spine"
+regex = '''\bc ?sp(i?n?e?)\b|cervical ?spine|spine ?cervical|neck spine|foramen magnum'''
+
+[[term]]
+id = "thoracic_spine"
+regions = ["spine"]
+target = "thoracic_spine"
+regex = '''\bt ?sp(i?n?e?)\b|\btspine|thoracic ?spine|spine ?thoracic'''
+
+[[term]]
+id = "lumbar_spine"
+regions = ["spine"]
+target = "lumbar_spine"
+regex = '''\bl ?sp(i?n?e?)\b|\blspine|\blumbar|lumbosacr'''
+
+[[term]]
+id = "sacrum"
+regions = ["spine"]
+target = "sacrum"
+regex = '''\bsacr|lumbosacr'''
+
+[[term]]
+id = "spine"
+regions = ["spine"]
+regex = '''spine(?!cho)|spinal|\bmyelo|\bc[1-7] t\d{1,2}\b|\bt\d{1,2} l[1-5]\b|\bl[1-5] s1\b'''
+note = "Includes level ranges such as C1 T6. T1 T2 (sequence names) and SPINECHO (spin echo) are not matched."
+
+[[term]]
+id = "cervical_ambiguous"
+options = [["spine", "cervical_spine"], ["pelvis", "uterus_cervix_ovary"]]
+regex = '''\bcervical\b(?! (cancer|spine))(?<!spine cervical)'''
+note = "Cervical may mean neck vertebrae or uterine cervix."
+
+[[term]]
+id = "thoracic_ambiguous"
+options = [["spine", "thoracic_spine"], ["chest", ""]]
+regex = '''\bthoracic\b(?! spine)(?<!spine thoracic)'''
+note = "Thoracic may mean thorax or thoracic spine."
+
+[[term]]
+id = "breast"
+regions = ["breast"]
+regex = '''breas|brea\b|breat\b|breamr|bresast|greast|\bbre\b|\bbrst|\b(uni|bil)br\b|\bbr\b|mamm|\bmrm\b|\bmrmam\b|\bbrca\b'''
+
+[[term]]
+id = "axilla"
+regions = []
+target = "axilla"
+regex = '''axill'''
+note = "Adds a target but no region: the axilla is shared by breast, chest and upper limb exams."
+
+[[term]]
+id = "chest"
+regions = ["chest"]
+regex = '''\bchest|thorax|chabd'''
+
+[[term]]
+id = "lung"
+regions = ["chest"]
+target = "lung"
+regex = '''\blungs?\b'''
+
+[[term]]
+id = "heart"
+regions = ["chest"]
+target = "heart"
+regex = '''cardiac|\bheart\b'''
+
+[[term]]
+id = "mediastinum"
+regions = ["chest"]
+target = "mediastinum"
+regex = '''mediast|thymus'''
+
+[[term]]
+id = "oesophagus"
+regions = ["chest"]
+target = "oesophagus"
+regex = '''o?esophag'''
+
+[[term]]
+id = "abdomen"
+regions = ["abdomen"]
+regex = '''\babd(?!uct|om)|abdom(?!e inferior)|abpel|brzusz|brzuch|retroperit|periton|chabd|\bmr ab\b'''
+note = "Portuguese 'abdome inferior' (lower abdomen) is read as pelvis."
+
+[[term]]
+id = "liver"
+regions = ["abdomen"]
+target = "liver"
+regex = '''\bliver|hepat|portal vein|eovist'''
+
+[[term]]
+id = "biliary"
+regions = ["abdomen"]
+target = "biliary"
+regex = '''mrcp|\bcholan|billiary|biliary|billary|\bcbd\b'''
+
+[[term]]
+id = "kidney"
+regions = ["abdomen"]
+target = "kidney"
+regex = '''kidney|(?<!ad)\brenals?\b|\bkid\b|\bkidn\b|urogra'''
+not_regex = '''\bno kidney'''
+
+[[term]]
+id = "adrenal"
+regions = ["abdomen"]
+target = "adrenal"
+regex = '''adrenal'''
+
+[[term]]
+id = "pancreas"
+regions = ["abdomen"]
+target = "pancreas"
+regex = '''pancr|\bpanc\b'''
+
+[[term]]
+id = "bowel_stomach"
+regions = ["abdomen"]
+target = "bowel_stomach"
+regex = '''stomach|\bcolon\b|gastric|bowel|enterogr'''
+
+[[term]]
+id = "pelvis"
+regions = ["pelvis"]
+regex = '''pelv|\bpel\b|abpel|miednic|malyi taz|buttock|abdome inferior'''
+
+[[term]]
+id = "prostate"
+regions = ["pelvis"]
+target = "prostate"
+regex = '''prosta|\bpcampmri\b'''
+
+[[term]]
+id = "bladder"
+regions = ["pelvis"]
+target = "bladder"
+regex = '''(?<!gall)(?<!gall )bladder'''
+
+[[term]]
+id = "rectum_anus"
+regions = ["pelvis"]
+target = "rectum_anus"
+regex = '''rectum|rectal\b(?! coil)|\banal\b'''
+
+[[term]]
+id = "uterus_cervix_ovary"
+regions = ["pelvis"]
+target = "uterus_cervix_ovary"
+regex = '''uterus(?! removed)|uterine|uteri\b|\bcervix|endometr|\bovar(y|ian|ies)|myometr|cervical cancer'''
+
+[[term]]
+id = "shoulder"
+regions = ["upper_limb"]
+target = "shoulder"
+regex = '''shoulder|epaule|scapula'''
+
+[[term]]
+id = "arm_hand"
+regions = ["upper_limb"]
+target = "arm_hand"
+regex = '''\barms?\b|\bbras\b|humer|elbow|forearm|\bwrist|\bhand\b'''
+
+[[term]]
+id = "upper_limb"
+regions = ["upper_limb"]
+regex = '''upper ?(extrem|limb)'''
+
+[[term]]
+id = "hip"
+regions = ["lower_limb", "pelvis"]
+junction = true
+target = "hip"
+regex = '''\bhips?\b|hanche'''
+
+[[term]]
+id = "thigh"
+regions = ["lower_limb"]
+target = "thigh"
+regex = '''(?<!mid )(?<!mid)thigh|cuisse|femur|femor'''
+
+[[term]]
+id = "knee"
+regions = ["lower_limb"]
+target = "knee"
+regex = '''\bknees?\b|genou'''
+
+[[term]]
+id = "lower_leg"
+regions = ["lower_limb"]
+target = "lower_leg"
+regex = '''\blegs?\b|\bcalf\b|jambe|\btibi?a?\b'''
+
+[[term]]
+id = "ankle_foot"
+regions = ["lower_limb"]
+target = "ankle_foot"
+regex = '''ankle|\bfoot\b|\bfeet\b'''
+
+[[term]]
+id = "lower_limb"
+regions = ["lower_limb"]
+regex = '''lower ?(extrem|limb)|lwr extr'''
+
+[[term]]
+id = "limb_unspecified"
+regions = ["limb_unspecified"]
+regex = '''(?<!upper )(?<!lower )(?<!lwr )extrem|\bextru 00c9mit|\bos longs\b'''
+
+[[term]]
+id = "whole_body"
+regions = []
+scope = "whole_body"
+regex = '''whole ?body|total ?body|skull ?mid ?thigh|\bcadaver\b'''
+
+[[term]]
+id = "phantom"
+regions = []
+object = true
+regex = '''phantom|\bdro\b'''
+
+# ---------------------------------------------------------------------------------------------
+# 2. BodyPartExamined: exact value -> term ids. No pattern matching.
+# A value that is not listed stops the run, so that new values are reviewed and never guessed.
+# ---------------------------------------------------------------------------------------------
+[body_part_examined]
+ABDOMEN = ["abdomen"]
+ABDOMENPELVIS = ["abdomen", "pelvis"]
+ANKLE = ["ankle_foot"]
+BLADDER = ["bladder"]
+BRAIN = ["brain"]
+BREAST = ["breast"]
+CALF = ["lower_leg"]
+CERVIX = ["uterus_cervix_ovary"]
+CHEST = ["chest"]
+CSPINE = ["cervical_spine"]
+EAR = ["inner_ear_iac"]
+ELBOW = ["arm_hand"]
+EXTREMITY = ["limb_unspecified"]
+FEMUR = ["thigh"]
+HEAD = ["head"]
+HEADNECK = ["head", "neck"]
+HIP = ["hip"]
+IAC = ["inner_ear_iac"]
+KIDNEY = ["kidney"]
+KNEE = ["knee"]
+LIVER = ["liver"]
+LOWERLIMB = ["lower_limb"]
+LSPINE = ["lumbar_spine"]
+LSSPINE = ["lumbar_spine", "sacrum"]
+OPTICCANAL = ["orbit_optic"]
+OTHER = []
+OVARY = ["uterus_cervix_ovary"]
+PANCREAS = ["pancreas"]
+PELVIS = ["pelvis"]
+PHANTOM = ["phantom"]
+PROSTATE = ["prostate"]
+RECTUM = ["rectum_anus"]
+SHOULDER = ["shoulder"]
+SKULL = ["head"]
+SPINE = ["spine"]
+THIGH = ["thigh"]
+TLSPINE = ["thoracic_spine", "lumbar_spine"]
+TSPINE = ["thoracic_spine"]
+UNKNOWN = []
+UTERUS = ["uterus_cervix_ovary"]
+WHOLEBODY = ["whole_body"]
+
+# ---------------------------------------------------------------------------------------------
+# 3. Series kind, read from SeriesDescription. Information only; never changes the region.
+# ---------------------------------------------------------------------------------------------
+[series_kind]
+cropped = '''cropped'''
+localizer = '''locali[sz]|\bloc\b|scout|survey|\b3 ?pl|plane loc'''
+derived = '''\badc\b|apparent diff|subtract|\bsub\b|\bmip\b|\bmpr\b|reformat|\bser\b|\bpe\d|calc bval|mask|recon\b|processed'''
+calibration = '''calib|\basset cal|field ?map'''

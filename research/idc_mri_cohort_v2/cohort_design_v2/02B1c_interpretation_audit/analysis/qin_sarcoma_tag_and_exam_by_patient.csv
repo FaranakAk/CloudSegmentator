@@ -1,0 +1,16 @@
+PatientID,n_studies,tags,exam_names
+QIN-SARCOMA-01-0001,3,THIGH,sarcoma hip
+QIN-SARCOMA-01-0002,3,THIGH,bone tumor; sarcoma hip
+QIN-SARCOMA-01-0003,2,CHEST,sarcoma hip
+QIN-SARCOMA-01-0004,3,SHOULDER,sarcoma hip; sarcoma knee
+QIN-SARCOMA-01-0005,3,THIGH,sarcoma hip; sarcoma in  absence
+QIN-SARCOMA-01-0006,1,THIGH,sarcoma hip
+QIN-SARCOMA-01-0007,3,CALF,sarcoma hip
+QIN-SARCOMA-01-0008,3,THIGH,sarcoma hip
+QIN-SARCOMA-01-0009,2,THIGH,sarcoma hip
+QIN-SARCOMA-01-0010,2,KNEE,bone tumor; sarcoma hip
+QIN-SARCOMA-01-0011,3,LOWERLIMB,bone tumor; sarcoma hip
+QIN-SARCOMA-01-0012,3,THIGH,bone tumor; sarcoma hip
+QIN-SARCOMA-01-0013,2,ELBOW,sarcoma hip
+QIN-SARCOMA-01-0018,3,BREAST,bone tumor; sarcoma hip
+QIN-SARCOMA-01-0022,2,BREAST,bone tumor; sarcoma hip

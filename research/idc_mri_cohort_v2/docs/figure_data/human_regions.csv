@@ -1,0 +1,11 @@
+region,n_human_series
+head,5549
+neck,17
+spine,760
+breast,85632
+chest,108
+abdomen,3893
+pelvis,25553
+upper_limb,303
+lower_limb,1777
+limb_unspecified,112

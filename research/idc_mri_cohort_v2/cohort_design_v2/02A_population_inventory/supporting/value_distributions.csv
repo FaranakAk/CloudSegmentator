@@ -1,0 +1,620 @@
+attribute,value,n_series,n_collections,pct_series,rank
+BodyPartExamined,BREAST,47988,14,37.55,1
+BodyPartExamined,<NULL>,42417,31,33.191,2
+BodyPartExamined,PROSTATE,20717,9,16.211,3
+BodyPartExamined,ABDOMEN,3337,19,2.611,4
+BodyPartExamined,PELVIS,3231,11,2.528,5
+BodyPartExamined,KIDNEY,1166,5,0.912,6
+BodyPartExamined,HEAD,1162,8,0.909,7
+BodyPartExamined,THIGH,1092,1,0.854,8
+BodyPartExamined,LIVER,1022,6,0.8,9
+BodyPartExamined,HEADNECK,825,3,0.646,10
+BodyPartExamined,TSPINE,737,8,0.577,11
+BodyPartExamined,EXTREMITY,531,5,0.415,12
+BodyPartExamined,CERVIX,488,1,0.382,13
+BodyPartExamined,PHANTOM,409,2,0.32,14
+BodyPartExamined,CHEST,328,4,0.257,15
+BodyPartExamined,SKULL,286,1,0.224,16
+BodyPartExamined,BLADDER,268,1,0.21,17
+BodyPartExamined,BRAIN,266,11,0.208,18
+BodyPartExamined,LOWERLIMB,211,3,0.165,19
+BodyPartExamined,CSPINE,183,4,0.143,20
+BodyPartExamined,CALF,176,1,0.138,21
+BodyPartExamined,LSPINE,173,7,0.135,22
+BodyPartExamined,SHOULDER,170,3,0.133,23
+BodyPartExamined,KNEE,87,1,0.068,24
+BodyPartExamined,ELBOW,72,1,0.056,25
+BodyPartExamined,PANCREAS,66,1,0.052,26
+BodyPartExamined,UTERUS,65,1,0.051,27
+BodyPartExamined,ABDOMENPELVIS,60,2,0.047,28
+BodyPartExamined,SPINE,59,5,0.046,29
+BodyPartExamined,WHOLEBODY,40,2,0.031,30
+BodyPartExamined,TLSPINE,31,1,0.024,31
+BodyPartExamined,RECTUM,27,1,0.021,32
+BodyPartExamined,OVARY,23,1,0.018,33
+BodyPartExamined,FEMUR,17,1,0.013,34
+BodyPartExamined,HIP,17,2,0.013,35
+BodyPartExamined,IAC,15,1,0.012,36
+BodyPartExamined,UNKNOWN,11,1,0.009,37
+BodyPartExamined,OTHER,10,1,0.008,38
+BodyPartExamined,ANKLE,6,1,0.005,39
+BodyPartExamined,LSSPINE,6,1,0.005,40
+BodyPartExamined,EAR,2,1,0.002,41
+BodyPartExamined,OPTICCANAL,1,1,0.001,42
+Manufacturer,GE MEDICAL SYSTEMS,58509,43,45.782,1
+Manufacturer,SIEMENS,54740,43,42.833,2
+Manufacturer,Philips Medical Systems,10550,36,8.255,3
+Manufacturer,Unknown manufacturer,670,1,0.524,4
+Manufacturer,<NULL>,635,6,0.497,5
+Manufacturer,Confirma Inc.,514,3,0.402,6
+Manufacturer,BNI Translational BioImaging,360,1,0.282,7
+Manufacturer,Philips,294,5,0.23,8
+Manufacturer,Philips Healthcare,233,9,0.182,9
+Manufacturer,Siemens HealthCare GmbH,211,2,0.165,10
+Manufacturer,TOSHIBA,207,4,0.162,11
+Manufacturer,Siemens,181,4,0.142,12
+Manufacturer,Siemens Healthineers,165,6,0.129,13
+Manufacturer,Canon Medical Systems,120,1,0.094,14
+Manufacturer,"Philips Medical Systems, Inc.",78,1,0.061,15
+Manufacturer,GE MEDICAL SYSTEMS / MIM Software,72,2,0.056,16
+Manufacturer,Merge Healthcare,65,2,0.051,17
+Manufacturer,"Hitachi, Ltd.",34,2,0.027,18
+Manufacturer,SIEMENS HEALTHINEERS,29,1,0.023,19
+Manufacturer,GE Medical Systems,24,1,0.019,20
+Manufacturer,"PICKER International, Inc.",19,1,0.015,21
+Manufacturer,TOSHIBA_MEC,19,2,0.015,22
+Manufacturer,Philips Medical Systems / MIM Software,17,1,0.013,23
+Manufacturer,SIEMENS / MIM Software,16,1,0.013,24
+Manufacturer,0000000,13,1,0.01,25
+Manufacturer,Hitachi Medical Corporation,6,2,0.005,26
+Manufacturer,WDM,5,1,0.004,27
+Manufacturer,Imaging Biometrics LLC,4,1,0.003,28
+Manufacturer,Varian Medical Systems,3,1,0.002,29
+Manufacturer,Varian Medical Systems / MIM Software,3,1,0.002,30
+Manufacturer,Agfa HealthCare Informatics,1,1,0.001,31
+Manufacturer,NA,1,1,0.001,32
+ManufacturerModelName,Signa HDxt,36554,30,28.603,1
+ManufacturerModelName,Skyra,17979,12,14.068,2
+ManufacturerModelName,GENESIS_SIGNA,10633,17,8.32,3
+ManufacturerModelName,TrioTim,9845,14,7.704,4
+ManufacturerModelName,Avanto,8640,21,6.761,5
+ManufacturerModelName,Achieva,8013,27,6.27,6
+ManufacturerModelName,Verio,3593,14,2.811,7
+ManufacturerModelName,Symphony,3580,13,2.801,8
+ManufacturerModelName,SIGNA EXCITE,3254,19,2.546,9
+ManufacturerModelName,Optima MR450w,2484,13,1.944,10
+ManufacturerModelName,SIGNA HDx,2290,8,1.792,11
+ManufacturerModelName,Espree,2140,18,1.675,12
+ManufacturerModelName,DISCOVERY MR750w,1952,12,1.527,13
+ManufacturerModelName,SymphonyTim,1836,7,1.437,14
+ManufacturerModelName,Sonata,1829,5,1.431,15
+ManufacturerModelName,Aera,1627,11,1.273,16
+ManufacturerModelName,Intera,1365,9,1.068,17
+ManufacturerModelName,Avanto_fit,1091,4,0.854,18
+ManufacturerModelName,MAGNETOM VISION,1086,5,0.85,19
+ManufacturerModelName,DISCOVERY MR750,976,12,0.764,20
+ManufacturerModelName,Prisma_fit,701,5,0.549,21
+ManufacturerModelName,Unknown model,670,1,0.524,22
+ManufacturerModelName,Ingenia,665,14,0.52,23
+ManufacturerModelName,MAGNETOM VISION plus,657,5,0.514,24
+ManufacturerModelName,Gyroscan NT Intera,596,2,0.466,25
+ManufacturerModelName,OsiriX,364,1,0.285,26
+ManufacturerModelName,Gyroscan Intera,291,3,0.228,27
+ManufacturerModelName,Skyra_fit,263,4,0.206,28
+ManufacturerModelName,MAGNETOM Vida,245,3,0.192,29
+ManufacturerModelName,CADstream 3.0.4 (Build 358),243,1,0.19,30
+ManufacturerModelName,DISCOVERY MR450,230,4,0.18,31
+ManufacturerModelName,<NULL>,202,7,0.158,32
+ManufacturerModelName,Titan,167,3,0.131,33
+ManufacturerModelName,SonataVision,157,1,0.123,34
+ManufacturerModelName,CADstream 4.1.0.204,152,2,0.119,35
+ManufacturerModelName,NUMARIS/4 3D,147,2,0.115,36
+ManufacturerModelName,Ingenia Ambition X,142,3,0.111,37
+ManufacturerModelName,MAGNETOM Aera,115,5,0.09,38
+ManufacturerModelName,SIGNA Artist,106,5,0.083,39
+ManufacturerModelName,MAGNETOM EXPERT plus,103,1,0.081,40
+ManufacturerModelName,CADstream 4.1.3.985,83,1,0.065,41
+ManufacturerModelName,OPTIMA MR360,79,3,0.062,42
+ManufacturerModelName,Infinion 1.5T,78,1,0.061,43
+ManufacturerModelName,CADstream 6.0.1.933,54,1,0.042,44
+ManufacturerModelName,MAGNETOM_ESSENZA,48,1,0.038,45
+ManufacturerModelName,Titan3T,39,3,0.031,46
+ManufacturerModelName,SIGNA Voyager,38,1,0.03,47
+ManufacturerModelName,ECHELON_OVAL,34,2,0.027,48
+ManufacturerModelName,MAGNETOM Sola,27,2,0.021,49
+ManufacturerModelName,Panorama HFO,26,2,0.02,50
+MRAcquisitionType,3D,81834,55,64.034,1
+MRAcquisitionType,2D,42188,64,33.011,2
+MRAcquisitionType,<NULL>,3776,31,2.955,3
+ScanningSequence,GR,72353,56,56.615,1
+ScanningSequence,SE,22329,65,17.472,2
+ScanningSequence,RM,16816,39,13.158,3
+ScanningSequence,EP,4910,23,3.842,4
+ScanningSequence,EP\\SE,4251,25,3.326,5
+ScanningSequence,SE\\IR,1808,25,1.415,6
+ScanningSequence,<NULL>,1691,18,1.323,7
+ScanningSequence,GR\\IR,1264,12,0.989,8
+ScanningSequence,IR,949,25,0.743,9
+ScanningSequence,EP\\RM,752,8,0.588,10
+ScanningSequence,IR\\SE,315,12,0.246,11
+ScanningSequence,GR\\EP,153,6,0.12,12
+ScanningSequence,SE\\EP,60,5,0.047,13
+ScanningSequence,IR\\GR,48,5,0.038,14
+ScanningSequence,,40,1,0.031,15
+ScanningSequence,RM\\IR,17,2,0.013,16
+ScanningSequence,GR\\\\\\\\,9,1,0.007,17
+ScanningSequence,EP\\SE\\EP,8,3,0.006,18
+ScanningSequence,B1,7,1,0.005,19
+ScanningSequence,EP\\SE\\IR,5,1,0.004,20
+ScanningSequence,FE,5,1,0.004,21
+ScanningSequence,SE\\\\\\\\,4,1,0.003,22
+ScanningSequence,EP\\GR,3,2,0.002,23
+ScanningSequence,3DRODEO,1,1,0.001,24
+SequenceVariant,SS\\SK,21821,33,17.075,1
+SequenceVariant,SK\\SP\\OSP,21800,40,17.058,2
+SequenceVariant,SP\\OSP,18819,37,14.726,3
+SequenceVariant,NONE,14363,42,11.239,4
+SequenceVariant,SP,11555,36,9.042,5
+SequenceVariant,SK,11313,55,8.852,6
+SequenceVariant,OSP,10426,35,8.158,7
+SequenceVariant,SK\\OSP,3909,34,3.059,8
+SequenceVariant,SS\\SP\\SK\\OSP,3530,9,2.762,9
+SequenceVariant,SK\\SP,1956,23,1.531,10
+SequenceVariant,<NULL>,1691,18,1.323,11
+SequenceVariant,SK\\SP\\MP\\OSP,1419,21,1.11,12
+SequenceVariant,SS\\SP\\SK,1299,28,1.016,13
+SequenceVariant,SP\\MP,1184,7,0.926,14
+SequenceVariant,SS,582,25,0.455,15
+SequenceVariant,SK\\SP\\MP,551,2,0.431,16
+SequenceVariant,SS\\SK\\OSP,352,18,0.275,17
+SequenceVariant,SS\\OSP,295,15,0.231,18
+SequenceVariant,SS SK,287,2,0.225,19
+SequenceVariant,SP\\SK,179,7,0.14,20
+SequenceVariant,MP,129,15,0.101,21
+SequenceVariant,SP\\MP\\OSP,98,8,0.077,22
+SequenceVariant,OTHER,55,4,0.043,23
+SequenceVariant,OS,43,2,0.034,24
+SequenceVariant,,41,2,0.032,25
+SequenceVariant,SK\\SS\\OSP,36,3,0.028,26
+SequenceVariant,SK\\MTC\\SP\\MP\\OSP,17,4,0.013,27
+SequenceVariant,SK OSP,12,1,0.009,28
+SequenceVariant,SK\\MTC\\SP\\OSP,6,2,0.005,29
+SequenceVariant,TOF\\SP\\OSP,6,2,0.005,30
+SequenceVariant,SS SK OSP,4,2,0.003,31
+SequenceVariant,SS\\SP,4,3,0.003,32
+SequenceVariant,MTC,3,1,0.002,33
+SequenceVariant,SP OSP,3,1,0.002,34
+SequenceVariant,SS\\SP\\OSP,3,1,0.002,35
+SequenceVariant,NONE\\OS,2,1,0.002,36
+SequenceVariant,SK\\SS\\MP\\OSP,2,1,0.002,37
+SequenceVariant,3DRODEO,1,1,0.001,38
+SequenceVariant,SK\\SS,1,1,0.001,39
+SequenceVariant,SS\\MP,1,1,0.001,40
+SequenceName,<NULL>,62065,60,48.565,1
+SequenceName,*fl3d1,19281,29,15.087,2
+SequenceName,*tfl3d1_16,13313,3,10.417,3
+SequenceName,efgre3d,8302,2,6.496,4
+SequenceName,*tfl3d1,3461,5,2.708,5
+SequenceName,epi2,2276,1,1.781,6
+SequenceName,*tse2d1_25,1104,10,0.864,7
+SequenceName,*ep_b0_800,975,5,0.763,8
+SequenceName,fl3_we3,895,2,0.7,9
+SequenceName,*ep_calc_b1400,870,1,0.681,10
+SequenceName,*fl2d1,860,27,0.673,11
+SequenceName,*tse2d1_15,812,12,0.635,12
+SequenceName,*fldyn3d1,676,2,0.529,13
+SequenceName,*spcRrr121,625,2,0.489,14
+SequenceName,*ep_b50_800,617,10,0.483,15
+SequenceName,*tir2d1rs13,494,2,0.387,16
+SequenceName,*epfid2d1_128,470,1,0.368,17
+SequenceName,*ep_b0,456,11,0.357,18
+SequenceName,tse1-11,431,3,0.337,19
+SequenceName,*tse2d1_11,372,6,0.291,20
+SequenceName,*tir2d1_11,349,7,0.273,21
+SequenceName,fl3d1,333,11,0.261,22
+SequenceName,*h2d1_205,318,8,0.249,23
+SequenceName,*tir2d1_13,317,6,0.248,24
+SequenceName,*spcrr121,258,1,0.202,25
+SequenceName,*fl3d2,236,12,0.185,26
+SequenceName,*ci3d1,225,2,0.176,27
+SequenceName,3drodeo,222,1,0.174,28
+SequenceName,2dfast,215,1,0.168,29
+SequenceName,*tse2d1_4,184,6,0.144,30
+SequenceName,*tse2d1_7,181,4,0.142,31
+SequenceName,*se2d1,180,12,0.141,32
+SequenceName,*tir2d1_16,176,4,0.138,33
+SequenceName,ep_b0,150,3,0.117,34
+SequenceName,*tse2d1_3,139,12,0.109,35
+SequenceName,*ep_b800t,135,8,0.106,36
+SequenceName,*ep_b50t,134,8,0.105,37
+SequenceName,*ep_b400t,130,7,0.102,38
+SequenceName,fldyn3d1,126,2,0.099,39
+SequenceName,fl3d,124,2,0.097,40
+SequenceName,ep_b50_800,110,1,0.086,41
+SequenceName,*tseBR2d1_43,99,1,0.077,42
+SequenceName,*tir2d1rr11,92,2,0.072,43
+SequenceName,*tir2d1_8,89,4,0.07,44
+SequenceName,*spc3d1_278ns,87,1,0.068,45
+SequenceName,*ep_b1400t,86,2,0.067,46
+SequenceName,*tse2d1_16,86,4,0.067,47
+SequenceName,*fl2d2,83,10,0.065,48
+SequenceName,*tfl3d1_ns,80,3,0.063,49
+SequenceName,se1,80,2,0.063,50
+MagneticFieldStrength,1.5,59631,46,46.66,1
+MagneticFieldStrength,3.0,49816,52,38.98,2
+MagneticFieldStrength,15000.0,9430,16,7.379,3
+MagneticFieldStrength,1.494,3810,3,2.981,4
+MagneticFieldStrength,<NULL>,2815,30,2.203,5
+MagneticFieldStrength,1.493806,1726,5,1.351,6
+MagneticFieldStrength,1.493999958,173,1,0.135,7
+MagneticFieldStrength,0.9500702,115,1,0.09,8
+MagneticFieldStrength,0.0,97,1,0.076,9
+MagneticFieldStrength,1.0,79,4,0.062,10
+MagneticFieldStrength,1.4939999580383,75,4,0.059,11
+MagneticFieldStrength,1.49381,13,1,0.01,12
+MagneticFieldStrength,2.8936200141907,8,2,0.006,13
+MagneticFieldStrength,0.36,5,1,0.004,14
+MagneticFieldStrength,1.16,5,2,0.004,15
+ImagedNucleus,1H,114515,66,89.606,1
+ImagedNucleus,H1,9410,16,7.363,2
+ImagedNucleus,<NULL>,3852,39,3.014,3
+ImagedNucleus,H,19,2,0.015,4
+ImagedNucleus,SPECT,2,1,0.002,5
+ContrastBolusAgent,<NULL>,79266,71,62.024,1
+ContrastBolusAgent,dotarem,15219,2,11.909,2
+ContrastBolusAgent,,7798,13,6.102,3
+ContrastBolusAgent,Yes   GAD,6086,9,4.762,4
+ContrastBolusAgent,PROHANCE,2382,7,1.864,5
+ContrastBolusAgent,Yes,885,15,0.692,6
+ContrastBolusAgent,20CC  OMNISCAN,837,2,0.655,7
+ContrastBolusAgent,APPLIED,794,6,0.621,8
+ContrastBolusAgent,GAD,703,3,0.55,9
+ContrastBolusAgent,Magnevist,669,2,0.523,10
+ContrastBolusAgent,Yes   OMNISCAN,499,2,0.39,11
+ContrastBolusAgent,with contrast,447,10,0.35,12
+ContrastBolusAgent,NONE,445,3,0.348,13
+ContrastBolusAgent,Multihance,415,4,0.325,14
+ContrastBolusAgent,OMNISCAN,394,3,0.308,15
+ContrastBolusAgent,No,349,1,0.273,16
+ContrastBolusAgent,Yes   magnevist,346,2,0.271,17
+ContrastBolusAgent,MAGNEVIST,308,7,0.241,18
+ContrastBolusAgent,Yes   Gad,293,4,0.229,19
+ContrastBolusAgent,DOTAREM,264,3,0.207,20
+ContrastBolusAgent,Prohance,223,5,0.174,21
+ContrastBolusAgent,POSTCONTRAST,215,2,0.168,22
+ContrastBolusAgent,MULTIHANCE,208,8,0.163,23
+ContrastBolusAgent,12ML MULTIHANCE,195,3,0.153,24
+ContrastBolusAgent,13ML MULTIHANCE,177,3,0.138,25
+ContrastBolusAgent,20,151,5,0.118,26
+ContrastBolusAgent,OPTIMARK,147,3,0.115,27
+ContrastBolusAgent,Yes   Multihance,129,1,0.101,28
+ContrastBolusAgent,Omniscan,123,2,0.096,29
+ContrastBolusAgent,12    magnevist,121,1,0.095,30
+ContrastBolusAgent,20    magnevist,112,2,0.088,31
+ContrastBolusAgent,13    magnevist,107,1,0.084,32
+ContrastBolusAgent,20cc  OPTIMARK,102,1,0.08,33
+ContrastBolusAgent,YES,102,6,0.08,34
+ContrastBolusAgent,13    Magnevist,94,1,0.074,35
+ContrastBolusAgent,15    magnevist,94,1,0.074,36
+ContrastBolusAgent,multihance,94,4,0.074,37
+ContrastBolusAgent,Yes   Magnevist,93,1,0.073,38
+ContrastBolusAgent,GADOVIST,90,4,0.07,39
+ContrastBolusAgent,14    magnevist,88,1,0.069,40
+ContrastBolusAgent,20    GAD,84,3,0.066,41
+ContrastBolusAgent,11ML MULTIHANCE,81,2,0.063,42
+ContrastBolusAgent,17    magnevist,77,2,0.06,43
+ContrastBolusAgent,20    Magnevist,77,1,0.06,44
+ContrastBolusAgent,Y,76,3,0.059,45
+ContrastBolusAgent,11cc  MAGNEVIST,74,3,0.058,46
+ContrastBolusAgent,13cc  MAGNEVIST,72,2,0.056,47
+ContrastBolusAgent,16    magnevist,68,1,0.053,48
+ContrastBolusAgent,Yes   gad,68,5,0.053,49
+ContrastBolusAgent,14CC  MAGNEVIST,67,3,0.052,50
+ContrastBolusIngredient,<NULL>,79266,71,62.024,1
+ContrastBolusIngredient,,46256,46,36.195,2
+ContrastBolusIngredient,GADOLINIUM,2263,3,1.771,3
+ContrastBolusIngredient,GADAVIST,13,2,0.01,4
+ContrastBolusRoute,<NULL>,79266,71,62.024,1
+ContrastBolusRoute,,25425,32,19.895,2
+ContrastBolusRoute,IV,23089,39,18.067,3
+ContrastBolusRoute,Intravenous route,18,2,0.014,4
+PatientSex,F,86584,41,67.751,1
+PatientSex,M,30750,39,24.061,2
+PatientSex,O,5704,13,4.463,3
+PatientSex,<NULL>,4752,13,3.718,4
+PatientSex,6657,8,1,0.006,5
+PatientAge,<NULL>,59495,47,46.554,1
+PatientAge,064Y,2591,20,2.027,2
+PatientAge,063Y,2510,24,1.964,3
+PatientAge,060Y,2439,20,1.908,4
+PatientAge,062Y,2417,20,1.891,5
+PatientAge,059Y,2335,21,1.827,6
+PatientAge,065Y,2247,20,1.758,7
+PatientAge,068Y,2161,21,1.691,8
+PatientAge,056Y,2152,20,1.684,9
+PatientAge,066Y,1998,20,1.563,10
+PatientAge,055Y,1959,18,1.533,11
+PatientAge,061Y,1874,23,1.466,12
+PatientAge,058Y,1858,18,1.454,13
+PatientAge,069Y,1784,16,1.396,14
+PatientAge,070Y,1735,17,1.358,15
+PatientAge,051Y,1733,20,1.356,16
+PatientAge,050Y,1731,17,1.354,17
+PatientAge,067Y,1723,19,1.348,18
+PatientAge,049Y,1675,16,1.311,19
+PatientAge,057Y,1628,19,1.274,20
+PatientAge,053Y,1599,18,1.251,21
+PatientAge,054Y,1531,18,1.198,22
+PatientAge,046Y,1476,16,1.155,23
+PatientAge,047Y,1475,18,1.154,24
+PatientAge,043Y,1423,14,1.113,25
+PatientAge,048Y,1409,13,1.103,26
+PatientAge,052Y,1400,19,1.095,27
+PatientAge,071Y,1291,17,1.01,28
+PatientAge,000Y,1192,12,0.933,29
+PatientAge,072Y,1179,15,0.923,30
+PatientAge,042Y,1135,13,0.888,31
+PatientAge,044Y,1116,14,0.873,32
+PatientAge,040Y,1061,12,0.83,33
+PatientAge,045Y,1051,13,0.822,34
+PatientAge,073Y,1015,14,0.794,35
+PatientAge,041Y,910,14,0.712,36
+PatientAge,074Y,901,13,0.705,37
+PatientAge,075Y,848,13,0.664,38
+PatientAge,038Y,809,14,0.633,39
+PatientAge,035Y,670,11,0.524,40
+PatientAge,039Y,607,13,0.475,41
+PatientAge,037Y,591,12,0.462,42
+PatientAge,034Y,516,10,0.404,43
+PatientAge,033Y,438,10,0.343,44
+PatientAge,076Y,428,13,0.335,45
+PatientAge,036Y,369,10,0.289,46
+PatientAge,078Y,350,12,0.274,47
+PatientAge,077Y,348,12,0.272,48
+PatientAge,031Y,310,7,0.243,49
+PatientAge,025Y,260,7,0.203,50
+PhotometricInterpretation,MONOCHROME2,126130,72,98.695,1
+PhotometricInterpretation,<NULL>,999,7,0.782,2
+PhotometricInterpretation,PALETTE COLOR,623,1,0.487,3
+PhotometricInterpretation,RGB,24,4,0.019,4
+PhotometricInterpretation,MONOCHROME1,22,2,0.017,5
+PixelRepresentation,0,68482,64,53.586,1
+PixelRepresentation,1,58310,47,45.627,2
+PixelRepresentation,<NULL>,999,7,0.782,3
+PixelRepresentation,"0,1",7,1,0.005,4
+transfer_syntax_name,Explicit VR Little Endian,110779,66,86.683,1
+transfer_syntax_name,Implicit VR Little Endian,16459,19,12.879,2
+transfer_syntax_name,"Explicit VR Little Endian,Implicit VR Little Endian",379,3,0.297,3
+transfer_syntax_name,Explicit VR Big Endian,100,1,0.078,4
+transfer_syntax_name,JPEG 2000 Lossless,68,2,0.053,5
+transfer_syntax_name,JPEG Lossless,11,1,0.009,6
+transfer_syntax_name,"Explicit VR Big Endian,Implicit VR Little Endian",2,1,0.002,7
+license_short_name,CC BY 4.0,87973,41,68.838,1
+license_short_name,CC BY 3.0,34767,29,27.205,2
+license_short_name,CC BY-NC 4.0,5034,1,3.939,3
+license_short_name,"National Library of Medicine Terms and Conditions; May 21, 2019",24,1,0.019,4
+NumberOfTemporalPositions,<NULL>,92936,65,72.721,1
+NumberOfTemporalPositions,6,8920,6,6.98,2
+NumberOfTemporalPositions,7,7634,4,5.973,3
+NumberOfTemporalPositions,5,7440,12,5.822,4
+NumberOfTemporalPositions,1,6391,41,5.001,5
+NumberOfTemporalPositions,4,1275,18,0.998,6
+NumberOfTemporalPositions,3,987,14,0.772,7
+NumberOfTemporalPositions,8,736,4,0.576,8
+NumberOfTemporalPositions,2,484,5,0.379,9
+NumberOfTemporalPositions,13,274,1,0.214,10
+NumberOfTemporalPositions,10,158,4,0.124,11
+NumberOfTemporalPositions,25,105,1,0.082,12
+NumberOfTemporalPositions,9,70,4,0.055,13
+NumberOfTemporalPositions,21,62,1,0.049,14
+NumberOfTemporalPositions,50,51,2,0.04,15
+NumberOfTemporalPositions,54,49,2,0.038,16
+NumberOfTemporalPositions,20,32,2,0.025,17
+NumberOfTemporalPositions,55,32,1,0.025,18
+NumberOfTemporalPositions,40,31,1,0.024,19
+NumberOfTemporalPositions,18,27,3,0.021,20
+NumberOfTemporalPositions,17,18,1,0.014,21
+NumberOfTemporalPositions,60,17,2,0.013,22
+NumberOfTemporalPositions,62,14,2,0.011,23
+NumberOfTemporalPositions,24,11,2,0.009,24
+NumberOfTemporalPositions,36,7,1,0.005,25
+NumberOfTemporalPositions,85,7,1,0.005,26
+NumberOfTemporalPositions,300,6,3,0.005,27
+NumberOfTemporalPositions,512,6,1,0.005,28
+NumberOfTemporalPositions,70,6,1,0.005,29
+NumberOfTemporalPositions,100,5,1,0.004,30
+NumberOfTemporalPositions,516,2,1,0.002,31
+NumberOfTemporalPositions,11,1,1,0.001,32
+NumberOfTemporalPositions,22,1,1,0.001,33
+NumberOfTemporalPositions,30,1,1,0.001,34
+NumberOfTemporalPositions,80,1,1,0.001,35
+NumberOfTemporalPositions,95,1,1,0.001,36
+ReceiveCoilName,<NULL>,58592,55,45.847,1
+ReceiveCoilName,8Brst BL SMI,15304,5,11.975,2
+ReceiveCoilName,HDBreast,12456,7,9.747,3
+ReceiveCoilName,HD Breast,6207,5,4.857,4
+ReceiveCoilName,HD 7Ch Breast,4381,3,3.428,5
+ReceiveCoilName,L_BREAST,2484,4,1.944,6
+ReceiveCoilName,R_BREAST,2392,4,1.872,7
+ReceiveCoilName,2_BREAST,2256,4,1.765,8
+ReceiveCoilName,SENSE-Breast16M,1969,5,1.541,9
+ReceiveCoilName,Breast SMI,1916,3,1.499,10
+ReceiveCoilName,BoArray,1712,5,1.34,11
+ReceiveCoilName,SENSE_BREAST_16,1419,4,1.11,12
+ReceiveCoilName,Test1,1060,8,0.829,13
+ReceiveCoilName,BREASTPA,1059,3,0.829,14
+ReceiveCoilName,BODY,828,15,0.648,15
+ReceiveCoilName,SENSE-Breast-7M,826,3,0.646,16
+ReceiveCoilName,8Ch Body Upper,731,10,0.572,17
+ReceiveCoilName,SENSE-Breast-7,726,3,0.568,18
+ReceiveCoilName,8BrstLt SMI,632,1,0.495,19
+ReceiveCoilName,8BrstRt SMI,628,1,0.491,20
+ReceiveCoilName,MULTI COIL,622,12,0.487,21
+ReceiveCoilName,Breast,614,2,0.48,22
+ReceiveCoilName,SENSE-Breast-4,593,3,0.464,23
+ReceiveCoilName,Dual coil,559,4,0.437,24
+ReceiveCoilName,EXTREM,440,2,0.344,25
+ReceiveCoilName,Test2,431,2,0.337,26
+ReceiveCoilName,TORSOPA,349,7,0.273,27
+ReceiveCoilName,8Ch Body Lower,347,8,0.272,28
+ReceiveCoilName,SENSE-XL-Torso,330,4,0.258,29
+ReceiveCoilName,8Ch Body FullFOV,319,11,0.25,30
+ReceiveCoilName,HD BodyFull,294,6,0.23,31
+ReceiveCoilName,SMC-MRI-D,283,1,0.221,32
+ReceiveCoilName,7breast both MRI,232,3,0.182,33
+ReceiveCoilName,LS56,232,1,0.182,34
+ReceiveCoilName,PABREAST,206,1,0.161,35
+ReceiveCoilName,HD BodyUpper,195,7,0.153,36
+ReceiveCoilName,MRI-D,180,1,0.141,37
+ReceiveCoilName,BDA SPN,153,3,0.12,38
+ReceiveCoilName,2 BREAST,152,1,0.119,39
+ReceiveCoilName,Spine_32_RS,145,4,0.113,40
+ReceiveCoilName,8HRBRAIN,142,7,0.111,41
+ReceiveCoilName,CTLMID,138,1,0.108,42
+ReceiveCoilName,BREAST,136,1,0.106,43
+ReceiveCoilName,8US TORSOPA,126,7,0.099,44
+ReceiveCoilName,HNS Head,125,5,0.098,45
+ReceiveCoilName,Body_18,118,4,0.092,46
+ReceiveCoilName,R BREAST,117,1,0.092,47
+ReceiveCoilName,ATDTORSO,91,1,0.071,48
+ReceiveCoilName,Extremity,89,1,0.07,49
+ReceiveCoilName,8CARDIAC,88,5,0.069,50
+SeriesDescription,tfl_dyn_fast_tra_1.5x1.5_t3.5sec,14435,1,11.295,1
+SeriesDescription,ISPY2: VOLSER: uni-lateral cropped: SER,3163,2,2.475,2
+SeriesDescription,ISPY2: VOLSER: uni-lateral cropped: original DCE,3163,2,2.475,3
+SeriesDescription,ISPY2: VOLSER: uni-lateral cropped: PE2,3153,2,2.467,4
+SeriesDescription,TSE45 split,1796,6,1.405,5
+SeriesDescription,DCE,1702,3,1.332,6
+SeriesDescription,ISPY2: VOLSER: uni-lateral cropped: PE6,1658,2,1.297,7
+SeriesDescription,<NULL>,1619,10,1.267,8
+SeriesDescription,ISPY2: VOLSER: uni-lateral cropped: PE5,1482,2,1.16,9
+SeriesDescription,PJN,1192,6,0.933,10
+SeriesDescription,ISPY2: DynaVIEWS 90s Post,1047,1,0.819,11
+SeriesDescription,ISPY2: AX VIBE POST FAT SAT,992,1,0.776,12
+SeriesDescription,ISPY2: RES_T1_DYNAMIC_ BIL_FS_7,943,1,0.738,13
+SeriesDescription,ISPY2: t1_fl3d_tra_SPAIR_POST,862,2,0.675,14
+SeriesDescription,tfl_3d dynamisch fast,847,1,0.663,15
+SeriesDescription,t2_spc_rst_axial obl_Prostate,819,2,0.641,16
+SeriesDescription,AX Sen Vibrant+f +C,799,1,0.625,17
+SeriesDescription,Registered AX Sen Vibrant+f +C,799,1,0.625,18
+SeriesDescription,ISPY2: 3 Plane Scout,745,2,0.583,19
+SeriesDescription,ax t1,715,4,0.559,20
+SeriesDescription,ISPY2: LOCALIZER,711,2,0.556,21
+SeriesDescription,ep2d-advdiff-3Scan-4bval_spair_std_ADC,684,1,0.535,22
+SeriesDescription,ISPY2: 3 plane loc SSFSE,668,2,0.523,23
+SeriesDescription,ISPY2: VOLSER: bi-lateral: SER,635,2,0.497,24
+SeriesDescription,ISPY2: VOLSER: bi-lateral: original DCE,635,2,0.497,25
+SeriesDescription,AX Sen Vibrant MultiPhase,632,1,0.495,26
+SeriesDescription,Ax T2 FSE,632,1,0.495,27
+SeriesDescription,ISPY2: VOLSER: bi-lateral: PE2,632,2,0.495,28
+SeriesDescription,Registered AX Sen Vibrant MultiPhase,632,1,0.495,29
+SeriesDescription,Registered Ax T2 FSE,632,1,0.495,30
+SeriesDescription,AX Sen Vibrant MASK,631,1,0.494,31
+SeriesDescription,TRAM,623,1,0.487,32
+SeriesDescription,Sag T2 FS Right+C,616,1,0.482,33
+SeriesDescription,Sag T2 FS Left+C,615,1,0.481,34
+SeriesDescription,ISPY2: T13DFL AX DYN +C NEW,610,2,0.477,35
+SeriesDescription,ep2d-advdiff-3Scan-4bval_spair_std_CALC_BVAL,603,1,0.472,36
+SeriesDescription,ISPY2: T1_FL3D_AX_dynVIEWS_1+6,567,2,0.444,37
+SeriesDescription,ISPY2: T1 FL3D DYN FS PRE+5POST,550,1,0.43,38
+SeriesDescription,ISPY2: multiPhase384/256_80-100sec._Dyn.,491,2,0.384,39
+SeriesDescription,ISPY2: VOLSER: bi-lateral: PE5,480,2,0.376,40
+SeriesDescription,t2_tse_tra,458,4,0.358,41
+SeriesDescription,ISPY2: Ax T2 FSE FS,444,2,0.347,42
+SeriesDescription,ISPY2: AX T2 FSE BILATERAL PRE,427,2,0.334,43
+SeriesDescription,ISPY2: t1_fl3d_tra_vibe spair post,420,2,0.329,44
+SeriesDescription,Axial T2 tse: Processed_CaPTk,402,1,0.315,45
+SeriesDescription,localizer,396,19,0.31,46
+SeriesDescription,ISPY2: T2fseidealarc_BP,389,2,0.304,47
+SeriesDescription,ISPY2: WATER:T2fseidealarc_BP,388,2,0.304,48
+SeriesDescription,ISPY2: Ph1/Ax dyn mp 326 2.4 62 NO DELAY,385,2,0.301,49
+SeriesDescription,ISPY2: Ph2/Ax dyn mp 326 2.4 62 NO DELAY,385,2,0.301,50
+StudyDescription,MR prostaat kanker detectie WDS_mc MCAPRODETW,8541,2,6.683,1
+StudyDescription,ISPY2_MRI_T0,7893,1,6.176,2
+StudyDescription,ISPY2_MRI_T1,7603,1,5.949,3
+StudyDescription,ISPY2_MRI_T2,7118,1,5.57,4
+StudyDescription,ISPY2_MRI_T3,7109,1,5.563,5
+StudyDescription,MRI BREASTS - Delayed contrast,6712,1,5.252,6
+StudyDescription,ACRIN-6698_ISPY2_MRI_T0,6048,1,4.732,7
+StudyDescription,MR prostaat kanker detectie_mc MCAPRODET,5232,2,4.094,8
+StudyDescription,MC prostaat kliniek detectie-mc MCPROSKL30,4024,2,3.149,9
+StudyDescription,ACRIN-6698_ISPY2_MRI_T1,3749,1,2.934,10
+StudyDescription,ACRIN-6698_ISPY2_MRI_T2,3459,1,2.707,11
+StudyDescription,ACRIN-6698_ISPY2_MRI_T3,3278,1,2.565,12
+StudyDescription,MRI BREAST BILATERAL W/WO,2514,1,1.967,13
+StudyDescription,MR BREASTUNI UE,2205,3,1.725,14
+StudyDescription,MR PROSTATE WO+W CONTRAST,2017,1,1.578,15
+StudyDescription,NCI PDMR Tumor Characterization,1999,7,1.564,16
+StudyDescription,"MR BREAS, UNIT",1393,2,1.09,17
+StudyDescription,BrainTumor,1214,1,0.95,18
+StudyDescription,HUP5 PROTOCOLS^BREAST,1139,2,0.891,19
+StudyDescription,MRI BREAST BILATERAL W + W/O,1000,1,0.782,20
+StudyDescription,MR BREAST BILAT W OR WO,969,1,0.758,21
+StudyDescription,Orthro-Sarcoma^Newest Sarcoma Hip,926,1,0.725,22
+StudyDescription,MRI BREAST BILAT WO/W CONTRAST,919,1,0.719,23
+StudyDescription,MIEDNICA,781,1,0.611,24
+StudyDescription,"BREAST  W/O followed by W CONTRAST, BILATERAL",774,2,0.606,25
+StudyDescription,MRI PROSTATE W WO CONTRAST,756,2,0.592,26
+StudyDescription,MR BREAST BILAT W OR WO CA,733,1,0.574,27
+StudyDescription,MRI BREAST UNI 1ST EXA,733,1,0.574,28
+StudyDescription,<NULL>,676,15,0.529,29
+StudyDescription,breast^standard,649,1,0.508,30
+StudyDescription,"BREAST W/O followed by W CONTRAST, UNILAT",635,2,0.497,31
+StudyDescription,Breast CE,632,1,0.495,32
+StudyDescription,BREAST^ACRIN STUDY,596,1,0.466,33
+StudyDescription,BREAST MRI,540,1,0.423,34
+StudyDescription,BRAIN^ROUTINE,523,1,0.409,35
+StudyDescription,Orthro/Sarcoma^Newest Sarcoma Hip,518,1,0.405,36
+StudyDescription,WI-MR BREAST BILAT W+WO,492,1,0.385,37
+StudyDescription,MR prostaat kanker detectie ND_mc MCAPRODETN,474,2,0.371,38
+StudyDescription,MR Breast Research Gra,371,1,0.29,39
+StudyDescription,Preop,369,1,0.289,40
+StudyDescription,Breast^Screen,357,1,0.279,41
+StudyDescription,BREAST^MASS PROTOCAL,351,1,0.275,42
+StudyDescription,Orthro-Sarcoma^Bone tumor,349,1,0.273,43
+StudyDescription,MRI BREAST ABBREVIATED - RESEARCH,341,1,0.267,44
+StudyDescription,MRI PROSTATE WITH AND WITHOUT CONTRAST,336,1,0.263,45
+StudyDescription,BILAT/ATTN LEFT,330,1,0.258,46
+StudyDescription,PELVIS^PROSTATE,324,1,0.254,47
+StudyDescription,BREAST PRONE,316,1,0.247,48
+StudyDescription,BRAIN^SPECTROSCOPY,307,1,0.24,49
+StudyDescription,RESSONANCIA MAGNETICA DE ABDOME INFERIOR,307,2,0.24,50
+species,Human,124201,59,97.185,1
+species,Mouse,2490,9,1.948,2
+species,Canine,650,1,0.509,3
+species,Computational Phantom,364,1,0.285,4
+species,"Computational Phantom, Physical Phantom",48,1,0.038,5
+species,Physical Phantom,45,1,0.035,6
+EchoTime [array length],len=1,124277,69,97.245,1
+EchoTime [array length],<NULL>,1691,18,1.323,2
+EchoTime [array length],len=0,965,7,0.755,3
+EchoTime [array length],len=2,442,29,0.346,4
+EchoTime [array length],len=4,282,2,0.221,5
+EchoTime [array length],len=3,137,8,0.107,6
+EchoTime [array length],len=8,2,1,0.002,7
+EchoTime [array length],len=12,1,1,0.001,8
+EchoTime [array length],len=5,1,1,0.001,9
+DiffusionBValue [array length],len=0,118681,62,92.866,1
+DiffusionBValue [array length],len=1,5949,36,4.655,2
+DiffusionBValue [array length],<NULL>,1691,18,1.323,3
+DiffusionBValue [array length],len=4,1283,3,1.004,4
+DiffusionBValue [array length],len=3,109,6,0.085,5
+DiffusionBValue [array length],len=2,78,13,0.061,6
+DiffusionBValue [array length],len=5,5,1,0.004,7
+DiffusionBValue [array length],len=13,2,1,0.002,8
+ScanningSequence [array length],len=1,117370,70,91.84,1
+ScanningSequence [array length],len=2,8671,41,6.785,2
+ScanningSequence [array length],<NULL>,1691,18,1.323,3
+ScanningSequence [array length],len=0,40,1,0.031,4
+ScanningSequence [array length],len=3,13,4,0.01,5
+ScanningSequence [array length],len=5,13,1,0.01,6
+SequenceVariant [array length],len=1,48776,67,38.166,1
+SequenceVariant [array length],len=2,48171,50,37.693,2
+SequenceVariant [array length],len=3,24145,48,18.893,3
+SequenceVariant [array length],len=4,4957,24,3.879,4
+SequenceVariant [array length],<NULL>,1691,18,1.323,5
+SequenceVariant [array length],len=0,41,2,0.032,6
+SequenceVariant [array length],len=5,17,4,0.013,7
+ContrastBolusAgent [array length],<NULL>,79266,71,62.024,1
+ContrastBolusAgent [array length],len=1,40734,41,31.874,2
+ContrastBolusAgent [array length],len=0,7798,13,6.102,3

@@ -1,0 +1,14 @@
+check,n,n_consistent,pct
+T1 from series name: echo time <= 30 ms,53,53,100.0
+T2 from series name: echo time >= 50 ms,22,22,100.0
+Dixon water: ImageType names the same component (where it names one),6,6,100.0
+Dixon in_phase: ImageType names the same component (where it names one),2,2,100.0
+Dixon opposed_phase: ImageType names the same component (where it names one),3,3,100.0
+Dixon fat: ImageType names the same component (where it names one),1,1,100.0
+Fat suppression named: ScanOptions agrees (where filled),40,38,95.0
+Fat suppression unknown by name: ScanOptions shows it,46,14,30.4
+Subtraction named: ImageType contains SUB,18,11,61.1
+Conventional by name: ImageType is DERIVED,98,22,22.4
+No IDC geometry record: ImageType contains MIP or projection,12,12,100.0
+"Plane word in name equals nearest plane from orientation (primary, conventional)",3286,3236,98.5
+"Parameter rule equals weighting in the name (primary, where the rule decides)",4101,4088,99.7

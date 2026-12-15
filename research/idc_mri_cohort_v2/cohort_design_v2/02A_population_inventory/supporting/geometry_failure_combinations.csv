@@ -1,0 +1,45 @@
+failed_checks,n_series,n_collections,example_collections,pct_of_failed
+unique_slice_positions + uniform_slice_spacing,16210,49,acrin_6698;acrin_contralateral_breast_mr;acrin_nsclc_fdg_pet;advanced_mri_breast_lesions;breast_mri_nact_pilot;cc_tumor_heterogeneity;cmb_brca;cmb_crc,59.521
+single_orientation + consistent_in_plane_row + consistent_in_plane_col + uniform_slice_spacing,2299,32,acrin_6698;acrin_contralateral_breast_mr;breast_mri_nact_pilot;cmb_aml;cmb_brca;cmb_crc;cmb_lca;cmb_mml,8.442
+single_orientation + unique_slice_positions + uniform_slice_spacing,2210,35,acrin_6698;acrin_contralateral_breast_mr;acrin_nsclc_fdg_pet;cc_tumor_heterogeneity;cmb_brca;cmb_crc;cmb_lca;cmb_mml,8.115
+single_orientation,1561,36,acrin_6698;acrin_contralateral_breast_mr;acrin_nsclc_fdg_pet;cc_tumor_heterogeneity;cmb_brca;cmb_crc;cmb_lca;cmb_mml,5.732
+uniform_slice_spacing,863,25,acrin_contralateral_breast_mr;acrin_nsclc_fdg_pet;breast_mri_nact_pilot;cc_tumor_heterogeneity;cmb_lca;cmb_mml;cmb_pca;cptac_ccrcc,3.169
+single_orientation + unique_slice_positions + consistent_in_plane_row + consistent_in_plane_col + uniform_slice_spacing,606,25,acrin_6698;acrin_contralateral_breast_mr;acrin_nsclc_fdg_pet;cmb_brca;cmb_crc;cmb_lca;cmb_mml;cptac_ccrcc,2.225
+consistent_in_plane_row + consistent_in_plane_col + uniform_slice_spacing,579,7,acrin_6698;acrin_contralateral_breast_mr;eay131;ispy1;ispy2;tcga_brca;tcga_kirc,2.126
+single_orientation + uniform_slice_spacing,497,17,acrin_6698;acrin_contralateral_breast_mr;cmb_brca;cmb_crc;cmb_lca;cmb_mml;cptac_pda;cptac_sar,1.825
+single_orientation + unique_slice_positions + consistent_in_plane_row + uniform_slice_spacing,464,9,acrin_contralateral_breast_mr;breast_mri_nact_pilot;cptac_sar;ea1141;eay131;ispy1;ispy2;tcga_brca,1.704
+single_orientation + unique_slice_positions + consistent_in_plane_col + uniform_slice_spacing,428,13,acrin_6698;acrin_contralateral_breast_mr;breast_mri_nact_pilot;cmb_brca;cmb_lca;ea1141;ispy1;ispy2,1.572
+single_orientation + unique_slice_positions + consistent_in_plane_row + consistent_pixel_spacing + uniform_slice_spacing,232,4,acrin_contralateral_breast_mr;breast_mri_nact_pilot;ea1141;ispy1,0.852
+single_orientation + consistent_in_plane_row + consistent_in_plane_col + consistent_pixel_spacing + consistent_image_dimensions + uniform_slice_spacing,161,6,acrin_contralateral_breast_mr;cptac_pda;ea1141;eay131;icdc_glioma;tcga_lihc,0.591
+consistent_in_plane_col + uniform_slice_spacing,155,8,acrin_contralateral_breast_mr;cmb_brca;cmb_mml;eay131;ispy1;ispy2;tcga_brca;tcga_kirc,0.569
+single_orientation + consistent_in_plane_row + uniform_slice_spacing,103,16,acrin_6698;acrin_contralateral_breast_mr;breast_mri_nact_pilot;cmb_brca;cmb_crc;cmb_lca;covid_19_ny_sbu;cptac_ccrcc,0.378
+single_orientation + consistent_in_plane_col + uniform_slice_spacing,99,15,acrin_6698;acrin_contralateral_breast_mr;breast_mri_nact_pilot;cmb_brca;cmb_crc;cmb_lca;cmb_mml;cptac_ucec,0.364
+single_orientation + consistent_in_plane_row + consistent_in_plane_col + consistent_pixel_spacing + uniform_slice_spacing,98,9,acrin_contralateral_breast_mr;acrin_nsclc_fdg_pet;cmb_brca;cmb_mml;ea1141;ispy1;tcga_blca;tcga_brca,0.36
+single_orientation + consistent_pixel_spacing,98,4,icdc_glioma;ispy1;soft_tissue_sarcoma;varepop_apollo,0.36
+single_orientation + unique_slice_positions + consistent_in_plane_col + consistent_pixel_spacing + uniform_slice_spacing,81,4,acrin_contralateral_breast_mr;breast_mri_nact_pilot;ea1141;ispy1,0.297
+consistent_in_plane_row + uniform_slice_spacing,80,8,acrin_contralateral_breast_mr;cmb_lca;covid_19_ny_sbu;eay131;ispy1;ispy2;tcga_brca;tcga_kirc,0.294
+single_orientation + consistent_in_plane_row + consistent_pixel_spacing + uniform_slice_spacing,72,6,acrin_contralateral_breast_mr;breast_mri_nact_pilot;ispy1;pseudo_phi_dicom_data;tcga_kirc;tcga_lihc,0.264
+unique_slice_positions + consistent_in_plane_col + uniform_slice_spacing,41,2,acrin_contralateral_breast_mr;tcga_kirc,0.151
+unique_slice_positions + consistent_in_plane_row + uniform_slice_spacing,37,7,acrin_contralateral_breast_mr;breast_mri_nact_pilot;covid_19_ny_sbu;eay131;ispy1;tcga_kirc;tcga_lihc,0.136
+consistent_in_plane_row,33,4,eay131;ispy1;tcga_kirc;tcga_lihc,0.121
+single_orientation + unique_slice_positions + consistent_in_plane_row + consistent_in_plane_col + consistent_pixel_spacing + uniform_slice_spacing,28,5,acrin_contralateral_breast_mr;ea1141;ispy1;tcga_blca;tcga_kirc,0.103
+unique_slice_positions + consistent_in_plane_row + consistent_in_plane_col + uniform_slice_spacing,26,4,acrin_contralateral_breast_mr;eay131;ispy2;tcga_kirc,0.095
+single_orientation + consistent_in_plane_row,25,4,acrin_contralateral_breast_mr;ea1141;ispy1;tcga_lihc,0.092
+consistent_in_plane_col,23,5,acrin_contralateral_breast_mr;cmb_mml;ispy1;tcga_kirc;tcga_lihc,0.084
+single_orientation + consistent_in_plane_row + consistent_in_plane_col + consistent_pixel_spacing,20,2,acrin_contralateral_breast_mr;tcga_blca,0.073
+single_orientation + consistent_in_plane_col + consistent_pixel_spacing + uniform_slice_spacing,18,4,breast_mri_nact_pilot;cmb_mml;ispy1;tcga_kirc,0.066
+single_orientation + consistent_in_plane_row + consistent_in_plane_col,18,5,acrin_contralateral_breast_mr;icdc_glioma;ispy1;ispy2;tcga_ucec,0.066
+single_orientation + consistent_in_plane_row + consistent_pixel_spacing + consistent_image_dimensions + uniform_slice_spacing,17,3,ea1141;icdc_glioma;tcga_lihc,0.062
+single_orientation + consistent_in_plane_col,15,4,acrin_contralateral_breast_mr;ea1141;ispy1;tcga_kirc,0.055
+consistent_pixel_spacing,7,3,acrin_contralateral_breast_mr;ispy1;tcga_sarc,0.026
+consistent_in_plane_row + consistent_in_plane_col,6,3,acrin_contralateral_breast_mr;remind;soft_tissue_sarcoma,0.022
+single_orientation + consistent_in_plane_row + consistent_in_plane_col + consistent_image_dimensions + uniform_slice_spacing,6,3,eay131;icdc_glioma;tcga_cesc,0.022
+single_orientation + unique_slice_positions + consistent_in_plane_row + consistent_in_plane_col + consistent_pixel_spacing + consistent_image_dimensions + uniform_slice_spacing,5,4,acrin_nsclc_fdg_pet;breast_mri_nact_pilot;ispy1;tcga_kirc,0.018
+consistent_in_plane_row + consistent_pixel_spacing,3,2,ispy1;tcga_blca,0.011
+single_orientation + consistent_in_plane_row + consistent_image_dimensions,3,1,cmb_pca,0.011
+consistent_in_plane_row + consistent_in_plane_col + consistent_pixel_spacing + consistent_image_dimensions,2,1,cptac_pda,0.007
+consistent_in_plane_row + consistent_in_plane_col + consistent_pixel_spacing + consistent_image_dimensions + uniform_slice_spacing,1,1,tcga_lihc,0.004
+single_orientation + consistent_in_plane_col + consistent_pixel_spacing + consistent_image_dimensions + uniform_slice_spacing,1,1,eay131,0.004
+single_orientation + unique_slice_positions + consistent_in_plane_row + consistent_in_plane_col + consistent_image_dimensions + uniform_slice_spacing,1,1,tcga_blca,0.004
+single_orientation + unique_slice_positions + consistent_pixel_spacing + uniform_slice_spacing,1,1,icdc_glioma,0.004
+unique_slice_positions + consistent_in_plane_row + consistent_in_plane_col + consistent_pixel_spacing + consistent_image_dimensions + uniform_slice_spacing,1,1,cptac_ucec,0.004

@@ -1,0 +1,10 @@
+explanation,irregular_spacing,mixed_grid,orientation_differs_only,repeated_with_indicator,repeated_without_indicator,several_orientations,All
+gaps that are multiples of the spacing (missing slices),23,0,0,0,0,0,23
+"one regular volume, orientation stored with tiny differences",0,0,20,0,0,0,20
+"one volume, spacing varies by 1-5 %",1,0,0,0,0,0,1
+"repeated positions, no key found",0,2,0,0,2,0,4
+separable into regular volumes,1,0,0,18,23,0,42
+"separable, but spacing uneven or slices missing",1,0,0,7,7,0,15
+"several orientations, not separable",0,8,0,0,3,20,31
+uneven spacing,4,0,0,0,0,0,4
+All,30,10,20,25,35,20,140

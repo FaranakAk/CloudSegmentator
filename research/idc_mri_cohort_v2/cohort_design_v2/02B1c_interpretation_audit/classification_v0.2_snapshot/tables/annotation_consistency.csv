@@ -1,0 +1,10 @@
+evidence_type,annotation_relation,n_series,n_patient_ids,collections
+collection_protocol,shares a region,4089,1009,acrin_6698 (1888); ispy2 (1829); vestibular_schwannoma_seg (308); upenn_gbm (56); prostate_mri_us_biopsy (8)
+none,region not inferred,22,18,eay131 (8); mri_dir (8); cptac_pda (4); cptac_ccrcc (2)
+series_text_corroborated,shares a region,1202,817,prostate_mri_us_biopsy (925); ispy1 (224); upenn_gbm (23); breast_mri_nact_pilot (18); eay131 (9)
+study_text_only,no shared region,6,2,cptac_ccrcc (5); eay131 (1)
+study_text_only,shares a region,1544,495,upenn_gbm (1218); vestibular_schwannoma_seg (172); tcga_lihc (63); prostate_mri_us_biopsy (50); eay131 (26)
+tag_and_study_agree,no shared region,1,1,eay131 (1)
+tag_and_study_agree,shares a region,4146,1599,ispy1 (1696); duke_breast_cancer_mri (926); breast_mri_nact_pilot (547); prostatex (352); upenn_gbm (297)
+tag_and_study_partial,shares a region,563,145,upenn_gbm (562); eay131 (1)
+tag_only,shares a region,1344,352,ispy2 (859); acrin_6698 (325); ispy1 (72); cc_tumor_heterogeneity (58); upenn_gbm (8)

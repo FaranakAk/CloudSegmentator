@@ -1,0 +1,151 @@
+﻿case_id,collection_id,BodyPartExamined,StudyDescription,SeriesDescription
+CASE-001,cptac_ucec,[missing],MR PELVIS WITH AND WITHOUT CONTRAST,3 plane loc ABD BH
+CASE-002,qin_prostate_repeatability,PROSTATE,/PRO/BD Pelvis w,DWI
+CASE-003,eay131,LOWERLIMB,[missing],lt_Ax_T1
+CASE-004,soft_tissue_sarcoma,EXTREMITY,B MRI-LT KNEE,AXIAL  T1- RESEARCH
+CASE-005,tcga_blca,BLADDER,[missing],[missing]
+CASE-006,ea1141,CHEST,WI-MR BREAST BILAT W+WO,(4387/6/1..138)-(4387/4/1..138)
+CASE-007,cmb_brca,PELVIS,MRI_Pelvis,3D Ax MERGE
+CASE-008,cptac_ccrcc,[missing],PELVIS^PELVIS,T1 FLASH AXIAL BH ABD REPEAT
+CASE-009,prostate_fused_mri_pathology,PROSTATE,PELVIS^PROSTATE,fl3d_vibe_post 15 flip AXIAL
+CASE-010,cmb_pca,TLSPINE,MRI_TSpine,t1_tse_dark-fluid_ax 4mm
+CASE-011,soft_tissue_sarcoma,EXTREMITY,IRM Extremites Gauche Epaule,#STIR AX - RESEARCH
+CASE-012,cmb_brca,CSPINE,MR_Spine_Cervical,T1 SAG FS POST
+CASE-013,eay131,PELVIS,MRI_HIPS_W_WO_CONT,T1_AX_SPIR
+CASE-014,cmb_brca,BREAST,MR_Chest,ssdyn 3
+CASE-015,cmb_mml,[missing],MR_CSpine,AXIAL T1 POST LOWER THORACIC
+CASE-016,vestibular_schwannoma_seg,[missing],Avanto RoutineImage Guidance,t2_ci3d_tra_1.5mm_v2_448
+CASE-017,covid_19_ny_sbu,ABDOMENPELVIS,MRI ABD WO IV CONT,COR T2 TRUFISP_COMP_AN
+CASE-018,tcga_brca,BREAST,[missing],Bind(5647/7/261..312)
+CASE-019,qin_sarcoma,CALF,Orthro-Sarcoma^Newest Sarcoma Hip,DCE
+CASE-020,varepop_apollo,[missing],SPINE^C SPINE,T2 AX RST
+CASE-021,cptac_pda,ABDOMEN,MR- Cholangiografia,[missing]
+CASE-022,ispy2,[missing],ISPY2_MRI_T2,ISPY2: Ph6/3D DYNAMIC +C
+CASE-023,acrin_contralateral_breast_mr,BREAST,"BREAST  W/O followed by W CONTRAST, BILATERAL",RT(NONCA)_T2FS_ACRIN6667
+CASE-024,soft_tissue_sarcoma,EXTREMITY,CT PET with registered MR,Aligned_T1toPET_BOX
+CASE-025,eay131,[missing],HAND_LEFT_W_O__W_CONT,pd_tse_sag_fs
+CASE-026,cmb_crc,LIVER,MRI_ABDOMEN,sIN PHASE
+CASE-027,qin_sarcoma,LOWERLIMB,Orthro-Sarcoma^Newest Sarcoma Hip,DCE
+CASE-028,vestibular_schwannoma_mc_rc,[missing],_t1of8External Images for PACS,_T2_3D FIESTA
+CASE-029,eay131,[missing],MR_ABDOMEN_PELVIS_ONCOLOGY_WITHOUT__WITH_CONTRAST,AX_IN_OUT_PHASE_upper
+CASE-030,tcga_lihc,LIVER,MRI Abd wo,axial  T1/pelvis
+CASE-031,tcga_blca,BLADDER,MRI Pelvis with contrast,fl2d1
+CASE-032,soft_tissue_sarcoma,EXTREMITY,IRM HANCHE DROITE C+,3-AX  T1 SE DRT - RESEARCH
+CASE-033,cptac_ucec,[missing],MR PELVIS WITH CONTRAST,3 plane loc
+CASE-034,ispy2,TSPINE,ISPY2_MRI_T0,ISPY2: T2W_SPAIR
+CASE-035,eay131,CHEST,MR_BRACHIAL_PLEXUS_W_AND_WO_IV_CONTRAST,AX_MPR
+CASE-036,tcga_ov,OVARY,BODY^ABDOMEN PELVIS,t2 tirm tra mbh
+CASE-037,soft_tissue_sarcoma,EXTREMITY,ORTHO THORAX,AX STIR
+CASE-038,ea1141,CHEST,MRI BREAST W/ + W/O CONTRAST BILATERAL,Ax VIBRANT MPh +C POST
+CASE-039,cmb_brca,BRAIN,MRI_Abdomen,T2 FS TRA NAV
+CASE-040,soft_tissue_sarcoma,EXTREMITY,ORTHO THORAX,AX TSE T1
+CASE-041,qin_breast_02,[missing],2065_126240,B0 3D InPhase
+CASE-042,prostate_diagnosis,PROSTATE,MRI PROSTATE WITH AND WITHOUT CONTRAST,AX BLISS_GAD_8
+CASE-043,acrin_6698,TSPINE,ACRIN-6698_ISPY2_MRI_T2,ISPY2: VOLSER: uni-lateral cropped: PE6
+CASE-044,cmb_gec,ABDOMEN,MRI_WholeBody,AX DWI EPI FB 990 _BVAL_DFC_MIX
+CASE-045,eay131,[missing],MRI_Chest_w__w_o_Contrast,COR_SSFSE
+CASE-046,tcga_sarc,TSPINE,MRI THORACIC W/WO CONTRAST,SAG T2 T-SPINE
+CASE-047,cmb_mel,BRAIN,MRI_Brain,QS - Cor T1 FSE post
+CASE-048,tcga_lihc,LIVER,*MRI - ABDOMEN,ASSET calibration
+CASE-049,tcga_kirc,KIDNEY,ABDOMEN,FRFSEOPT PELVIS
+CASE-050,prostate_mri_us_biopsy,[missing],"MR ABD, OUTSIDE IMAGING",AX T2 NO ANGLE
+CASE-051,acrin_6698,[missing],ACRIN-6698_ISPY2_MRI_T2,ISPY2: 3 Plane Scout
+CASE-052,ispy2,TSPINE,ISPY2_MRI_T3,ISPY2: VOLSER: uni-lateral cropped: PE5
+CASE-053,qin_sarcoma,CHEST,Orthro/Sarcoma^Newest Sarcoma Hip,DCE
+CASE-054,qin_sarcoma,THIGH,/Sarcoma^sarcoma in  absence,(Dyn)T1 10 DEGREE
+CASE-055,cptac_sar,[missing],MR UPPER EXTREMITY NOT JOINT WITHOUT CONTRAST RIGHT,COR T1 FSE
+CASE-056,cmb_lca,HEADNECK,mri_headneck,sAxial Sub
+CASE-057,qin_breast,BREAST,BREAST PRONE,dynamic_smartTX_6deg
+CASE-058,cmb_mml,SPINE,MR_Chest,POST Sag T1 FSE
+CASE-059,tcga_kirp,KIDNEY,MRI ABDOMEN W+WO CONTRAST,T2 CORONAL
+CASE-060,tcga_brca,BREAST,BIOPSY,3 plane loc
+CASE-061,varepop_apollo,ABDOMEN,MRI OF THE ABDOMEN WITH AND WITHOUT CONTRAST,AX VIBE DIXON PRE_W
+CASE-062,cmb_ov,[missing],mri_pelvis,AX DIFFUSION_ADC
+CASE-063,cptac_sar,EXTREMITY,FOREARM^ROUTINE,T1 COR
+CASE-064,qin_breast_dce_mri,BREAST,Breast CE,twist_20s_dyn_TRA (h20 ex B17)_TT=150.4s
+CASE-065,tcga_prad,PROSTATE,MRI PELVIS,AX FS SPGR
+CASE-066,eay131,ABDOMENPELVIS,ABDOMEN_PELVIS_AUTO_BH,AX_T1_vibe_fs_bh_dyn_POST
+CASE-067,cmb_mml,WHOLEBODY,MRI_WholeBody,AXIAL T2 STN 3
+CASE-068,cptac_sar,[missing],MRI LOWER EXTREMITY NOT JOINT WITH CONTRAST RIGHT,AXIAL T1 FSE FS +C
+CASE-069,prostate_3t,PROSTATE,MC prostaat kliniek detectie-mc MCPROSKL30,t2_tse_tra
+CASE-070,pseudo_phi_dicom_data,KIDNEY,MRI ABDOMEN PELVIS W+WO CONT,LIVER-PELVIS/HASTE_AXIAL_P
+CASE-071,cmb_lca,PELVIS,MRI Pelvis,AX T2 FS
+CASE-072,acrin_6698,TSPINE,ACRIN-6698_ISPY2_MRI_T0,ISPY2: VOLSER: uni-lateral cropped: PE2
+CASE-073,tcga_kirc,KIDNEY,ABDOMEN/PELVIS,PJN
+CASE-074,remind,[missing],Intraop,2D_AX_T2
+CASE-075,cmb_lca,HIP,MR_Pelvis,COR T1
+CASE-076,tcga_kich,KIDNEY,MS4183/GAD   Abdomen w & w/o,AX SSFSE ASSET
+CASE-077,tcga_ucec,[missing],MRI PELVIS W&W/O CONTR,Cor T1
+CASE-078,upenn_gbm,CSPINE,BrainTumor,AX T2 : Processed_CaPTk
+CASE-079,tcga_kirc,KIDNEY,pe/6516,Maximum_Intensity_Projection
+CASE-080,tcga_kirc,KIDNEY,MRI ABDOMEN PELVIS W+WO CONT,LIVER-PELVIS/SCOUT
+CASE-081,tcga_blca,BLADDER,MR ABD/PEL W&W/O CONT,[missing]
+CASE-082,tcga_lihc,LIVER,Outside Read or Comparison MRI,AX LAVA POST 120 SEC
+CASE-083,cmb_lca,ABDOMEN,MR_Abdomen,2D_BOLUSTRAK
+CASE-084,varepop_apollo,EXTREMITY,MR ARM W/O CONTRAST,SAG PD FS
+CASE-085,pseudo_phi_dicom_data,KIDNEY,ABDOMEN/PELVIS,PJN
+CASE-086,tcga_kirp,KIDNEY,MR PELVIS W/WO CONTRAST,Cor SSFSE LargeFOV
+CASE-087,tcga_ucec,[missing],MRI ABDOMEN W&W/O CONTRAST,Ax PRE Lava PELVIS
+CASE-088,tcga_kirc,KIDNEY,Outside Read or Comparison MRI,PosDisp: [10] AX T1 VIBE +C 70
+CASE-089,cmb_mml,EXTREMITY,MRI_L_Shoulder,AX T1 POST FS
+CASE-090,ispy1,BREAST,MRI BR BI W/INJ/MBBI,"PELVIC,Sag,3D,SPGR,VBw, GRx,"
+CASE-091,soft_tissue_sarcoma,EXTREMITY,PET/CT with added MR,Aligned_STIRtoPET_BOX
+CASE-092,cmb_crc,SHOULDER,MRI_CERVICAL_SPINE,Ax T1 FS +C
+CASE-093,qin_sarcoma,SHOULDER,/Sarcoma^Sarcoma Knee,T1 10 DEGREE
+CASE-094,cptac_sar,[missing],[missing],T2_tse_tra
+CASE-095,cmb_lca,LSPINE,MRI _LUMBAR_SPINE,Sag T2 frFSE
+CASE-096,cptac_ccrcc,[missing],MR JB,Resp- Ax DWI B=200
+CASE-097,tcga_ucec,UTERUS,MRI PELVIS wo&w,ax t1 / fat gad lower femurs
+CASE-098,prostate_mri_us_biopsy,TSPINE,MR PROSTATE WO+W CONTRAST,ep2d-advdiff-3Scan-4bval_spair_std_ADC
+CASE-099,eay131,[missing],ABDOMEN_WITH_AND_WITHOUT_CONTRAST,OutPhase_Ax_LAVA_Flex_PRE_
+CASE-100,tcga_read,RECTUM,MRI ABDOMEN PELVIS W+WO CONT,t1_fl2d_COR_p2_mbh
+CASE-101,upenn_gbm,[missing],SPINE^CTL,T2 SAG SPACE: Processed_CaPTk
+CASE-102,cptac_luad,LSSPINE,"MRI SPINAL CANAL, LUMBAR WITHOUT CONTRAST",SURVEY
+CASE-103,cptac_ucec,ABDOMEN,BODY^MIEDNICA,t1_vibe_dix_cor_bh_W
+CASE-104,ea1141,[missing],0,AX T1 FS PRE POST_SUB_MIP_TRA
+CASE-105,acrin_nsclc_fdg_pet,[missing],[missing],Average DC
+CASE-106,tcga_sarc,LOWERLIMB,MRI LOWER EXTREMITY W/WO CONT,AXIAL FSEIR THRU MASS
+CASE-107,cptac_ucec,ABDOMEN,BRZUCH,Results MR Abdomen Reading
+CASE-108,vestibular_schwannoma_seg,[missing],Research,t1_fl3d_tra_gk_v1
+CASE-109,ispy2,TSPINE,ISPY2_MRI_T1,ISPY2: dyn eTHRIVE SENSE
+CASE-110,tcga_blca,[missing],MRI PELVIS,COR frFSE T2 KIDNEY]
+CASE-111,tcga_kirp,[missing],Outside Read or Comparison MRI,AXIAL 3D VIBE
+CASE-112,prostate_mri_us_biopsy,[missing],MR ABD IMAGE IMPORT,SSh_DWI
+CASE-113,qin_sarcoma,ELBOW,Orthro-Sarcoma^Newest Sarcoma Hip,DCE
+CASE-114,qin_sarcoma,THIGH,Orthro/Sarcoma^Sarcoma Hip,DCE MRI
+CASE-115,ea1141,BREAST,MR BREAST BIL W AND WO GAD,tirm_cor_chest
+CASE-116,breast_mri_nact_pilot,BREAST,MR BREASTUNI UE,DWSSFSE Diffusion
+CASE-117,soft_tissue_sarcoma,EXTREMITY,IRM BRAS GAUCHE C-C+,AXIALT2 FSE FS
+CASE-118,cptac_ccrcc,[missing],LIVER,WATER: Ax LAVA-Flex pre
+CASE-119,remind,[missing],Preop,2D_AX_T2_BLADE
+CASE-120,vestibular_schwannoma_mc_rc,[missing],_t1of3_MRI External Films,_T2_t2_ci3d_tra_iso
+CASE-121,varepop_apollo,[missing],"MAGNETIC IMAGE,LOWER EXTREMITY",HIP AX T1
+CASE-122,acrin_6698,TSPINE,ACRIN-6698_ISPY2_MRI_T0,ACRIN-6698: DWI_Multi_bValue
+CASE-123,cmb_lca,HEADNECK,mri_headneck,sPost Water Ax T1W mDIXON TSE
+CASE-124,tcga_blca,BLADDER,FORFILE MR ABDO AND/OR PEL - CD,COR Thick slab UROGRAM ASSET
+CASE-125,tcga_cesc,CERVIX,RESSONANCIA MAGNETICA DE ABDOME INFERIOR,CAL
+CASE-126,tcga_prad,PROSTATE,MRI PELVIS W+WO CONT,C+ SS ax  ABD
+CASE-127,cmb_crc,LSPINE,MRI T Spine,AX T2
+CASE-128,tcga_lihc,LIVER,he/37280,Ax Flair
+CASE-129,ea1141,[missing],MR Research wo w 30 minutes,Ax T2 STIR ASSET
+CASE-130,cmb_crc,[missing],MRI Pelvis,COR T1
+CASE-131,qin_breast_02,[missing],[missing],multi-flip_T1-map
+CASE-132,cmb_pca,PELVIS,mri_pelvis,AX  T1
+CASE-133,eay131,SPINE,SPINESPINE,Sag_T1_C1_T6
+CASE-134,cc_tumor_heterogeneity,PELVIS,MR2,WATER:  5CC PER SEC SAG DCE multi phase
+CASE-135,tcga_kirp,[missing],MRI ABDOMEN PELVIS W+WO CONT,t2_tse3d_rst_cor_trig_FREE
+CASE-136,varepop_apollo,[missing],MRI JNT OF LWR EXTRE W/O DYE - LEFT,L PD COR F/S
+CASE-137,ispy1,BREAST,HUP5 PROTOCOLS^NECK,post needle_R
+CASE-138,cptac_sar,PELVIS,MRI-Pelvis,T2WI_COR
+CASE-139,tcga_kirc,KIDNEY,ABD W/&W/O CONT,AX 3D FAME (PRE/3DYN)
+CASE-140,upenn_gbm,[missing],Research,t2_tse3d_sag_ns_vfl : Processed_CaPTk
+CASE-141,upenn_gbm,[missing],MRI CLINICAL SPECTROSCOPY - MRSPC,t1 axial stealth-post : Processed_CaPTk
+CASE-142,prostatex,PROSTATE,MC prostaat kliniek detectie-mc MCPROSKL30,ep2d_DIFF_tra_b50_500_800_1400_alle_spoelen
+CASE-143,soft_tissue_sarcoma,EXTREMITY,MRI-RT BUTTOCK,Axial T1 RT HIP/ THIGH
+CASE-144,qin_sarcoma,THIGH,Orthro-Sarcoma^Newest Sarcoma Hip,DCE
+CASE-145,tcga_ucec,UTERUS,MRI ABDOMEN LIVER WWO CONTRAST,Ax 2D FIESTA
+CASE-146,cmb_mml,HIP,MRI_L_Hip,Sag PD FS Lt
+CASE-147,cptac_pda,[missing],MR - JB I PRZ. Z,Ph3/bh-MPh +c Ax T1  LAVA
+CASE-148,cmb_mml,PELVIS,MRI_L_Hip,Ax T1
+CASE-149,eay131,[missing],MR,MR
+CASE-150,duke_breast_cancer_mri,BREAST,MRI BREAST BILATERAL W/WO,t1_fl3d_tra_dynVIEWS_spair_3rd pass

@@ -1,0 +1,17 @@
+decision_rule,n_series,n_studies,n_patient_ids,n_collections,pct_of_series,meaning
+D20,54940,6265,4631,36,42.99,BodyPartExamined and StudyDescription name the same region set.
+D40,36176,3413,1228,9,28.31,No usable field evidence; the documented imaging protocol of the collection is used.
+D30,16090,1541,642,20,12.59,"Only BodyPartExamined is usable, and its value varies within the collection."
+D32,11200,3407,1446,30,8.76,"Only StudyDescription is usable, and it names one region or one junction structure."
+D10,4530,1987,1474,37,3.54,"SeriesDescription names the region, and at least one other usable field is compatible."
+D31,2623,1178,402,13,2.05,Only a collection-constant BodyPartExamined is available.
+D21,847,715,165,7,0.66,BodyPartExamined and StudyDescription overlap partly. Only the shared region is inferred; the others are listed as possible.
+D00,457,64,22,3,0.36,Phantom or synthetic object: no region is inferred.
+U5_no_evidence,302,76,37,10,0.24,No field names anatomy and no imaging protocol is documented.
+U1_multi_region_study,247,18,18,7,0.19,StudyDescription names several regions and nothing says which of them this series shows.
+D12,121,35,31,13,0.09,SeriesDescription names the region; the other usable fields name only other regions. The series-level text is used and the conflict is recorded.
+U2_tag_study_conflict,93,17,14,4,0.07,BodyPartExamined and StudyDescription name different regions and no rule settles it.
+D11,90,49,43,6,0.07,SeriesDescription names the region; no other usable field names one.
+D22,40,4,4,4,0.03,BodyPartExamined and StudyDescription differ only in detail (nesting rule). The specific region is used.
+D23,23,4,4,3,0.02,One field names a structure that spans two regions (junction) and the other names one of them. The junction regions are used.
+U4_whole_body_station,19,3,3,2,0.01,Whole-body exam; the station shown by this series is not named.

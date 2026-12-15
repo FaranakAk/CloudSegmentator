@@ -1,0 +1,193 @@
+domain,weighting,sequence_family,acquisition_plane,n_series,n_studies,n_patient_ids,n_collections,largest_collection,pct_patients_in_largest
+abdomen,T1,GRE,axial,886,237,188,18,tcga_kirc,23.9
+abdomen,T1,GRE,coronal,220,141,119,14,tcga_lihc,20.2
+abdomen,T2,single-shot TSE,coronal,198,177,129,15,tcga_lihc,26.4
+abdomen,T2,single-shot TSE,axial,166,120,100,16,tcga_kirc,18.0
+abdomen,T2,TSE,axial,156,119,93,15,tcga_lihc,32.3
+abdomen,T2/T1,bSSFP,axial,73,68,57,11,tcga_lihc,33.3
+abdomen,T2,SE/TSE unspecified,axial,71,49,46,10,tcga_kirc,39.1
+abdomen,T1,GRE,unknown,55,29,15,3,tcga_lihc,66.7
+abdomen,T2/T1,bSSFP,coronal,28,24,23,9,cptac_ccrcc,30.4
+abdomen,T2,TSE,coronal,24,23,21,8,tcga_kirc,47.6
+abdomen,unknown,unknown,axial,23,7,6,2,cmb_crc,83.3
+abdomen,T2,SE/TSE unspecified,coronal,21,20,20,6,tcga_kirc,75.0
+abdomen,T1,unknown,axial,15,6,4,2,tcga_kirc,75.0
+abdomen,T2,unknown,axial,12,11,11,3,tcga_kirc,72.7
+abdomen,T2/T1,bSSFP,unknown,11,11,6,2,tcga_lihc,83.3
+abdomen,unknown,GRE,axial,11,9,9,3,tcga_kirc,66.7
+abdomen,T1,TSE,axial,9,7,2,1,tcga_kirc,100.0
+abdomen,T1,GRE,sagittal,8,5,5,3,cptac_ccrcc,40.0
+abdomen,T2,single-shot TSE,sagittal,8,8,8,8,cmb_lca,12.5
+abdomen,T1,SE/TSE unspecified,axial,7,5,3,2,tcga_kirc,66.7
+abdomen,unknown,EPI,axial,6,3,3,1,cptac_pda,100.0
+abdomen,unknown,unknown,coronal,5,5,4,2,cmb_crc,75.0
+abdomen,T2,TSE,sagittal,4,4,4,3,pseudo_phi_dicom_data,50.0
+abdomen,unknown,TSE,axial,4,4,3,2,tcga_lihc,66.7
+abdomen,unknown,GRE,unknown,3,3,3,1,cptac_pda,100.0
+abdomen,unknown,SE/TSE unspecified,axial,3,3,3,2,cptac_pda,66.7
+abdomen,unknown,TSE,coronal,3,3,2,1,tcga_lihc,100.0
+abdomen,T2,SE/TSE unspecified,oblique,2,1,1,1,cptac_pda,100.0
+abdomen,T2,single-shot TSE,oblique,2,2,2,1,cptac_pda,100.0
+abdomen,T2*,GRE,axial,2,2,2,1,tcga_lihc,100.0
+abdomen,T2/T1,SE/TSE unspecified,axial,2,2,2,1,tcga_lihc,100.0
+abdomen,T2/T1,bSSFP,sagittal,2,1,1,1,cptac_ccrcc,100.0
+abdomen,unknown,SE/TSE unspecified,coronal,2,2,2,2,cmb_crc,50.0
+abdomen,unknown,unknown,oblique,2,1,1,1,tcga_kirc,100.0
+abdomen,T1,single-shot TSE,axial,1,1,1,1,tcga_lihc,100.0
+abdomen,T1,single-shot TSE,coronal,1,1,1,1,tcga_lihc,100.0
+abdomen,T2,GRE,axial,1,1,1,1,cmb_lca,100.0
+abdomen,T2,SE/TSE unspecified,unknown,1,1,1,1,tcga_lihc,100.0
+abdomen,unknown,SE/TSE unspecified,unknown,1,1,1,1,cptac_pda,100.0
+chest,T1,GRE,axial,96,2,1,1,qin_sarcoma,100.0
+chest,T2,TSE,coronal,2,2,2,2,ea1141,50.0
+chest,T1,TSE,axial,1,1,1,1,soft_tissue_sarcoma,100.0
+chest,T2,TSE,axial,1,1,1,1,soft_tissue_sarcoma,100.0
+"pelvis, non-prostate",T1,GRE,axial,334,93,70,12,cptac_ucec,51.4
+"pelvis, non-prostate",T2,TSE,axial,170,120,111,17,cptac_ucec,28.8
+"pelvis, non-prostate",T1,TSE,axial,151,77,75,14,cptac_ucec,42.7
+"pelvis, non-prostate",T2,TSE,sagittal,141,131,103,13,cptac_ucec,35.0
+"pelvis, non-prostate",T2,TSE,oblique,108,55,43,6,tcga_cesc,46.5
+"pelvis, non-prostate",T1,SE/TSE unspecified,axial,104,87,64,11,tcga_cesc,43.8
+"pelvis, non-prostate",T1,GRE,coronal,88,32,32,5,cptac_ucec,81.2
+"pelvis, non-prostate",T1,TSE,sagittal,83,49,47,6,cptac_ucec,68.1
+"pelvis, non-prostate",T2,SE/TSE unspecified,sagittal,82,72,53,6,tcga_cesc,56.6
+"pelvis, non-prostate",T2,SE/TSE unspecified,axial,75,65,46,11,tcga_cesc,37.0
+"pelvis, non-prostate",T2,TSE,coronal,74,72,65,11,cptac_ucec,50.8
+"pelvis, non-prostate",T1,GRE,sagittal,70,49,28,7,cc_tumor_heterogeneity,39.3
+"pelvis, non-prostate",T2,SE/TSE unspecified,coronal,51,49,30,6,tcga_cesc,50.0
+"pelvis, non-prostate",T2,single-shot TSE,axial,49,46,46,8,tcga_cesc,65.2
+"pelvis, non-prostate",T2,SE/TSE unspecified,oblique,46,21,21,2,tcga_cesc,85.7
+"pelvis, non-prostate",T1,GRE,oblique,41,11,11,4,cptac_ucec,45.5
+"pelvis, non-prostate",T1,TSE,coronal,37,32,31,6,cptac_ucec,83.9
+"pelvis, non-prostate",T1,SE,axial,30,14,14,5,tcga_blca,57.1
+"pelvis, non-prostate",T1,TSE,oblique,17,9,8,4,cptac_ucec,50.0
+"pelvis, non-prostate",T1,SE/TSE unspecified,coronal,13,11,11,8,cmb_mml,18.2
+"pelvis, non-prostate",T2,single-shot TSE,coronal,12,11,10,7,cmb_crc,20.0
+"pelvis, non-prostate",T2,single-shot TSE,sagittal,11,11,11,7,tcga_cesc,36.4
+"pelvis, non-prostate",T1,SE/TSE unspecified,sagittal,10,9,9,5,tcga_blca,55.6
+"pelvis, non-prostate",T2/T1,bSSFP,axial,9,7,7,3,cptac_ucec,57.1
+"pelvis, non-prostate",T1,SE/TSE unspecified,oblique,8,3,3,3,eay131,33.3
+"pelvis, non-prostate",PD,SE/TSE unspecified,sagittal,4,3,3,3,cmb_mml,33.3
+"pelvis, non-prostate",T1,GRE,unknown,4,2,2,2,tcga_blca,50.0
+"pelvis, non-prostate",PD,TSE,oblique,3,1,1,1,tcga_ucec,100.0
+"pelvis, non-prostate",T1,unknown,axial,3,1,1,1,cmb_pca,100.0
+"pelvis, non-prostate",PD,TSE,sagittal,2,2,2,2,cmb_mml,50.0
+"pelvis, non-prostate",T1,SE,coronal,2,2,2,2,cptac_ccrcc,50.0
+"pelvis, non-prostate",unknown,GRE,axial,2,2,2,2,tcga_blca,50.0
+"pelvis, non-prostate",unknown,SE/TSE unspecified,axial,2,2,2,1,tcga_blca,100.0
+"pelvis, non-prostate",unknown,unknown,coronal,2,2,2,1,tcga_blca,100.0
+"pelvis, non-prostate",PD,SE/TSE unspecified,axial,1,1,1,1,cmb_pca,100.0
+"pelvis, non-prostate",PD,SE/TSE unspecified,coronal,1,1,1,1,cmb_pca,100.0
+"pelvis, non-prostate",PD,TSE,axial,1,1,1,1,tcga_blca,100.0
+"pelvis, non-prostate",PD,TSE,coronal,1,1,1,1,tcga_blca,100.0
+"pelvis, non-prostate",T1,unknown,coronal,1,1,1,1,cmb_pca,100.0
+"pelvis, non-prostate",T1,unknown,sagittal,1,1,1,1,cmb_pca,100.0
+"pelvis, non-prostate",T2,single-shot TSE,oblique,1,1,1,1,tcga_cesc,100.0
+"pelvis, non-prostate",T2,unknown,axial,1,1,1,1,tcga_kirc,100.0
+"pelvis, non-prostate",T2*,GRE,axial,1,1,1,1,cmb_brca,100.0
+"pelvis, non-prostate",T2/T1,bSSFP,coronal,1,1,1,1,eay131,100.0
+"pelvis, non-prostate",unknown,GRE,sagittal,1,1,1,1,tcga_blca,100.0
+"pelvis, prostate focus",T1,GRE,axial,13462,346,345,5,prostatex,87.2
+"pelvis, prostate focus",T1,GRE,oblique,1902,54,54,4,prostatex,81.5
+"pelvis, prostate focus",T2,TSE,axial,1566,1488,1315,9,prostate_mri_us_biopsy,61.9
+"pelvis, prostate focus",T2,TSE,coronal,436,426,425,5,prostatex,70.4
+"pelvis, prostate focus",T2,TSE,sagittal,422,395,394,6,prostatex,87.6
+"pelvis, prostate focus",ambiguous,GRE,axial,306,303,302,1,prostatex,100.0
+"pelvis, prostate focus",T2,TSE,oblique,146,71,71,8,prostatex,63.4
+"pelvis, prostate focus",T1,TSE,axial,105,105,105,2,prostate_diagnosis,82.9
+"pelvis, prostate focus",T2,SE/TSE unspecified,axial,45,45,32,2,prostate_mri_us_biopsy,53.1
+"pelvis, prostate focus",ambiguous,GRE,oblique,44,44,44,1,prostatex,100.0
+"pelvis, prostate focus",T2,single-shot TSE,sagittal,23,20,20,1,prostate_fused_mri_pathology,100.0
+"pelvis, prostate focus",T2,single-shot TSE,axial,11,11,11,1,prostate_fused_mri_pathology,100.0
+"pelvis, prostate focus",unknown,EPI,axial,8,8,8,1,prostate_mri_us_biopsy,100.0
+"pelvis, prostate focus",T1,TSE,oblique,4,4,4,1,prostate_fused_mri_pathology,100.0
+"pelvis, prostate focus",T2,unknown,sagittal,3,3,3,1,cmb_pca,100.0
+"pelvis, prostate focus",T1,SE/TSE unspecified,axial,2,1,1,1,tcga_prad,100.0
+"pelvis, prostate focus",T2,SE/TSE unspecified,oblique,2,2,2,1,qin_prostate_repeatability,100.0
+"pelvis, prostate focus",T2,unknown,axial,2,2,2,1,cmb_pca,100.0
+"pelvis, prostate focus",T2,unknown,coronal,2,2,2,1,cmb_pca,100.0
+"pelvis, prostate focus",T2,unknown,oblique,2,1,1,1,cmb_pca,100.0
+"pelvis, prostate focus",T2/T1,bSSFP,axial,1,1,1,1,prostatex,100.0
+"pelvis, prostate focus",unknown,EPI,oblique,1,1,1,1,prostate_mri_us_biopsy,100.0
+"pelvis, prostate focus",unknown,EPI,unknown,1,1,1,1,prostate_mri_us_biopsy,100.0
+"pelvis, prostate only reported",T2,TSE,axial,15,8,8,1,tcga_prad,100.0
+"pelvis, prostate only reported",unknown,unknown,axial,12,6,6,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,GRE,axial,8,7,7,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,SE/TSE unspecified,axial,8,8,8,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,TSE,coronal,8,8,8,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,TSE,sagittal,8,8,8,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,single-shot TSE,axial,7,6,6,1,tcga_prad,100.0
+"pelvis, prostate only reported",unknown,unknown,oblique,2,1,1,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,GRE,sagittal,1,1,1,1,tcga_prad,100.0
+"pelvis, prostate only reported",T1,SE/TSE unspecified,oblique,1,1,1,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,TSE,oblique,1,1,1,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,unknown,axial,1,1,1,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,unknown,coronal,1,1,1,1,tcga_prad,100.0
+"pelvis, prostate only reported",T2,unknown,sagittal,1,1,1,1,tcga_prad,100.0
+spine,T2,TSE,sagittal,129,82,39,8,cmb_mml,46.2
+spine,T1,TSE,sagittal,80,49,23,7,cmb_mml,43.5
+spine,T1,SE/TSE unspecified,sagittal,74,48,28,7,cmb_mml,50.0
+spine,T2,SE/TSE unspecified,sagittal,45,40,20,6,cmb_mml,50.0
+spine,T1,TSE,axial,44,24,12,6,cmb_mml,41.7
+spine,T2,TSE,axial,40,33,19,7,cmb_mml,36.8
+spine,T1,SE/TSE unspecified,axial,39,25,20,8,cmb_mml,40.0
+spine,T2,SE/TSE unspecified,axial,34,25,15,5,cmb_mml,53.3
+spine,T2,SE/TSE unspecified,coronal,10,10,7,3,cmb_mml,71.4
+spine,T1,SE/TSE unspecified,oblique,8,5,5,4,cmb_mml,40.0
+spine,T2,TSE,oblique,6,6,5,5,cmb_brca,20.0
+spine,T1,GRE,axial,5,5,4,4,cmb_crc,25.0
+spine,T2,TSE,coronal,5,4,2,2,cmb_brca,50.0
+spine,T2,GRE,axial,4,4,3,3,cmb_crc,33.3
+spine,T2,unknown,sagittal,4,3,2,2,cmb_lca,50.0
+spine,T2,SE/TSE unspecified,oblique,2,2,2,2,cmb_brca,50.0
+spine,T1,GRE,oblique,1,1,1,1,cmb_crc,100.0
+spine,T1,SE,sagittal,1,1,1,1,cmb_brca,100.0
+spine,T1,TSE,coronal,1,1,1,1,eay131,100.0
+spine,T1,unknown,sagittal,1,1,1,1,tcga_sarc,100.0
+spine,ambiguous,GRE,axial,1,1,1,1,cmb_brca,100.0
+spine,ambiguous,SE/TSE unspecified,sagittal,1,1,1,1,cmb_brca,100.0
+spine,ambiguous,TSE,axial,1,1,1,1,cmb_brca,100.0
+spine,unknown,unknown,sagittal,1,1,1,1,cmb_mml,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,axial,53,10,10,6,tcga_kirc,40.0
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,coronal,38,12,12,5,cptac_ucec,50.0
+"unresolved, abdomen/pelvis/chest candidate",T2,single-shot TSE,coronal,12,9,9,7,tcga_blca,22.2
+"unresolved, abdomen/pelvis/chest candidate",T1,unknown,axial,11,3,3,2,tcga_kirc,66.7
+"unresolved, abdomen/pelvis/chest candidate",T2,SE/TSE unspecified,axial,11,6,6,3,tcga_kirc,50.0
+"unresolved, abdomen/pelvis/chest candidate",T1,SE/TSE unspecified,axial,9,7,7,4,tcga_kirc,57.1
+"unresolved, abdomen/pelvis/chest candidate",T2,single-shot TSE,axial,9,4,4,4,tcga_kirc,25.0
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,axial,8,6,6,4,cmb_mml,33.3
+"unresolved, abdomen/pelvis/chest candidate",T1,TSE,axial,3,1,1,1,cmb_mml,100.0
+"unresolved, abdomen/pelvis/chest candidate",T2,SE/TSE unspecified,coronal,3,3,3,1,tcga_kirc,100.0
+"unresolved, abdomen/pelvis/chest candidate",T2,SE/TSE unspecified,sagittal,3,3,3,2,tcga_kirc,66.7
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,coronal,3,3,3,3,cmb_mml,33.3
+"unresolved, abdomen/pelvis/chest candidate",T2,single-shot TSE,sagittal,3,3,3,3,tcga_kirc,33.3
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,bSSFP,axial,3,3,3,2,tcga_kirc,66.7
+"unresolved, abdomen/pelvis/chest candidate",T1,GRE,sagittal,2,2,2,2,cmb_brca,50.0
+"unresolved, abdomen/pelvis/chest candidate",T1,TSE,coronal,2,1,1,1,cmb_mml,100.0
+"unresolved, abdomen/pelvis/chest candidate",T1,TSE,sagittal,2,1,1,1,cmb_mml,100.0
+"unresolved, abdomen/pelvis/chest candidate",T2,TSE,sagittal,2,1,1,1,cmb_mml,100.0
+"unresolved, abdomen/pelvis/chest candidate",T2/T1,bSSFP,coronal,2,2,2,2,eay131,50.0
+"unresolved, abdomen/pelvis/chest candidate",T2,SE/TSE unspecified,oblique,1,1,1,1,eay131,100.0
+"unresolved, abdomen/pelvis/chest candidate",T2,unknown,sagittal,1,1,1,1,tcga_kirc,100.0
+"unresolved, no region evidence",T1,GRE,axial,28,6,6,3,eay131,50.0
+"unresolved, no region evidence",T2,TSE,axial,9,7,6,4,eay131,50.0
+"unresolved, no region evidence",T1,GRE,coronal,5,3,3,3,cptac_sar,33.3
+"unresolved, no region evidence",T2,TSE,sagittal,5,4,2,2,cptac_sar,50.0
+"unresolved, no region evidence",T1,GRE,oblique,4,1,1,1,tcga_kirp,100.0
+"unresolved, no region evidence",T2,SE/TSE unspecified,axial,4,1,1,1,cmb_mml,100.0
+"unresolved, no region evidence",T1,SE/TSE unspecified,coronal,3,2,2,2,acrin_nsclc_fdg_pet,50.0
+"unresolved, no region evidence",T2,TSE,coronal,3,2,2,2,cmb_mml,50.0
+"unresolved, no region evidence",T1,GRE,sagittal,2,1,1,1,cptac_sar,100.0
+"unresolved, no region evidence",T1,SE,axial,2,1,1,1,eay131,100.0
+"unresolved, no region evidence",T1,SE/TSE unspecified,axial,2,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",T1,unknown,axial,2,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",T2,single-shot TSE,coronal,2,2,2,1,tcga_kirp,100.0
+"unresolved, no region evidence",PD,TSE,coronal,1,1,1,1,cptac_sar,100.0
+"unresolved, no region evidence",T1,SE/TSE unspecified,sagittal,1,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",T1,TSE,axial,1,1,1,1,cptac_sar,100.0
+"unresolved, no region evidence",T1,unknown,coronal,1,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",T1,unknown,sagittal,1,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",T2,TSE,oblique,1,1,1,1,eay131,100.0
+"unresolved, no region evidence",T2,single-shot TSE,axial,1,1,1,1,tcga_kirp,100.0
+"unresolved, no region evidence",T2,unknown,axial,1,1,1,1,acrin_nsclc_fdg_pet,100.0
+"unresolved, no region evidence",unknown,unknown,unknown,1,1,1,1,eay131,100.0
