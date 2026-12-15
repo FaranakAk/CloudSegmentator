@@ -1,0 +1,56 @@
+{
+  "build_checks": {
+    "pass": 26,
+    "fail": 0
+  },
+  "deliverable_checks": {
+    "pass": 64,
+    "fail": 0
+  },
+  "failed": [],
+  "key_statistics": {
+    "native_output_labels": {
+      "TS": 50,
+      "MRS": 40,
+      "VIBE": 71,
+      "IMPACT": 126
+    },
+    "named_anatomical_structures": {
+      "TS": 50,
+      "MRS": 40,
+      "VIBE": 67,
+      "IMPACT": 126
+    },
+    "residual_tissue_classes": {
+      "TS": 0,
+      "MRS": 0,
+      "VIBE": 4,
+      "IMPACT": 0
+    },
+    "correspondence_rows": 101,
+    "selected_multi_model_comparison_targets": 54,
+    "selected_targets_by_comparison_set": {
+      "FOUR_MODEL_PRIMARY_CORE": 20,
+      "FOUR_MODEL_CONDITIONAL": 14,
+      "3_MODEL_TARGET": 9,
+      "3_MODEL_SUBSET": 4,
+      "2_MODEL_TARGET": 5,
+      "NOT_YET_COMPARABLE": 2
+    },
+    "rows_changed_in_v2": [
+      "C018_L",
+      "C018_R",
+      "C019_L",
+      "C019_R",
+      "C026",
+      "C042",
+      "C043"
+    ],
+    "unique_native_labels": {
+      "TS": 0,
+      "MRS": 0,
+      "VIBE": 8,
+      "IMPACT": 42
+    }
+  }
+}

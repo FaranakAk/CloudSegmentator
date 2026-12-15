@@ -1,0 +1,16 @@
+corr_id,model_a,model_b,pair_relationship,pair_eligibility,rationale
+C018,TS,IMPACT,DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,T2F02: observed IMPACT common_iliac_artery output extent is consistent with TS iliac (common + external) coverage in 4 WS3 cases; exact branch inclusion unverified; native-name scope mismatch.
+C018,MRS,IMPACT,DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,T2F02: as TS-IMPACT.
+C018,TS,VIBE,DIRECT,PENDING_INVESTIGATION,VIBE iliac extent not observable in available outputs (C01 no pelvis; AMOS iliacs truncated by FOV); name-level only.
+C018,MRS,VIBE,DIRECT,PENDING_INVESTIGATION,As TS-VIBE.
+C018,VIBE,IMPACT,UNRESOLVED,PENDING_INVESTIGATION,VIBE extent unverified.
+C019,TS,IMPACT,DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,T2F02: as C018 (veins).
+C019,MRS,IMPACT,DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,T2F02: as C018.
+C019,TS,VIBE,DIRECT,PENDING_INVESTIGATION,As C018.
+C019,MRS,VIBE,DIRECT,PENDING_INVESTIGATION,As C018.
+C019,VIBE,IMPACT,UNRESOLVED,PENDING_INVESTIGATION,As C018.
+C026,VIBE,IMPACT,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,"T2F03: both show a whole-vertebra-like extent including posterior elements (posterior fraction IMPACT 0.25-0.34, VIBE body+posterior 0.30-0.34); definitions and level-wise correctness unverified."
+C042,TS,VIBE,NON_EQUIVALENT,NOT_COMPARABLE,T2F04: TS spinal_cord output is canal-like rather than cord-only; VIBE spinal_cord behaves as the cord (part-whole); precise canal-content definition unverified.
+C043,TS,VIBE,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,T2F04: TS spinal_cord ~ VIBE spinal_cord + spinal_channel (TS narrower).
+C043,TS,IMPACT,DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,T2F04: TS spinal_cord inside IMPACT spinal_canal; IMPACT wider (bony canal).
+C043,VIBE,IMPACT,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,T2F04: VIBE cord+channel vs IMPACT canal; observed on different cases only (no shared four-model spine case beyond C01).

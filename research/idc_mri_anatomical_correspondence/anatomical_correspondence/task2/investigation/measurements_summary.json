@@ -1,0 +1,15 @@
+{
+  "cases": [
+    "C01",
+    "s0996",
+    "s1091",
+    "s1119",
+    "s1153",
+    "amos_0549",
+    "amos_0575"
+  ],
+  "geometry_entries": 33,
+  "geometry_mismatch": [],
+  "missing": [],
+  "note": "Descriptive output-behaviour measurements on existing predictions; not accuracy; empty predictions are not evidence of anatomical absence."
+}

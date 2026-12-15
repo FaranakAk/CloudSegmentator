@@ -1,0 +1,2 @@
+# Keep bytes exactly as recorded: every file is verified by SHA-256 (package_manifest.sha256)
+* -text

@@ -1,0 +1,21 @@
+corr_id,model_a,model_b,pair_relationship,pair_eligibility,rationale
+C004,TS,MRS,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented intrahepatic-vessel convention difference (conventions undocumented for both; not verified equal)
+C004,TS,IMPACT,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,as TS-MRS; IMPACT MRI training kept TS-MRI source liver labels (lineage; not independent)
+C004,MRS,IMPACT,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,as TS-MRS
+C015,TS,MRS,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,wall convention undocumented for both; compare within shared FOV
+C015,TS,IMPACT,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,as TS-MRS
+C015,MRS,IMPACT,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,as TS-MRS
+C018,TS,MRS,DIRECT,CONDITIONALLY_COMPARABLE,same observed common+external iliac course (F-02; 1 case); TS documentation says common iliac; small vessel sensitive to slice thickness
+C018,TS,VIBE,DIRECT,CONDITIONALLY_COMPARABLE,as TS-MRS
+C018,MRS,VIBE,DIRECT,CONDITIONALLY_COMPARABLE,as TS-MRS
+C019,TS,MRS,DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins)
+C019,TS,VIBE,DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins)
+C019,MRS,VIBE,DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins)
+C020,TS,MRS,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,both whole-heart single labels; extent conventions undocumented for both
+C025,TS,VIBE,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,both documented as vertebral bodies (TS README; VIBE paper) and observed bodies-only (F-03)
+C039,TS,VIBE,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference
+C039,TS,IMPACT,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference
+C039,VIBE,IMPACT,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference
+C040,TS,MRS,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same named structure (autochthonous back muscle); MRS authors map TS autochthon to their label
+C040,TS,VIBE,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same native name
+C040,MRS,VIBE,DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same named structure

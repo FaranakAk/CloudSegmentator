@@ -1,0 +1,143 @@
+{
+  "generated_utc": "2026-12-15T03:38:15+00:00",
+  "verified_counts": {
+    "TS": {
+      "labels_in_source": 50,
+      "anatomical_output_labels_counted": 50,
+      "of_which_residual_tissue_classes": 0,
+      "excluded": {}
+    },
+    "MRS": {
+      "labels_in_source": 40,
+      "anatomical_output_labels_counted": 40,
+      "of_which_residual_tissue_classes": 0,
+      "excluded": {}
+    },
+    "VIBE": {
+      "labels_in_source": 73,
+      "anatomical_output_labels_counted": 71,
+      "of_which_residual_tissue_classes": 4,
+      "excluded": {
+        "CT_ONLY_NOT_MRI": 1,
+        "IGNORE_TRAINING_MARKER": 1
+      }
+    },
+    "IMPACT": {
+      "labels_in_source": 131,
+      "anatomical_output_labels_counted": 126,
+      "of_which_residual_tissue_classes": 0,
+      "excluded": {
+        "DEFINED_NOT_OUTPUT": 5
+      }
+    }
+  },
+  "correspondence_rows_expanded": 101,
+  "correspondence_rows_base": 75,
+  "rows_by_n_models": {
+    "1": 37,
+    "2": 14,
+    "3": 12,
+    "4": 38
+  },
+  "rows_by_summary_category": {
+    "SHARED_DIRECTLY_COMPARABLE_CANDIDATE": 29,
+    "SHARED_CONDITIONALLY_COMPARABLE": 24,
+    "SHARED_UNRESOLVED": 7,
+    "NON_EQUIVALENT_OR_PART_WHOLE": 4,
+    "UNIQUE_TO_ONE_MODEL": 37
+  },
+  "rows_by_type": {
+    "DIRECT": 44,
+    "DIRECT_SCOPE_DIFFERENCE": 5,
+    "UNION_TRANSFORM": 5,
+    "UNRESOLVED": 6,
+    "PARTIAL": 4,
+    "SINGLE_MODEL": 37
+  },
+  "pairs_by_eligibility": {
+    "DIRECTLY_COMPARABLE_CANDIDATE": 163,
+    "CONDITIONALLY_COMPARABLE": 92,
+    "PENDING_INVESTIGATION": 19,
+    "NOT_COMPARABLE": 4
+  },
+  "pairs_by_model_pair_and_eligibility": {
+    "TS-MRS": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 26,
+      "CONDITIONALLY_COMPARABLE": 15,
+      "NOT_COMPARABLE": 1
+    },
+    "TS-VIBE": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 31,
+      "CONDITIONALLY_COMPARABLE": 16,
+      "PENDING_INVESTIGATION": 2
+    },
+    "TS-IMPACT": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 31,
+      "CONDITIONALLY_COMPARABLE": 12,
+      "PENDING_INVESTIGATION": 5,
+      "NOT_COMPARABLE": 2
+    },
+    "MRS-VIBE": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 22,
+      "CONDITIONALLY_COMPARABLE": 17
+    },
+    "MRS-IMPACT": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 23,
+      "CONDITIONALLY_COMPARABLE": 13,
+      "PENDING_INVESTIGATION": 4,
+      "NOT_COMPARABLE": 1
+    },
+    "VIBE-IMPACT": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 30,
+      "CONDITIONALLY_COMPARABLE": 19,
+      "PENDING_INVESTIGATION": 8
+    }
+  },
+  "native_disposition": {
+    "TS": {
+      "HAS_COUNTERPART_AT_NATIVE_GRANULARITY": 49,
+      "ONLY_PART_WHOLE_OR_NON_EQUIVALENT_RELATION": 1
+    },
+    "MRS": {
+      "HAS_COUNTERPART_AT_NATIVE_GRANULARITY": 40
+    },
+    "VIBE": {
+      "HAS_COUNTERPART_AT_NATIVE_GRANULARITY": 53,
+      "EXCLUDED_FROM_MRI_ANATOMICAL_COUNT": 2,
+      "COUNTERPART_ONLY_VIA_UNION": 4,
+      "UNIQUE_NO_COUNTERPART": 12,
+      "ONLY_PART_WHOLE_OR_NON_EQUIVALENT_RELATION": 2
+    },
+    "IMPACT": {
+      "HAS_COUNTERPART_AT_NATIVE_GRANULARITY": 52,
+      "COUNTERPART_ONLY_VIA_UNION": 29,
+      "UNIQUE_NO_COUNTERPART": 42,
+      "ONLY_PART_WHOLE_OR_NON_EQUIVALENT_RELATION": 3,
+      "EXCLUDED_FROM_MRI_ANATOMICAL_COUNT": 5
+    }
+  },
+  "all_four_directly_comparable_rows": [
+    "C001",
+    "C002_L",
+    "C002_R",
+    "C003",
+    "C005",
+    "C006",
+    "C007_L",
+    "C007_R",
+    "C009",
+    "C010",
+    "C016",
+    "C029",
+    "C031_L",
+    "C031_R",
+    "C038a_L",
+    "C038a_R",
+    "C038b_L",
+    "C038b_R",
+    "C038c_L",
+    "C038c_R"
+  ],
+  "checks_total": 63,
+  "checks_failed": 0
+}

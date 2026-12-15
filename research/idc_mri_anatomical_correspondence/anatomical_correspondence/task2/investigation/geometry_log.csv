@@ -1,0 +1,34 @@
+case,model,status,detail,source,transform
+C01,IMAGE,REFERENCE_GRID,"size=(320, 260, 64) spacing=(1.1875, 1.1875, 3.0) max|dir-I|=0.0035",results\C01\mrseg_input_conversion\run01\C01_TCGA-G3-A7M7_MR_AXT1VIBEFSPRE.nii.gz,DICOMOrient->LPS
+C01,TS,MATCH,match (probe liver.nii.gz),results\C01\totalseg_c59be95b_total_mr_1p5mm_run01\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+C01,MRS,MATCH,match,results\C01\mrseg200_w120base_5fold_run01\segmentation\C01_TCGA-G3-A7M7_MR_AXT1VIBEFSPRE_seg.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+C01,VIBE,MATCH,match,results\C01\vibeseg_d72826e_id100_run01\C01_TCGA-G3-A7M7_MR_AXT1VIBEFSPRE_vibeseg_id100.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+C01,IMPACT,MATCH,match,results\C01\impactseg_21c630b7_fine3d_ens5mean_run01\output\ImpactSeg-fine-3d\Output\P000\Output.mha,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s0996,IMAGE,REFERENCE_GRID,"size=(320, 240, 353) spacing=(1.2813, 1.2813, 3.0) max|dir-I|=0.0105",data\raw\annotated_idc_pilot\ts_mri_v300_images\s0996\mri.nii.gz,DICOMOrient->LPS
+s0996,TS,MATCH,match (probe liver.nii.gz),results\ws3_totalseg_c59be95b_total_mr\s0996\run01\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s0996,MRS,MATCH,match,results\ws3_mrseg200_base_v12\s0996\run01\segmentation\mri_seg.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s0996,IMPACT,MATCH,match,results\ws3_impactseg_21c630b7_fine3d\s0996\runs\ens5mean\attempt01\output\ImpactSeg-fine-3d\Output\P000\Output.mha,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s0996,REF,MATCH,match (probe liver.nii.gz),data\raw\annotated_idc_pilot\ts_mri_v300_reference_masks\s0996\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1091,IMAGE,REFERENCE_GRID,"size=(320, 240, 361) spacing=(1.2813, 1.2813, 3.0) max|dir-I|=0.0000",data\raw\annotated_idc_pilot\ts_mri_v300_images\s1091\mri.nii.gz,DICOMOrient->LPS
+s1091,TS,MATCH,match (probe liver.nii.gz),results\ws3_totalseg_c59be95b_total_mr\s1091\run01\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1091,MRS,MATCH,match,results\ws3_mrseg200_base_v12\s1091\run01\segmentation\mri_seg.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1091,IMPACT,MATCH,match,results\ws3_impactseg_21c630b7_fine3d\s1091\runs\ens5mean\attempt01\output\ImpactSeg-fine-3d\Output\P000\Output.mha,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1091,REF,MATCH,match (probe liver.nii.gz),data\raw\annotated_idc_pilot\ts_mri_v300_reference_masks\s1091\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1119,IMAGE,REFERENCE_GRID,"size=(320, 240, 359) spacing=(1.2813, 1.2813, 3.0) max|dir-I|=0.0000",data\raw\annotated_idc_pilot\ts_mri_v300_images\s1119\mri.nii.gz,DICOMOrient->LPS
+s1119,TS,MATCH,match (probe liver.nii.gz),results\ws3_totalseg_c59be95b_total_mr\s1119\run01\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1119,MRS,MATCH,match,results\ws3_mrseg200_base_v12\s1119\run01\segmentation\mri_seg.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1119,IMPACT,MATCH,match,results\ws3_impactseg_21c630b7_fine3d\s1119\runs\ens5mean\attempt01\output\ImpactSeg-fine-3d\Output\P000\Output.mha,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1119,REF,MATCH,match (probe liver.nii.gz),data\raw\annotated_idc_pilot\ts_mri_v300_reference_masks\s1119\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1153,IMAGE,REFERENCE_GRID,"size=(320, 240, 361) spacing=(1.2813, 1.2813, 3.0) max|dir-I|=0.0000",data\raw\annotated_idc_pilot\ts_mri_v300_images\s1153\mri.nii.gz,DICOMOrient->LPS
+s1153,TS,MATCH,match (probe liver.nii.gz),results\ws3_totalseg_c59be95b_total_mr\s1153\run01\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1153,MRS,MATCH,match,results\ws3_mrseg200_base_v12\s1153\run01\segmentation\mri_seg.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1153,IMPACT,MATCH,match,results\ws3_impactseg_21c630b7_fine3d\s1153\runs\ens5mean\attempt01\output\ImpactSeg-fine-3d\Output\P000\Output.mha,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+s1153,REF,MATCH,match (probe liver.nii.gz),data\raw\annotated_idc_pilot\ts_mri_v300_reference_masks\s1153\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+amos_0549,IMAGE,REFERENCE_GRID,"size=(320, 60, 320) spacing=(1.1875, 3.0, 1.1875) max|dir-I|=0.0000",data\raw\AMOS\amos22_extracted_s2_2\amos22\imagesVa\amos_0549.nii.gz,DICOMOrient->LPS
+amos_0549,TS,MATCH,match (probe liver.nii.gz),results\AMOS\s4_cloud_returned\A5_cohort\totalseg\totalseg_c59be95b_total_mr_1p5mm_amos_0549_batch01\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+amos_0549,MRS,MATCH,match,results\AMOS\s4_cloud_returned\A5_cohort\mrseg\mrseg200_w120base_5fold_amos_0549_batch01\segmentation\amos_0549_seg.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+amos_0549,VIBE,MATCH,match,results\AMOS\s4_cloud_returned\A6_vibe_recovery\vibe\vibeseg_d72826e_id100_amos_0549_gs10\amos_0549_vibeseg_id100.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+amos_0575,IMAGE,REFERENCE_GRID,"size=(260, 144, 320) spacing=(1.4063, 1.5, 1.4063) max|dir-I|=0.0035",data\raw\AMOS\amos22_extracted_s2_2\amos22\imagesVa\amos_0575.nii.gz,DICOMOrient->LPS
+amos_0575,TS,MATCH,match (probe liver.nii.gz),results\AMOS\s4_cloud_returned\A5_cohort\totalseg\totalseg_c59be95b_total_mr_1p5mm_amos_0575_batch01\segmentations,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+amos_0575,MRS,MATCH,match,results\AMOS\s4_cloud_returned\A5_cohort\mrseg\mrseg200_w120base_5fold_amos_0575_batch01\segmentation\amos_0575_seg.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"
+amos_0575,VIBE,MATCH,match,results\AMOS\s4_cloud_returned\A6_vibe_recovery\vibe\vibeseg_d72826e_id100_amos_0575_gs10\amos_0575_vibeseg_id100.nii.gz,"DICOMOrient->LPS (exact permutation/flip, no interpolation); no resampling"

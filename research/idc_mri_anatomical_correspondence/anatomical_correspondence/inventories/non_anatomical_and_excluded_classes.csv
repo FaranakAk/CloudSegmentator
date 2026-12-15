@@ -1,0 +1,16 @@
+model,class,status
+TS,background (0),present in all output maps; excluded from counts
+MRS,background (0),present in all output maps; excluded from counts
+VIBE,background (0),present in all output maps; excluded from counts
+IMPACT,background (0),present in all output maps; excluded from counts
+VIBE,rib (ct only) (20),CT_ONLY_NOT_MRI
+VIBE,ignore (73),IGNORE_TRAINING_MARKER
+IMPACT,cochlea_left (115),DEFINED_NOT_OUTPUT
+IMPACT,cochlea_right (116),DEFINED_NOT_OUTPUT
+IMPACT,optic_chiasm (127),DEFINED_NOT_OUTPUT
+IMPACT,optic_nerve_left (128),DEFINED_NOT_OUTPUT
+IMPACT,optic_nerve_right (129),DEFINED_NOT_OUTPUT
+IMPACT,mask_coarse 11 classes (subcutaneous_tissue ... brain),training/coarse-network label map; not output by fine-3d
+MRS,body_comp task (--body_comp),optional separate output; not in intended configuration
+TS,"other MR tasks (body_mr, vertebrae_mr, tissue_types_mr, ...)",optional separate tasks; not in intended configuration
+TS,TS-MRI training dataset labels beyond the 50 outputs,training labels; not outputs

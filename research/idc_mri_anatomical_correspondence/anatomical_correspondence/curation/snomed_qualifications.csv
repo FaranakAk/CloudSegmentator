@@ -1,0 +1,23 @@
+model,native_name,qualification,source
+TS,vertebrae,"vertebral-body concept added (D11; exact for the collective vertebral-body class)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md (D11)
+TS,intervertebral_discs,"added in contribution",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md (scope table)
+TS,lung_left,"added in contribution",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md (scope table)
+TS,lung_right,"added in contribution",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md (scope table)
+TS,portal_vein_and_splenic_vein,"existing code retained provisionally; TA2 'hepatic portal vein' conflict (D10b-TS; Q-TS-2)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+TS,small_bowel,"upstream small-intestine code is broader than jejunum+ileum (scope-limited)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+TS,hip_left,"UNRESOLVED D08 (hip joint/os coxae/ilium)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+TS,hip_right,"UNRESOLVED D08",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+TS,iliac_artery_left,"common iliac code unchanged; extent unresolved (D09; F-02; Q-TS-5)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+TS,iliac_artery_right,"as iliac_artery_left",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+TS,iliac_vena_left,"as iliac_artery_left",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+TS,iliac_vena_right,"as iliac_artery_left",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+TS,spinal_cord,"existing spinal-cord code unchanged; NEW-1 extent investigation deferred",terminology/workstream_a/a1_5_closure/A15C_NEW1_REGISTER.csv
+MRS,spine,"existing spine code unresolved; vertebral-body concept is the leading candidate (D10a)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+MRS,left_hip,"UNRESOLVED D08",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+MRS,right_hip,"UNRESOLVED D08",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+MRS,left_iliac_artery,"native code wrong; generic iliac artery is a scope-limited correction (D09/D12a)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+MRS,right_iliac_artery,"as left_iliac_artery",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+MRS,left_iliac_vena,"as left_iliac_artery (vein)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+MRS,right_iliac_vena,"as left_iliac_artery (vein)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+MRS,small_bowel,"proposed jejunum-and-ileum concept replaces a broader small-intestine code (S2-Q1)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md
+MRS,portal_vein_and_splenic_vein,"proposed concept exact for the combined portal and splenic vein class (D10b)",terminology/workstream_a/a1_5_closure/A15C_CLOSURE_DECISION_PACKAGE.md

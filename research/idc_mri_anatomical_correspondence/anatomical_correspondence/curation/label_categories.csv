@@ -1,0 +1,49 @@
+base_regex,structure_category,body_region,note
+^spleen$,solid_abdominal_organ,abdomen,
+^kidney$,solid_abdominal_organ,abdomen,genitourinary
+^gallbladder$,hollow_abdominal_organ,abdomen,
+^liver$,solid_abdominal_organ,abdomen,
+^stomach$,gastrointestinal_tract,abdomen,
+^pancreas$,solid_abdominal_organ,abdomen,
+^adrenal_gland$,endocrine_gland,abdomen,
+^esophagus$,gastrointestinal_tract,thorax,extends neck to abdomen
+^(small_bowel|small_intestine)$,gastrointestinal_tract,abdomen_pelvis,
+^duodenum$,gastrointestinal_tract,abdomen,
+^colon$,gastrointestinal_tract,abdomen_pelvis,
+^intestine$,gastrointestinal_tract,abdomen_pelvis,composite (small bowel + colon) per VIBESegmentator paper
+^urinary_bladder$,genitourinary_organ,pelvis,
+^prostate$,genitourinary_organ,pelvis,sex-specific
+^seminal_vesicle$,genitourinary_organ,pelvis,sex-specific
+^(lung|lung_upper_lobe|lung_middle_lobe|lung_lower_lobe)$,respiratory,thorax,
+^trachea$,respiratory,neck_thorax,
+^(thyroid|thyroid_gland)$,endocrine_gland,neck,
+^heart$,cardiac,thorax,
+^(myocardium|heart_atrium|heart_ventricle|atrial_appendage)$,cardiac_substructure,thorax,
+^aorta$,artery,thorax_abdomen,
+^(pulmonary_artery|brachiocephalic_trunk|subclavian_artery|common_carotid_artery|carotid_artery)$,artery,thorax_neck,
+^(iliac_artery|common_iliac_artery)$,artery,pelvis,
+^(inferior_vena_cava|superior_vena_cava|brachiocephalic_vein|pulmonary_vein)$,vein,thorax_abdomen,
+^(portal_vein_and_splenic_vein|portal_and_splenic_veins)$,vein,abdomen,composite (portal + splenic vein)
+^(iliac_vena|common_iliac_vein)$,vein,pelvis,
+^(vertebrae|spine|vertebra_body|vertebra_posterior_elements)$,bone_axial,spine,collective class (all levels in one label)
+^vertebrae_[ctl][0-9]+$,bone_axial,spine,single vertebral level
+^(intervertebral_discs|IVD)$,intervertebral_disc,spine,collective class
+^sacrum$,bone_axial,pelvis,
+^sternum$,bone_axial,thorax,
+^rib_[0-9]+$,bone_axial,thorax,single rib level
+^rib \(ct only\)$,bone_axial,thorax,CT only (not an MRI output)
+^costal_cartilages$,cartilage,thorax,
+^(humerus|scapula|clavicula|clavicle)$,bone_appendicular,shoulder_upper_limb,
+^(femur|hip)$,bone_appendicular,pelvis_hip,hip = hip bone (os coxae) label; exact extent unresolved (D08)
+^bone_other$,tissue_class_residual,multi_region,residual class
+^(gluteus_maximus|gluteus_medius|gluteus_minimus)$,skeletal_muscle,pelvis_hip,
+^(iliopsoas|iliopsoas_muscle)$,skeletal_muscle,abdomen_pelvis,
+^(autochthon|autochthonous_muscle|deep_back_muscle)$,skeletal_muscle,spine,
+^rectus_abdominis$,skeletal_muscle,abdomen,
+^muscle_other$,tissue_class_residual,multi_region,residual class
+^(subcutaneous_fat|inner_fat)$,tissue_class_residual,multi_region,adipose tissue compartment
+^(spinal_cord|spinal_channel|spinal_canal)$,central_nervous_system_or_canal,spine,
+^(brain|brainstem)$,central_nervous_system,head,
+^(cochlea|optic_chiasm|optic_nerve|eyeball_anterior_segment|eyeball_posterior_segment)$,sense_organ_or_nerve,head,
+^(mandible)$,bone_head_neck,head,
+^(buccal_mucosa|oral_cavity|lips|glottis|supraglottis|submandibular_gland|parotid_gland)$,head_neck_soft_tissue,head_neck,

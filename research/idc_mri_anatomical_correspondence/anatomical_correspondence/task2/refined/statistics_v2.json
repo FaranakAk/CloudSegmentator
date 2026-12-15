@@ -1,0 +1,269 @@
+{
+  "native_output_labels": {
+    "TS": 50,
+    "MRS": 40,
+    "VIBE": 71,
+    "IMPACT": 126
+  },
+  "named_anatomical_structures": {
+    "TS": 50,
+    "MRS": 40,
+    "VIBE": 67,
+    "IMPACT": 126
+  },
+  "residual_tissue_classes": {
+    "TS": 0,
+    "MRS": 0,
+    "VIBE": 4,
+    "IMPACT": 0
+  },
+  "defined_but_not_mri_output_classes": {
+    "TS": 0,
+    "MRS": 0,
+    "VIBE": 2,
+    "IMPACT": 5
+  },
+  "total_mri_output_labels": 287,
+  "total_named_anatomical_output_labels": 283,
+  "total_residual_tissue_classes": 4,
+  "selected_target_definition": "Selected multi-model comparison targets: PRIMARY_TARGET rows present in >=2 models; each native key contributes to at most one selected target, with one intentional exception (VIBE vertebra_body in C025 vertebral bodies and C026 whole vertebrae). A curated analysis set, not statistically independent targets.",
+  "target_code_note": "99IDCMRAC:<corr_id> are proposed harmonization codes (private coding scheme) for future DICOM SEG implementation; they are not finalized semantic definitions or validated DICOM coding, and SNOMED mapping is not finalized.",
+  "correspondence_rows": 101,
+  "base_correspondence_entries": 75,
+  "rows_by_target_status": {
+    "PRIMARY_TARGET": 54,
+    "SUBDIVISION": 13,
+    "RELATION_ONLY": 3,
+    "SINGLE_MODEL_TARGET": 27,
+    "RESIDUAL_TISSUE": 4
+  },
+  "rows_by_n_models": {
+    "4": 38,
+    "3": 12,
+    "2": 14,
+    "1": 37
+  },
+  "rows_by_n_models_and_eligibility": {
+    "4": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 20,
+      "CONDITIONALLY_COMPARABLE": 18
+    },
+    "3": {
+      "CONDITIONALLY_COMPARABLE": 4,
+      "DIRECTLY_COMPARABLE_CANDIDATE": 7,
+      "NOT_COMPARABLE": 1
+    },
+    "2": {
+      "CONDITIONALLY_COMPARABLE": 8,
+      "DIRECTLY_COMPARABLE_CANDIDATE": 2,
+      "NOT_COMPARABLE": 2,
+      "PENDING_INVESTIGATION": 2
+    },
+    "1": {
+      "NOT_APPLICABLE_SINGLE_MODEL": 37
+    }
+  },
+  "task1_rows_by_n_models_and_eligibility": {
+    "4": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 20,
+      "CONDITIONALLY_COMPARABLE": 14,
+      "PENDING_INVESTIGATION": 4
+    },
+    "3": {
+      "CONDITIONALLY_COMPARABLE": 3,
+      "DIRECTLY_COMPARABLE_CANDIDATE": 7,
+      "NOT_COMPARABLE": 1,
+      "PENDING_INVESTIGATION": 1
+    },
+    "2": {
+      "CONDITIONALLY_COMPARABLE": 7,
+      "DIRECTLY_COMPARABLE_CANDIDATE": 2,
+      "PENDING_INVESTIGATION": 4,
+      "NOT_COMPARABLE": 1
+    },
+    "1": {
+      "NOT_APPLICABLE_SINGLE_MODEL": 37
+    }
+  },
+  "rows_by_eligibility": {
+    "DIRECTLY_COMPARABLE_CANDIDATE": 29,
+    "CONDITIONALLY_COMPARABLE": 30,
+    "NOT_COMPARABLE": 3,
+    "NOT_APPLICABLE_SINGLE_MODEL": 37,
+    "PENDING_INVESTIGATION": 2
+  },
+  "rows_by_relationship": {
+    "DIRECT": 44,
+    "DIRECT_SCOPE_DIFFERENCE": 9,
+    "UNION_TRANSFORM": 6,
+    "PARTIAL": 4,
+    "SINGLE_MODEL": 37,
+    "NON_EQUIVALENT": 1
+  },
+  "rows_by_evidence_strength": {
+    "E2_PRIOR_OBSERVATION": 11,
+    "E0_NAME_LEVEL": 66,
+    "E3_OUTPUT_MEASURED": 11,
+    "E1_DOCUMENTED": 13
+  },
+  "rows_changed_in_v2": [
+    "C018_L",
+    "C018_R",
+    "C019_L",
+    "C019_R",
+    "C026",
+    "C042",
+    "C043"
+  ],
+  "selected_multi_model_comparison_targets": 54,
+  "selected_targets_by_eligibility": {
+    "DIRECTLY_COMPARABLE_CANDIDATE": 28,
+    "CONDITIONALLY_COMPARABLE": 24,
+    "PENDING_INVESTIGATION": 2,
+    "NOT_COMPARABLE": 0
+  },
+  "selected_targets_by_comparison_set": {
+    "FOUR_MODEL_PRIMARY_CORE": 20,
+    "FOUR_MODEL_CONDITIONAL": 14,
+    "3_MODEL_TARGET": 9,
+    "3_MODEL_SUBSET": 4,
+    "2_MODEL_TARGET": 5,
+    "NOT_YET_COMPARABLE": 2
+  },
+  "selected_targets_by_n_models_present": {
+    "4": 38,
+    "3": 9,
+    "2": 7
+  },
+  "selected_targets_by_n_comparable_models": {
+    "4": 34,
+    "3": 13,
+    "2": 5,
+    "0": 2
+  },
+  "primary_four_model_core": [
+    "C001",
+    "C002_L",
+    "C002_R",
+    "C003",
+    "C005",
+    "C006",
+    "C007_L",
+    "C007_R",
+    "C009",
+    "C010",
+    "C016",
+    "C029",
+    "C031_L",
+    "C031_R",
+    "C038a_L",
+    "C038a_R",
+    "C038b_L",
+    "C038b_R",
+    "C038c_L",
+    "C038c_R"
+  ],
+  "single_model_descriptive_targets": {
+    "TS": 0,
+    "MRS": 0,
+    "VIBE": 8,
+    "IMPACT": 19
+  },
+  "subdivision_rows": 13,
+  "relation_only_rows": [
+    "C027",
+    "C042",
+    "C044"
+  ],
+  "native_label_disposition_v2": {
+    "TS": {
+      "COMPARABLE_COUNTERPART": 49,
+      "RELATION_ONLY": 1
+    },
+    "MRS": {
+      "COMPARABLE_COUNTERPART": 40
+    },
+    "VIBE": {
+      "COMPARABLE_COUNTERPART": 53,
+      "EXCLUDED_NOT_AN_MRI_OUTPUT_LABEL": 2,
+      "UNIQUE_NO_COUNTERPART": 8,
+      "COUNTERPART_PENDING_OR_NOT_COMPARABLE": 6,
+      "RESIDUAL_TISSUE_CLASS": 4
+    },
+    "IMPACT": {
+      "COMPARABLE_COUNTERPART": 81,
+      "UNIQUE_NO_COUNTERPART": 42,
+      "COUNTERPART_PENDING_OR_NOT_COMPARABLE": 2,
+      "RELATION_ONLY": 1,
+      "EXCLUDED_NOT_AN_MRI_OUTPUT_LABEL": 5
+    }
+  },
+  "unique_native_labels": {
+    "TS": 0,
+    "MRS": 0,
+    "VIBE": 8,
+    "IMPACT": 42
+  },
+  "nonredundancy_exceptions": {
+    "VIBE/ID100-Dataset100/69": "vertebra_body contributes to C025 (vertebral bodies) and C026 (whole vertebrae): separate anatomical targets by researcher decision"
+  },
+  "pairwise_on_selected_targets": {
+    "TS-MRS": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 25,
+      "CONDITIONALLY_COMPARABLE": 14,
+      "PENDING_INVESTIGATION": 0,
+      "NOT_COMPARABLE": 0
+    },
+    "TS-VIBE": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 31,
+      "CONDITIONALLY_COMPARABLE": 13,
+      "PENDING_INVESTIGATION": 4,
+      "NOT_COMPARABLE": 0
+    },
+    "TS-IMPACT": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 30,
+      "CONDITIONALLY_COMPARABLE": 16,
+      "PENDING_INVESTIGATION": 0,
+      "NOT_COMPARABLE": 0
+    },
+    "MRS-VIBE": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 22,
+      "CONDITIONALLY_COMPARABLE": 13,
+      "PENDING_INVESTIGATION": 4,
+      "NOT_COMPARABLE": 0
+    },
+    "MRS-IMPACT": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 22,
+      "CONDITIONALLY_COMPARABLE": 16,
+      "PENDING_INVESTIGATION": 0,
+      "NOT_COMPARABLE": 0
+    },
+    "VIBE-IMPACT": {
+      "DIRECTLY_COMPARABLE_CANDIDATE": 30,
+      "CONDITIONALLY_COMPARABLE": 16,
+      "PENDING_INVESTIGATION": 6,
+      "NOT_COMPARABLE": 0
+    }
+  },
+  "pairwise_all_rows_by_eligibility": {
+    "DIRECTLY_COMPARABLE_CANDIDATE": 163,
+    "CONDITIONALLY_COMPARABLE": 96,
+    "PENDING_INVESTIGATION": 14,
+    "NOT_COMPARABLE": 5
+  },
+  "upset_comparable_model_sets_selected_targets": {
+    "TS;MRS;VIBE;IMPACT": 34,
+    "TS;VIBE;IMPACT": 8,
+    "TS;MRS;IMPACT": 4,
+    "VIBE;IMPACT": 4,
+    "TS;MRS;VIBE": 1,
+    "TS;VIBE": 1
+  },
+  "task2_findings": [
+    "T2F01",
+    "T2F02",
+    "T2F03",
+    "T2F04",
+    "T2F05"
+  ]
+}

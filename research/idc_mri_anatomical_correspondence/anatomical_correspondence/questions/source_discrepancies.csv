@@ -1,0 +1,13 @@
+discrepancy_id,models,native_labels,sources_compared,description,resolution_in_this_inventory,status
+DS01,VIBE,ID 20,dataset.json vs README,dataset.json/TPTBox name 'rib (ct only)'; README 'unused',excluded from MRI anatomical count (CT only); name kept from dataset.json,resolved (D05; documented)
+DS02,VIBE,ID 66,dataset.json vs README,dataset.json 'muscle_other'; README 'muscle',dataset.json name used (output definition),resolved (naming only)
+DS03,VIBE,ID 73,dataset.json,"'ignore' is a training label, never predicted",excluded; documented,resolved
+DS04,IMPACT,"IDs 115,116,127,128,129",labels.py/labels.json vs app.json/Prediction.yml,"131 defined classes, 126 output; 5 suppressed",126 counted; 5 listed as DEFINED_NOT_OUTPUT,resolved (documented by authors)
+DS05,IMPACT,all,HF pinned 21c630b7 vs HEAD aa935610,only app.json output key differs,pinned used,resolved
+DS06,TS,all total_mr,task IDs (850/851) vs combined output IDs (1-50),IDs differ for all 851 labels,native_key keeps task ID; output_id holds combined ID,resolved
+DS07,TS,all total_mr,pinned 2.18.0 total_mr (850/851) vs TotalSegmentator v3 total_mr (870-873),v3 retrains total_mr; label set not extracted here,inventory applies to pinned v2 only,OPEN (Q17 decision)
+DS08,MRS,all,mrsegmentator 2.0.0 hard-coded AlgorithmVersion '1.2.3' vs weights 1.2,native DICOM writer metadata only,weights version from version.json (1.2),resolved (A1.1 X7)
+DS09,MRS,spine,observation (F-03) vs paper (TS CT vertebrae combined),definition conflict D10a,not resolved; correspondence conditional,OPEN (Q04)
+DS10,TS,"iliac_artery_*, iliac_vena_*",README TA2 'common iliac' vs observed course (F-02),documentation narrower than observed masks,not resolved; see C018/C019,OPEN (Q02)
+DS11,TS;MRS;VIBE;IMPACT,vertebrae/spine,cohort design Step 3 table vs TS README and F-03,Step 3 table implies TS vertebrae comparable to VIBE body+posterior and IMPACT whole vertebrae,superseded by C025-C027,resolved here (flagged)
+DS12,MRS,all,upstream evaluation mappings.py vs total_mr,"author mapping uses TS-MRI dataset v1 IDs (56 classes), not total_mr output IDs",used as name-level author evidence only,resolved (documented)

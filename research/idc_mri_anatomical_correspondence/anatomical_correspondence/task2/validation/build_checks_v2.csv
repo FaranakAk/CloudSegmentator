@@ -1,0 +1,27 @@
+check_id,result,detail
+V2-IN-01,PASS,every refinement_v2 base_corr_id exists in Task 1 (22 rows)
+V2-IN-02,PASS,every task2_finding_id cited in refinement_v2 exists in task2_findings.csv
+V2-PW-01,PASS,every pairwise override matched a Task 1 pair (15/15)
+V2-PW-02,PASS,pairwise row count preserved (278)
+V2-CORE-01,PASS,"primary four-model core unchanged from Task 1: 20 rows (C001, C002_L, C002_R, C003, C005, C006, C007_L, C007_R, C009, C010, C016, C029, C031_L, C031_R, C038a_L, C038a_R, C038b_L, C038b_R, C038c_L, C038c_R)"
+V2-CORE-02,PASS,iliac rows excluded from the primary four-model core
+V2-VOC-01,PASS,anatomical_relationship vocabulary
+V2-VOC-02,PASS,comparison_eligibility vocabulary
+V2-VOC-03,PASS,target_status vocabulary
+V2-VOC-04,PASS,evidence_strength vocabulary
+V2-VOC-05,PASS,pair_eligibility vocabulary
+V2-PRES-01,PASS,101 Task 1 correspondence IDs preserved in order
+V2-PRES-02,PASS,exact native labels and keys preserved for all models
+V2-PRES-03,PASS,target codes unique
+V2-CHG-01,PASS,every changed row has a change note and finding IDs
+V2-CHG-02,PASS,every eligibility/relationship change is backed by Task 2 output measurements
+V2-VOC-06,PASS,SINGLE_MODEL relationship iff exactly one model present
+V2-NR-01,PASS,"each native key contributes to at most one primary multi-model target (declared exceptions: VIBE/ID100-Dataset100/69 in C025,C026; undeclared: none)"
+V2-NR-02,PASS,every subdivision family has a primary target
+V2-DISP-01,PASS,every counted native output label appears in >=1 correspondence row (0 missing)
+V2-CNT-01,PASS,output labels TS 50 / MRS 40 / VIBE 71 (67 named + 4 residual) / IMPACT 126
+V2-CNT-05,PASS,totals: 287 MRI output labels = 283 named anatomical + 4 residual tissue classes
+V2-ERR-01,PASS,"Task 1 REPORT.md erratum: two-model rows in preliminary_correspondence.csv are {'CONDITIONALLY_COMPARABLE': 7, 'DIRECTLY_COMPARABLE_CANDIDATE': 2, 'PENDING_INVESTIGATION': 4, 'NOT_COMPARABLE': 1} (REPORT.md stated 2 direct / 7 conditional / 2 pending / 3 not comparable)"
+V2-CNT-02,PASS,selected comparison targets partition by eligibility
+V2-CNT-03,PASS,rows partition by target status
+V2-CNT-04,PASS,disposition covers all inventory rows

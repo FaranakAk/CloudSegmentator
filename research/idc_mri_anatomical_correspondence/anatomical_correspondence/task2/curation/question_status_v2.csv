@@ -1,0 +1,22 @@
+question_id,status_v2,task2_finding_ids,status_note
+Q01,PARTIALLY_RESOLVED,T2F02,"Output behaviour: observed IMPACT common_iliac_* extent is consistent with common + external iliac coverage to the inguinal region (4 WS3 cases, one site); exact branch inclusion unverified. Native name still says common; extent definition remains undocumented."
+Q02,PARTIALLY_RESOLVED,T2F02,"Course is systematic across 4 additional WS3 test-split cases for TS, MRS, IMPACT and TS-v3 reference masks; VIBE not observable."
+Q03,PARTIALLY_RESOLVED,T2F03,IMPACT vertebrae show a whole-vertebra-like extent including posterior elements (25-34% of voxels posterior to the canal centroid) in 5 cases; precise annotation definitions and level-wise correctness unverified.
+Q04,SUPPORTED_BY_OUTPUT,T2F03,MRS spine: 0 voxels posterior to the canal centroid in 5 cases (body-only); also smaller extent than TS vertebrae.
+Q05,PARTIALLY_RESOLVED,T2F04,"TS spinal_cord (and TS-v3 reference) output is canal-like rather than cord-only (area 139-210 mm2, continues into the sacral canal); precise dural-sac/canal-content definition unverified. VIBE spinal_cord behaves as the cord; IMPACT canal wider."
+Q06,OPEN,,Not investigated in Task 2.
+Q07,PARTIALLY_RESOLVED,T2F01,"Liver differences are systematic boundary differences plus hilar fat, consistent with possible annotation-convention differences (segmentation error not separable); TS-labelled intrahepatic IVC/portal voxels in the model-exclusive volume are small (<= ~5 ml). Explicit inclusion rules remain undocumented."
+Q08,OPEN,,Not investigated in Task 2.
+Q09,OPEN,,Not investigated in Task 2.
+Q10,PARTIALLY_RESOLVED,T2F05,VIBE LAA lies outside TS/MRS heart and is <1% of heart volume; kept as an anatomically motivated conditional union (equivalence to other whole-heart masks not established). IMPACT placement of the appendage not observable (no shared case with VIBE LAA and IMPACT heart).
+Q11,OPEN,,Not investigated in Task 2.
+Q12,OPEN,,Not investigated in Task 2.
+Q13,OPEN,,Not investigated in Task 2.
+Q14,OPEN,,Not investigated in Task 2.
+Q15,OPEN,,Not investigated in Task 2.
+Q16,OPEN,,Not investigated in Task 2.
+Q17,DECIDED,,Researcher decision (2026-12-14): retain pinned TotalSegmentator 2.18.0 total_mr (Dataset850/851).
+Q18,OPEN,,Unchanged; output behaviour is consistent with TS-lineage labels but the mapping is undocumented.
+Q19,OPEN,,Not investigated in Task 2.
+Q20,OPEN,,Not investigated in Task 2.
+Q21,DECIDED,,"Researcher decision: preserve separate vertebral-body, whole-vertebra and individual-level targets; no forced four-model spine equivalence."

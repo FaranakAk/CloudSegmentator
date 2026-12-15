@@ -1,0 +1,20 @@
+case,measure,value,note
+C01,VIBE atrial_appendage_left,0,empty prediction (not evidence of absence)
+amos_0549,VIBE atrial_appendage_left ml,4.68,
+amos_0549,VIBE heart ml,756.3,
+amos_0549,"LAA voxels overlapping VIBE heart (multilabel, expected 0)",0,
+amos_0549,fraction of LAA boundary shell labelled VIBE heart,0.58,1-voxel 6-connected shell
+amos_0549,LAA connected components,1,
+amos_0549,fraction of VIBE LAA inside TS heart,0.0,
+amos_0549,TS heart ml outside VIBE heart+LAA,6.6,
+amos_0549,fraction of VIBE LAA inside MRS heart,0.024,
+amos_0549,MRS heart ml outside VIBE heart+LAA,6.2,
+amos_0575,VIBE atrial_appendage_left ml,4.44,
+amos_0575,VIBE heart ml,784.2,
+amos_0575,"LAA voxels overlapping VIBE heart (multilabel, expected 0)",0,
+amos_0575,fraction of LAA boundary shell labelled VIBE heart,0.624,1-voxel 6-connected shell
+amos_0575,LAA connected components,1,
+amos_0575,fraction of VIBE LAA inside TS heart,0.003,
+amos_0575,TS heart ml outside VIBE heart+LAA,3.3,
+amos_0575,fraction of VIBE LAA inside MRS heart,0.004,
+amos_0575,MRS heart ml outside VIBE heart+LAA,3.7,

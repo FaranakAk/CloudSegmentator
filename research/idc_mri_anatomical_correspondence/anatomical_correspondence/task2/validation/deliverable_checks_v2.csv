@@ -1,0 +1,65 @@
+check_id,result,detail
+XL-00,PASS,"sheet order: ['Overview', 'Anatomical Correspondence', 'Comparison Targets', 'Pairwise Relationships', 'Native Label Inventory', 'Harmonization Rules', 'Union Recipes', 'Unique Labels', 'Open Questions', 'Evidence and Sources', 'Validation']"
+XL-AnatomicalC-01,PASS,Anatomical Correspondence: 101 data rows vs 101 source rows
+XL-AnatomicalC-02,PASS,Anatomical Correspondence: 1717/1717 compared cells equal to source
+XL-AnatomicalC-03,PASS,"Anatomical Correspondence: autofilter A1:AF102, frozen header True"
+XL-ComparisonT-01,PASS,Comparison Targets: 101 data rows vs 101 source rows
+XL-ComparisonT-02,PASS,Comparison Targets: 505/505 compared cells equal to source
+XL-ComparisonT-03,PASS,"Comparison Targets: autofilter A1:O102, frozen header True"
+XL-PairwiseRel-01,PASS,Pairwise Relationships: 278 data rows vs 278 source rows
+XL-PairwiseRel-02,PASS,Pairwise Relationships: 1390/1390 compared cells equal to source
+XL-PairwiseRel-03,PASS,"Pairwise Relationships: autofilter A1:O279, frozen header True"
+XL-NativeLabel-01,PASS,Native Label Inventory: 294 data rows vs 294 source rows
+XL-NativeLabel-02,PASS,Native Label Inventory: 1470/1470 compared cells equal to source
+XL-NativeLabel-03,PASS,"Native Label Inventory: autofilter A1:S295, frozen header True"
+XL-CF-Anatomic,PASS,Anatomical Correspondence: 6 conditional-format ranges
+XL-CF-Comparis,PASS,Comparison Targets: 6 conditional-format ranges
+XL-CF-Pairwise,PASS,Pairwise Relationships: 5 conditional-format ranges
+XL-F-01,PASS,cached formula values equal statistics_v2.json (35 cells; mismatches none)
+XL-F-02,PASS,LibreOffice recalculation of 35 stripped Overview formulas equals expected values (mismatches: none)
+FIG-01,PASS,F1 counts recomputed from native_label_disposition_v2.csv
+FIG-02,PASS,"F1 bar totals equal output-label counts {'TS': 50, 'MRS': 40, 'VIBE': 71, 'IMPACT': 126}"
+FIG-03,PASS,"F2 counts recomputed from comparison_targets_v2.csv: {('4', 'DIRECTLY_COMPARABLE_CANDIDATE'): 20, ('4', 'CONDITIONALLY_COMPARABLE'): 18, ('3', 'CONDITIONALLY_COMPARABLE'): 3, ('2', 'CONDITIONALLY_COMPARABLE'): 3, ('2', 'DIRECTLY_COMPARABLE_CANDIDATE'): 2, ('3', 'DIRECTLY_COMPARABLE_CANDIDATE'): 6, ('2', 'PENDING_INVESTIGATION'): 2}"
+FIG-04,PASS,F3 pair matrix and UpSet sets recomputed from pairwise_v2.csv / comparison_targets_v2.csv
+FIG-FILE-F1,PASS,F1_native_output_coverage.png exists and is newer than statistics_v2.json
+FIG-FILE-F2,PASS,F2_comparison_eligibility_selected_targets.png exists and is newer than statistics_v2.json
+FIG-FILE-F3,PASS,F3_model_pair_overlap_selected_targets.png exists and is newer than statistics_v2.json
+DOC-01,PASS,Word summary contains the statistics_v2 numbers (missing: none)
+DOC-02,PASS,Word summary embeds 8 images (3 figures + 5 evidence sheets)
+NUM-liver_net_difference_ml,PASS,liver net difference ml: computed 101-294 ml; quoted 101-294 ml; present in curation text: True
+NUM-liver_net_difference_,PASS,liver net difference %: computed 6-22%; quoted 6-22%; present in curation text: True
+NUM-liver_model_exclusive_ml,PASS,liver model-exclusive ml: computed 111-299 ml; quoted 111-299 ml; present in curation text: True
+NUM-liver_TS_exclusive_ml,PASS,liver TS-exclusive ml: computed 1-36 ml; quoted 1-36 ml; present in curation text: True
+NUM-liver_within_3mm_,PASS,liver within 3mm %: computed 37-83%; quoted 37-83%; present in curation text: True
+NUM-liver_beyond_10mm_max,PASS,liver beyond 10mm max: computed <=22%; quoted <=22%; present in curation text: True
+NUM-IMPACT_iliac_SI_extent,PASS,IMPACT iliac SI extent: computed 147-189 mm; quoted 147-189 mm; present in curation text: True
+NUM-IMPACT_end_below_femoral_hea,PASS,IMPACT end below femoral head: computed 30-69 mm; quoted 30-69 mm; present in curation text: True
+NUM-max_fraction_below_IMPACT_en,PASS,max fraction below IMPACT end: computed 1.3%; quoted 1.3%; present in curation text: True
+NUM-IMPACT_posterior_fraction,PASS,IMPACT posterior fraction: computed 0.25-0.34; quoted 0.25-0.34; present in curation text: True
+NUM-VIBE_body_post_fraction,PASS,VIBE body+post fraction: computed 0.30-0.34; quoted 0.30-0.34; present in curation text: True
+NUM-VIBE_posterior_elements,PASS,VIBE posterior elements: computed 0.86-0.88; quoted 0.86-0.88; present in curation text: True
+NUM-TS_MRS_REF_VIBE_body_0,PASS,TS/MRS/REF/VIBE body = 0: computed 0; quoted 0; present in curation text: True
+NUM-TS_cord_area,PASS,TS cord area: computed 139-210 mm2; quoted 139-210 mm2; present in curation text: True
+NUM-REF_cord_area,PASS,REF cord area: computed 125-171; quoted 125-171; present in curation text: True
+NUM-VIBE_cord_area,PASS,VIBE cord area: computed 51-55; quoted 51-55; present in curation text: True
+NUM-VIBE_channel_area,PASS,VIBE channel area: computed 221-289; quoted 221-289; present in curation text: True
+NUM-IMPACT_canal_area,PASS,IMPACT canal area: computed 210-275; quoted 210-275; present in curation text: True
+NUM-TS_cord_below_sacrum_top,PASS,TS cord below sacrum top: computed 1-21 mm; quoted 1-21 mm; present in curation text: True
+NUM-VIBE_cord_inside_TS,PASS,VIBE cord inside TS: computed 99-100; quoted 99-100; present in curation text: True
+NUM-TS_inside_VIBE_union,PASS,TS inside VIBE union: computed 89-96; quoted 89-96; present in curation text: True
+NUM-TS_inside_IMPACT_canal,PASS,TS inside IMPACT canal: computed 93-97; quoted 93-97; present in curation text: True
+NUM-TS_covers_IMPACT_canal,PASS,TS covers IMPACT canal: computed 64-78%; quoted 64-78%; present in curation text: True
+NUM-LAA_ml,PASS,LAA ml: computed 4.4-4.7 ml; quoted 4.4-4.7 ml; present in curation text: True
+NUM-LAA_shell,PASS,LAA shell: computed 58-62%; quoted 58-62%; present in curation text: True
+NUM-LAA_in_TS_MRS_heart,PASS,LAA in TS/MRS heart: computed 0.0-2.4%; quoted 0.0-2.4%; present in curation text: True
+NUM-VIBE_heart_exclusive,PASS,VIBE heart exclusive: computed 62-183 ml; quoted 62-183 ml; present in curation text: True
+NUM-VIBE_heart_net,PASS,VIBE heart net: computed 61-176 ml; quoted 61-176 ml; present in curation text: True
+NUM-TS_heart_exclusive_vs_VIBE,PASS,TS heart exclusive vs VIBE: computed 1-7 ml; quoted 1-7 ml; present in curation text: True
+NUM-VIBE_heart_within_3mm,PASS,VIBE heart within 3mm: computed 48-59%; quoted 48-59%; present in curation text: True
+NUM-LAA_non_empty_count,PASS,LAA non-empty count: computed 27/60; quoted 27/60; present in curation text: True
+EV-E1,PASS,evidence sheet E1_liver_scope_C01.png present
+EV-E2,PASS,evidence sheet E2_iliac_extent_s1119.png present
+EV-E3,PASS,evidence sheet E3_vertebrae_body_vs_whole.png present
+EV-E4,PASS,evidence sheet E4_spinal_cord_vs_canal.png present
+EV-E5,PASS,evidence sheet E5_heart_laa_amos_0549.png present
+T1-01,PASS,Task 1 baseline files untouched by Task 2 (28 files; modified after Task 2 start: none)

@@ -1,0 +1,279 @@
+corr_id,structure,model_a,model_b,model_a_labels,model_b_labels,transformation_required,pair_relationship,pair_eligibility,pair_specific_rationale,question_ids
+C001,spleen,TS,MRS,spleen,spleen,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C001,spleen,TS,VIBE,spleen,spleen,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C001,spleen,TS,IMPACT,spleen,spleen,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C001,spleen,MRS,VIBE,spleen,spleen,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C001,spleen,MRS,IMPACT,spleen,spleen,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C001,spleen,VIBE,IMPACT,spleen,spleen,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C002_L,kidney (left),TS,MRS,kidney_left,left_kidney,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_L,kidney (left),TS,VIBE,kidney_left,kidney_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_L,kidney (left),TS,IMPACT,kidney_left,kidney_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_L,kidney (left),MRS,VIBE,left_kidney,kidney_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_L,kidney (left),MRS,IMPACT,left_kidney,kidney_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_L,kidney (left),VIBE,IMPACT,kidney_left,kidney_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_R,kidney (right),TS,MRS,kidney_right,right_kidney,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_R,kidney (right),TS,VIBE,kidney_right,kidney_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_R,kidney (right),TS,IMPACT,kidney_right,kidney_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_R,kidney (right),MRS,VIBE,right_kidney,kidney_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_R,kidney (right),MRS,IMPACT,right_kidney,kidney_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C002_R,kidney (right),VIBE,IMPACT,kidney_right,kidney_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q19
+C003,gallbladder,TS,MRS,gallbladder,gallbladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C003,gallbladder,TS,VIBE,gallbladder,gallbladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C003,gallbladder,TS,IMPACT,gallbladder,gallbladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C003,gallbladder,MRS,VIBE,gallbladder,gallbladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C003,gallbladder,MRS,IMPACT,gallbladder,gallbladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C003,gallbladder,VIBE,IMPACT,gallbladder,gallbladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C004,liver,TS,MRS,liver,liver,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented intrahepatic-vessel convention difference (conventions undocumented for both; not verified equal),Q07
+C004,liver,TS,VIBE,liver,liver,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C004,liver,TS,IMPACT,liver,liver,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,as TS-MRS; IMPACT MRI training kept TS-MRI source liver labels (lineage; not independent),Q07
+C004,liver,MRS,VIBE,liver,liver,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C004,liver,MRS,IMPACT,liver,liver,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,as TS-MRS,Q07
+C004,liver,VIBE,IMPACT,liver,liver,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C005,stomach,TS,MRS,stomach,stomach,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C005,stomach,TS,VIBE,stomach,stomach,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C005,stomach,TS,IMPACT,stomach,stomach,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C005,stomach,MRS,VIBE,stomach,stomach,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C005,stomach,MRS,IMPACT,stomach,stomach,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C005,stomach,VIBE,IMPACT,stomach,stomach,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C006,pancreas,TS,MRS,pancreas,pancreas,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C006,pancreas,TS,VIBE,pancreas,pancreas,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C006,pancreas,TS,IMPACT,pancreas,pancreas,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C006,pancreas,MRS,VIBE,pancreas,pancreas,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C006,pancreas,MRS,IMPACT,pancreas,pancreas,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C006,pancreas,VIBE,IMPACT,pancreas,pancreas,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_L,adrenal gland (left),TS,MRS,adrenal_gland_left,left_adrenal_gland,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_L,adrenal gland (left),TS,VIBE,adrenal_gland_left,adrenal_gland_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_L,adrenal gland (left),TS,IMPACT,adrenal_gland_left,adrenal_gland_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_L,adrenal gland (left),MRS,VIBE,left_adrenal_gland,adrenal_gland_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_L,adrenal gland (left),MRS,IMPACT,left_adrenal_gland,adrenal_gland_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_L,adrenal gland (left),VIBE,IMPACT,adrenal_gland_left,adrenal_gland_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_R,adrenal gland (right),TS,MRS,adrenal_gland_right,right_adrenal_gland,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_R,adrenal gland (right),TS,VIBE,adrenal_gland_right,adrenal_gland_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_R,adrenal gland (right),TS,IMPACT,adrenal_gland_right,adrenal_gland_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_R,adrenal gland (right),MRS,VIBE,right_adrenal_gland,adrenal_gland_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_R,adrenal gland (right),MRS,IMPACT,right_adrenal_gland,adrenal_gland_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C007_R,adrenal gland (right),VIBE,IMPACT,adrenal_gland_right,adrenal_gland_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C008,duodenum,TS,MRS,duodenum,duodenum,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q15
+C008,duodenum,TS,VIBE,duodenum,duodenum,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q15
+C008,duodenum,TS,IMPACT,duodenum,duodenum,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q15
+C008,duodenum,MRS,VIBE,duodenum,duodenum,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q15
+C008,duodenum,MRS,IMPACT,duodenum,duodenum,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q15
+C008,duodenum,VIBE,IMPACT,duodenum,duodenum,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q15
+C009,esophagus,TS,MRS,esophagus,esophagus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C009,esophagus,TS,VIBE,esophagus,esophagus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C009,esophagus,TS,IMPACT,esophagus,esophagus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C009,esophagus,MRS,VIBE,esophagus,esophagus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C009,esophagus,MRS,IMPACT,esophagus,esophagus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C009,esophagus,VIBE,IMPACT,esophagus,esophagus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C010,urinary bladder,TS,MRS,urinary_bladder,urinary_bladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C010,urinary bladder,TS,VIBE,urinary_bladder,urinary_bladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C010,urinary bladder,TS,IMPACT,urinary_bladder,urinary_bladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C010,urinary bladder,MRS,VIBE,urinary_bladder,urinary_bladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C010,urinary bladder,MRS,IMPACT,urinary_bladder,urinary_bladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C010,urinary bladder,VIBE,IMPACT,urinary_bladder,urinary_bladder,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C011,prostate,TS,VIBE,prostate,prostate,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q12
+C011,prostate,TS,IMPACT,prostate,prostate,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q12
+C011,prostate,VIBE,IMPACT,prostate,prostate,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q12
+C012,small bowel,TS,MRS,small_bowel,small_bowel,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q15
+C012,small bowel,TS,IMPACT,small_bowel,small_intestine,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q15
+C012,small bowel,MRS,IMPACT,small_bowel,small_intestine,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q15
+C013,colon,TS,MRS,colon,colon,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q09
+C013,colon,TS,IMPACT,colon,colon,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q09
+C013,colon,MRS,IMPACT,colon,colon,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q09
+C014,intestine (small bowel + colon),TS,MRS,small_bowel + colon,small_bowel + colon,TS: union of 2; MRS: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q09;Q15
+C014,intestine (small bowel + colon),TS,VIBE,small_bowel + colon,intestine,TS: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q09;Q15
+C014,intestine (small bowel + colon),TS,IMPACT,small_bowel + colon,small_intestine + colon,TS: union of 2; IMPACT: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q09;Q15
+C014,intestine (small bowel + colon),MRS,VIBE,small_bowel + colon,intestine,MRS: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q09;Q15
+C014,intestine (small bowel + colon),MRS,IMPACT,small_bowel + colon,small_intestine + colon,MRS: union of 2; IMPACT: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q09;Q15
+C014,intestine (small bowel + colon),VIBE,IMPACT,intestine,small_intestine + colon,IMPACT: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q09;Q15
+C015,aorta,TS,MRS,aorta,aorta,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,wall convention undocumented for both; compare within shared FOV,Q08
+C015,aorta,TS,VIBE,aorta,aorta,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q08
+C015,aorta,TS,IMPACT,aorta,aorta,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,as TS-MRS,Q08
+C015,aorta,MRS,VIBE,aorta,aorta,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q08
+C015,aorta,MRS,IMPACT,aorta,aorta,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,as TS-MRS,Q08
+C015,aorta,VIBE,IMPACT,aorta,aorta,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q08
+C016,inferior vena cava,TS,MRS,inferior_vena_cava,inferior_vena_cava,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q07
+C016,inferior vena cava,TS,VIBE,inferior_vena_cava,inferior_vena_cava,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q07
+C016,inferior vena cava,TS,IMPACT,inferior_vena_cava,inferior_vena_cava,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q07
+C016,inferior vena cava,MRS,VIBE,inferior_vena_cava,inferior_vena_cava,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q07
+C016,inferior vena cava,MRS,IMPACT,inferior_vena_cava,inferior_vena_cava,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q07
+C016,inferior vena cava,VIBE,IMPACT,inferior_vena_cava,inferior_vena_cava,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,Q07
+C017,portal vein and splenic vein,TS,MRS,portal_vein_and_splenic_vein,portal_vein_and_splenic_vein,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C017,portal vein and splenic vein,TS,VIBE,portal_vein_and_splenic_vein,portal_vein_and_splenic_vein,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C017,portal vein and splenic vein,TS,IMPACT,portal_vein_and_splenic_vein,portal_and_splenic_veins,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C017,portal vein and splenic vein,MRS,VIBE,portal_vein_and_splenic_vein,portal_vein_and_splenic_vein,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C017,portal vein and splenic vein,MRS,IMPACT,portal_vein_and_splenic_vein,portal_and_splenic_veins,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C017,portal vein and splenic vein,VIBE,IMPACT,portal_vein_and_splenic_vein,portal_and_splenic_veins,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q07
+C018_L,iliac artery (left),TS,MRS,iliac_artery_left,left_iliac_artery,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,same observed common+external iliac course (F-02; 1 case); TS documentation says common iliac; small vessel sensitive to slice thickness,Q01;Q02;Q18
+C018_L,iliac artery (left),TS,VIBE,iliac_artery_left,iliac_artery_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as TS-MRS,Q01;Q02;Q18
+C018_L,iliac artery (left),TS,IMPACT,iliac_artery_left,common_iliac_artery_left,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C018_L,iliac artery (left),MRS,VIBE,left_iliac_artery,iliac_artery_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as TS-MRS,Q01;Q02;Q18
+C018_L,iliac artery (left),MRS,IMPACT,left_iliac_artery,common_iliac_artery_left,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C018_L,iliac artery (left),VIBE,IMPACT,iliac_artery_left,common_iliac_artery_left,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C018_R,iliac artery (right),TS,MRS,iliac_artery_right,right_iliac_artery,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,same observed common+external iliac course (F-02; 1 case); TS documentation says common iliac; small vessel sensitive to slice thickness,Q01;Q02;Q18
+C018_R,iliac artery (right),TS,VIBE,iliac_artery_right,iliac_artery_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as TS-MRS,Q01;Q02;Q18
+C018_R,iliac artery (right),TS,IMPACT,iliac_artery_right,common_iliac_artery_right,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C018_R,iliac artery (right),MRS,VIBE,right_iliac_artery,iliac_artery_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as TS-MRS,Q01;Q02;Q18
+C018_R,iliac artery (right),MRS,IMPACT,right_iliac_artery,common_iliac_artery_right,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C018_R,iliac artery (right),VIBE,IMPACT,iliac_artery_right,common_iliac_artery_right,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C019_L,iliac vein (left),TS,MRS,iliac_vena_left,left_iliac_vena,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins),Q01;Q02;Q18
+C019_L,iliac vein (left),TS,VIBE,iliac_vena_left,iliac_vena_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins),Q01;Q02;Q18
+C019_L,iliac vein (left),TS,IMPACT,iliac_vena_left,common_iliac_vein_left,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C019_L,iliac vein (left),MRS,VIBE,left_iliac_vena,iliac_vena_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins),Q01;Q02;Q18
+C019_L,iliac vein (left),MRS,IMPACT,left_iliac_vena,common_iliac_vein_left,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C019_L,iliac vein (left),VIBE,IMPACT,iliac_vena_left,common_iliac_vein_left,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C019_R,iliac vein (right),TS,MRS,iliac_vena_right,right_iliac_vena,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins),Q01;Q02;Q18
+C019_R,iliac vein (right),TS,VIBE,iliac_vena_right,iliac_vena_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins),Q01;Q02;Q18
+C019_R,iliac vein (right),TS,IMPACT,iliac_vena_right,common_iliac_vein_right,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C019_R,iliac vein (right),MRS,VIBE,right_iliac_vena,iliac_vena_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,as C018 TS-MRS (veins),Q01;Q02;Q18
+C019_R,iliac vein (right),MRS,IMPACT,right_iliac_vena,common_iliac_vein_right,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C019_R,iliac vein (right),VIBE,IMPACT,iliac_vena_right,common_iliac_vein_right,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q01;Q02;Q18
+C020,heart (whole),TS,MRS,heart,heart,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,both whole-heart single labels; extent conventions undocumented for both,Q10
+C020,heart (whole),TS,VIBE,heart,heart + atrial_appendage_left,VIBE: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q10
+C020,heart (whole),TS,IMPACT,heart,myocardium + heart_atrium_left + heart_ventricle_left + heart_atrium_right + heart_ventricle_right,IMPACT: union of 5,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q10
+C020,heart (whole),MRS,VIBE,heart,heart + atrial_appendage_left,VIBE: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q10
+C020,heart (whole),MRS,IMPACT,heart,myocardium + heart_atrium_left + heart_ventricle_left + heart_atrium_right + heart_ventricle_right,IMPACT: union of 5,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q10
+C020,heart (whole),VIBE,IMPACT,heart + atrial_appendage_left,myocardium + heart_atrium_left + heart_ventricle_left + heart_atrium_right + heart_ventricle_right,VIBE: union of 2; IMPACT: union of 5,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q10
+C021L,lung (left),TS,MRS,lung_left,left_lung,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021L,lung (left),TS,VIBE,lung_left,lung_upper_lobe_left + lung_lower_lobe_left,VIBE: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021L,lung (left),TS,IMPACT,lung_left,left_lung_upper_lobe + left_lung_lower_lobe,IMPACT: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021L,lung (left),MRS,VIBE,left_lung,lung_upper_lobe_left + lung_lower_lobe_left,VIBE: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021L,lung (left),MRS,IMPACT,left_lung,left_lung_upper_lobe + left_lung_lower_lobe,IMPACT: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021L,lung (left),VIBE,IMPACT,lung_upper_lobe_left + lung_lower_lobe_left,left_lung_upper_lobe + left_lung_lower_lobe,VIBE: union of 2; IMPACT: union of 2,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021R,lung (right),TS,MRS,lung_right,right_lung,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021R,lung (right),TS,VIBE,lung_right,lung_upper_lobe_right + lung_middle_lobe_right + lung_lower_lobe_right,VIBE: union of 3,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021R,lung (right),TS,IMPACT,lung_right,right_lung_upper_lobe + right_lung_middle_lobe + right_lung_lower_lobe,IMPACT: union of 3,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021R,lung (right),MRS,VIBE,right_lung,lung_upper_lobe_right + lung_middle_lobe_right + lung_lower_lobe_right,VIBE: union of 3,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021R,lung (right),MRS,IMPACT,right_lung,right_lung_upper_lobe + right_lung_middle_lobe + right_lung_lower_lobe,IMPACT: union of 3,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C021R,lung (right),VIBE,IMPACT,lung_upper_lobe_right + lung_middle_lobe_right + lung_lower_lobe_right,right_lung_upper_lobe + right_lung_middle_lobe + right_lung_lower_lobe,VIBE: union of 3; IMPACT: union of 3,UNION_TRANSFORM,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C022a_L,lung upper lobe (left),VIBE,IMPACT,lung_upper_lobe_left,left_lung_upper_lobe,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C022a_R,lung upper lobe (right),VIBE,IMPACT,lung_upper_lobe_right,right_lung_upper_lobe,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C022b_L,lung lower lobe (left),VIBE,IMPACT,lung_lower_lobe_left,left_lung_lower_lobe,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C022b_R,lung lower lobe (right),VIBE,IMPACT,lung_lower_lobe_right,right_lung_lower_lobe,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C022c,lung middle lobe (right),VIBE,IMPACT,lung_middle_lobe_right,right_lung_middle_lobe,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q16
+C023,trachea,VIBE,IMPACT,trachea,trachea,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q14
+C024,thyroid gland,VIBE,IMPACT,thyroid_gland,thyroid,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C025,vertebral bodies (all levels; collective),TS,MRS,vertebrae,spine,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q04
+C025,vertebral bodies (all levels; collective),TS,VIBE,vertebrae,vertebra_body,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,both documented as vertebral bodies (TS README; VIBE paper) and observed bodies-only (F-03),Q04
+C025,vertebral bodies (all levels; collective),MRS,VIBE,spine,vertebra_body,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q04
+C026,vertebrae (whole; all levels collective),VIBE,IMPACT,vertebra_body + vertebra_posterior_elements,vertebrae_c1 + vertebrae_c2 + vertebrae_c3 + vertebrae_c4 + vertebrae_c5 + vertebrae_c6 + vertebrae_c7 + vertebrae_t1 + vertebrae_t2 + vertebrae_t3 + vertebrae_t4 + vertebrae_t5 + vertebrae_t6 + vertebrae_t7 + vertebrae_t8 + vertebrae_t9 + vertebrae_t10 + vertebrae_t11 + vertebrae_t12 + vertebrae_l1 + vertebrae_l2 + vertebrae_l3 + vertebrae_l4 + vertebrae_l5,VIBE: union of 2; IMPACT: union of 24,UNION_TRANSFORM,PENDING_INVESTIGATION,row-level classification,Q03;Q21
+C027,vertebrae: body-only labels vs IMPACT whole-vertebra labels,TS,MRS,vertebrae,spine,none (native labels),PARTIAL,NOT_COMPARABLE,row-level classification,Q03
+C027,vertebrae: body-only labels vs IMPACT whole-vertebra labels,TS,IMPACT,vertebrae,vertebrae_c1 + vertebrae_c2 + vertebrae_c3 + vertebrae_c4 + vertebrae_c5 + vertebrae_c6 + vertebrae_c7 + vertebrae_t1 + vertebrae_t2 + vertebrae_t3 + vertebrae_t4 + vertebrae_t5 + vertebrae_t6 + vertebrae_t7 + vertebrae_t8 + vertebrae_t9 + vertebrae_t10 + vertebrae_t11 + vertebrae_t12 + vertebrae_l1 + vertebrae_l2 + vertebrae_l3 + vertebrae_l4 + vertebrae_l5,IMPACT: union of 24,PARTIAL,NOT_COMPARABLE,row-level classification,Q03
+C027,vertebrae: body-only labels vs IMPACT whole-vertebra labels,MRS,IMPACT,spine,vertebrae_c1 + vertebrae_c2 + vertebrae_c3 + vertebrae_c4 + vertebrae_c5 + vertebrae_c6 + vertebrae_c7 + vertebrae_t1 + vertebrae_t2 + vertebrae_t3 + vertebrae_t4 + vertebrae_t5 + vertebrae_t6 + vertebrae_t7 + vertebrae_t8 + vertebrae_t9 + vertebrae_t10 + vertebrae_t11 + vertebrae_t12 + vertebrae_l1 + vertebrae_l2 + vertebrae_l3 + vertebrae_l4 + vertebrae_l5,IMPACT: union of 24,PARTIAL,NOT_COMPARABLE,row-level classification,Q03
+C028,intervertebral discs (collective),TS,VIBE,intervertebral_discs,IVD,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,
+C029,sacrum,TS,MRS,sacrum,sacrum,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C029,sacrum,TS,VIBE,sacrum,sacrum,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C029,sacrum,TS,IMPACT,sacrum,sacrum,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C029,sacrum,MRS,VIBE,sacrum,sacrum,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C029,sacrum,MRS,IMPACT,sacrum,sacrum,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C029,sacrum,VIBE,IMPACT,sacrum,sacrum,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C030_L,hip bone (left),TS,MRS,hip_left,left_hip,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_L,hip bone (left),TS,VIBE,hip_left,hip_left,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_L,hip bone (left),TS,IMPACT,hip_left,hip_left,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_L,hip bone (left),MRS,VIBE,left_hip,hip_left,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_L,hip bone (left),MRS,IMPACT,left_hip,hip_left,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_L,hip bone (left),VIBE,IMPACT,hip_left,hip_left,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_R,hip bone (right),TS,MRS,hip_right,right_hip,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_R,hip bone (right),TS,VIBE,hip_right,hip_right,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_R,hip bone (right),TS,IMPACT,hip_right,hip_right,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_R,hip bone (right),MRS,VIBE,right_hip,hip_right,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_R,hip bone (right),MRS,IMPACT,right_hip,hip_right,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C030_R,hip bone (right),VIBE,IMPACT,hip_right,hip_right,none (native labels),DIRECT_SCOPE_DIFFERENCE,CONDITIONALLY_COMPARABLE,row-level classification,Q06
+C031_L,femur (left),TS,MRS,femur_left,left_femur,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_L,femur (left),TS,VIBE,femur_left,femur_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_L,femur (left),TS,IMPACT,femur_left,femur_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_L,femur (left),MRS,VIBE,left_femur,femur_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_L,femur (left),MRS,IMPACT,left_femur,femur_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_L,femur (left),VIBE,IMPACT,femur_left,femur_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_R,femur (right),TS,MRS,femur_right,right_femur,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_R,femur (right),TS,VIBE,femur_right,femur_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_R,femur (right),TS,IMPACT,femur_right,femur_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_R,femur (right),MRS,VIBE,right_femur,femur_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_R,femur (right),MRS,IMPACT,right_femur,femur_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C031_R,femur (right),VIBE,IMPACT,femur_right,femur_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C032_L,humerus (left),TS,VIBE,humerus_left,humerus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C032_L,humerus (left),TS,IMPACT,humerus_left,humerus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C032_L,humerus (left),VIBE,IMPACT,humerus_left,humerus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C032_R,humerus (right),TS,VIBE,humerus_right,humerus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C032_R,humerus (right),TS,IMPACT,humerus_right,humerus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C032_R,humerus (right),VIBE,IMPACT,humerus_right,humerus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C033_L,scapula (left),TS,VIBE,scapula_left,scapula_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C033_L,scapula (left),TS,IMPACT,scapula_left,scapula_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C033_L,scapula (left),VIBE,IMPACT,scapula_left,scapula_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C033_R,scapula (right),TS,VIBE,scapula_right,scapula_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C033_R,scapula (right),TS,IMPACT,scapula_right,scapula_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C033_R,scapula (right),VIBE,IMPACT,scapula_right,scapula_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C034_L,clavicle (left),TS,VIBE,clavicula_left,clavicula_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C034_L,clavicle (left),TS,IMPACT,clavicula_left,clavicle_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C034_L,clavicle (left),VIBE,IMPACT,clavicula_left,clavicle_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C034_R,clavicle (right),TS,VIBE,clavicula_right,clavicula_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C034_R,clavicle (right),TS,IMPACT,clavicula_right,clavicle_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C034_R,clavicle (right),VIBE,IMPACT,clavicula_right,clavicle_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C035,sternum,VIBE,IMPACT,sternum,sternum,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_L,gluteus maximus (left),TS,MRS,gluteus_maximus_left,left_gluteus_maximus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_L,gluteus maximus (left),TS,VIBE,gluteus_maximus_left,gluteus_maximus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_L,gluteus maximus (left),TS,IMPACT,gluteus_maximus_left,gluteus_maximus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_L,gluteus maximus (left),MRS,VIBE,left_gluteus_maximus,gluteus_maximus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_L,gluteus maximus (left),MRS,IMPACT,left_gluteus_maximus,gluteus_maximus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_L,gluteus maximus (left),VIBE,IMPACT,gluteus_maximus_left,gluteus_maximus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_R,gluteus maximus (right),TS,MRS,gluteus_maximus_right,right_gluteus_maximus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_R,gluteus maximus (right),TS,VIBE,gluteus_maximus_right,gluteus_maximus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_R,gluteus maximus (right),TS,IMPACT,gluteus_maximus_right,gluteus_maximus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_R,gluteus maximus (right),MRS,VIBE,right_gluteus_maximus,gluteus_maximus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_R,gluteus maximus (right),MRS,IMPACT,right_gluteus_maximus,gluteus_maximus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038a_R,gluteus maximus (right),VIBE,IMPACT,gluteus_maximus_right,gluteus_maximus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_L,gluteus medius (left),TS,MRS,gluteus_medius_left,left_gluteus_medius,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_L,gluteus medius (left),TS,VIBE,gluteus_medius_left,gluteus_medius_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_L,gluteus medius (left),TS,IMPACT,gluteus_medius_left,gluteus_medius_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_L,gluteus medius (left),MRS,VIBE,left_gluteus_medius,gluteus_medius_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_L,gluteus medius (left),MRS,IMPACT,left_gluteus_medius,gluteus_medius_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_L,gluteus medius (left),VIBE,IMPACT,gluteus_medius_left,gluteus_medius_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_R,gluteus medius (right),TS,MRS,gluteus_medius_right,right_gluteus_medius,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_R,gluteus medius (right),TS,VIBE,gluteus_medius_right,gluteus_medius_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_R,gluteus medius (right),TS,IMPACT,gluteus_medius_right,gluteus_medius_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_R,gluteus medius (right),MRS,VIBE,right_gluteus_medius,gluteus_medius_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_R,gluteus medius (right),MRS,IMPACT,right_gluteus_medius,gluteus_medius_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038b_R,gluteus medius (right),VIBE,IMPACT,gluteus_medius_right,gluteus_medius_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_L,gluteus minimus (left),TS,MRS,gluteus_minimus_left,left_gluteus_minimus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_L,gluteus minimus (left),TS,VIBE,gluteus_minimus_left,gluteus_minimus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_L,gluteus minimus (left),TS,IMPACT,gluteus_minimus_left,gluteus_minimus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_L,gluteus minimus (left),MRS,VIBE,left_gluteus_minimus,gluteus_minimus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_L,gluteus minimus (left),MRS,IMPACT,left_gluteus_minimus,gluteus_minimus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_L,gluteus minimus (left),VIBE,IMPACT,gluteus_minimus_left,gluteus_minimus_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_R,gluteus minimus (right),TS,MRS,gluteus_minimus_right,right_gluteus_minimus,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_R,gluteus minimus (right),TS,VIBE,gluteus_minimus_right,gluteus_minimus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_R,gluteus minimus (right),TS,IMPACT,gluteus_minimus_right,gluteus_minimus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_R,gluteus minimus (right),MRS,VIBE,right_gluteus_minimus,gluteus_minimus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_R,gluteus minimus (right),MRS,IMPACT,right_gluteus_minimus,gluteus_minimus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C038c_R,gluteus minimus (right),VIBE,IMPACT,gluteus_minimus_right,gluteus_minimus_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,row-level classification,
+C039_L,iliopsoas (left),TS,MRS,iliopsoas_left,left_iliopsoas_muscle,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q11
+C039_L,iliopsoas (left),TS,VIBE,iliopsoas_left,iliopsoas_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference,Q11
+C039_L,iliopsoas (left),TS,IMPACT,iliopsoas_left,iliopsoas_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference,Q11
+C039_L,iliopsoas (left),MRS,VIBE,left_iliopsoas_muscle,iliopsoas_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q11
+C039_L,iliopsoas (left),MRS,IMPACT,left_iliopsoas_muscle,iliopsoas_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q11
+C039_L,iliopsoas (left),VIBE,IMPACT,iliopsoas_left,iliopsoas_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference,Q11
+C039_R,iliopsoas (right),TS,MRS,iliopsoas_right,right_iliopsoas_muscle,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q11
+C039_R,iliopsoas (right),TS,VIBE,iliopsoas_right,iliopsoas_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference,Q11
+C039_R,iliopsoas (right),TS,IMPACT,iliopsoas_right,iliopsoas_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference,Q11
+C039_R,iliopsoas (right),MRS,VIBE,right_iliopsoas_muscle,iliopsoas_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q11
+C039_R,iliopsoas (right),MRS,IMPACT,right_iliopsoas_muscle,iliopsoas_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q11
+C039_R,iliopsoas (right),VIBE,IMPACT,iliopsoas_right,iliopsoas_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,no documented or flagged difference,Q11
+C040_L,deep back muscle / autochthon (left),TS,MRS,autochthon_left,left_autochthonous_muscle,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same named structure (autochthonous back muscle); MRS authors map TS autochthon to their label,Q20
+C040_L,deep back muscle / autochthon (left),TS,VIBE,autochthon_left,autochthon_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same native name,Q20
+C040_L,deep back muscle / autochthon (left),TS,IMPACT,autochthon_left,deep_back_muscle_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q20
+C040_L,deep back muscle / autochthon (left),MRS,VIBE,left_autochthonous_muscle,autochthon_left,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same named structure,Q20
+C040_L,deep back muscle / autochthon (left),MRS,IMPACT,left_autochthonous_muscle,deep_back_muscle_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q20
+C040_L,deep back muscle / autochthon (left),VIBE,IMPACT,autochthon_left,deep_back_muscle_left,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q20
+C040_R,deep back muscle / autochthon (right),TS,MRS,autochthon_right,right_autochthonous_muscle,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same named structure (autochthonous back muscle); MRS authors map TS autochthon to their label,Q20
+C040_R,deep back muscle / autochthon (right),TS,VIBE,autochthon_right,autochthon_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same native name,Q20
+C040_R,deep back muscle / autochthon (right),TS,IMPACT,autochthon_right,deep_back_muscle_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q20
+C040_R,deep back muscle / autochthon (right),MRS,VIBE,right_autochthonous_muscle,autochthon_right,none (native labels),DIRECT,DIRECTLY_COMPARABLE_CANDIDATE,same named structure,Q20
+C040_R,deep back muscle / autochthon (right),MRS,IMPACT,right_autochthonous_muscle,deep_back_muscle_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q20
+C040_R,deep back muscle / autochthon (right),VIBE,IMPACT,autochthon_right,deep_back_muscle_right,none (native labels),DIRECT,CONDITIONALLY_COMPARABLE,row-level classification,Q20
+C042,spinal cord,TS,VIBE,spinal_cord,spinal_cord,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q05
+C043,spinal canal (contents),TS,VIBE,spinal_cord,spinal_cord + spinal_channel,VIBE: union of 2,UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q05
+C043,spinal canal (contents),TS,IMPACT,spinal_cord,spinal_canal,none (native labels),UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q05
+C043,spinal canal (contents),VIBE,IMPACT,spinal_cord + spinal_channel,spinal_canal,VIBE: union of 2,UNRESOLVED,PENDING_INVESTIGATION,row-level classification,Q05
+C044,brain vs brainstem,TS,IMPACT,brain,brainstem,none (native labels),PARTIAL,NOT_COMPARABLE,row-level classification,
+C047_L,carotid artery (left),VIBE,IMPACT,common_carotid_artery_left,carotid_artery_left,none (native labels),PARTIAL,PENDING_INVESTIGATION,row-level classification,Q13
+C047_R,carotid artery (right),VIBE,IMPACT,common_carotid_artery_right,carotid_artery_right,none (native labels),PARTIAL,PENDING_INVESTIGATION,row-level classification,Q13

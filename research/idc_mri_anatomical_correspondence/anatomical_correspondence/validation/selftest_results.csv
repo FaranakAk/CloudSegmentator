@@ -1,0 +1,7 @@
+test,expected_failing_check,observed,test_passed
+unknown native label,CORR-02,FAIL,True
+wrong laterality,CORR-02,FAIL,True
+label left uncovered,CORR-04,FAIL,True
+invalid vocabulary,CORR-02,FAIL,True
+duplicate corr_id,CORR-01,FAIL,True
+CT-only label used on MRI,CORR-02,FAIL,True

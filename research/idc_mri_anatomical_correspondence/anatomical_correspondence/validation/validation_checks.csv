@@ -1,0 +1,64 @@
+check_id,description,result,detail
+SRC-TS850,source file exists: models/totalsegmentator/c59be95b_v250/nnunet/results/Dataset850_TotalSegMRI_part1_organs_1088subj/nnUNetTrainer_2000epochs_NoMirroring__nnUNetPlans__3d_fullres/dataset.json,PASS,
+SRC-TS851,source file exists: models/totalsegmentator/c59be95b_v250/nnunet/results/Dataset851_TotalSegMRI_part2_muscles_1088subj/nnUNetTrainer_2000epochs_NoMirroring__nnUNetPlans__3d_fullres/dataset.json,PASS,
+SRC-TS_MAP,source file exists: .venvs/totalseg218-cu128/Lib/site-packages/totalsegmentator/map_to_binary.py,PASS,
+SRC-TS_NNUNET,source file exists: .venvs/totalseg218-cu128/Lib/site-packages/totalsegmentator/nnunet.py,PASS,
+SRC-TS_README,source file exists: terminology/snomed_mapping_audit_v2/external_sources/ts_c59be95b_readme/README.md,PASS,
+SRC-TS_SNOMED,source file exists: ../a2_ts_work/preserved/O2_attempt02_post_commit_b1f3e518/TotalSegmentator/totalsegmentator/resources/totalsegmentator_snomed_mapping.csv,PASS,
+SRC-MRS_DS,source file exists: models/mrsegmentator/w120_base/base/dataset.json,PASS,
+SRC-MRS_VER,source file exists: models/mrsegmentator/w120_base/base/version.json,PASS,
+SRC-MRS_CODES_ORIG,source file exists: cohort_design_v2/01_model_characterization/evidence/raw/mrsegmentator/repo_96585773261ce149e743aff5ccf65ee29522e335/src/dicom_helper/class_codes.py,PASS,
+SRC-MRS_CODES_CONTRIB,source file exists: ../a2_mrs_work/backups/cs_a_c0298e4/MRSegmentator/src/dicom_helper/class_codes.py,PASS,
+SRC-MRS_MAPPINGS,source file exists: cohort_design_v2/01_model_characterization/evidence/raw/mrsegmentator/repo_96585773261ce149e743aff5ccf65ee29522e335/evaluation/mappings.py,PASS,
+SRC-MRS_CONFIG,source file exists: .venvs/mrseg200-cu128/Lib/site-packages/mrsegmentator/config.py,PASS,
+SRC-VIBE_DS,source file exists: models/vibesegmentator/d72826e_id100/nnUNet_results/Dataset100/nnUNetTrainerNoMirroring__nnUNetPlannerResEncL__3d_fullres/dataset.json,PASS,
+SRC-VIBE_README,source file exists: ../a2_vibe_work/backups/vibe4_1a053b8/VIBESegmentator/README.md,PASS,
+SRC-VIBE_SNOMED,source file exists: ../a2_vibe_work/backups/vibe4_1a053b8/VIBESegmentator/resources/vibesegmentator_snomed_mapping.csv,PASS,
+SRC-IMP_APP,source file exists: models/impactseg/hf_21c630b7/hub/models--HCedric--IMPACTSeg/snapshots/21c630b7987c70fac1bd5dd4613f5b3bab56a3d8/fine-3d/app.json,PASS,
+SRC-IMP_PRED,source file exists: models/impactseg/hf_21c630b7/hub/models--HCedric--IMPACTSeg/snapshots/21c630b7987c70fac1bd5dd4613f5b3bab56a3d8/fine-3d/Prediction.yml,PASS,
+SRC-IMP_LABELS_JSON_HF,source file exists: annotated_idc_pilot/sources/impactseg_hf_model_21c630b/labels.json,PASS,
+SRC-IMP_LABELS_JSON_GH,source file exists: annotated_idc_pilot/sources/impactseg_github_066e9df/configs/labels.json,PASS,
+SRC-IMP_LABELS_PY,source file exists: annotated_idc_pilot/sources/impactseg_github_066e9df/impactseg/labels.py,PASS,
+SRC-PRIOR_CROSSWALK,source file exists: quality_control/C01/harmonization/crosswalk/native_label_registry.csv,PASS,
+SRC-PRIOR_I5,source file exists: quality_control/C01/impactseg_i5/registry/impactseg_native_label_registry.csv,PASS,
+SRC-PRIOR_WS3,source file exists: ws3_comparative_evaluation/lib/ws3_crosswalk_v1.csv,PASS,
+SRC-PRIOR_A14,source file exists: terminology/workstream_a/a1_4_verification/s2_review_01/A14_PER_LABEL_AUDIT_S2rev1.csv,PASS,
+SRC-PRIOR_COHORT,source file exists: cohort_design_v2/03_integrated_characterization/config/label_comparison.csv,PASS,
+TS-01,class_map['total_mr'] found in installed map_to_binary.py,PASS,"lines (232, 283)"
+TS-02,Dataset850 has 29 and Dataset851 has 21 foreground labels,PASS,29/21
+TS-03,850 and 851 name sets are disjoint,PASS,
+TS-04,"total_mr combined IDs 1-50 equal 850 names then 851 names, in order",PASS,
+TS-05,README total_mr class map lists the same 50 names with the same combined IDs,PASS,50 rows from L507
+TS-06,Contributed SNOMED table (commit b1f3e518) has a row for every total_mr label,PASS,
+MRS-01,MRS dataset.json has 40 contiguous foreground labels and weights version 1.2,PASS,version.json={'weights_version': 1.2}
+MRS-02,Original (96585773) and contributed (c0298e4e) CLASS_CODES both cover IDs 1-40,PASS,
+MRS-03,Upstream evaluation/mappings.py `channels` equals dataset.json names in ID order,PASS,
+VIBE-01,"VIBE dataset.json IDs are 0-73 (background 0, ignore 73)",PASS,
+VIBE-02,regions_class_order lists exactly the dataset.json label names,PASS,
+VIBE-03,README label table vs dataset.json: only IDs 20 and 66 differ,PASS,"{20: ('rib (ct only)', 'unused'), 66: ('muscle_other', 'muscle')}"
+VIBE-04,Contributed VIBE SNOMED table (1a053b84) has 72 rows keyed by every dataset.json name 1-72,PASS,
+IMP-01,HF labels.json and GitHub labels.json fine maps are identical,PASS,
+IMP-02,labels.py FINE_LABELS equals labels.json fine map (131 foreground),PASS,
+IMP-03,"Suppressed IDs (labels.py) = Prediction.yml ignore_classes = [115,116,127,128,129]",PASS,"labels.py [115, 116, 127, 128, 129]; yml L124 [115, 116, 127, 128, 129]"
+IMP-04,app.json terminology = fine map minus suppressed (126 output labels),PASS,
+DUP-TS,"TS: no duplicate native names, IDs or keys",PASS,[]
+TRACE-TS,TS: every label has a primary source with a resolved line number,PASS,
+DUP-MRS,"MRS: no duplicate native names, IDs or keys",PASS,[]
+TRACE-MRS,MRS: every label has a primary source with a resolved line number,PASS,
+DUP-VIBE,"VIBE: no duplicate native names, IDs or keys",PASS,[]
+TRACE-VIBE,VIBE: every label has a primary source with a resolved line number,PASS,
+DUP-IMPACT,"IMPACT: no duplicate native names, IDs or keys",PASS,[]
+TRACE-IMPACT,IMPACT: every label has a primary source with a resolved line number,PASS,
+COUNT-01,verified anatomical output counts TS 50 / MRS 40 / VIBE 71 / IMPACT 126,PASS,"{""TS"": {""labels_in_source"": 50, ""anatomical_output_labels_counted"": 50, ""of_which_residual_tissue_classes"": 0, ""excluded"": {}}, ""MRS"": {""labels_in_source"": 40, ""anatomical_output_labels_counted"": 40, ""of_which_residual_tissue_classes"": 0, ""excluded"": {}}, ""VIBE"": {""labels_in_source"": 73, ""anatomical_output_labels_counted"": 71, ""of_which_residual_tissue_classes"": 4, ""excluded"": {""CT_ONLY_NOT_MRI"": 1, ""IGNORE_TRAINING_MARKER"": 1}}, ""IMPACT"": {""labels_in_source"": 131, ""anatomical_output_labels_counted"": 126, ""of_which_residual_tissue_classes"": 0, ""excluded"": {""DEFINED_NOT_OUTPUT"": 5}}}"
+PRIOR-01,"C01 crosswalk registry (TS/MRS/VIBE, 162 labels): every key resolves with identical name",PASS,162 rows; mismatches []
+PRIOR-02,C01 crosswalk TS combined IDs equal output IDs derived here,PASS,
+PRIOR-03,"I5 IMPACT registry (131 rows): keys, names and active/suppressed status agree",PASS,[]
+PRIOR-04,WS3 crosswalk (12 structures): all four native IDs resolve to same-side labels of the named structure,PASS,[]
+PRIOR-05,A1.4 S2rev1 per-label audit (162 labels) keys all resolve,PASS,162 keys; unresolved []
+PRIOR-06,Cohort-design Step 3 label_comparison names resolve (informational; table is superseded),PASS,
+CORR-01,correspondence_spec corr_id values are unique,PASS,
+CORR-02,every correspondence member resolves to an MRI anatomical output label of the right side; vocabularies and references valid,PASS,
+CORR-03,every pairwise override applies to an existing model pair,PASS,[]
+CORR-04,every MRI anatomical output label of the four models appears in at least one correspondence row,PASS,
+FIND-01,every local source path cited in reusable_findings.csv exists,PASS,
+QUES-01,every corr_id cited in open_questions.csv exists,PASS,

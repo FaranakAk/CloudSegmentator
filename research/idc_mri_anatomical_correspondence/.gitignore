@@ -1,0 +1,33 @@
+# Image data, model outputs, environments and review packages stay local
+data/
+results/
+models/
+.venvs/
+*.zip
+*.nii
+*.nii.gz
+*.mha
+*.nrrd
+*.dcm
+# Withheld from this package (AMOS22 images; see DATA_ATTRIBUTION.md)
+anatomical_correspondence/task2/evidence_sheets/E3_*.png
+anatomical_correspondence/task2/evidence_sheets/E4_*.png
+anatomical_correspondence/task2/evidence_sheets/E5_*.png
+anatomical_correspondence/task2/deliverables/*meeting_summary*.docx
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+# Model weights and checkpoints (none belong in this package)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.pkl
+*.npz
+# Logs and local environment files
+*.log
+.env
