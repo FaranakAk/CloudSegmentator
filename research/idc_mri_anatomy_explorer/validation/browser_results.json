@@ -1,0 +1,3797 @@
+{
+ "started_utc": "2026-12-17T03:45:27.073Z",
+ "browser": "Chrome/158.0.8127.108",
+ "checks": [
+  {
+   "name": "load 1 without error",
+   "ok": true,
+   "detail": {
+    "wall_ms": 225,
+    "ready": true,
+    "error": null
+   }
+  },
+  {
+   "name": "load 2 without error",
+   "ok": true,
+   "detail": {
+    "wall_ms": 195,
+    "ready": true,
+    "error": null
+   }
+  },
+  {
+   "name": "load 3 without error",
+   "ok": true,
+   "detail": {
+    "wall_ms": 142,
+    "ready": true,
+    "error": null
+   }
+  },
+  {
+   "name": "initial load under 5 s (all 3 loads)",
+   "ok": true,
+   "detail": [
+    189,
+    182,
+    138
+   ]
+  },
+  {
+   "name": "127,798 unique series / 16,858 studies / 72 collections",
+   "ok": true,
+   "detail": {
+    "series": 127798,
+    "studies": 16858,
+    "collections": 72,
+    "unresolved": 685,
+    "multi": 75,
+    "assignments": 126731,
+    "noRegion": 1142
+   }
+  },
+  {
+   "name": "685 unresolved, 75 multi-region, 126,731 assignments, 1,142 without region",
+   "ok": true,
+   "detail": {
+    "series": 127798,
+    "studies": 16858,
+    "collections": 72,
+    "unresolved": 685,
+    "multi": 75,
+    "assignments": 126731,
+    "noRegion": 1142
+   }
+  },
+  {
+   "name": "126,656 inferred / 685 unresolved / 457 not applicable",
+   "ok": true,
+   "detail": {
+    "inferred": 126656,
+    "not_applicable": 457,
+    "unresolved": 685
+   }
+  },
+  {
+   "name": "124,177 human (non-cadaver) series",
+   "ok": true,
+   "detail": {
+    "canine": 650,
+    "human": 124177,
+    "human_cadaver": 24,
+    "mouse": 2490,
+    "physical_phantom": 53,
+    "synthetic": 404
+   }
+  },
+  {
+   "name": "QC layer: 64 locked, 5 visual rejections, 1 technical rejection, 69 reviewed, 70 records",
+   "ok": true,
+   "detail": {
+    "none": 127728,
+    "locked": 64,
+    "reviewed": 69,
+    "any": 70,
+    "replacement": 6,
+    "rejected_visual": 5,
+    "rejected_technical": 1
+   }
+  },
+  {
+   "name": "one row per series (no duplicates)",
+   "ok": true,
+   "detail": {
+    "n": 127798,
+    "unique": 127798
+   }
+  },
+  {
+   "name": "cohort records no longer carry the training-source flag (provenance)",
+   "ok": true,
+   "detail": {
+    "n": 70,
+    "keys": [
+     "series",
+     "code",
+     "role",
+     "selected_in",
+     "rejection_stage",
+     "rejection_reason",
+     "replaced_by",
+     "replacement_kind",
+     "rejection_round",
+     "lock_status",
+     "pair_code",
+     "sampling_row",
+     "intended_region",
+     "intended_region_source",
+     "technical_qc",
+     "technical_qc_rounds",
+     "visually_reviewed",
+     "vqc_batch",
+     "vqc_intended_region",
+     "vqc_observed_region",
+     "vqc_screening_category",
+     "vqc_researcher_decision",
+     "vqc_researcher_reason",
+     "vqc_reviewer",
+     "vqc_review_date",
+     "vqc_cohort_status",
+     "vqc_basis",
+     "vqc_decision_recorded_utc"
+    ]
+   }
+  },
+  {
+   "name": "scenario S00 full population",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 127798,
+     "studies": 16858,
+     "collections": 72,
+     "unresolved": 685,
+     "multi": 75,
+     "assignments": 126731,
+     "noRegion": 1142
+    },
+    "expected": {
+     "series": 127798,
+     "studies": 16858,
+     "collections": 72,
+     "unresolved": 685,
+     "multi": 75,
+     "assignments": 126731,
+     "noRegion": 1142
+    }
+   }
+  },
+  {
+   "name": "scenario S00 sidebar counts (region, other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 127798,
+     "pelvis": 25556,
+     "breast": 85632,
+     "lower_limb": 1785,
+     "(none)": 1142
+    },
+    "expected": {
+     "facet": "region",
+     "base": 127798,
+     "counts": {
+      "pelvis": 25556,
+      "breast": 85632,
+      "lower_limb": 1785,
+      "(none)": 1142
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S00 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 127798,
+     "c": {
+      "(none)": 1142,
+      "abdomen": 5976,
+      "breast": 85632,
+      "chest": 113,
+      "head": 6384,
+      "limb_unspecified": 112,
+      "lower_limb": 1785,
+      "neck": 21,
+      "pelvis": 25556,
+      "spine": 849,
+      "upper_limb": 303
+     }
+    },
+    "expected": {
+     "base": 127798,
+     "counts": {
+      "(none)": 1142,
+      "abdomen": 5976,
+      "breast": 85632,
+      "chest": 113,
+      "head": 6384,
+      "limb_unspecified": 112,
+      "lower_limb": 1785,
+      "neck": 21,
+      "pelvis": 25556,
+      "spine": 849,
+      "upper_limb": 303
+     }
+    },
+    "chart": {
+     "base": 127798,
+     "c": {
+      "(none)": 1142,
+      "abdomen": 5976,
+      "breast": 85632,
+      "chest": 113,
+      "head": 6384,
+      "limb_unspecified": 112,
+      "lower_limb": 1785,
+      "neck": 21,
+      "pelvis": 25556,
+      "spine": 849,
+      "upper_limb": 303
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S00 chart counts (status, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 127798,
+     "c": {
+      "inferred": 126656,
+      "not_applicable": 457,
+      "unresolved": 685
+     }
+    },
+    "expected": {
+     "base": 127798,
+     "counts": {
+      "inferred": 126656,
+      "not_applicable": 457,
+      "unresolved": 685
+     }
+    },
+    "chart": {
+     "base": 127798,
+     "c": {
+      "inferred": 126656,
+      "not_applicable": 457,
+      "unresolved": 685
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S00 chart counts (object, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 127798,
+     "c": {
+      "canine": 650,
+      "human": 124177,
+      "human_cadaver": 24,
+      "mouse": 2490,
+      "physical_phantom": 53,
+      "synthetic": 404
+     }
+    },
+    "expected": {
+     "base": 127798,
+     "counts": {
+      "canine": 650,
+      "human": 124177,
+      "human_cadaver": 24,
+      "mouse": 2490,
+      "physical_phantom": 53,
+      "synthetic": 404
+     }
+    },
+    "chart": {
+     "base": 127798,
+     "c": {
+      "canine": 650,
+      "human": 124177,
+      "human_cadaver": 24,
+      "mouse": 2490,
+      "physical_phantom": 53,
+      "synthetic": 404
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S01 human only",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 124177,
+     "studies": 15537,
+     "collections": 58,
+     "unresolved": 548,
+     "multi": 75,
+     "assignments": 123704,
+     "noRegion": 548
+    },
+    "expected": {
+     "series": 124177,
+     "studies": 15537,
+     "collections": 58,
+     "unresolved": 548,
+     "multi": 75,
+     "assignments": 123704,
+     "noRegion": 548
+    }
+   }
+  },
+  {
+   "name": "scenario S02 region pelvis",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 25556,
+     "studies": 1940,
+     "collections": 29,
+     "unresolved": 0,
+     "multi": 58,
+     "assignments": 25614,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 25556,
+     "studies": 1940,
+     "collections": 29,
+     "unresolved": 0,
+     "multi": 58,
+     "assignments": 25614,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S02 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 25556,
+     "c": {
+      "abdomen": 13,
+      "lower_limb": 45,
+      "pelvis": 25556
+     }
+    },
+    "expected": {
+     "base": 25556,
+     "counts": {
+      "abdomen": 13,
+      "lower_limb": 45,
+      "pelvis": 25556
+     }
+    },
+    "chart": {
+     "base": 25556,
+     "c": {
+      "abdomen": 13,
+      "lower_limb": 45,
+      "pelvis": 25556
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S03 region pelvis OR lower_limb",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 27296,
+     "studies": 2009,
+     "collections": 31,
+     "unresolved": 0,
+     "multi": 58,
+     "assignments": 27354,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 27296,
+     "studies": 2009,
+     "collections": 31,
+     "unresolved": 0,
+     "multi": 58,
+     "assignments": 27354,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S03 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 27296,
+     "c": {
+      "abdomen": 13,
+      "lower_limb": 1785,
+      "pelvis": 25556
+     }
+    },
+    "expected": {
+     "base": 27296,
+     "counts": {
+      "abdomen": 13,
+      "lower_limb": 1785,
+      "pelvis": 25556
+     }
+    },
+    "chart": {
+     "base": 27296,
+     "c": {
+      "abdomen": 13,
+      "lower_limb": 1785,
+      "pelvis": 25556
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S04 region pelvis AND lower_limb",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 45,
+     "studies": 11,
+     "collections": 5,
+     "unresolved": 0,
+     "multi": 45,
+     "assignments": 90,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 45,
+     "studies": 11,
+     "collections": 5,
+     "unresolved": 0,
+     "multi": 45,
+     "assignments": 90,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S04 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 45,
+     "c": {
+      "lower_limb": 45,
+      "pelvis": 45
+     }
+    },
+    "expected": {
+     "base": 45,
+     "counts": {
+      "lower_limb": 45,
+      "pelvis": 45
+     }
+    },
+    "chart": {
+     "base": 45,
+     "c": {
+      "lower_limb": 45,
+      "pelvis": 45
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S05 no region assigned",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 1142,
+     "studies": 180,
+     "collections": 22,
+     "unresolved": 685,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 1142
+    },
+    "expected": {
+     "series": 1142,
+     "studies": 180,
+     "collections": 22,
+     "unresolved": 685,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 1142
+    }
+   }
+  },
+  {
+   "name": "scenario S06 unresolved",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 685,
+     "studies": 116,
+     "collections": 19,
+     "unresolved": 685,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 685
+    },
+    "expected": {
+     "series": 685,
+     "studies": 116,
+     "collections": 19,
+     "unresolved": 685,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 685
+    }
+   }
+  },
+  {
+   "name": "scenario S06 sidebar counts (candidates, other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 685,
+     "abdomen": 337,
+     "pelvis": 326,
+     "(none)": 284
+    },
+    "expected": {
+     "facet": "candidates",
+     "base": 685,
+     "counts": {
+      "abdomen": 337,
+      "pelvis": 326,
+      "(none)": 284
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S07 unresolved with abdomen candidate",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 337,
+     "studies": 28,
+     "collections": 9,
+     "unresolved": 337,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 337
+    },
+    "expected": {
+     "series": 337,
+     "studies": 28,
+     "collections": 9,
+     "unresolved": 337,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 337
+    }
+   }
+  },
+  {
+   "name": "scenario S08 not applicable",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 457,
+     "studies": 64,
+     "collections": 3,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 457
+    },
+    "expected": {
+     "series": 457,
+     "studies": 64,
+     "collections": 3,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 457
+    }
+   }
+  },
+  {
+   "name": "scenario S09 multi-region",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 75,
+     "studies": 17,
+     "collections": 7,
+     "unresolved": 0,
+     "multi": 75,
+     "assignments": 150,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 75,
+     "studies": 17,
+     "collections": 7,
+     "unresolved": 0,
+     "multi": 75,
+     "assignments": 150,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S09 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 75,
+     "c": {
+      "abdomen": 13,
+      "chest": 3,
+      "head": 14,
+      "lower_limb": 45,
+      "neck": 17,
+      "pelvis": 58
+     }
+    },
+    "expected": {
+     "base": 75,
+     "counts": {
+      "abdomen": 13,
+      "chest": 3,
+      "head": 14,
+      "lower_limb": 45,
+      "neck": 17,
+      "pelvis": 58
+     }
+    },
+    "chart": {
+     "base": 75,
+     "c": {
+      "abdomen": 13,
+      "chest": 3,
+      "head": 14,
+      "lower_limb": 45,
+      "neck": 17,
+      "pelvis": 58
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S10 human, abdomen, inferred, axial",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 2289,
+     "studies": 289,
+     "collections": 18,
+     "unresolved": 0,
+     "multi": 4,
+     "assignments": 2293,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 2289,
+     "studies": 289,
+     "collections": 18,
+     "unresolved": 0,
+     "multi": 4,
+     "assignments": 2293,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S10 sidebar counts (region, other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 82637,
+     "abdomen": 2289,
+     "pelvis": 20133,
+     "(none)": 0
+    },
+    "expected": {
+     "facet": "region",
+     "base": 82637,
+     "counts": {
+      "abdomen": 2289,
+      "pelvis": 20133,
+      "(none)": 0
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S11 pelvis, axial, T2",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 1977,
+     "studies": 1767,
+     "collections": 28,
+     "unresolved": 0,
+     "multi": 14,
+     "assignments": 1991,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 1977,
+     "studies": 1767,
+     "collections": 28,
+     "unresolved": 0,
+     "multi": 14,
+     "assignments": 1991,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S11 sidebar counts (weighting, other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 20133,
+     "T2": 1977,
+     "T1": 14729,
+     "diffusion": 3080
+    },
+    "expected": {
+     "facet": "weighting",
+     "base": 20133,
+     "counts": {
+      "T2": 1977,
+      "T1": 14729,
+      "diffusion": 3080
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S11 sidebar counts, all region values (other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 14275,
+     "c": {
+      "(none)": 86,
+      "abdomen": 477,
+      "breast": 9401,
+      "chest": 1,
+      "head": 2119,
+      "limb_unspecified": 53,
+      "lower_limb": 50,
+      "neck": 1,
+      "pelvis": 1977,
+      "spine": 119,
+      "upper_limb": 5
+     }
+    },
+    "expected": {
+     "base": 14275,
+     "counts": {
+      "(none)": 86,
+      "abdomen": 477,
+      "breast": 9401,
+      "chest": 1,
+      "head": 2119,
+      "limb_unspecified": 53,
+      "lower_limb": 50,
+      "neck": 1,
+      "pelvis": 1977,
+      "spine": 119,
+      "upper_limb": 5
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S11 sidebar counts, all weighting values (other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 20133,
+     "c": {
+      "PD": 2,
+      "T1": 14729,
+      "T2": 1977,
+      "T2*": 1,
+      "T2/T1": 11,
+      "ambiguous": 306,
+      "diffusion": 3080,
+      "unknown": 27
+     }
+    },
+    "expected": {
+     "base": 20133,
+     "counts": {
+      "PD": 2,
+      "T1": 14729,
+      "T2": 1977,
+      "T2*": 1,
+      "T2/T1": 11,
+      "ambiguous": 306,
+      "diffusion": 3080,
+      "unknown": 27
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S11 sidebar counts, all plane values (other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 3895,
+     "c": {
+      "axial": 1977,
+      "coronal": 603,
+      "oblique": 313,
+      "sagittal": 846,
+      "unknown": 156
+     }
+    },
+    "expected": {
+     "base": 3895,
+     "counts": {
+      "axial": 1977,
+      "coronal": 603,
+      "oblique": 313,
+      "sagittal": 846,
+      "unknown": 156
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S11 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 1977,
+     "c": {
+      "abdomen": 3,
+      "lower_limb": 11,
+      "pelvis": 1977
+     }
+    },
+    "expected": {
+     "base": 1977,
+     "counts": {
+      "abdomen": 3,
+      "lower_limb": 11,
+      "pelvis": 1977
+     }
+    },
+    "chart": {
+     "base": 1977,
+     "c": {
+      "abdomen": 3,
+      "lower_limb": 11,
+      "pelvis": 1977
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S11 chart counts (status, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 1977,
+     "c": {
+      "inferred": 1977
+     }
+    },
+    "expected": {
+     "base": 1977,
+     "counts": {
+      "inferred": 1977
+     }
+    },
+    "chart": {
+     "base": 1977,
+     "c": {
+      "inferred": 1977
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S11 chart counts (object, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 1977,
+     "c": {
+      "human": 1977
+     }
+    },
+    "expected": {
+     "base": 1977,
+     "counts": {
+      "human": 1977
+     }
+    },
+    "chart": {
+     "base": 1977,
+     "c": {
+      "human": 1977
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S12 BodyPartExamined missing",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 42417,
+     "studies": 6396,
+     "collections": 31,
+     "unresolved": 343,
+     "multi": 9,
+     "assignments": 42035,
+     "noRegion": 391
+    },
+    "expected": {
+     "series": 42417,
+     "studies": 6396,
+     "collections": 31,
+     "unresolved": 343,
+     "multi": 9,
+     "assignments": 42035,
+     "noRegion": 391
+    }
+   }
+  },
+  {
+   "name": "scenario S13 BodyPartExamined missing, breast",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 36529,
+     "studies": 3188,
+     "collections": 5,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 36529,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 36529,
+     "studies": 3188,
+     "collections": 5,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 36529,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S14 study text only, D32",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 11237,
+     "studies": 3409,
+     "collections": 30,
+     "unresolved": 0,
+     "multi": 8,
+     "assignments": 11245,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 11237,
+     "studies": 3409,
+     "collections": 30,
+     "unresolved": 0,
+     "multi": 8,
+     "assignments": 11245,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S15 tag/study disjoint conflict",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 1222,
+     "studies": 221,
+     "collections": 15,
+     "unresolved": 79,
+     "multi": 2,
+     "assignments": 1145,
+     "noRegion": 79
+    },
+    "expected": {
+     "series": 1222,
+     "studies": 221,
+     "collections": 15,
+     "unresolved": 79,
+     "multi": 2,
+     "assignments": 1145,
+     "noRegion": 79
+    }
+   }
+  },
+  {
+   "name": "scenario S16 mixed-study caution",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 310,
+     "studies": 33,
+     "collections": 13,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 310,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 310,
+     "studies": 33,
+     "collections": 13,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 310,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S17 U1 multi-region study",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 285,
+     "studies": 20,
+     "collections": 7,
+     "unresolved": 285,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 285
+    },
+    "expected": {
+     "series": 285,
+     "studies": 20,
+     "collections": 7,
+     "unresolved": 285,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 285
+    }
+   }
+  },
+  {
+   "name": "scenario S18 focus liver (in any combination)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 302,
+     "studies": 45,
+     "collections": 11,
+     "unresolved": 0,
+     "multi": 10,
+     "assignments": 312,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 302,
+     "studies": 45,
+     "collections": 11,
+     "unresolved": 0,
+     "multi": 10,
+     "assignments": 312,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S19 prostate focus, diffusion",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 3251,
+     "studies": 1435,
+     "collections": 7,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 3251,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 3251,
+     "studies": 1435,
+     "collections": 7,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 3251,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S20 locked cohort",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 64,
+     "studies": 44,
+     "collections": 22,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 64,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 64,
+     "studies": 44,
+     "collections": 22,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 64,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S20 sidebar counts (status, other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 64,
+     "inferred": 64,
+     "unresolved": 0
+    },
+    "expected": {
+     "facet": "status",
+     "base": 64,
+     "counts": {
+      "inferred": 64,
+      "unresolved": 0
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S21 rejected at visual QC",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 5,
+     "studies": 3,
+     "collections": 2,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 5,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 5,
+     "studies": 3,
+     "collections": 2,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 5,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S21 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+     "1.3.6.1.4.1.14519.5.2.1.2932.1975.272689396446244003187756595219",
+     "1.3.6.1.4.1.14519.5.2.1.2932.1975.332540216826559277764432122891",
+     "1.3.6.1.4.1.14519.5.2.1.3023.4010.264246833278274330929720308518"
+    ],
+    "expected": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+     "1.3.6.1.4.1.14519.5.2.1.2932.1975.272689396446244003187756595219",
+     "1.3.6.1.4.1.14519.5.2.1.2932.1975.332540216826559277764432122891",
+     "1.3.6.1.4.1.14519.5.2.1.3023.4010.264246833278274330929720308518"
+    ]
+   }
+  },
+  {
+   "name": "scenario S22 rejected at technical QC",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 1,
+     "studies": 1,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 1,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 1,
+     "studies": 1,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 1,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S22 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [
+     "1.3.6.1.4.1.14519.5.2.1.1357.4011.191325720571069138338623715974"
+    ],
+    "expected": [
+     "1.3.6.1.4.1.14519.5.2.1.1357.4011.191325720571069138338623715974"
+    ]
+   }
+  },
+  {
+   "name": "scenario S23 replacement series",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 6,
+     "studies": 4,
+     "collections": 3,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 6,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 6,
+     "studies": 4,
+     "collections": 3,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 6,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S23 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [
+     "1.3.6.1.4.1.14519.5.2.1.1.14904509158042362607209431163288275231",
+     "1.3.6.1.4.1.14519.5.2.1.1.24982874786368481697893321809558328564",
+     "1.3.6.1.4.1.14519.5.2.1.1.78360771088228895403410686376631268159",
+     "1.3.6.1.4.1.14519.5.2.1.1357.4011.232544540537471507341555973343",
+     "1.3.6.1.4.1.14519.5.2.1.1501.4016.283845240059719399909992211293",
+     "1.3.6.1.4.1.14519.5.2.1.1501.4016.796911499767963715042777270119"
+    ],
+    "expected": [
+     "1.3.6.1.4.1.14519.5.2.1.1.14904509158042362607209431163288275231",
+     "1.3.6.1.4.1.14519.5.2.1.1.24982874786368481697893321809558328564",
+     "1.3.6.1.4.1.14519.5.2.1.1.78360771088228895403410686376631268159",
+     "1.3.6.1.4.1.14519.5.2.1.1357.4011.232544540537471507341555973343",
+     "1.3.6.1.4.1.14519.5.2.1.1501.4016.283845240059719399909992211293",
+     "1.3.6.1.4.1.14519.5.2.1.1501.4016.796911499767963715042777270119"
+    ]
+   }
+  },
+  {
+   "name": "scenario S24 visually reviewed",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 69,
+     "studies": 47,
+     "collections": 22,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 69,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 69,
+     "studies": 47,
+     "collections": 22,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 69,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S25 no cohort/QC record",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 127728,
+     "studies": 16858,
+     "collections": 72,
+     "unresolved": 685,
+     "multi": 75,
+     "assignments": 126661,
+     "noRegion": 1142
+    },
+    "expected": {
+     "series": 127728,
+     "studies": 16858,
+     "collections": 72,
+     "unresolved": 685,
+     "multi": 75,
+     "assignments": 126661,
+     "noRegion": 1142
+    }
+   }
+  },
+  {
+   "name": "scenario S26 any cohort/QC record",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 70,
+     "studies": 47,
+     "collections": 22,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 70,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 70,
+     "studies": 47,
+     "collections": 22,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 70,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S27 search MR064 (known mismatch)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 1,
+     "studies": 1,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 1,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 1,
+     "studies": 1,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 1,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S27 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213"
+    ],
+    "expected": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213"
+    ]
+   }
+  },
+  {
+   "name": "scenario S28 search a StudyInstanceUID",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 9,
+     "studies": 1,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 9,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 9,
+     "studies": 1,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 9,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S28 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.148496669439849318781881728563",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.166542388045914402004557656121",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.167472050975758025528374319044",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.195336516837643213406654274847",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.199658928381695276776686817958",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.258251775065081606506956312417",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.334788165639751605946164189550",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835"
+    ],
+    "expected": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.148496669439849318781881728563",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.166542388045914402004557656121",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.167472050975758025528374319044",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.195336516837643213406654274847",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.199658928381695276776686817958",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.258251775065081606506956312417",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.334788165639751605946164189550",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835"
+    ]
+   }
+  },
+  {
+   "name": "scenario S29 search description, case-insensitive",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 2,
+     "studies": 1,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 2,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 2,
+     "studies": 1,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 2,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S29 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.199658928381695276776686817958",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213"
+    ],
+    "expected": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.199658928381695276776686817958",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213"
+    ]
+   }
+  },
+  {
+   "name": "scenario S30 search pelvis, human",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 4922,
+     "studies": 879,
+     "collections": 26,
+     "unresolved": 210,
+     "multi": 33,
+     "assignments": 4745,
+     "noRegion": 210
+    },
+    "expected": {
+     "series": 4922,
+     "studies": 879,
+     "collections": 26,
+     "unresolved": 210,
+     "multi": 33,
+     "assignments": 4745,
+     "noRegion": 210
+    }
+   }
+  },
+  {
+   "name": "scenario S31 CC BY-NC collection",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 5034,
+     "studies": 922,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 5034,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 5034,
+     "studies": 922,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 5034,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S31 sidebar counts (license, other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 5034,
+     "CC BY-NC 4.0": 5034
+    },
+    "expected": {
+     "facet": "license",
+     "base": 5034,
+     "counts": {
+      "CC BY-NC 4.0": 5034
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S32 unknown plane and weighting",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 5997,
+     "studies": 4408,
+     "collections": 44,
+     "unresolved": 80,
+     "multi": 5,
+     "assignments": 5918,
+     "noRegion": 84
+    },
+    "expected": {
+     "series": 5997,
+     "studies": 4408,
+     "collections": 44,
+     "unresolved": 80,
+     "multi": 5,
+     "assignments": 5918,
+     "noRegion": 84
+    }
+   }
+  },
+  {
+   "name": "scenario S33 junction-structure multi-region",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 46,
+     "studies": 11,
+     "collections": 5,
+     "unresolved": 0,
+     "multi": 46,
+     "assignments": 92,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 46,
+     "studies": 11,
+     "collections": 5,
+     "unresolved": 0,
+     "multi": 46,
+     "assignments": 92,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S34 possible additional region neck",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 793,
+     "studies": 708,
+     "collections": 2,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 793,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 793,
+     "studies": 708,
+     "collections": 2,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 793,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S35 localizers",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 5979,
+     "studies": 4700,
+     "collections": 37,
+     "unresolved": 22,
+     "multi": 5,
+     "assignments": 5962,
+     "noRegion": 22
+    },
+    "expected": {
+     "series": 5979,
+     "studies": 4700,
+     "collections": 37,
+     "unresolved": 22,
+     "multi": 5,
+     "assignments": 5962,
+     "noRegion": 22
+    }
+   }
+  },
+  {
+   "name": "scenario S36 mouse head",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 286,
+     "studies": 48,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 286,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 286,
+     "studies": 48,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 286,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S37 search for '<' (markup characters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 184,
+     "studies": 87,
+     "collections": 7,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 184,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 184,
+     "studies": 87,
+     "collections": 7,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 184,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S38 visually rejected, pelvis inferred",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 5,
+     "studies": 3,
+     "collections": 2,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 5,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 5,
+     "studies": 3,
+     "collections": 2,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 5,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S38 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+     "1.3.6.1.4.1.14519.5.2.1.2932.1975.272689396446244003187756595219",
+     "1.3.6.1.4.1.14519.5.2.1.2932.1975.332540216826559277764432122891",
+     "1.3.6.1.4.1.14519.5.2.1.3023.4010.264246833278274330929720308518"
+    ],
+    "expected": [
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+     "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+     "1.3.6.1.4.1.14519.5.2.1.2932.1975.272689396446244003187756595219",
+     "1.3.6.1.4.1.14519.5.2.1.2932.1975.332540216826559277764432122891",
+     "1.3.6.1.4.1.14519.5.2.1.3023.4010.264246833278274330929720308518"
+    ]
+   }
+  },
+  {
+   "name": "scenario S39 two collections OR, T1",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 593,
+     "studies": 82,
+     "collections": 2,
+     "unresolved": 74,
+     "multi": 2,
+     "assignments": 521,
+     "noRegion": 74
+    },
+    "expected": {
+     "series": 593,
+     "studies": 82,
+     "collections": 2,
+     "unresolved": 74,
+     "multi": 2,
+     "assignments": 521,
+     "noRegion": 74
+    }
+   }
+  },
+  {
+   "name": "scenario S40 human, pelvis, cptac_sar",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 38,
+     "studies": 3,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 38,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 38,
+     "studies": 3,
+     "collections": 1,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 38,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S40 sidebar counts, all region values (other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 135,
+     "c": {
+      "(none)": 16,
+      "lower_limb": 63,
+      "pelvis": 38,
+      "upper_limb": 18
+     }
+    },
+    "expected": {
+     "base": 135,
+     "counts": {
+      "(none)": 16,
+      "lower_limb": 63,
+      "pelvis": 38,
+      "upper_limb": 18
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S40 sidebar counts, all object values (other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 38,
+     "c": {
+      "human": 38
+     }
+    },
+    "expected": {
+     "base": 38,
+     "counts": {
+      "human": 38
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S40 sidebar counts, all qc values (other filters only)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 38,
+     "c": {
+      "any": 6,
+      "locked": 2,
+      "none": 32,
+      "rejected_visual": 4,
+      "reviewed": 6
+     }
+    },
+    "expected": {
+     "base": 38,
+     "counts": {
+      "any": 6,
+      "locked": 2,
+      "none": 32,
+      "rejected_visual": 4,
+      "reviewed": 6
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S40 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 38,
+     "c": {
+      "pelvis": 38
+     }
+    },
+    "expected": {
+     "base": 38,
+     "counts": {
+      "pelvis": 38
+     }
+    },
+    "chart": {
+     "base": 38,
+     "c": {
+      "pelvis": 38
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S40 chart counts (qc, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 38,
+     "c": {
+      "any": 6,
+      "locked": 2,
+      "none": 32,
+      "rejected_visual": 4,
+      "reviewed": 6
+     }
+    },
+    "expected": {
+     "base": 38,
+     "counts": {
+      "any": 6,
+      "locked": 2,
+      "none": 32,
+      "rejected_visual": 4,
+      "reviewed": 6
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S40 chart counts (object, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 38,
+     "c": {
+      "human": 38
+     }
+    },
+    "expected": {
+     "base": 38,
+     "counts": {
+      "human": 38
+     }
+    },
+    "chart": {
+     "base": 38,
+     "c": {
+      "human": 38
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S40 chart counts (collection, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 38,
+     "c": {
+      "cptac_sar": 38
+     }
+    },
+    "expected": {
+     "base": 38,
+     "counts": {
+      "cptac_sar": 38
+     }
+    },
+    "chart": {
+     "base": 38,
+     "c": {
+      "cptac_sar": 38
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S41 U2 tag/study conflict",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 93,
+     "studies": 17,
+     "collections": 4,
+     "unresolved": 93,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 93
+    },
+    "expected": {
+     "series": 93,
+     "studies": 17,
+     "collections": 4,
+     "unresolved": 93,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 93
+    }
+   }
+  },
+  {
+   "name": "scenario S42 U5 no evidence",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 265,
+     "studies": 74,
+     "collections": 8,
+     "unresolved": 265,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 265
+    },
+    "expected": {
+     "series": 265,
+     "studies": 74,
+     "collections": 8,
+     "unresolved": 265,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 265
+    }
+   }
+  },
+  {
+   "name": "scenario S43 empty result: human, not applicable",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 0,
+     "studies": 0,
+     "collections": 0,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 0,
+     "studies": 0,
+     "collections": 0,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S43 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 0,
+     "c": {}
+    },
+    "expected": {
+     "base": 0,
+     "counts": {}
+    },
+    "chart": {
+     "base": 0,
+     "c": {}
+    }
+   }
+  },
+  {
+   "name": "scenario S43 chart counts (status, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 0,
+     "c": {}
+    },
+    "expected": {
+     "base": 0,
+     "counts": {}
+    },
+    "chart": {
+     "base": 0,
+     "c": {}
+    }
+   }
+  },
+  {
+   "name": "scenario S43 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [],
+    "expected": []
+   }
+  },
+  {
+   "name": "scenario S44 custom population: mouse or canine",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 3140,
+     "studies": 1255,
+     "collections": 10,
+     "unresolved": 132,
+     "multi": 0,
+     "assignments": 3008,
+     "noRegion": 132
+    },
+    "expected": {
+     "series": 3140,
+     "studies": 1255,
+     "collections": 10,
+     "unresolved": 132,
+     "multi": 0,
+     "assignments": 3008,
+     "noRegion": 132
+    }
+   }
+  },
+  {
+   "name": "scenario S44 chart counts (object, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 3140,
+     "c": {
+      "canine": 650,
+      "mouse": 2490
+     }
+    },
+    "expected": {
+     "base": 3140,
+     "counts": {
+      "canine": 650,
+      "mouse": 2490
+     }
+    },
+    "chart": {
+     "base": 3140,
+     "c": {
+      "canine": 650,
+      "mouse": 2490
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S44 chart counts (region, all filters)",
+   "ok": true,
+   "detail": {
+    "got": {
+     "base": 3140,
+     "c": {
+      "(none)": 132,
+      "abdomen": 2083,
+      "head": 835,
+      "neck": 1,
+      "spine": 89
+     }
+    },
+    "expected": {
+     "base": 3140,
+     "counts": {
+      "(none)": 132,
+      "abdomen": 2083,
+      "head": 835,
+      "neck": 1,
+      "spine": 89
+     }
+    },
+    "chart": {
+     "base": 3140,
+     "c": {
+      "(none)": 132,
+      "abdomen": 2083,
+      "head": 835,
+      "neck": 1,
+      "spine": 89
+     }
+    }
+   }
+  },
+  {
+   "name": "scenario S45 region lower_limb, collection-protocol evidence",
+   "ok": true,
+   "detail": {
+    "got": {
+     "series": 0,
+     "studies": 0,
+     "collections": 0,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 0
+    },
+    "expected": {
+     "series": 0,
+     "studies": 0,
+     "collections": 0,
+     "unresolved": 0,
+     "multi": 0,
+     "assignments": 0,
+     "noRegion": 0
+    }
+   }
+  },
+  {
+   "name": "scenario S45 exact series set",
+   "ok": true,
+   "detail": {
+    "got": [],
+    "expected": []
+   }
+  },
+  {
+   "name": "sort T01 pelvis, series description ascending, page 1",
+   "ok": true,
+   "detail": {
+    "first_got": [
+     "1.3.6.1.4.1.14519.5.2.1.9203.4016.324096251257415536726891278538",
+     "1.3.6.1.4.1.14519.5.2.1.3983.4006.155924728912684053251766752829",
+     "1.3.6.1.4.1.14519.5.2.1.6450.2626.297274310360816912063831821945"
+    ],
+    "first_expected": [
+     "1.3.6.1.4.1.14519.5.2.1.9203.4016.324096251257415536726891278538",
+     "1.3.6.1.4.1.14519.5.2.1.3983.4006.155924728912684053251766752829",
+     "1.3.6.1.4.1.14519.5.2.1.6450.2626.297274310360816912063831821945"
+    ],
+    "n": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "name": "sort T02 all, images descending, page 3",
+   "ok": true,
+   "detail": {
+    "first_got": [
+     "1.3.6.1.4.1.14519.5.2.1.1620.1225.130949523850214329053366448200",
+     "1.3.6.1.4.1.14519.5.2.1.1620.1225.495772790822524912856851317708",
+     "1.3.6.1.4.1.14519.5.2.1.1620.1225.537078616770250214887698427340"
+    ],
+    "first_expected": [
+     "1.3.6.1.4.1.14519.5.2.1.1620.1225.130949523850214329053366448200",
+     "1.3.6.1.4.1.14519.5.2.1.1620.1225.495772790822524912856851317708",
+     "1.3.6.1.4.1.14519.5.2.1.1620.1225.537078616770250214887698427340"
+    ],
+    "n": [
+     25,
+     25
+    ]
+   }
+  },
+  {
+   "name": "sort T03 all, cohort code ascending, page 2",
+   "ok": true,
+   "detail": {
+    "first_got": [
+     "1.3.6.1.4.1.14519.5.2.1.1620.1226.208986942779138834828106135369",
+     "1.3.6.1.4.1.14519.5.2.1.1357.4011.191325720571069138338623715974",
+     "1.3.6.1.4.1.14519.5.2.1.1.28215672388834371965542058026136564403"
+    ],
+    "first_expected": [
+     "1.3.6.1.4.1.14519.5.2.1.1620.1226.208986942779138834828106135369",
+     "1.3.6.1.4.1.14519.5.2.1.1357.4011.191325720571069138338623715974",
+     "1.3.6.1.4.1.14519.5.2.1.1.28215672388834371965542058026136564403"
+    ],
+    "n": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "name": "sort T04 unresolved, BodyPart descending (missing last)",
+   "ok": true,
+   "detail": {
+    "first_got": [
+     "1.3.6.1.4.1.14519.5.2.1.1620.1226.305747019107780003882292282402",
+     "1.3.6.1.4.1.14519.5.2.1.1620.1226.106480678903106720350325218660",
+     "1.3.6.1.4.1.14519.5.2.1.1620.1226.739957347864953051487658774980"
+    ],
+    "first_expected": [
+     "1.3.6.1.4.1.14519.5.2.1.1620.1226.305747019107780003882292282402",
+     "1.3.6.1.4.1.14519.5.2.1.1620.1226.106480678903106720350325218660",
+     "1.3.6.1.4.1.14519.5.2.1.1620.1226.739957347864953051487658774980"
+    ],
+    "n": [
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "name": "filter operations (compute + full render) under 250 ms",
+   "ok": true,
+   "detail": {
+    "n": 50,
+    "median": 5.5,
+    "max": 27.6,
+    "over_250": 0
+   }
+  },
+  {
+   "name": "viewer URL MR064 equals Form A",
+   "ok": true,
+   "detail": {
+    "url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "expected": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213"
+   }
+  },
+  {
+   "name": "viewer URL MR023 equals Form A",
+   "ok": true,
+   "detail": {
+    "url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "expected": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835"
+   }
+  },
+  {
+   "name": "viewer URL MR048 equals Form A",
+   "ok": true,
+   "detail": {
+    "url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.3023.4010.863372941652355469549812242158&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.3023.4010.264246833278274330929720308518",
+    "expected": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.3023.4010.863372941652355469549812242158&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.3023.4010.264246833278274330929720308518"
+   }
+  },
+  {
+   "name": "viewer URL MR052 equals Form A",
+   "ok": true,
+   "detail": {
+    "url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.1357.4011.335323812423794701348624681376&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.1357.4011.191325720571069138338623715974",
+    "expected": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.1357.4011.335323812423794701348624681376&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.1357.4011.191325720571069138338623715974"
+   }
+  },
+  {
+   "name": "viewer URL MR066 equals Form A",
+   "ok": true,
+   "detail": {
+    "url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.1501.4016.156665072254189388007410062171&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.1501.4016.796911499767963715042777270119",
+    "expected": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.1501.4016.156665072254189388007410062171&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.1501.4016.796911499767963715042777270119"
+   }
+  },
+  {
+   "name": "viewer URL MR065 equals Form A",
+   "ok": true,
+   "detail": {
+    "url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.1357.4011.335323812423794701348624681376&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.1357.4011.232544540537471507341555973343",
+    "expected": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.1357.4011.335323812423794701348624681376&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.1357.4011.232544540537471507341555973343"
+   }
+  },
+  {
+   "name": "MR064 local metadata: series 8, T1_Tse_tra (320), 63 images",
+   "ok": true,
+   "detail": {
+    "SeriesInstanceUID": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "StudyInstanceUID": "1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790",
+    "SeriesNumber": "8",
+    "SeriesDescription": "T1_Tse_tra (320)",
+    "instanceCount": 63,
+    "inferred_regions": "pelvis",
+    "classification_status": "inferred",
+    "viewer_url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "study_series": 9
+   }
+  },
+  {
+   "name": "MR023 local metadata: series 6, T2_tse_tra (320) FS, 55 images",
+   "ok": true,
+   "detail": {
+    "SeriesInstanceUID": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "StudyInstanceUID": "1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790",
+    "SeriesNumber": "6",
+    "SeriesDescription": "T2_tse_tra (320) FS",
+    "instanceCount": 55,
+    "inferred_regions": "pelvis",
+    "classification_status": "inferred",
+    "viewer_url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "study_series": 9
+   }
+  },
+  {
+   "name": "MR064 and MR023 share one study and produce different viewer links",
+   "ok": true
+  },
+  {
+   "name": "share-mode matrix: Artifact/framed -> view code; single-file edition -> view code; app/ on a web host -> link; launcher -> view code",
+   "ok": true,
+   "detail": {
+    "artifact": "framed",
+    "framedApp": "framed",
+    "pages": "hosted",
+    "standaloneOnWeb": "embedded",
+    "standaloneFile": "embedded",
+    "launcher": "local",
+    "here": "local"
+   }
+  },
+  {
+   "name": "edition detection: localhost/127.0.0.1/::1/file are local; other http(s) hosts are hosted",
+   "ok": true,
+   "detail": {
+    "here": "local",
+    "https": "hosted",
+    "http": "hosted",
+    "lh": "local",
+    "lo": "local",
+    "file": "local",
+    "v6": "local"
+   }
+  },
+  {
+   "name": "initial DOM: 127,798 series, 50 rows, pager text",
+   "ok": true,
+   "detail": {
+    "first": "127,798",
+    "rows": 50,
+    "pager": "Showing 1–50 of 127,798",
+    "notice": " Metadata-derived anatomy. The classifier uses metadata alone. Any subsequent image-based screening is reported separately under Cohort and QC. Limitations ",
+    "release": "IDC v25 · idc-index-data 25.1.1 · classifier 0.3-provisional",
+    "order": [
+     "region",
+     "focus",
+     "collection",
+     "object",
+     "status",
+     "plane",
+     "weighting",
+     "bpe",
+     "qc"
+    ],
+    "advLast": true,
+    "popTop": 125,
+    "regionLabels": [
+     "Breast",
+     "Pelvis",
+     "Head",
+     "Abdomen",
+     "Lower limb",
+     "No region assigned",
+     "Spine",
+     "Upper limb",
+     "Chest",
+     "Limb, unspecified",
+     "Neck"
+    ]
+   }
+  },
+  {
+   "name": "notice uses the approved coverage wording; release line",
+   "ok": true,
+   "detail": " Metadata-derived anatomy. The classifier uses metadata alone. Any subsequent image-based screening is reported separately under Cohort and QC. Limitations "
+  },
+  {
+   "name": "sidebar order: region, focus, collection, object, status, plane, weighting, BodyPartExamined, cohort/QC, then advanced",
+   "ok": true,
+   "detail": [
+    "region",
+    "focus",
+    "collection",
+    "object",
+    "status",
+    "plane",
+    "weighting",
+    "bpe",
+    "qc"
+   ]
+  },
+  {
+   "name": "population selector near the top, defaulting to All MRI series",
+   "ok": true,
+   "detail": {
+    "pop": {
+     "pressed": [
+      "all"
+     ],
+     "custom": null,
+     "humanBox": false,
+     "objChecked": []
+    },
+    "top": 125
+   }
+  },
+  {
+   "name": "readable chart labels (e.g. \"Lower limb\", \"No region assigned\"; no underscores)",
+   "ok": true,
+   "detail": [
+    "Breast",
+    "Pelvis",
+    "Head",
+    "Abdomen",
+    "Lower limb",
+    "No region assigned",
+    "Spine",
+    "Upper limb",
+    "Chest",
+    "Limb, unspecified",
+    "Neck"
+   ]
+  },
+  {
+   "name": "1440 px: results table fits without horizontal scrolling (viewer column visible)",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "chart click filters (pelvis -> 25,556) and shows chip, hash and pressed state",
+   "ok": true,
+   "detail": {
+    "v": "25,556",
+    "chips": 1,
+    "hash": "#region=pelvis",
+    "pressed": "true"
+   }
+  },
+  {
+   "name": "pelvis + axial + T2 -> 1,977 series, 1,767 studies",
+   "ok": true,
+   "detail": {
+    "v": "1,977",
+    "hash": "#region=pelvis&plane=axial&weighting=T2",
+    "studies": "1,767"
+   }
+  },
+  {
+   "name": "region chart describes the 1,977 filtered series (pelvis 1,977; lower limb 11 and abdomen 3 as overlaps)",
+   "ok": true,
+   "detail": [
+    {
+     "t": "pelvis",
+     "n": 1977,
+     "pressed": true,
+     "overlap": false
+    },
+    {
+     "t": "lower_limb",
+     "n": 11,
+     "pressed": false,
+     "overlap": true
+    },
+    {
+     "t": "abdomen",
+     "n": 3,
+     "pressed": false,
+     "overlap": true
+    }
+   ]
+  },
+  {
+   "name": "region chart states its denominator and the 14 two-region series",
+   "ok": true,
+   "detail": "Share of 1,977 filtered series. 14 have two regions and appear in two bars; unselected bars show their second region. Clear inferred anatomical region filter"
+  },
+  {
+   "name": "status and object charts use the same 1,977 series",
+   "ok": true,
+   "detail": {
+    "denom": "Share of 1,977 filtered series. 14 have two regions and appear in two bars; unselected bars show their second region. Clear inferred anatomical region filter",
+    "status": [
+     {
+      "t": "inferred",
+      "n": 1977,
+      "pressed": false,
+      "overlap": false
+     }
+    ],
+    "object": [
+     {
+      "t": "human",
+      "n": 1977,
+      "pressed": false,
+      "overlap": false
+     }
+    ]
+   }
+  },
+  {
+   "name": "sidebar region counts still exclude the region filter (pelvis 14,275 base; matches pandas)",
+   "ok": true,
+   "detail": {
+    "breast": 9401,
+    "head": 2119,
+    "pelvis": 1977,
+    "abdomen": 477,
+    "spine": 119,
+    "(none)": 86,
+    "limb_unspecified": 53,
+    "lower_limb": 50,
+    "upper_limb": 5,
+    "chest": 1,
+    "neck": 1
+   }
+  },
+  {
+   "name": "sidebar weighting counts exclude the weighting filter (matches pandas)",
+   "ok": true,
+   "detail": {
+    "T1": 14729,
+    "diffusion": 3080,
+    "T2": 1977,
+    "ambiguous": 306,
+    "unknown": 27,
+    "T2/T1": 11,
+    "PD": 2,
+    "T2*": 1
+   }
+  },
+  {
+   "name": "1440 px: filtered results table fits without horizontal scrolling",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "chart \"Clear\" link clears the region filter only (-> 14,275 axial T2)",
+   "ok": true,
+   "detail": {
+    "v": "14,275",
+    "hash": "#plane=axial&weighting=T2"
+   }
+  },
+  {
+   "name": "clicking the pelvis bar again restores 1,977",
+   "ok": true,
+   "detail": "1,977"
+  },
+  {
+   "name": "clicking an overlap bar adds it to the region filter (pelvis OR lower limb)",
+   "ok": true,
+   "detail": {
+    "sel": [
+     "lower_limb",
+     "pelvis"
+    ],
+    "v": "2,016"
+   }
+  },
+  {
+   "name": "header click sorts by images, descending",
+   "ok": true,
+   "detail": [
+    200,
+    136,
+    112,
+    90,
+    88
+   ]
+  },
+  {
+   "name": "pagination: next page shows 51–100",
+   "ok": true,
+   "detail": "Showing 51–100 of 1,977"
+  },
+  {
+   "name": "reset all clears filters, sort, search and hash",
+   "ok": true,
+   "detail": {
+    "v": "127,798",
+    "chips": 0,
+    "hash": "",
+    "q": "",
+    "sortOn": false
+   }
+  },
+  {
+   "name": "population \"Human only\" -> 124,177 and checks Human in the object filter",
+   "ok": true,
+   "detail": {
+    "dom": "124,177",
+    "pop": {
+     "pressed": [
+      "human"
+     ],
+     "custom": null,
+     "humanBox": true,
+     "objChecked": [
+      "human"
+     ]
+    }
+   }
+  },
+  {
+   "name": "adding Mouse in the object filter switches the selector to a custom state (no contradictory pressed option)",
+   "ok": true,
+   "detail": {
+    "dom": "126,667",
+    "pop": {
+     "pressed": [],
+     "custom": "Custom: Human, Mouse126,667",
+     "humanBox": true,
+     "objChecked": [
+      "human",
+      "mouse"
+     ]
+    }
+   }
+  },
+  {
+   "name": "object filter Mouse only: still custom, selector not \"Human only\"",
+   "ok": true,
+   "detail": {
+    "pressed": [],
+    "custom": "Custom: Mouse2,490",
+    "humanBox": false,
+    "objChecked": [
+     "mouse"
+    ]
+   }
+  },
+  {
+   "name": "population \"All MRI series\" clears the object filter",
+   "ok": true,
+   "detail": {
+    "dom": {
+     "v": "127,798",
+     "hash": ""
+    },
+    "pop": {
+     "pressed": [
+      "all"
+     ],
+     "custom": null,
+     "humanBox": false,
+     "objChecked": []
+    }
+   }
+  },
+  {
+   "name": "checking Human in the object filter selects \"Human only\" in the selector",
+   "ok": true,
+   "detail": {
+    "pressed": [
+     "human"
+    ],
+    "custom": null,
+    "humanBox": true,
+    "objChecked": [
+     "human"
+    ]
+   }
+  },
+  {
+   "name": "reset returns the selector to \"All MRI series\"",
+   "ok": true,
+   "detail": {
+    "pressed": [
+     "all"
+    ],
+    "custom": null,
+    "humanBox": false,
+    "objChecked": []
+   }
+  },
+  {
+   "name": "human + pelvis + cptac_sar -> 38 series, 3 studies, 1 collection",
+   "ok": true,
+   "detail": [
+    "38",
+    "3",
+    "1",
+    "0",
+    "0",
+    "38"
+   ]
+  },
+  {
+   "name": "… 2 locked, 4 rejected at visual QC, 32 without a cohort QC record (sidebar QC counts)",
+   "ok": true,
+   "detail": {
+    "locked": 2,
+    "rejected_visual": 4,
+    "rejected_technical": 0,
+    "replacement": 0,
+    "reviewed": 6,
+    "any": 6,
+    "none": 32
+   }
+  },
+  {
+   "name": "… 6 cohort codes shown in the results table",
+   "ok": true,
+   "detail": [
+    "MR012",
+    "MR023",
+    "MR038",
+    "MR054",
+    "MR058",
+    "MR064"
+   ]
+  },
+  {
+   "name": "… the 4 rejections are MR023, MR064 and two others recorded as visual rejections",
+   "ok": true,
+   "detail": [
+    "MR023",
+    "MR038",
+    "MR054",
+    "MR064"
+   ]
+  },
+  {
+   "name": "typed search \"MR064\" finds exactly the cohort series",
+   "ok": true,
+   "detail": {
+    "v": "1",
+    "badge": "MR064"
+   }
+  },
+  {
+   "name": "row click opens the inspection panel",
+   "ok": true,
+   "detail": "#q=MR064&series=1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213"
+  },
+  {
+   "name": "panel viewer link is Form A and opens a new tab safely",
+   "ok": true,
+   "detail": {
+    "href": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  },
+  {
+   "name": "MR064: researcher decision \"Reject\" with the recorded reason, shown first",
+   "ok": true,
+   "detail": {
+    "decision": "Reject",
+    "reason": "Recorded reason anatomical region mismatch: thigh only, no meaningful regional pelvic coverage"
+   }
+  },
+  {
+   "name": "MR064: intended region, classifier inference and AI-screened region kept apart (pelvis / pelvis / other)",
+   "ok": true,
+   "detail": {
+    "Intended region": "Pelvis pelvis",
+    "Classifier inference": "Pelvis pelvis",
+    "AI-screened observed region": "Other other"
+   }
+  },
+  {
+   "name": "MR064: no region label derived from the free-text reason; note says so",
+   "ok": true,
+   "detail": {
+    "Intended region": "Pelvis pelvis",
+    "Classifier inference": "Pelvis pelvis",
+    "AI-screened observed region": "Other other"
+   }
+  },
+  {
+   "name": "MR064: technical details and AI screening category are secondary (collapsed)",
+   "ok": true,
+   "detail": false
+  },
+  {
+   "name": "MR064: review provenance preserved (reviewer, date, basis, recorded time, batch)",
+   "ok": true
+  },
+  {
+   "name": "MR064: replacement history (replaced by MR066)",
+   "ok": true
+  },
+  {
+   "name": "MR064: no training-source flag shown in the panel",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "MR064: one header badge, no redundant QC wording",
+   "ok": true,
+   "detail": "MR064 · Rejected at visual QC"
+  },
+  {
+   "name": "classifier field verified_anatomical_coverage kept as \"unknown\" with the approved explanation",
+   "ok": true,
+   "detail": "Verified anatomical coverage\nunknown\nThe classifier uses metadata alone. Any subsequent image-based screening is reported separately under Cohort and QC.\nCohort and QC\nMR064\nRESEARCHER DECISION (VISUA"
+  },
+  {
+   "name": "readable labels in the panel keep the recorded value (\"Pelvis\" with raw \"pelvis\")",
+   "ok": true,
+   "detail": {
+    "shown": "Pelvis",
+    "raw": "pelvis"
+   }
+  },
+  {
+   "name": "panel lists the 9 MR series of the study",
+   "ok": true,
+   "detail": 9
+  },
+  {
+   "name": "panel shows full copyable UIDs",
+   "ok": true
+  },
+  {
+   "name": "header badge jumps to the cohort and QC record",
+   "ok": true,
+   "detail": {
+    "top": 9
+   }
+  },
+  {
+   "name": "sibling link switches the panel to another series of the same study",
+   "ok": true,
+   "detail": {
+    "cur": "#1 localizerPelvisUnknown / T117",
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.148496669439849318781881728563",
+    "sib": 9
+   }
+  },
+  {
+   "name": "replacement link opens MR066 (locked, accepted, replaces MR064)",
+   "ok": true,
+   "detail": {
+    "b": "MR066 · Locked cohort",
+    "d": "Accept"
+   }
+  },
+  {
+   "name": "series without QC record: approved wording, no acceptance, no \"never reviewed\" claim",
+   "ok": true,
+   "detail": {
+    "qc": "Cohort and QCNo visual or technical QC is recorded for this series in the cohort selection workflow. The absence of a record does not mean acceptance.",
+    "badge": null
+   }
+  },
+  {
+   "name": "MR052: technical rejection shown as the primary outcome (Technical QC: Fail, recorded failure)",
+   "ok": true,
+   "detail": {
+    "b": "MR052 · Rejected at technical QC",
+    "d": "Fail",
+    "r": "Recorded failure missing slice positions: instance numbers rise by 2, 10 mm slices every 20 mm"
+   }
+  },
+  {
+   "name": "MR052: no visual QC record and no researcher visual decision",
+   "ok": true,
+   "detail": {
+    "Intended region": "Abdomen abdomen",
+    "Classifier inference": "Abdomen abdomen",
+    "AI-screened observed region": "No visual QC is recorded for this series"
+   }
+  },
+  {
+   "name": "MR052: replaced by MR065 (same study)",
+   "ok": true
+  },
+  {
+   "name": "MR052: intended region Abdomen from the sampling slot \"abdomen pair axial\"",
+   "ok": true,
+   "detail": {
+    "Intended region": "Abdomen abdomen",
+    "Classifier inference": "Abdomen abdomen",
+    "AI-screened observed region": "No visual QC is recorded for this series"
+   }
+  },
+  {
+   "name": "all 70 cohort records show the intended region of their sampling slot (69 agree with visual QC; MR052 has none)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "empty result: summary 0, table message with reset, charts say no series match",
+   "ok": true,
+   "detail": {
+    "v": "0",
+    "table": "No series match these filters. Reset all filters",
+    "charts": 3,
+    "pager": "Showing 0–0 of 0"
+   }
+  },
+  {
+   "name": "reset link in the empty table restores the population",
+   "ok": true,
+   "detail": "127,798"
+  },
+  {
+   "name": "region \"all selected\" (pelvis AND lower limb): series and chart match pandas; both bars equal the series count",
+   "ok": true,
+   "detail": {
+    "v": "45",
+    "bars": [
+     {
+      "t": "lower_limb",
+      "n": 45,
+      "pressed": true,
+      "overlap": false
+     },
+     {
+      "t": "pelvis",
+      "n": 45,
+      "pressed": true,
+      "overlap": false
+     }
+    ],
+    "denom": "Share of 45 filtered series. 45 have two regions and appear in two bars. Clear inferred anatomical region filter"
+   }
+  },
+  {
+   "name": "markup text rendered literally: <MIP Collection>",
+   "ok": true,
+   "detail": {
+    "panel": true,
+    "table": true,
+    "injected": 0,
+    "scripts": 1
+   }
+  },
+  {
+   "name": "markup text rendered literally: _t1of8_MR IAM's",
+   "ok": true,
+   "detail": {
+    "panel": true,
+    "table": true,
+    "injected": 0,
+    "scripts": 1
+   }
+  },
+  {
+   "name": "URL fragment restores the filtered view (1,977, 3 chips)",
+   "ok": true,
+   "detail": {
+    "v": "1,977",
+    "chips": 3
+   }
+  },
+  {
+   "name": "MR023 belongs to pelvis + axial + T2 (pandas: in result of 1,977; page agrees); no out-of-filter notice",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": false,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": true,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "local edition: share dialog offers a view code, explains the limitation, hides the local address",
+   "ok": true,
+   "detail": {
+    "open": true,
+    "local": true,
+    "hosted": false,
+    "code": "region=pelvis&plane=axial&weighting=T2&series=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "origin": "it is served from this computer",
+    "viewer": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "seriesShown": true,
+    "btn": "Share or restore view"
+   }
+  },
+  {
+   "name": "share dialog keeps the IDC viewer link for the selected series (Form A)",
+   "ok": true,
+   "detail": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835"
+  },
+  {
+   "name": "reset after closing the panel returns to the full population",
+   "ok": true,
+   "detail": {
+    "v": "127,798",
+    "panel": false
+   }
+  },
+  {
+   "name": "header \"Share or restore view\" opens the dialog; full population code is \"all\"",
+   "ok": true,
+   "detail": {
+    "open": true,
+    "code": "all",
+    "seriesShown": false
+   }
+  },
+  {
+   "name": "restore: pasting the view code restores filters and the selected series MR023 (in the result; no notice)",
+   "ok": true,
+   "detail": {
+    "v": "1,977",
+    "msg": "View restored.",
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true,
+    "n": {
+     "exists": true,
+     "shown": false,
+     "title": "Outside current filters",
+     "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+     "belowHeader": true,
+     "inResult": true,
+     "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+     "panel": true,
+     "v": "1,977",
+     "rowHighlighted": false
+    }
+   }
+  },
+  {
+   "name": "restore: a view code with an excluded series (MR064, T1) keeps filters and series and shows the out-of-filter notice",
+   "ok": true,
+   "detail": {
+    "msg": "View restored.",
+    "n": {
+     "exists": true,
+     "shown": true,
+     "title": "Outside current filters",
+     "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+     "belowHeader": true,
+     "inResult": false,
+     "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+     "panel": true,
+     "v": "1,977",
+     "rowHighlighted": false
+    }
+   }
+  },
+  {
+   "name": "restore: an unrecognised code changes nothing and says so",
+   "ok": true,
+   "detail": {
+    "v": "1,977",
+    "msg": "Not a recognised view code: nothing was changed.",
+    "bad": true
+   }
+  },
+  {
+   "name": "restore: a full dashboard link works; unknown values are ignored and reported",
+   "ok": true,
+   "detail": {
+    "v": "25,556",
+    "msg": "View restored. 1 unrecognised value was ignored."
+   }
+  },
+  {
+   "name": "restore: \"all\" returns to the full population",
+   "ok": true,
+   "detail": "127,798"
+  },
+  {
+   "name": "MR023 under pelvis + axial + T2 (ordinary page load): no notice",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": false,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": true,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "MR023 panel lists exactly one same-study series numbered 8 (MR064)",
+   "ok": true,
+   "detail": 1
+  },
+  {
+   "name": "same-study link to an excluded series (MR064, series 8, T1): panel opens with the amber notice; filters and 1,977 unchanged",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": true,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": false,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "notice text, placement (immediately below the series header) and amber styling",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": true,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": false,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "replacement link to an excluded series (MR066, T1): notice shown; 1,977 unchanged",
+   "ok": true,
+   "detail": {
+    "n": {
+     "exists": true,
+     "shown": true,
+     "title": "Outside current filters",
+     "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+     "belowHeader": true,
+     "inResult": false,
+     "series": "1.3.6.1.4.1.14519.5.2.1.1501.4016.796911499767963715042777270119",
+     "panel": true,
+     "v": "1,977",
+     "rowHighlighted": false
+    },
+    "b": "MR066 · Locked cohort"
+   }
+  },
+  {
+   "name": "\"Replaces\" link back to MR064: notice still shown",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": true,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": false,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "changing T2 to T1 while viewing MR064: notice disappears; panel stays open; 14,729 (pandas)",
+   "ok": true,
+   "detail": {
+    "n": {
+     "exists": true,
+     "shown": false,
+     "title": "Outside current filters",
+     "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+     "belowHeader": true,
+     "inResult": true,
+     "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+     "panel": true,
+     "v": "14,729",
+     "rowHighlighted": false
+    },
+    "hash": "#region=pelvis&plane=axial&weighting=T1&series=1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213"
+   }
+  },
+  {
+   "name": "switching back to T2 brings the notice back (updates dynamically)",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": true,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": false,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "removing the weighting filter (pelvis + axial): MR064 matches again and the notice disappears (20,133, pandas)",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": false,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": true,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "panel": true,
+    "v": "20,133",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "zero matching results with MR023 selected: panel stays open with the notice; summary 0",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": true,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": false,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true,
+    "v": "0",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "typed search \"tcga\" excludes MR023 (cptac_sar): notice shown; 177 series (pandas)",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": true,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": false,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true,
+    "v": "177",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "typed search \"cptac_sar\" includes MR023: notice disappears; 5 series (pandas)",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": false,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": true,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true,
+    "v": "5",
+    "rowHighlighted": true
+   }
+  },
+  {
+   "name": "selection never changes counts, sidebar, charts, result membership or table page; notice matches pandas membership (8 cases)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "methods dialog: rules, provenance hashes, licences, 72 collection DOIs, audit caveat",
+   "ok": true,
+   "detail": {
+    "open": true,
+    "rules": 17,
+    "inputs": 17,
+    "lic": 4,
+    "dois": 72,
+    "audit": true,
+    "cp": "36,176",
+    "cpc": "9"
+   }
+  },
+  {
+   "name": "methods: viewer-link checks for MR064 (local), MR023 and MR052 (hosted Artifact); not anatomical validation; MR052 QC unchanged",
+   "ok": true,
+   "detail": " IDC viewer “Open in IDC” links use the OHIF v3 form produced by idc-index 0.13.7 get_viewer_URL(): https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs={StudyInstanceUID}&initialSeriesInstanceUID={SeriesInstanceUID} The viewer opens the whole study with the chosen series selected. This form is provisional. Manual viewer-link checks (the intended series opens, its images render and can be scrolled through): MR064 (series 8, T1_Tse_tra (320), 63 images): confirmed in the local edition. MR023 (series 6, T2_tse_tra (320) FS, 55 images; same study as MR064): confirmed from the hosted Artifact. MR052 (series 4, AX SPGR, 15 images): confirmed from the hosted Artifact. No other series has been checked. These checks concern the viewer link only. They are not anatomical validation and do not change any QC record: MR052 remains rejected at technical QC, with no visual screening recorded. Viewer traffic counts against IDC's per-IP and global daily quotas (proxy policy). "
+  },
+  {
+   "name": "MR052 viewer-check metadata matches the record (series 4, AX SPGR, 15 images)",
+   "ok": true,
+   "detail": {
+    "SeriesInstanceUID": "1.3.6.1.4.1.14519.5.2.1.1357.4011.191325720571069138338623715974",
+    "StudyInstanceUID": "1.3.6.1.4.1.14519.5.2.1.1357.4011.335323812423794701348624681376",
+    "SeriesNumber": "4",
+    "SeriesDescription": "AX SPGR",
+    "instanceCount": 15,
+    "inferred_regions": "abdomen",
+    "classification_status": "inferred",
+    "viewer_url": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.1357.4011.335323812423794701348624681376&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.1357.4011.191325720571069138338623715974",
+    "study_series": 9
+   }
+  },
+  {
+   "name": "methods: collection context explained (36,176 series, 9 collections, D40)",
+   "ok": true,
+   "detail": {
+    "cp": "36,176",
+    "cpc": "9"
+   }
+  },
+  {
+   "name": "methods: classifier verification kept distinct from QC; consistent no-record wording; no \"never reviewed\"",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "methods: count semantics explained (charts all filters; sidebar excludes own; 1,977 vs 14,275)",
+   "ok": true
+  },
+  {
+   "name": "no \"never reviewed\" or training-source wording anywhere in the main interface",
+   "ok": true
+  },
+  {
+   "name": "no uncaught errors or console errors (desktop)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "1920x1080: results table starts in the upper two thirds of the screen",
+   "ok": true,
+   "detail": {
+    "tableTop": 608,
+    "overflow": 0
+   }
+  },
+  {
+   "name": "1280 px: results table fits without horizontal scrolling (full and filtered views)",
+   "ok": true,
+   "detail": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "phone width (390 px): no horizontal page overflow; filters collapsed; population selector visible at the top",
+   "ok": true,
+   "detail": {
+    "overflow": 0,
+    "filtersHidden": true,
+    "popTop": 246,
+    "popW": 366
+   }
+  },
+  {
+   "name": "phone: results render as stacked labelled rows (no crushed columns)",
+   "ok": true,
+   "detail": {
+    "display": "grid",
+    "h": 275,
+    "minCellWidth": 107,
+    "labelled": 11
+   }
+  },
+  {
+   "name": "phone: Filters button reveals the filter panel",
+   "ok": true,
+   "detail": "block"
+  },
+  {
+   "name": "phone: inspection panel uses the full width without horizontal overflow",
+   "ok": true,
+   "detail": {
+    "w": 390,
+    "vis": true,
+    "over": 0
+   }
+  },
+  {
+   "name": "tablet width (820 px): no horizontal page overflow",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "standalone edition loads from file:// with the full population",
+   "ok": true,
+   "detail": {
+    "sr": {
+     "wall_ms": 241,
+     "ready": true,
+     "error": null
+    },
+    "ss": {
+     "series": 127798,
+     "studies": 16858,
+     "collections": 72,
+     "unresolved": 685,
+     "multi": 75,
+     "assignments": 126731,
+     "noRegion": 1142
+    }
+   }
+  },
+  {
+   "name": "standalone edition filter matches (visual rejections with inferred pelvis = 5)",
+   "ok": true,
+   "detail": {
+    "series": 5,
+    "studies": 3,
+    "collections": 2,
+    "unresolved": 0,
+    "multi": 0,
+    "assignments": 5,
+    "noRegion": 0
+   }
+  },
+  {
+   "name": "standalone edition: human + pelvis + cptac_sar = 38 series, 3 studies",
+   "ok": true,
+   "detail": {
+    "series": 38,
+    "studies": 3,
+    "collections": 1,
+    "unresolved": 0,
+    "multi": 0,
+    "assignments": 38,
+    "noRegion": 0
+   }
+  },
+  {
+   "name": "standalone (file://): share dialog offers the view code, not the file address",
+   "ok": true,
+   "detail": {
+    "local": true,
+    "origin": "it is the single-file edition",
+    "code": "region=pelvis&collection=cptac_sar&object=human"
+   }
+  },
+  {
+   "name": "hosted app/: link with filters and MR023 opens with MR023 in the result and no notice",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": false,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": true,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "hosted app/: \"Share this series\" gives a normal link with filters and series (no view code)",
+   "ok": true,
+   "detail": {
+    "reason": "hosted",
+    "hosted": true,
+    "local": false,
+    "url": "http://explorer.test:55250/index.html#region=pelvis&plane=axial&weighting=T2&series=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "href": "http://explorer.test:55250/index.html#region=pelvis&plane=axial&weighting=T2&series=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "btn": "Share view",
+    "viewer": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835"
+   }
+  },
+  {
+   "name": "hosted app/: opening the shared link restores the 1,977-series view and the selected series",
+   "ok": true,
+   "detail": {
+    "v": "1,977",
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true
+   }
+  },
+  {
+   "name": "hosted app/: a conventional link with an excluded series (MR064) shows the out-of-filter notice; counts unchanged",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": true,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": false,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "Artifact-like frame: standalone loads cross-site in a sandboxed iframe (127,798 series) and selects view-code mode",
+   "ok": true,
+   "detail": {
+    "reason": "framed",
+    "edition": "local",
+    "n": 127798,
+    "origin": "http://sandbox.test:55250",
+    "framed": true
+   }
+  },
+  {
+   "name": "Artifact-like frame: \"Share this series\" gives a view code, never the internal frame URL",
+   "ok": true,
+   "detail": {
+    "local": true,
+    "hosted": false,
+    "code": "region=pelvis&plane=axial&weighting=T2&series=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "url": "",
+    "why": "it is shown inside another page, such as Claude Artifacts",
+    "viewer": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "href": "http://sandbox.test:55250/__standalone.html#region=pelvis&plane=axial&weighting=T2&series=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835"
+   }
+  },
+  {
+   "name": "Artifact-like frame: IDC viewer link (Form A) still offered for the selected series",
+   "ok": true,
+   "detail": "https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs=1.3.6.1.4.1.14519.5.2.1.2692.1975.243667887629664446484818904790&initialSeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835"
+  },
+  {
+   "name": "Artifact-like frame: blocked clipboard falls back to a manual-copy message with the code selected",
+   "ok": true,
+   "detail": {
+    "hadClipboard": false,
+    "toast": "Copy was blocked by the browser; select the text and copy it manually",
+    "selected": true
+   }
+  },
+  {
+   "name": "Artifact-like frame: header \"Share or restore view\" gives the view code too (full population = \"all\")",
+   "ok": true,
+   "detail": {
+    "code": "all",
+    "hosted": false,
+    "btn": "Share or restore view"
+   }
+  },
+  {
+   "name": "Artifact-like frame: restoring the view code brings back pelvis + axial + T2 (1,977) and MR023, which is in the result (no notice)",
+   "ok": true,
+   "detail": {
+    "v": "1,977",
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+    "panel": true,
+    "head": "MR023 · Rejected at visual QC",
+    "msg": "View restored.",
+    "chips": 3,
+    "n": {
+     "exists": true,
+     "shown": false,
+     "title": "Outside current filters",
+     "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+     "belowHeader": true,
+     "inResult": true,
+     "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.396675252837815345970639330835",
+     "panel": true,
+     "v": "1,977",
+     "rowHighlighted": false
+    }
+   }
+  },
+  {
+   "name": "Artifact-like frame: restoring a view code with an excluded series (MR064) shows the out-of-filter notice; 1,977 unchanged",
+   "ok": true,
+   "detail": {
+    "exists": true,
+    "shown": true,
+    "title": "Outside current filters",
+    "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+    "belowHeader": true,
+    "inResult": false,
+    "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+    "panel": true,
+    "v": "1,977",
+    "rowHighlighted": false
+   }
+  },
+  {
+   "name": "Artifact-like frame: filter-only view code restores human + pelvis + cptac_sar (38) with no panel",
+   "ok": true,
+   "detail": {
+    "v": "38",
+    "panel": false
+   }
+  },
+  {
+   "name": "no requests to external hosts during the session (viewer links not prefetched)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "no uncaught errors or console errors (all pages)",
+   "ok": true,
+   "detail": []
+  }
+ ],
+ "timings": {
+  "load": [
+   {
+    "wall_ms": 225,
+    "ready_since_navigation_ms": 189,
+    "fetch_ms": 26,
+    "parse_ms": 84,
+    "prepare_ms": 22,
+    "first_render_ms": 21
+   },
+   {
+    "wall_ms": 195,
+    "ready_since_navigation_ms": 182,
+    "fetch_ms": 11,
+    "parse_ms": 78,
+    "prepare_ms": 19,
+    "first_render_ms": 15
+   },
+   {
+    "wall_ms": 142,
+    "ready_since_navigation_ms": 138,
+    "fetch_ms": 12,
+    "parse_ms": 78,
+    "prepare_ms": 20,
+    "first_render_ms": 15
+   }
+  ],
+  "filter_operations_ms": {
+   "n": 50,
+   "median": 5.5,
+   "max": 27.6,
+   "over_250": 0
+  },
+  "chart_click_roundtrip_ms": 95,
+  "search_keystroke_to_result_ms_including_180ms_debounce": 199,
+  "standalone_load": {
+   "wall_ms": 241,
+   "ready_since_navigation_ms": 206
+  }
+ },
+ "memory": {
+  "after_load": {
+   "JSHeapUsedMB": 136.4,
+   "JSHeapTotalMB": 170.1,
+   "Nodes": 16168
+  },
+  "after_interactions": {
+   "JSHeapUsedMB": 40.8,
+   "JSHeapTotalMB": 102,
+   "Nodes": 76841
+  },
+  "standalone_after_load": {
+   "JSHeapUsedMB": 60.7,
+   "JSHeapTotalMB": 68.7,
+   "Nodes": 12394
+  }
+ },
+ "screenshots": [
+  "validation/screenshots/01_main_desktop.png",
+  "validation/screenshots/02_pelvis_axial_T2_desktop.png",
+  "validation/screenshots/03_human_pelvis_cptac_sar_desktop.png",
+  "validation/screenshots/04_MR064_details.png",
+  "validation/screenshots/04b_MR064_QC.png",
+  "validation/screenshots/05_MR052_QC.png",
+  "validation/screenshots/06_empty_result.png",
+  "validation/screenshots/07_share_dialog_local.png",
+  "validation/screenshots/12_MR023_in_filters_no_notice.png",
+  "validation/screenshots/12b_MR064_outside_filters_notice.png",
+  "validation/screenshots/08_methods_dialog.png",
+  "validation/screenshots/01b_main_1920x1080.png",
+  "validation/screenshots/09_mobile_main.png",
+  "validation/screenshots/09b_mobile_results.png",
+  "validation/screenshots/09c_mobile_panel.png",
+  "validation/screenshots/09d_mobile_MR064_QC.png",
+  "validation/screenshots/10_main_tablet.png",
+  "validation/screenshots/11_standalone_file.png",
+  "validation/screenshots/07b_share_dialog_artifact_frame.png"
+ ],
+ "console_errors": [],
+ "external_requests": [],
+ "out_of_filter": {
+  "same_study": {
+   "exists": true,
+   "shown": true,
+   "title": "Outside current filters",
+   "text": "This series does not match the active filters and is excluded from the displayed result counts.",
+   "belowHeader": true,
+   "inResult": false,
+   "series": "1.3.6.1.4.1.14519.5.2.1.2692.1975.281991979504418456436009176213",
+   "panel": true,
+   "v": "1,977",
+   "rowHighlighted": false
+  },
+  "cases": [
+   {
+    "id": "M01",
+    "ok": true
+   },
+   {
+    "id": "M02",
+    "ok": true
+   },
+   {
+    "id": "M03",
+    "ok": true
+   },
+   {
+    "id": "M04",
+    "ok": true
+   },
+   {
+    "id": "M05",
+    "ok": true
+   },
+   {
+    "id": "M06",
+    "ok": true
+   },
+   {
+    "id": "M07",
+    "ok": true
+   },
+   {
+    "id": "M08",
+    "ok": true
+   }
+  ]
+ },
+ "layout_1920": {
+  "tableTop": 608,
+  "overflow": 0
+ },
+ "layout_phone_row": {
+  "display": "grid",
+  "h": 275,
+  "minCellWidth": 107,
+  "labelled": 11
+ },
+ "frame_clipboard_api_present": false,
+ "finished_utc": "2026-12-17T03:45:48.762Z",
+ "summary": {
+  "checks": 228,
+  "failed": 0
+ }
+}

@@ -1,0 +1,3 @@
+# Keep bytes exactly as recorded: every file is verified by SHA-256 (package_manifest.sha256),
+# and the standalone hash depends on the application files' exact bytes
+* -text whitespace=cr-at-eol

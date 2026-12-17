@@ -1,0 +1,168 @@
+{
+ "title": "IDC MRI Anatomy Explorer: build manifest",
+ "built_utc": "2026-12-17T03:46:30+00:00",
+ "builder": "dashboard_anatomy_explorer_v1/build/build.py",
+ "builder_sha256": "ddc2c993fea1f660777a1b8bded389ded44be2fc4b9bc837cafb630306c06850",
+ "data_format": "idc-mri-anatomy-explorer-data/1",
+ "idc_version": "v25",
+ "idc_index_data": "25.1.1",
+ "classification_version": "0.3-provisional",
+ "software": {
+  "python": "3.12.10",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "pyarrow": "26.0.1"
+ },
+ "inputs": [
+  {
+   "key": "classification",
+   "path": "cohort_design_v2/02B1b_anatomical_classification/idc_mri_anatomical_classification_provisional.parquet",
+   "bytes": 5574548,
+   "sha256": "1e9b23356d86ff3087b1eb36fdbaa6df32ae88463b7f56996c9efeaab97e4713",
+   "status": "verified (matches recorded SHA-256)"
+  },
+  {
+   "key": "population",
+   "path": "cohort_design_v2/02A_population_inventory/idc_mri_population.parquet",
+   "bytes": 12131879,
+   "sha256": "329c2a2c1f0515ed0ff192225d51dfb81c3a23c159d7af8e10c536dbe8df410b",
+   "status": "verified (matches recorded SHA-256)"
+  },
+  {
+   "key": "characterization",
+   "path": "cohort_design_v2/03_integrated_characterization/idc_mri_integrated_characterization.parquet",
+   "bytes": 6878938,
+   "sha256": "42ee48b9e3733293c25f574792c80584658c1d30ec9a9f2338ce2a7ec78537bd",
+   "status": "verified (matches recorded SHA-256)"
+  },
+  {
+   "key": "cohort_lock",
+   "path": "cohort_design_v2/05_cohort_selection/lock/cohort_lock.json",
+   "bytes": 2647,
+   "sha256": "66d7a24027030da5ca2c21c210dcd6f0418d103973ac474dc5b8733fab2336dd",
+   "status": "verified (matches recorded SHA-256)"
+  },
+  {
+   "key": "lock_manifest",
+   "path": "cohort_design_v2/05_cohort_selection/lock/cohort_lock_manifest.csv",
+   "bytes": 35877,
+   "sha256": "f5b70cbc6c483e85469e95827cf57e068d7f0828fc0c6c02ec95bf94a03833ad",
+   "status": "verified against cohort_lock.json"
+  },
+  {
+   "key": "rejected_and_superseded",
+   "path": "cohort_design_v2/05_cohort_selection/lock/rejected_and_superseded.csv",
+   "bytes": 1654,
+   "sha256": "3b57598dcb4be5dc70ddf3b604162a655e08d691cf4e86c62531cfaa943f03f8",
+   "status": "verified against cohort_lock.json"
+  },
+  {
+   "key": "replacement_log",
+   "path": "cohort_design_v2/05_cohort_selection/selection/replacement_log.csv",
+   "bytes": 2333,
+   "sha256": "7b48f55bb9a2693896c7e361454fa2a086237651bea3acac53d827e9b4849975",
+   "status": "verified against cohort_lock.json"
+  },
+  {
+   "key": "visual_qc_final_volumes",
+   "path": "cohort_design_v2/05_cohort_selection/visual_qc/consolidation/final_volumes.csv",
+   "bytes": 67189,
+   "sha256": "6ba8fcc2d2405a01f87de7006c4468d7fea16fb502bb6b1405e0e2d2251b58ff",
+   "status": "verified against cohort_lock.json"
+  },
+  {
+   "key": "researcher_decisions_round1",
+   "path": "cohort_design_v2/05_cohort_selection/visual_qc/researcher_visual_qc_decisions_round1.csv",
+   "bytes": 15389,
+   "sha256": "42632013e8bd8879d373645382dcf26c1371af5cd16f895bbd058323e73a3448",
+   "status": "verified against cohort_lock.json"
+  },
+  {
+   "key": "researcher_decisions_round2",
+   "path": "cohort_design_v2/05_cohort_selection/visual_qc/researcher_visual_qc_decisions_round2.csv",
+   "bytes": 1631,
+   "sha256": "c4feba4c3835679699461310b942acfb9f7b9f9711e89d240b0ac41fcbcf2c41",
+   "status": "verified against cohort_lock.json"
+  },
+  {
+   "key": "initial_selection_manifest",
+   "path": "cohort_design_v2/05_cohort_selection/selection/initial_selection_manifest.csv",
+   "bytes": 46688,
+   "sha256": "3edd1ba15b149dcc2af5d4569bebafef464afa885088161bb7d58b8881939769",
+   "status": "verified against cohort_lock.json"
+  },
+  {
+   "key": "technical_qc_initial",
+   "path": "cohort_design_v2/05_cohort_selection/technical_qc/technical_qc_volumes_initial.csv",
+   "bytes": 37651,
+   "sha256": "de06c75a56d0eb6484ba1004f904138977d806bb91238a2ecb6fbaba662e37f9",
+   "status": "current identity (no recorded hash)"
+  },
+  {
+   "key": "technical_qc_round1",
+   "path": "cohort_design_v2/05_cohort_selection/technical_qc/technical_qc_volumes_replacement_round1.csv",
+   "bytes": 1908,
+   "sha256": "06d9cd121a734c05c9dd742de748a0a25ff7505bc4a02f1cb7d22cd56aa8e7e1",
+   "status": "current identity (no recorded hash)"
+  },
+  {
+   "key": "technical_qc_round2",
+   "path": "cohort_design_v2/05_cohort_selection/technical_qc/technical_qc_volumes_replacement_round2.csv",
+   "bytes": 3506,
+   "sha256": "a1061e818e55324efb3691a667ca30a121057a6d991a9c0d9a1c6f3445b78ea7",
+   "status": "current identity (no recorded hash)"
+  },
+  {
+   "key": "extraction_provenance",
+   "path": "cohort_design_v2/02A_population_inventory/provenance/extraction_provenance.json",
+   "bytes": 3703,
+   "sha256": "faa3151a6f8bd112d1210a4bb4ca666f5cd900fc901c974d163d4bce7b796d7a",
+   "status": "current identity (no recorded hash)"
+  },
+  {
+   "key": "decision_rules_table",
+   "path": "cohort_design_v2/02B1b_anatomical_classification/tables/decision_rules.csv",
+   "bytes": 2104,
+   "sha256": "805c70fb9cea7424b5e7026c625463105f8beb901e1f8d64f5c4e4dfa1d6a5d6",
+   "status": "current identity (no recorded hash)"
+  },
+  {
+   "key": "collection_rules_config",
+   "path": "cohort_design_v2/02B1b_anatomical_classification/config/collection_rules.toml",
+   "bytes": 12669,
+   "sha256": "e0f483defc768e63e58fcb23d11f81f2dd3dd612dfab9b23bca60fbb5cf6d06a",
+   "status": "current identity (no recorded hash)"
+  }
+ ],
+ "excluded_fields": {
+  "PatientID": "personal identifier not needed for exploration; studies group the series",
+  "PatientAge, PatientSex, StudyDate, SeriesDate": "demographics and dates",
+  "crdc_series_uuid, series_aws_url, bucket fields": "download addresses; the dashboard links to the viewer only",
+  "AI review notes, structure ratings, suggestion, confidence, sheet lists": "raw AI responses and AI confidence",
+  "02B1c private comparison key and per-case audit files": "would end the blinding of the 150 audit cases",
+  "training-source provenance flags (population columns and the cohort records' provenance = ts_source_collection/other_collection)": "collection-level cohort-design attribute, easily misread as series-level training exposure",
+  "grid extents and other acquisition parameters": "not needed for the first version"
+ },
+ "counts": {
+  "series": 127798,
+  "studies": 16858,
+  "collections": 72,
+  "columns": 60,
+  "cohort_qc_series": 70
+ },
+ "outputs": [
+  {
+   "path": "dashboard_anatomy_explorer_v1/app/data/explorer_data.json.gz",
+   "bytes": 3209134,
+   "sha256": "c9683d7c80dd98fa5d0bc108b6f57aa21c0cc1c4aae6923719438845e8a9202d",
+   "uncompressed_bytes": 27348745,
+   "uncompressed_sha256": "24edfafd6646fdf6c474a3e108aa651ef74d42450f37e68632d214f7e8931729"
+  },
+  {
+   "path": "dashboard_anatomy_explorer_v1/standalone/idc_mri_anatomy_explorer_standalone.html",
+   "bytes": 4390643,
+   "sha256": "c18ea88986a62628aaec0f19a088d89ca52885389ef4465c7466b402d59f3ee6"
+  }
+ ],
+ "determinism": "explorer_data.json.gz depends only on the inputs (gzip mtime 0, sorted dictionaries, fixed row order); this manifest's built_utc changes on every build"
+}

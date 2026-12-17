@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDC MRI Anatomy Explorer</title>
+<meta name="description" content="Search and filter all 127,798 MR series of NCI Imaging Data Commons release v25 by metadata-derived anatomical region, inspect the supporting DICOM metadata and evidence, and open each series in the IDC viewer.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>IDC MRI Anatomy Explorer</h1>
+    <p class="sub" id="release-line">IDC v25 · idc-index-data 25.1.1 · classifier 0.3-provisional</p>
+  </div>
+  <div class="top-actions">
+    <button type="button" id="btn-filters" class="only-narrow" aria-controls="filters" aria-expanded="false">Filters</button>
+    <button type="button" id="btn-about">Methods</button>
+    <button type="button" id="btn-share">Share or restore view</button>
+    <button type="button" id="btn-reset" class="primary">Reset all</button>
+  </div>
+</header>
+
+<div class="notice" role="note">
+  <strong>Metadata-derived anatomy.</strong>
+  The classifier uses metadata alone. Any subsequent image-based screening is reported separately under Cohort and QC.
+  <button type="button" class="linkish" data-open-about="limits">Limitations</button>
+</div>
+
+<div id="loading" class="loading" role="status" aria-live="polite">
+  <p id="load-text">Loading the dataset…</p>
+  <div class="progress"><span id="load-bar"></span></div>
+</div>
+
+<div class="layout" id="layout" hidden>
+  <aside class="filters" id="filters" aria-label="Filters">
+    <p class="hint" title="Option counts use every other active filter, so you can compare alternatives before choosing one. The summary, charts and results use every filter.">Option counts ignore that filter's own selection.</p>
+    <div id="facets-main"></div>
+    <details class="advanced" id="advanced">
+      <summary>Advanced classification evidence</summary>
+      <div id="facets-adv"></div>
+    </details>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="toolbar">
+      <div class="population" id="population"></div>
+      <div class="chips" id="chips" aria-label="Active filters"></div>
+    </div>
+    <section class="summary" id="summary" aria-live="polite" aria-label="Summary of the filtered series"></section>
+
+    <details class="charts-wrap" id="charts-wrap" open>
+      <summary>Distributions of the filtered series</summary>
+      <section class="charts" aria-label="Distributions">
+        <figure class="chart" id="chart-region">
+          <figcaption><h2>Inferred anatomical region</h2><p class="denom" id="denom-region"></p></figcaption>
+          <div class="bars" id="bars-region"></div>
+        </figure>
+        <figure class="chart" id="chart-status">
+          <figcaption><h2>Classification status</h2><p class="denom" id="denom-status"></p></figcaption>
+          <div class="bars" id="bars-status"></div>
+          <h3 class="minor">Subject/object type</h3>
+          <p class="denom" id="denom-object"></p>
+          <div class="bars" id="bars-object"></div>
+        </figure>
+        <figure class="chart" id="chart-collection">
+          <figcaption><h2>Collection</h2><p class="denom" id="denom-collection"></p></figcaption>
+          <div class="bars" id="bars-collection"></div>
+          <button type="button" class="linkish" id="toggle-collections"></button>
+        </figure>
+      </section>
+    </details>
+
+    <section class="results" aria-label="Series">
+      <div class="results-bar">
+        <label class="search">
+          <span class="vh">Search series</span>
+          <input type="search" id="search" autocomplete="off" spellcheck="false"
+                 placeholder="Search UIDs, collection, descriptions, BodyPartExamined, cohort code">
+        </label>
+        <p id="result-count" class="result-count"></p>
+      </div>
+      <div class="table-wrap">
+        <table id="table">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <nav class="pager" id="pager" aria-label="Pages"></nav>
+    </section>
+  </main>
+</div>
+
+<aside class="detail" id="detail" hidden aria-label="Series details" tabindex="-1"></aside>
+
+<dialog id="share" aria-labelledby="share-title">
+  <div class="dialog-head">
+    <h2 id="share-title">Share or restore a view</h2>
+    <button type="button" id="share-close" aria-label="Close">Close</button>
+  </div>
+  <div class="dialog-body">
+    <section id="share-hosted" hidden>
+      <h3>Link to this view</h3>
+      <p>Includes the active filters, search, sort and selected series.</p>
+      <div class="copyrow"><input type="text" id="share-url" readonly aria-label="Link to this view"><button type="button" data-copy-field="share-url" data-what="Link">Copy link</button></div>
+    </section>
+    <section id="share-local" hidden>
+      <h3>View code</h3>
+      <p class="warn">This copy's address cannot be shared, because <span id="share-origin"></span>.</p>
+      <p>Copy the view code instead and paste it under “Restore a view” in any copy of the explorer. It holds the active filters, search, sort and selected series.</p>
+      <div class="copyrow"><input type="text" id="share-code" readonly aria-label="View code"><button type="button" data-copy-field="share-code" data-what="View code">Copy view code</button></div>
+    </section>
+    <section id="share-series" hidden>
+      <h3>Selected series in the IDC viewer</h3>
+      <p>Works on any computer.</p>
+      <div class="copyrow"><input type="text" id="share-viewer" readonly aria-label="IDC viewer link"><button type="button" data-copy-field="share-viewer" data-what="IDC viewer link">Copy viewer link</button></div>
+    </section>
+    <section>
+      <h3>Restore a view</h3>
+      <p>Paste a view code or a dashboard link.</p>
+      <div class="copyrow"><input type="text" id="restore-input" aria-label="View code or dashboard link" autocomplete="off" spellcheck="false"><button type="button" id="restore-apply" class="primary">Restore</button></div>
+      <p id="restore-msg" class="restore-msg" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+</dialog>
+
+<dialog id="about" aria-labelledby="about-title">
+  <div class="dialog-head">
+    <h2 id="about-title">Methods, provenance and limitations</h2>
+    <button type="button" id="about-close" aria-label="Close">Close</button>
+  </div>
+  <div class="dialog-body">
+    <nav class="about-nav" aria-label="Sections">
+      <a href="#about-what" data-about-link>What this shows</a>
+      <a href="#about-method" data-about-link>Inference method</a>
+      <a href="#about-counts" data-about-link>Counts and charts</a>
+      <a href="#about-qc" data-about-link>Cohort and QC</a>
+      <a href="#about-viewer" data-about-link>IDC viewer</a>
+      <a href="#about-share" data-about-link>Sharing</a>
+      <a href="#about-limits" data-about-link>Limitations</a>
+      <a href="#about-prov" data-about-link>Provenance</a>
+      <a href="#about-attr" data-about-link>Licences and attribution</a>
+    </nav>
+
+    <section id="about-what">
+      <h3>What this shows</h3>
+      <p>Every MR series of NCI Imaging Data Commons (IDC) release v25 (<code>index.Modality = 'MR'</code>, idc-index-data 25.1.1): <span data-fill="n-series"></span> series in <span data-fill="n-studies"></span> studies and <span data-fill="n-collections"></span> collections. No series is filtered out, including unresolved, animal, phantom and synthetic records.</p>
+      <p>Each series carries the original DICOM fields used for inference, the anatomical classification (version 0.3-provisional) with its evidence, and acquisition plane and weighting from the integrated characterization step. A separate layer holds the cohort and QC records of the 70 series drawn in the cohort selection workflow.</p>
+    </section>
+
+    <section id="about-method">
+      <h3>Inference method</h3>
+      <p>The classifier uses metadata alone. Rules read BodyPartExamined, StudyDescription, SeriesDescription and documented collection protocols, and assign zero, one or two body regions plus an optional imaging focus. Every series lists the evidence type, the evidence fields, the deciding rule and the full rule trace (<code>applied_rules</code>).</p>
+      <ul>
+        <li><strong>Inferred</strong>: at least one region was assigned.</li>
+        <li><strong>Unresolved</strong>: evidence was missing or conflicting; candidate regions are listed where the rules could narrow them.</li>
+        <li><strong>Not applicable</strong>: phantom or synthetic object; no region is inferred.</li>
+      </ul>
+      <p><strong>Collection context.</strong> A region can be inferred even when no DICOM field names any anatomy. For <span id="cp-count"></span> series in <span id="cp-cols"></span> collections (evidence type <code>collection_protocol</code>, rule D40), no field had usable anatomical evidence and the region comes from the documented imaging protocol of the collection.</p>
+      <p>Displayed labels are made readable (for example “Lower limb” for <code>lower_limb</code>); the recorded values are kept in tooltips, in the series details and in shared views.</p>
+      <p>Decision rules, as defined in the classification tables:</p>
+      <div class="table-wrap"><table class="plain" id="rules-table"><thead><tr><th>Rule</th><th>Meaning</th></tr></thead><tbody></tbody></table></div>
+      <p>Full method: <code>cohort_design_v2/02B1b_anatomical_classification/anatomical_classification_methodology.md</code> and <code>anatomical_classification_report.md</code> in the research package.</p>
+    </section>
+
+    <section id="about-counts">
+      <h3>Counts and charts</h3>
+      <ul>
+        <li>The summary, the charts and the results table describe the series that pass <strong>every</strong> active filter. Example: pelvis + axial + T2 gives 1,977 series, and the region chart describes those 1,977.</li>
+        <li>The counts next to each sidebar option ignore that filter's own selection, so alternatives can be compared before choosing. With pelvis + axial + T2, the region options count all axial T2 series (14,275).</li>
+        <li>A series with two regions (75 in the population) is counted once in series totals and in each of its two region bars, so region bars can add up to more than the number of series. When a region is selected, other region bars show only the second region of those two-region series.</li>
+        <li>Clicking a bar adds that value to the filter or removes it; each chart has a “Clear” link while its filter is active.</li>
+      </ul>
+    </section>
+
+    <section id="about-qc">
+      <h3>Cohort and QC</h3>
+      <p>The 70 cohort series (64 locked, 6 rejected and replaced) carry the records of cohort lock <code>idc-mri-cohort-C-lock-1</code>. They are kept apart from the classifier output and do not change it: <code>verified_anatomical_coverage</code> stays “unknown” in the classifier data for every series, including reviewed ones.</p>
+      <ul>
+        <li><strong>Researcher decision</strong>: the researcher's accept or reject at visual QC, with the recorded reason quoted as written. No region label is derived from the reason.</li>
+        <li><strong>Intended region</strong>: the region of the cohort sampling slot the series was drawn for.</li>
+        <li><strong>AI-screened observed region</strong>: from blinded AI-assisted screening of montages, consolidated by rule. A screening observation, not expert anatomical validation.</li>
+        <li><strong>Technical QC</strong>: automated conversion and geometry checks (pass or fail). A technical rejection (MR052) is a separate outcome; that series has no visual QC record.</li>
+      </ul>
+      <p>For all other series, no visual or technical QC is recorded in the cohort selection workflow. <strong>The absence of a record does not mean acceptance.</strong></p>
+      <p>Step 2B.1c was a blinded, LLM-assisted audit of how version 0.2 interpreted metadata in 150 difficult cases. It is not a measure of anatomical accuracy, it does not apply to version 0.3, and its cases are not identified here.</p>
+    </section>
+
+    <section id="about-viewer">
+      <h3>IDC viewer</h3>
+      <p>“Open in IDC” links use the OHIF v3 form produced by <code>idc-index</code> 0.13.7 <code>get_viewer_URL()</code>:</p>
+      <p><code class="wrap">https://viewer.imaging.datacommons.cancer.gov/v3/viewer/?StudyInstanceUIDs={StudyInstanceUID}&amp;initialSeriesInstanceUID={SeriesInstanceUID}</code></p>
+      <p>The viewer opens the whole study with the chosen series selected. This form is provisional. Manual viewer-link checks (the intended series opens, its images render and can be scrolled through):</p>
+      <ul>
+        <li><strong>MR064</strong> (series 8, T1_Tse_tra (320), 63 images): confirmed in the local edition.</li>
+        <li><strong>MR023</strong> (series 6, T2_tse_tra (320) FS, 55 images; same study as MR064): confirmed from the hosted Artifact.</li>
+        <li><strong>MR052</strong> (series 4, AX SPGR, 15 images): confirmed from the hosted Artifact.</li>
+        <li>No other series has been checked.</li>
+      </ul>
+      <p>These checks concern the viewer link only. They are not anatomical validation and do not change any QC record: MR052 remains rejected at technical QC, with no visual screening recorded.</p>
+      <p>Viewer traffic counts against IDC's per-IP and global daily quotas (<a href="https://learn.canceridc.dev/portal/proxy-policy" target="_blank" rel="noopener noreferrer">proxy policy</a>).</p>
+    </section>
+
+    <section id="about-share">
+      <h3>Sharing</h3>
+      <p>The multi-file edition on a web server (for example GitHub Pages) copies a normal link with the active filters and selected series. Inside Claude Artifacts or another page, in the single-file edition and with the local launcher, the page's address does not work elsewhere, so “Share view” and “Share this series” give a view code to paste under “Restore a view” in any copy of the explorer. IDC viewer links work in every edition.</p>
+    </section>
+
+    <section id="about-limits">
+      <h3>Limitations</h3>
+      <ul>
+        <li>The classifier uses metadata alone; <code>verified_anatomical_coverage</code> is “unknown” for every series. A region means the metadata or collection protocol name it, not that the images were checked.</li>
+        <li>There is no confidence score. Certainty is described only by evidence type, decision rule, conflicts, candidates and cautions.</li>
+        <li>Image-based screening is recorded for 69 cohort series only (AI-assisted screening plus researcher decisions), under Cohort and QC.</li>
+        <li>Animal series use the same region names as human series and should not be pooled with them.</li>
+        <li>This is a snapshot of IDC v25. Later IDC releases may revise or remove series; viewer links always open the current release.</li>
+        <li>Acquisition plane and weighting are derived from DICOM attributes and descriptions; “Unknown” means no usable source.</li>
+      </ul>
+    </section>
+
+    <section id="about-prov">
+      <h3>Provenance</h3>
+      <p id="prov-line"></p>
+      <div class="table-wrap"><table class="plain" id="prov-table"><thead><tr><th>Input</th><th>SHA-256</th><th>Check</th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="about-attr">
+      <h3>Licences and attribution</h3>
+      <p>Data: NCI Imaging Data Commons. Anyone who reuses these records must cite each source collection by its DOI and acknowledge IDC. Each row keeps the licence of its collection, which includes CC BY-NC 4.0 (non-commercial use only) and NLM terms. The derived records are not covered by any software licence.</p>
+      <div class="table-wrap"><table class="plain" id="lic-table"><thead><tr><th>Licence</th><th>Series</th><th>Collections</th></tr></thead><tbody></tbody></table></div>
+      <details>
+        <summary>Collections and DOIs</summary>
+        <div class="table-wrap"><table class="plain" id="doi-table"><thead><tr><th>Collection</th><th>Series</th><th>Licence</th><th>DOI</th></tr></thead><tbody></tbody></table></div>
+      </details>
+    </section>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<footer class="foot">
+  <p>Research pilot. Data: NCI Imaging Data Commons v25; cite each collection's DOI and acknowledge IDC. Classification 0.3-provisional is metadata-derived and is not anatomical ground truth.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
