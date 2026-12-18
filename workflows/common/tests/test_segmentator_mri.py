@@ -205,11 +205,31 @@ class Registration(unittest.TestCase):
             if uses_mri:
                 self.assertIn(p.get('Segmentator.modelName'), registered, f'{preset.name}: register the model ID')
                 self.assertIn('output-conversion-mr', p.get('Segmentator.outputConversionDocker', ''), preset.name)
+                # MRI convention: segmentation only; radiomics and radiomics SR are off, set explicitly (CT presets unaffected)
+                self.assertIs(p.get('Segmentator.runRadiomics'), False, f'{preset.name}: set runRadiomics false')
+                self.assertIs(p.get('Segmentator.runStructuredReport'), False, f'{preset.name}: set runStructuredReport false')
                 presets_for.setdefault(p.get('Segmentator.inferenceNotebookPath'), []).append(preset.name)
             else:
                 self.assertNotIn(p.get('Segmentator.modelName'), registered, f'{preset.name}: CT preset with an MRI ID')
         for nb2, presets in presets_for.items():
             self.assertTrue(presets, f'{nb2} imports segmentator_mri but no preset uses it')
+
+
+class SeriesNumberSlots(unittest.TestCase):
+    """Every registered MRI model has its own fixed slot, distinct from CT/MOOSE slots and from every SR number."""
+
+    def test_slots(self):
+        import ast
+        nb3 = json.loads((REPO / 'workflows/common/Notebooks/outputConversionNotebook.ipynb').read_text(encoding='utf-8'))
+        text = '\n'.join(''.join(c['source']) for c in nb3['cells'])
+        value = lambda name: ast.literal_eval(re.search(rf'^{name} = (\{{.*?\}}|\(.*?\)|\d+)$', text, re.M | re.S).group(1))
+        ct, mri, ids, sr = value('MODEL_SERIES_SLOTS'), value('MRI_MODEL_SERIES_SLOTS'), value('MRI_MODEL_IDS'), value('SR_SLOT_OFFSET')
+        self.assertEqual(set(mri), set(ids), 'each MRI model ID needs exactly one slot')
+        slots = list(ct.values()) + list(mri.values())
+        self.assertEqual(len(slots), len(set(slots)), 'slots must be distinct')
+        self.assertFalse(set(ct) & set(mri))
+        self.assertLess(max(slots) + sr, 100, 'SR numbers must stay inside the source SeriesNumber x 100 block')
+        self.assertLess(max(slots), sr, 'SEG and SR numbers must not overlap')
 
 
 if __name__ == '__main__':

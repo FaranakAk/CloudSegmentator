@@ -61,6 +61,8 @@ prediction, byte for byte, in `<model>/native/` next to the standardized mask in
 geometry, integer labels); other files, such as uncertainty maps, go in further sibling folders. For MRI, nb3 converts
 only `segmentations/`, and checks the image and each mask against the source DICOM first
 ([`segmentator_mri.py`](../../common/Notebooks/segmentator_mri.py)).
+MRI presets produce segmentations only: they set `runRadiomics` and `runStructuredReport` to `false`
+(enforced by `workflows/common/tests/test_segmentator_mri.py`); CT presets are unchanged.
 The `label_map.json` sidecar is emitted by nb2 **at inference time** (moosez's own
 `organ_indices`; TotalSegmentator's `class_map[<task>]`), so label IDs are always
 authoritative and never hand-transcribed. nb3 joins each `label_name` against the
@@ -80,7 +82,9 @@ string in its `SeriesDescription` (`"<…> Radiomics"`) and in each measurement 
 `model_id`, `seg_engine`, and `seg_engine_version`. Archives without the
 sidecar fall back to the `modelName` input, unversioned. Each derived object gets a
 distinct, run-stable `SeriesNumber`: MOOSE models keep their legacy slots 1–10,
-TotalSegmentator tasks take 11–13 (by `model_id`, so `total_fast` gets 12), unknown models overflow to the next free slot, and
+TotalSegmentator tasks take 11–13 (by `model_id`, so `total_fast` gets 12), the MRI model IDs registered in nb3's
+`MRI_MODEL_IDS` take 14–18 (`total_mr`, `total_fast_mr`, `base_w1.2`, `id100_gs10`, `impact_seg`; registered is not
+implemented or approved), unknown models overflow to the next free slot, and
 each paired SR is in a +50 block.
 
 ## Running on Terra
