@@ -5,7 +5,7 @@
   "Segmentator.inferenceDocker": "<SEGMENTATOR_REGISTRY>/cloudsegmentator-inference-totalseg-mr@sha256:<digest>",
   "Segmentator.outputConversionDocker": "<SEGMENTATOR_REGISTRY>/cloudsegmentator-output-conversion-mr@sha256:<digest>",
   "Segmentator.inferenceNotebookPath": "workflows/models/totalseg_mr/Notebooks/inference.ipynb",
-  "Segmentator.snomedMappingPath": "",
+  "Segmentator.snomedMappingPath": "workflows/common/resources/mri_terminology/snomed_mapping_total_mr.IDCMR_TEMP.PROVISIONAL.csv",
   "Segmentator.inferenceParamsYaml": "",
 
   "Segmentator.gitRepo": "ImagingDataCommons/CloudSegmentator",

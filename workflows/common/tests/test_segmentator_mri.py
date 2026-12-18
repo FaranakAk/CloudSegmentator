@@ -232,5 +232,69 @@ class SeriesNumberSlots(unittest.TestCase):
         self.assertLess(max(slots), sr, 'SEG and SR numbers must not overlap')
 
 
+class MriTemporaryTerminology(unittest.TestCase):
+    """Tables in common/resources/mri_terminology/ pass nb3's own validator; incomplete, wrong-model and conflicting
+    tables do not; a legacy table is not treated as one."""
+    TABLES = REPO / 'workflows/common/resources/mri_terminology'
+
+    @classmethod
+    def setUpClass(cls):
+        import csv
+        nb3 = json.loads((REPO / 'workflows/common/Notebooks/outputConversionNotebook.ipynb').read_text(encoding='utf-8'))
+        (cell,) = [''.join(c['source']) for c in nb3['cells'] if 'def mri_temp_table_errors(' in ''.join(c['source'])]
+        cls.nb3 = {'csv': csv, 'json': json, 'Path': Path}
+        exec(compile(cell, 'nb3 mapping cell', 'exec'), cls.nb3)
+        cls.csv = csv
+
+    def rows(self, path):
+        with open(path, newline='', encoding='utf-8-sig') as f:
+            r = self.csv.DictReader(f)
+            return r.fieldnames, list(r)
+
+    def label_map(self, rows):
+        return {rows[0]['ModelID']: {r['NativeLabelID']: r['Structure'] for r in rows}}
+
+    def write(self, folder, fields, rows):
+        p = Path(folder) / 't.csv'
+        with open(p, 'w', newline='', encoding='utf-8') as f:
+            w = self.csv.DictWriter(f, fields); w.writeheader(); w.writerows(rows)
+        return p
+
+    def test_tables(self):
+        tables = sorted(self.TABLES.glob('snomed_mapping_*.IDCMR_TEMP.PROVISIONAL.csv'))
+        self.assertEqual(len(tables), 4)
+        for t in tables:
+            fields, rows = self.rows(t)
+            model = t.name[len('snomed_mapping_'):-len('.IDCMR_TEMP.PROVISIONAL.csv')]
+            self.assertIn(model, self.nb3['MRI_MODEL_IDS'], t.name)
+            self.assertEqual({r['ModelID'] for r in rows}, {model}, t.name)
+            self.assertTrue(self.nb3['is_mri_temp_table'](t))
+            self.assertEqual(self.nb3['mri_temp_table_errors'](t, self.label_map(rows)), [], t.name)
+            self.assertEqual(len(self.nb3['_load_snomed_csv'](str(t))), len(rows))
+
+    def test_rejections(self):
+        fields, rows = self.rows(self.TABLES / 'snomed_mapping_impact_seg.IDCMR_TEMP.PROVISIONAL.csv')
+        lm = self.label_map(rows)
+        T = 'SegmentedPropertyTypeCodeSequence.'
+        with tempfile.TemporaryDirectory() as d:
+            check = lambda rs, maps=lm: self.nb3['mri_temp_table_errors'](self.write(d, fields, rs), maps)
+            self.assertTrue(any('have no row' in e for e in check(rows[:-1])), 'incomplete table')
+            self.assertTrue(any('archive holds' in e for e in check(rows, {'total_mr': lm['impact_seg']})), 'wrong model')
+            dup = [dict(r) for r in rows]; dup[1][T + 'CodeValue'], dup[1][T + 'CodeMeaning'] = dup[0][T + 'CodeValue'], dup[0][T + 'CodeMeaning']
+            self.assertTrue(any('duplicate type code' in e for e in check(dup)), 'one code on two labels')
+            swap = [dict(r) for r in rows]; swap[0]['Structure'], swap[1]['Structure'] = rows[1]['Structure'], rows[0]['Structure']
+            self.assertTrue(any('label map has' in e for e in check(swap)), 'name / ID mismatch')
+            two = [dict(r) for r in rows]; two[0]['ModelID'] = 'total_mr'
+            self.assertTrue(any('exactly one' in e for e in check(two)), 'two models in one table')
+            self.assertTrue(check([dict(r, ModelID='impact_seg') for r in rows]) == [])
+        self.assertFalse(self.nb3['is_mri_temp_table'](REPO / 'workflows/models/totalseg/resources/snomed_mapping.csv'))
+
+    def test_totalseg_mr_preset(self):
+        p = json.loads((REPO / 'workflows/models/totalseg_mr/inputs.totalseg_mr.internal_validation.json').read_text(encoding='utf-8'))
+        path = p['Segmentator.snomedMappingPath']
+        self.assertEqual(Path(path).name, 'snomed_mapping_total_mr.IDCMR_TEMP.PROVISIONAL.csv')
+        self.assertTrue((REPO / path).is_file())
+
+
 if __name__ == '__main__':
     unittest.main()
