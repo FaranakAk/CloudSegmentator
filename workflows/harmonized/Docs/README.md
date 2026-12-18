@@ -56,8 +56,9 @@ snomed_mapping.csv                                  # optional: the engine's own
 ```
 `<model>` is one directory per sub-model: each MOOSE model (`clin_ct_organs`, …) or
 each TotalSegmentator task (`total`, `lung_vessels`).
-MRI models also write `<SeriesInstanceUID>/reference.nii.gz` (the input image) and may keep other files, such
-as the native model output or uncertainty maps, in sibling folders of `segmentations/`: for MRI, nb3 converts
+MRI models also write `<SeriesInstanceUID>/reference.nii.gz` (the input image) and keep the model's original
+prediction, byte for byte, in `<model>/native/` next to the standardized mask in `segmentations/` (input
+geometry, integer labels); other files, such as uncertainty maps, go in further sibling folders. For MRI, nb3 converts
 only `segmentations/`, and checks the image and each mask against the source DICOM first
 ([`segmentator_mri.py`](../../common/Notebooks/segmentator_mri.py)).
 The `label_map.json` sidecar is emitted by nb2 **at inference time** (moosez's own
