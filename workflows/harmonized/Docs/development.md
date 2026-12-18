@@ -13,6 +13,7 @@ for running batches, see [operations.md](operations.md).
 | nb3 SEG / radiomics / SR / upload | `workflows/common/Notebooks/outputConversionNotebook.ipynb` | CPU VM (`output_conversion`) |
 | Checkpoint/resume, attempt ledger, RAM sampler | `workflows/common/Notebooks/segmentator_checkpoint.py` | all three |
 | Radiomics.jl driver | `workflows/common/Notebooks/radiomics_jl_extract.jl` | nb3 |
+| MRI spatial and source checks (tests: `workflows/common/tests/`) | `workflows/common/Notebooks/segmentator_mri.py` | MRI nb2, nb3 for MR series |
 | WDL | `workflows/harmonized/Terra/twoVM.wdl` | — |
 
 The legacy `workflows/MOOSE/` and `workflows/TotalSegmentator/` pipelines are

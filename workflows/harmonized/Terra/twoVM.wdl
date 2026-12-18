@@ -284,6 +284,9 @@ task inference {
     wget -O convertNotebook.ipynb   "${RAW}/~{convertNotebookPath}"
     wget -O inferenceNotebook.ipynb "${RAW}/~{inferenceNotebookPath}"
     wget -O segmentator_checkpoint.py "${RAW}/workflows/common/Notebooks/segmentator_checkpoint.py"
+    # MRI checks helper, imported only by MRI notebooks. Optional, so CT runs and branches without the file are
+    # unaffected; an MRI notebook stops with an explicit error when it is missing.
+    wget -O segmentator_mri.py "${RAW}/workflows/common/Notebooks/segmentator_mri.py" || rm -f segmentator_mri.py
 
     # ---- Checkpoint namespace = this workflow's Cromwell id, derived from the
     #      auto-generated transfer scripts (same trick as the outputConversion task).
@@ -472,6 +475,8 @@ task outputConversion {
     fetch radiomics_jl_extract.jl "workflows/common/Notebooks/radiomics_jl_extract.jl" optional
     # Checkpoint helper (per-series SEG + radiomics resume; no-op unless checkpointGcsPath).
     fetch segmentator_checkpoint.py "workflows/common/Notebooks/segmentator_checkpoint.py"
+    # MRI checks helper, loaded only for MR series: optional for CT; MRI masks get no SEG without it.
+    fetch segmentator_mri.py "workflows/common/Notebooks/segmentator_mri.py" optional
 
     # snomedMappingPath may be empty when the model bundles its own SNOMED table
     # into the segmentation archive (e.g. MOOSE ships moosez's

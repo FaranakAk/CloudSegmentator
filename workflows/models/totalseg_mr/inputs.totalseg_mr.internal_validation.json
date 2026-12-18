@@ -3,7 +3,7 @@
 
   "Segmentator.modelName": "total_mr",
   "Segmentator.inferenceDocker": "<SEGMENTATOR_REGISTRY>/cloudsegmentator-inference-totalseg-mr@sha256:<digest>",
-  "Segmentator.outputConversionDocker": "imagingdatacommons/cloudsegmentator-output-conversion@sha256:c3f0ffa716776df66cecb56e6534d88a223a8fe09bf8297e2ac84cfc7b609a14",
+  "Segmentator.outputConversionDocker": "<SEGMENTATOR_REGISTRY>/cloudsegmentator-output-conversion-mr@sha256:<digest>",
   "Segmentator.inferenceNotebookPath": "workflows/models/totalseg_mr/Notebooks/inference.ipynb",
   "Segmentator.snomedMappingPath": "",
   "Segmentator.inferenceParamsYaml": "",

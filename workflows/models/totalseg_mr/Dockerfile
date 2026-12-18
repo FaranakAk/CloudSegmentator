@@ -18,6 +18,7 @@
 #     only; the launcher's in-process no-op and network block stay in force);
 #   * a hash-pinned uharfbuzz==0.56.0 wheel from shared_wheels/ (decision D-T3-U = U2), so B and the
 #     T3 variant A' share identical, satisfied dependencies;
+#   * idc-index 0.13.7, which requires exactly idc-index-data 25.1.1 (IDC v25);
 #   * /opt/totalseg_mr/image_build.json (variant B: base digest, allowlist, engine package fingerprint),
 #     read into every run provenance.
 # The T3 engine-build variant A' is a separate file (Dockerfile.t3_c59be95b) built
@@ -99,6 +100,17 @@ RUN set -eu; \
     test "$(comm -13 /tmp/freeze_before.txt /tmp/freeze_after.txt)" = "uharfbuzz==0.56.0"; \
     test -z "$(comm -23 /tmp/freeze_before.txt /tmp/freeze_after.txt)"; \
     rm -rf /tmp/shared_wheels /tmp/freeze_before.txt /tmp/freeze_after.txt
+
+# IDC index: the CT image carries data release 24.2.2. idc-index 0.13.7 requires exactly idc-index-data 25.1.1; the
+# build fails if anything else changes or a dependency conflict is added.
+RUN set -eu; \
+    list() { python3 -m pip list --format=freeze | grep -Ev '^idc[-_]index([-_]data)?=='; }; \
+    list > /tmp/before.txt; python3 -m pip check > /tmp/check_before.txt || true; \
+    python3 -m pip install --no-cache-dir idc-index==0.13.7 idc-index-data==25.1.1; \
+    list > /tmp/after.txt; cmp /tmp/before.txt /tmp/after.txt; \
+    python3 -m pip check > /tmp/check_after.txt || true; cmp /tmp/check_before.txt /tmp/check_after.txt; \
+    python3 -c "from idc_index import IDCClient; assert IDCClient().get_idc_version() == 'v25'"; \
+    rm /tmp/before.txt /tmp/after.txt /tmp/check_before.txt /tmp/check_after.txt
 
 # total_mr weights (Datasets 850/851). TOTALSEG_HOME_DIR is inherited from the CT
 # image. Every extracted file must match the manifest, or the build fails.

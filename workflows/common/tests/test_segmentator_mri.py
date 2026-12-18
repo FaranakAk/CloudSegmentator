@@ -1,0 +1,216 @@
+"""Tests for workflows/common/Notebooks/segmentator_mri.py and the MRI model registration.
+
+Run inside an output-conversion or MRI inference image (numpy, nibabel, SimpleITK, pydicom):
+    python3 -m unittest discover -s workflows/common/tests -v
+"""
+import json
+import re
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import nibabel as nib
+import numpy as np
+
+REPO = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(REPO / 'workflows/common/Notebooks'))
+import segmentator_mri as mri  # noqa: E402
+
+RAS = np.diag([-1.0, -1.0, 1.0, 1.0])
+
+
+def nifti(path, data, affine, slope=None):
+    img = nib.Nifti1Image(data, affine)
+    img.set_sform(affine, 1)
+    img.set_qform(affine, 1)
+    if slope is not None:
+        img.header.set_slope_inter(slope, 0)
+    nib.save(img, str(path))
+    return path
+
+
+def dicom_series(folder, cols=6, rows=5, n=4, spacing=(0.8, 0.7), gap=2.5, series_uid='1.2.3.4'):
+    """Axial single-frame MR slices; returns (pixel volume (cols, rows, n), RAS affine of the matching NIfTI)."""
+    import pydicom
+    from pydicom.dataset import Dataset, FileMetaDataset
+    from pydicom.uid import ExplicitVRLittleEndian, generate_uid
+    mr = '1.2.840.10008.5.1.4.1.1.4'
+    origin = np.array([-10.0, 20.0, 30.0])
+    vol = np.arange(cols * rows * n, dtype=np.uint16).reshape(n, rows, cols)
+    for k in range(n):
+        ds = Dataset()
+        ds.file_meta = FileMetaDataset()
+        ds.file_meta.TransferSyntaxUID = ExplicitVRLittleEndian
+        ds.file_meta.MediaStorageSOPClassUID = mr
+        ds.SOPInstanceUID = ds.file_meta.MediaStorageSOPInstanceUID = generate_uid()
+        ds.SOPClassUID, ds.SeriesInstanceUID, ds.Modality = mr, series_uid, 'MR'
+        ds.Rows, ds.Columns, ds.PixelSpacing = rows, cols, [spacing[0], spacing[1]]
+        ds.ImageOrientationPatient = [1, 0, 0, 0, 1, 0]
+        ds.ImagePositionPatient = [float(x) for x in origin + [0, 0, gap * k]]
+        ds.SamplesPerPixel, ds.PhotometricInterpretation = 1, 'MONOCHROME2'
+        ds.BitsAllocated, ds.BitsStored, ds.HighBit, ds.PixelRepresentation = 16, 16, 15, 0
+        ds.PixelData = vol[k].astype('<u2').tobytes()
+        try:
+            pydicom.dcmwrite(str(Path(folder) / f'{k}.dcm'), ds, enforce_file_format=True)
+        except TypeError:                                   # pydicom < 3
+            ds.is_little_endian, ds.is_implicit_VR = True, False
+            ds.save_as(str(Path(folder) / f'{k}.dcm'), write_like_original=False)
+    lps = np.eye(4)
+    lps[:3, 0], lps[:3, 1], lps[:3, 2], lps[:3, 3] = [spacing[1], 0, 0], [0, spacing[0], 0], [0, 0, gap], origin
+    return vol.transpose(2, 1, 0), RAS @ lps
+
+
+def shifted(affine, voxels, axis=0):
+    a = affine.copy()
+    a[:3, 3] += affine[:3, axis] * voxels
+    return a
+
+
+class Tolerance(unittest.TestCase):
+    def test_range(self):
+        self.assertEqual(mri.check_max_offset('0.1'), 0.1)
+        for bad in (0, 0.5, 0.6, -0.1):
+            with self.assertRaises(ValueError):
+                mri.check_max_offset(bad)
+
+    def test_settings_identify_the_criterion(self):
+        self.assertEqual(mri.settings(), {'helper_version': mri.HELPER_VERSION, 'max_voxel_offset': 0.1})
+
+
+class AgainstInputGrid(unittest.TestCase):
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp())
+        self.aff = np.diag([-0.8, -0.7, 2.5, 1.0])
+        self.img = nifti(self.d / 'in.nii.gz', np.zeros((6, 5, 4), np.int16), self.aff, slope=3.0)
+        self.lab = np.zeros((6, 5, 4), np.uint8)
+        self.lab[1:3, 1:3, 1:3] = 2
+
+    def test_offset_semantics(self):
+        self.assertAlmostEqual(mri.grid_offset(self.aff, shifted(self.aff, 0.09, 2), (6, 5, 4))[0], 0.09)
+        ok = nifti(self.d / 'ok.nii.gz', self.lab, shifted(self.aff, 0.09))
+        bad = nifti(self.d / 'bad.nii.gz', self.lab, shifted(self.aff, 0.11, 2))
+        self.assertEqual(mri.mask_errors(self.img, ok, ['1', '2'])[0], [])
+        self.assertIn('displaced', mri.mask_errors(self.img, bad, ['1', '2'])[0][0])
+
+    def test_labels(self):
+        self.assertIn('outside', mri.mask_errors(self.img, nifti(self.d / 'm.nii.gz', self.lab, self.aff), ['1'])[0][0])
+        flt = nifti(self.d / 'f.nii.gz', self.lab.astype(np.float32), self.aff)
+        self.assertIn('not integers', ' '.join(mri.mask_errors(self.img, flt, ['1', '2'])[0]))
+        scaled = nifti(self.d / 's.nii.gz', self.lab, self.aff, slope=2.0)
+        self.assertIn('not integers', ' '.join(mri.mask_errors(self.img, scaled, ['1', '2'])[0]))
+
+    def test_save_checks_native_grid_before_reusing_input_geometry(self):
+        native = nifti(self.d / 'n.nii.gz', self.lab.astype(np.int32), shifted(self.aff, 0.6))
+        with self.assertRaises(RuntimeError):
+            mri.save_on_input_grid(self.img, native, self.d / 'o.nii.gz', ['1', '2'])
+        self.assertFalse((self.d / 'o.nii.gz').exists())
+        native = nifti(self.d / 'n2.nii.gz', self.lab.astype(np.int32), shifted(self.aff, 0.05))
+        mri.save_on_input_grid(self.img, native, self.d / 'o.nii.gz', ['1', '2'])
+        out = nib.load(str(self.d / 'o.nii.gz'))
+        self.assertEqual(out.get_data_dtype(), np.uint8)
+        self.assertTrue(np.array_equal(out.affine, nib.load(str(self.img)).affine))
+        self.assertEqual(float(out.dataobj.slope), 1.0)        # the image's scale factor 3 is not inherited
+        self.assertTrue(np.array_equal(np.asanyarray(out.dataobj), self.lab))
+        mri.save_on_input_grid(self.img, native, self.d / 'o16.nii.gz', ['1', '2', '300'])
+        self.assertEqual(nib.load(str(self.d / 'o16.nii.gz')).get_data_dtype(), np.uint16)
+
+    def test_input_nifti(self):
+        s = self.d / 'series'
+        s.mkdir()
+        self.assertIn('exactly one', mri.input_nifti_errors(s, 'u')[1][0])
+        nifti(s / 'u.nii.gz', np.zeros((6, 5, 4), np.float32), self.aff)
+        self.assertEqual(mri.input_nifti_errors(s, 'u')[1], [])            # float allowed here; model rules are nb2's
+        nifti(s / 'u.nii.gz', np.zeros((6, 5, 4, 2), np.int16), self.aff)
+        self.assertIn('3 dimensions', mri.input_nifti_errors(s, 'u')[1][0])
+        nifti(s / 'v.nii.gz', np.zeros((6, 5, 4), np.int16), self.aff)
+        self.assertIn('exactly one', mri.input_nifti_errors(s, 'u')[1][0])
+
+
+class AgainstSourceDicom(unittest.TestCase):
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp())
+        (self.d / 'dcm').mkdir()
+        self.vol, self.aff = dicom_series(self.d / 'dcm')
+        self.slices = mri.read_source_slices(self.d / 'dcm')
+
+    def check(self, data, affine, pixels=False):
+        return mri.spatial_errors(self.slices, nifti(self.d / 'x.nii.gz', data, affine), 0.1, pixels)
+
+    def test_correct_image_and_small_offset_pass(self):
+        errors, off = self.check(self.vol, self.aff, True)
+        self.assertEqual(errors, [])
+        self.assertLess(off['max_offset_voxels'], 1e-4)
+        errors, off = self.check(self.vol, shifted(self.aff, 0.05, 2), True)
+        self.assertEqual(errors, [])
+        self.assertAlmostEqual(off['max_offset_voxels'], 0.05, places=4)
+        self.assertAlmostEqual(off['max_offset_mm'], 0.125, places=4)
+
+    def test_material_errors_are_refused(self):
+        self.assertIn('voxel centres up to', self.check(self.vol, shifted(self.aff, 0.2), False)[0][0])
+        self.assertTrue(self.check(self.vol, shifted(self.aff, 0.5, 2), False)[0])
+        self.assertIn('exactly the DICOM slices', self.check(self.vol[..., :-1], self.aff, False)[0][0])
+        self.assertTrue(self.check(self.vol, self.aff @ np.diag([-1, 1, 1, 1]), False)[0])   # mirrored header
+        changed = self.vol.copy()
+        changed[2, 2, 2] += 1
+        self.assertIn('differ', self.check(changed, self.aff, True)[0][0])
+
+    def test_check_mask_records_and_source_completeness(self):
+        ref = nifti(self.d / 'ref.nii.gz', self.vol, self.aff)
+        mask = nifti(self.d / 'mask.nii.gz', (self.vol % 3).astype(np.uint8), self.aff)
+        rec = {}
+        self.assertEqual(mri.check_mask(rec, '1.2.3.4', self.d / 'dcm', ref, mask, 'm', 0.1, lambda: 4), [])
+        self.assertEqual(rec['1.2.3.4']['source_check'], 'IDC index instance count')
+        self.assertEqual(rec['1.2.3.4']['settings'], mri.settings(0.1))
+        rec = {}
+        self.assertIn('IDC index lists 5', mri.check_mask(rec, '1.2.3.4', self.d / 'dcm', ref, mask, 'm', 0.1, 5)[0])
+        rec = {}
+        self.assertEqual(mri.check_mask(rec, '1.2.3.4', self.d / 'dcm', ref, mask, 'm', 0.1, None), [])
+        self.assertIn('not verified', rec['1.2.3.4']['source_check'])
+        aux = nifti(self.d / 'unc.nii.gz', self.vol.astype(np.float32) / 7, self.aff)        # uncertainty map
+        self.assertIn('not an integer type', mri.check_mask({}, '1.2.3.4', self.d / 'dcm', ref, aux, 'u', 0.1, 4)[0])
+        # a map stored as integers with a scale factor, as when saved with an integer template header
+        img = nib.Nifti1Image((self.vol > 50).astype(np.float32) * 0.37, self.aff, nib.load(str(mask)).header)
+        nib.save(img, str(self.d / 'unc_int.nii.gz'))
+        self.assertEqual(nib.load(str(self.d / 'unc_int.nii.gz')).get_data_dtype(), np.uint8)
+        self.assertIn('scale factor', mri.check_mask({}, '1.2.3.4', self.d / 'dcm', ref, self.d / 'unc_int.nii.gz',
+                                                     'u', 0.1, 4)[0])
+
+    def test_source_identifiers(self):
+        s = [dict(x) for x in self.slices]
+        self.assertEqual(mri.source_errors('1.2.3.4', s, 4)[0], [])
+        s[1]['sop_uid'] = s[0]['sop_uid']
+        self.assertIn('repeated SOPInstanceUID', ' '.join(mri.source_errors('1.2.3.4', s, 4)[0]))
+        self.assertIn('another series', ' '.join(mri.source_errors('9.9', self.slices, 4)[0]))
+
+
+class Registration(unittest.TestCase):
+    """Every model that uses the MRI path must be registered in nb3's MRI_MODEL_IDS (terminology fails closed)."""
+
+    def test_mri_models_are_registered(self):
+        nb3 = json.loads((REPO / 'workflows/common/Notebooks/outputConversionNotebook.ipynb').read_text(encoding='utf-8'))
+        text = '\n'.join(''.join(c['source']) for c in nb3['cells'])
+        (ids,) = re.findall(r"^MRI_MODEL_IDS = \(([^)]*)\)", text, re.M)
+        registered = set(re.findall(r"'([^']+)'", ids))
+        mri_notebooks = set()
+        for nb2 in (REPO / 'workflows/models').glob('*/Notebooks/inference.ipynb'):
+            if 'segmentator_mri' in nb2.read_text(encoding='utf-8'):
+                mri_notebooks.add(nb2.relative_to(REPO).as_posix())
+        self.assertTrue(mri_notebooks)
+        presets_for = {n: [] for n in mri_notebooks}
+        for preset in (REPO / 'workflows/models').glob('*/inputs*.json'):
+            p = json.loads(preset.read_text(encoding='utf-8'))
+            uses_mri = (p.get('Segmentator.inferenceNotebookPath') in mri_notebooks
+                        or 'output-conversion-mr' in p.get('Segmentator.outputConversionDocker', ''))
+            if uses_mri:
+                self.assertIn(p.get('Segmentator.modelName'), registered, f'{preset.name}: register the model ID')
+                self.assertIn('output-conversion-mr', p.get('Segmentator.outputConversionDocker', ''), preset.name)
+                presets_for.setdefault(p.get('Segmentator.inferenceNotebookPath'), []).append(preset.name)
+            else:
+                self.assertNotIn(p.get('Segmentator.modelName'), registered, f'{preset.name}: CT preset with an MRI ID')
+        for nb2, presets in presets_for.items():
+            self.assertTrue(presets, f'{nb2} imports segmentator_mri but no preset uses it')
+
+
+if __name__ == '__main__':
+    unittest.main()
