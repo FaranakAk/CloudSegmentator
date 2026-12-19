@@ -1,0 +1,24 @@
+{
+  "Segmentator.yamlListOfSeriesInstanceUIDs": "this.SeriesInstanceUIDs",
+
+  "Segmentator.modelName": "impact_seg",
+  "Segmentator.inferenceDocker": "<SEGMENTATOR_REGISTRY>/cloudsegmentator-inference-impact-seg@sha256:<digest>",
+  "Segmentator.outputConversionDocker": "<SEGMENTATOR_REGISTRY>/cloudsegmentator-output-conversion-mr@sha256:<digest>",
+  "Segmentator.inferenceNotebookPath": "workflows/models/impact_seg/Notebooks/inference.ipynb",
+  "Segmentator.snomedMappingPath": "workflows/common/resources/mri_terminology/snomed_mapping_impact_seg.IDCMR_TEMP.PROVISIONAL.csv",
+  "Segmentator.inferenceParamsYaml": "",
+
+  "Segmentator.gitRepo": "ImagingDataCommons/CloudSegmentator",
+  "Segmentator.gitBranch": "<full commit SHA>",
+
+  "Segmentator.runRadiomics": false,
+  "Segmentator.runStructuredReport": false,
+  "Segmentator.segmentationType": "binary",
+  "Segmentator.segmentationCompression": "none",
+
+  "Segmentator.checkpointGcsPath": "",
+  "Segmentator.dicomSegBucketUri": "",
+  "Segmentator.dicomStoreImportUri": "",
+
+  "Segmentator.inferenceRAM": 26
+}

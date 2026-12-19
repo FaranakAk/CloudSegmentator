@@ -1,0 +1,5 @@
+# Operator-supplied build context, never committed: the HF snapshot (application files and ~3 GB of fold
+# checkpoints, verified against weights/snapshot_sha256.txt at build) and the SNOMED mapping (decision N5).
+weights/hf/
+snomed_mappings/*
+!snomed_mappings/README.md

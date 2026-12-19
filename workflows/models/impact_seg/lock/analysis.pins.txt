@@ -1,0 +1,6 @@
+# IMPACT-Seg analysis venv (impact_seg_derive.py: vendored ims_analysis / ims_geometry). Same pins as the research
+# analysis environment: numpy 2.5.5 (as the inference venv), scipy 1.17.1, SimpleITK 2.5.8. All three need their
+# manylinux x86_64 / cp312 hashes from build_linux_lock.py.
+numpy==2.5.5
+scipy==1.17.1
+simpleitk==2.5.8

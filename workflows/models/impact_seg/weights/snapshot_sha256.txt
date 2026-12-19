@@ -1,0 +1,20 @@
+# HF snapshot HCedric/IMPACTSeg @ 21c630b7987c70fac1bd5dd4613f5b3bab56a3d8 (app fine-3d), sha256sum format.
+# Paths relative to hub/models--HCedric--IMPACTSeg/snapshots/21c630b7987c70fac1bd5dd4613f5b3bab56a3d8/.
+# Source: idc_mri_segmentation/environment/impactseg-k190-cu126/checkpoint_manifest.csv (git blob SHA-1 matched upstream).
+be0bddfdfa0f1a80e182acb981e8832fdc312a5ec1a9e9bb183e14ad2c68de80  fine-3d/Evaluation.yml
+57517a9459c80adf18134f7bba98c9d64e8e005eadd663857d86a2a308268be1  fine-3d/Prediction.yml
+afc955d97d7da46183fe9661af6c911f566cdd18716a343a9a744e78479c65ff  fine-3d/Uncertainty.yml
+11a2f00a8daac59b5abfc7e544eb10a65ea0bbb1234a4e7bba4f9a1bb75e20d0  fine-3d/app.json
+b53ee26e6ff1da219b0563333a76d2c9ec19eec713d6ee54e11a1edacb0e9f3d  fine-3d/extension/.gitignore
+3a5b1dedcdf1711e20d318445f87222f93d7d83754063fdebfcbf11c5ba86d7d  fine-3d/extension/Cargo.lock
+8ff183ac0b1230dc7143b2204e4baf0f8846262d9f111e9bd23a781db76e05d9  fine-3d/extension/Cargo.toml
+5d7df970d0f4f53f7d80198c4984a578fa5550a4468549216150c97d340382bd  fine-3d/extension/src/lib.rs
+737150d804b38dd59258214d7a19de42f77b2c51c01dd6c5fcfae596aac264e5  fine-3d/fold1.safetensors
+f9db007049bddb64fd74f7885f52ebcc58a258578b80390bf040352ed0e02b08  fine-3d/fold2.safetensors
+ec6b8ef7dc79f6fc714391b55570c22a6acbfe8f0c004594a1a98b951e2fee78  fine-3d/fold3.safetensors
+691f6cf3207cb13b66ab849b7c5484bbfe0401e6bdca6993040f83e39492c847  fine-3d/fold4.safetensors
+f1d6527ab88ce4ffa1062ecfe9b0588ef30579e9c4a4eaa87e8303dbe7cd9118  fine-3d/fold5.safetensors
+d9611cdd5f5b0ad012e6dc6363904a2164875bb874f931f1f993e4a5ec5f6b74  fine-3d/fusion.py
+1d178c99361bf55e25c1f0bc787cd175e8945dc368f5d7d49a91b61839b2109c  fine-3d/icon.png
+4ff81cb92a559a53bb256728e64daf17dba558f4e5a88b6ae14cf363fa01b194  fine-3d/impactseg.wasm
+d498398a99890ae68543f37731a685169ff7a35ec7f16872a21fffd7f1a876d0  fine-3d/model.py

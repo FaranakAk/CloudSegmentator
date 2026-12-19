@@ -1,0 +1,4 @@
+# Byte-identical copies of the validated IMPACT-Seg batch modules (idc_mri_segmentation/impactseg/batch/).
+# Verified by tests/test_impact_seg.py and at image build. Do not edit: change the source and re-vendor.
+e443b0392d540aadb872e08ab542e8cea5797e555fcccbed2664e2370a370113  ims_geometry.py
+b14985f4268be5af91e345d2065f75506dbc67a2c31120a7f2602f4b276c79d1  ims_analysis.py
