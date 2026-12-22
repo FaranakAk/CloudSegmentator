@@ -1,0 +1,4 @@
+# Added to the base image's system Python (nb2 itself and the shared segmentator_mri checks, which need SimpleITK).
+# Same SimpleITK as the engine; hash from build_linux_lock.py. idc-index 0.13.7 / idc-index-data 25.1.1 are installed
+# by the Dockerfile exactly as in totalseg_mr (shared IDC v25 convention), with an unchanged-freeze check.
+simpleitk==2.5.8

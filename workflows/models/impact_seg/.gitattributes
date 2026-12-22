@@ -1,0 +1,12 @@
+# Model-local line-ending policy (the repository default is core.autocrlf on Windows checkouts):
+# every text file is stored and checked out with LF, so the Linux image build sees the same bytes everywhere
+# (sha256sum manifests, Dockerfile heredocs, notebooks fetched by the WDL).
+* text=auto eol=lf
+# Vendored research modules are byte-identical copies (CRLF, as validated) whose SHA-256 is pinned in
+# vendor/SOURCES.sha256: no end-of-line conversion at all, on any platform.
+vendor/ims_analysis.py -text
+vendor/ims_geometry.py -text
+# Binary or byte-pinned data
+*.safetensors binary
+*.mha binary
+*.nii.gz binary

@@ -1,0 +1,6 @@
+# Hashed Linux lock (x86_64, CPython 3.12.3) for the IMPACT-Seg system environment,
+# resolved by pip in the base image from system.pins.txt (build_linux_lock.py). Install only with
+# pip install --no-deps --require-hashes --only-binary :all: -r <this file>; then pip check.
+# The indexes it was resolved from (the hashes, not the indexes, fix every file):
+--index-url https://pypi.org/simple
+simpleitk==2.5.8 --hash=sha256:4c6e27e172daf8c4075b62c01c1b25e0fc69ef35a3453f23db031ab321a20cef
