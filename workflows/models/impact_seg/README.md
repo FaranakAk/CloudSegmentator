@@ -79,16 +79,51 @@ The standardized NIfTI is made with a temporary SimpleITK NIfTI of the MHA, the 
 `segmentator_mri.save_on_input_grid` (grid within 0.1 voxel) and a voxel-for-voxel comparison with the MHA. A
 suppressed ID, an ID outside the 126, or a label outside the model grid fails the series.
 
-Checkpointing tars the whole model folder, so the MHA and all subfolders survive a restore unchanged. Primary and
-auxiliary outputs are validated separately (`validate_primary`, `validate_auxiliary`):
+Checkpointing keeps two **units** per series, each a tar of exact files, so the MHA and all subfolders survive a
+restore unchanged:
+
+| Object under `<checkpoint_gcs>/<run_id>/seg/<uid>/` | Holds | Saved |
+|---|---|---|
+| `impact_seg.tar.lz4` (primary unit) | `segmentations/`, `native/`, `coverage/`, `label_map.json`, `output_record.json`, `engine_run.json` | once, by the attempt that computed it, before any auxiliary work |
+| `impact_seg_uncertainty.tar.lz4` (auxiliary unit) | `uncertainty_status.json` (state `complete`) and `uncertainty/` | once its state is `complete`; `pending`, `failed` and `disabled` are never saved |
+
+Each unit carries `checkpoint_unit.json` (schema `cloudsegmentator.impact_seg.checkpoint_unit/1`) written by its
+producer: the ledger attempt id and start, the execution record of the engine calls that produced it, the identities,
+the exact inventory and file hashes and, for the auxiliary unit, the primary unit it is bound to (record SHA-256,
+payload, generation). The notebook (not the image) does this; the shared checkpoint helper is used unchanged.
+
+- **Restore**: a unit is merged only after its archive (the listed generation, size, MD5, CRC32C), member paths, record,
+  inventory, payload hashes, identities, producer (an earlier attempt with a ledger record; object and save times
+  consistent with it) and binding verify. Anything else, including objects of another series or name, is isolated (not
+  merged, recorded) and recomputed.
+- **Save**: a unit is uploaded only when this attempt's recorded engine calls produced it (`if_generation_match` on the
+  generation this attempt knows), then read back by that generation (archive, record and payload). A restored,
+  unchanged unit is never uploaded again, so its producer stays its own. Hash equality never counts as computation.
+- **Evidence**: every save, read-back, rejection and failure is journalled per attempt
+  (`<run_id>/evidence/impact_seg/<attempt id>.json`). The final attempt copies the listing with generations, the unit
+  records, the read-backs, every journal and an attribution per unit into `engine_provenance.json`
+  (`checkpoint_evidence`). A unit whose generation, read-back, payload or producer does not check out is
+  `attributed: false`.
+- Log lines per series: `  [unit] <uid> impact_seg primary computed|rejected_recomputed|restored_validated …` and
+  `  [unit] <uid> impact_seg uncertainty computed|recomputed|restored_validated|disabled|failed …`; a fully restored
+  series also prints `  restored from checkpoint (validated); uncertainty <state>`, a series whose primary was
+  computed in this attempt `  impact_seg: <s>s primary computed …`, and a series whose primary was restored but whose
+  uncertainty ran `  partially restored: primary restored_validated, uncertainty <state> …`.
+- **GPU memory**: `nvidia-smi` is polled every second (`engine_provenance.json` `gpu_memory`): GPU identity and total,
+  every sample with its time and phase (`<uid>/coverage`, `<uid>/primary`, `<uid>/uncertainty`), the sample count,
+  failed polls and the sampled peak. It is a device-level sampled peak, not the PyTorch allocator peak.
+
+Tests: `tests/test_impact_seg_nb2_checkpoint_units.py` runs whole notebook attempts in the built image against a local
+GCS stand-in (`tests/nb_harness.py`, `tests/fake_gcs.py`), with no model, GPU or network.
+
+Primary and auxiliary outputs are validated separately (`validate_primary`, `validate_auxiliary`):
 
 - A restored primary is reused only if it matches the current input and **inference identity**: the launcher,
   restoration, common and nb2 modules, the shared `segmentator_mri.py`, the snapshot manifest, the effective
   configuration, the label map, and `C.inference_build_sha256` (base image, Dockerfile, inference and system locks and
   installed packages, inference code, vendored geometry). Otherwise the primary is re-run. The uncertainty mode and
   the downstream analysis code (the `analysis` section of `image_build.json`) are not part of it.
-- The validated primary is checkpointed before any auxiliary work (state `pending`). The checkpoint is updated after
-  a successful auxiliary completion.
+- The validated primary unit is saved before any auxiliary work; the auxiliary unit after a successful completion.
 - A restored auxiliary output is kept only if it is `complete` and matches this primary, input and **auxiliary
   identity** (method, effective uncertainty configuration, ordered checkpoints, restoration module, KonfAI restoration
   sources). Anything else is removed and recomputed without repeating the primary: `pending`, `failed`, tampered, or
