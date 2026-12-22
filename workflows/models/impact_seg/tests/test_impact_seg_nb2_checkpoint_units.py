@@ -184,6 +184,116 @@ class Sampler(unittest.TestCase):
                                                              'u/uncertainty', 'idle', 'u/fold3', 'idle'])
 
 
+class Binding(unittest.TestCase):
+    """Primary/auxiliary binding and the finalization order, from the definitions cell alone (runs anywhere)."""
+
+    PRIM = {'record_sha256': 'a' * 64, 'payload_sha256': 'b' * 64, 'generation': 1700000000123456,
+            'producer_attempt_id': '1700000000123'}
+    OTHER = {'record_sha256': 'c' * 64, 'payload_sha256': 'd' * 64, 'generation': 1700000000123457,
+             'producer_attempt_id': 'wrong_attempt'}
+
+    def setUp(self):
+        self.ns = definitions_namespace()
+        self.be = self.ns['binding_errors']
+
+    def test_exact_binding_accepted(self):
+        self.assertEqual(self.be(dict(self.PRIM), dict(self.PRIM, files_sha256={}, record={})), [])
+
+    def test_each_field_contradiction_rejected(self):
+        for k in self.ns['BINDING_FIELDS']:
+            with self.subTest(field=k):
+                e = self.be(dict(self.PRIM, **{k: self.OTHER[k]}), self.PRIM)
+                self.assertEqual(len(e), 1, e)
+                self.assertTrue(e[0].startswith(f'stale binding: bound to another primary unit (primary_unit.{k} '), e)
+
+    def test_missing_malformed_and_extra_fields_rejected(self):
+        cases = {'orphaned': (dict(self.PRIM), None, 'orphaned: no accepted primary unit'),
+                 'none': (None, self.PRIM, 'binding missing or malformed: primary_unit is NoneType'),
+                 'list': ([], self.PRIM, 'binding missing or malformed: primary_unit is list'),
+                 'extra': (dict(self.PRIM, note='x'), self.PRIM, "unexpected primary_unit field(s) ['note']"),
+                 'gen_str': (dict(self.PRIM, generation=str(self.PRIM['generation'])), self.PRIM,
+                             'binding malformed: primary_unit.generation'),
+                 'gen_bool': (dict(self.PRIM, generation=True), dict(self.PRIM, generation=True),
+                              'binding malformed: primary_unit.generation'),
+                 'gen_zero': (dict(self.PRIM, generation=0), self.PRIM, 'binding malformed: primary_unit.generation'),
+                 'sha_upper': (dict(self.PRIM, record_sha256='A' * 64), self.PRIM,
+                               'binding malformed: primary_unit.record_sha256'),
+                 'sha_short': (dict(self.PRIM, payload_sha256='b' * 63), self.PRIM,
+                               'binding malformed: primary_unit.payload_sha256'),
+                 'producer_int': (dict(self.PRIM, producer_attempt_id=1700000000123), self.PRIM,
+                                  'binding malformed: primary_unit.producer_attempt_id'),
+                 'producer_empty': (dict(self.PRIM, producer_attempt_id=''), dict(self.PRIM, producer_attempt_id=''),
+                                    'binding malformed: primary_unit.producer_attempt_id')}
+        for k in self.ns['BINDING_FIELDS']:
+            b = dict(self.PRIM)
+            del b[k]
+            cases[f'missing_{k}'] = (b, self.PRIM, f'binding missing: primary_unit.{k}')
+        for name, (b, prim, want) in cases.items():
+            with self.subTest(case=name):
+                e = self.be(b, prim)
+                self.assertTrue(any(want in x for x in e), e)
+
+    def test_restore_check_rejects_a_wrong_primary_producer_only(self):
+        """The coordinator's exercise: a K2-like auxiliary record, consistent in every respect but
+        primary_unit.producer_attempt_id, must be rejected by _check()."""
+        import types
+        ns, uid, t0 = self.ns, '1.2.3.4.5', 1700000000.0
+        status_file = 'uncertainty_status.json'
+        unc = [f'fold_{i}.nii.gz' for i in range(5)] + ['uncertainty_run.json']
+        masks = {f: f'{i}' * 64 for i, f in enumerate(C.FOLDS)}
+        ns['C'], ns['MODEL'] = C, 'impact_seg'
+        ns['M'] = types.SimpleNamespace(STATUS_FILE=status_file, UNCERTAINTY_FILES=tuple(unc))
+        d = Path(tempfile.mkdtemp(prefix='impact_seg_bind_'))
+        self.addCleanup(shutil.rmtree, d, True)
+        (d / status_file).write_text(json.dumps({'state': 'complete', 'identity_sha256': 'e' * 64,
+                                                 'fold_masks': [{'fold': f, 'native_sha256': h} for f, h in masks.items()]}))
+        files = {r: '9' * 64 for r in ns['unit_inventory']('auxiliary', uid)}
+        U = ns['CheckpointUnits'].__new__(ns['CheckpointUnits'])
+        U.run_id, U.identity_sha256, U.aux_identity_sha256, U.mode = 'S1_W1', 'f' * 64, 'e' * 64, 'stack'
+        U.attempt = {'kind': 'inference', 'id': '1700000900000', 'start_epoch': t0 + 900}
+        U.prior = {self.PRIM['producer_attempt_id']: {'id': self.PRIM['producer_attempt_id'], 'start_epoch': t0}}
+        U.units = {uid: {'primary': {'restored': dict(self.PRIM)}, 'auxiliary': {}}}
+        name = f'seg/{uid}/impact_seg_uncertainty.tar.lz4'
+        rec = {'schema': ns['UNIT_SCHEMA'], 'unit': 'auxiliary', 'model': 'impact_seg', 'uid': uid, 'run_id': 'S1_W1',
+               'object': name, 'files_sha256': files, 'payload_sha256': C.canonical_sha256(files), 'mode': 'stack',
+               'aux_identity_sha256': 'e' * 64, 'state': 'complete', 'status_sha256': files[status_file],
+               'execution': {'uncertainty': {'ok': True, 'restored_sha256': masks}},
+               'producer': {'kind': 'inference', 'attempt_id': self.PRIM['producer_attempt_id'],
+                            'attempt_start_epoch': t0},
+               'saved_epoch': t0 + 10, 'primary_unit': dict(self.PRIM)}
+        meta = {'time_created_epoch': t0 + 11}
+        self.assertEqual(U._check('auxiliary', uid, name, meta, rec, files, d), [])
+        for k in self.ns['BINDING_FIELDS']:
+            with self.subTest(field=k):
+                bad = dict(rec, primary_unit=dict(self.PRIM, **{k: self.OTHER[k]}))
+                e = U._check('auxiliary', uid, name, meta, bad, files, d)
+                self.assertEqual([x for x in e if f'primary_unit.{k}' in x], e)
+                self.assertEqual(len(e), 1)
+        e = U._check('auxiliary', uid, name, meta, dict(rec, producer=dict(rec['producer'], attempt_id=1700000000123)),
+                     files, d)
+        self.assertTrue(any('is not a non-empty string' in x for x in e), e)
+
+    def test_restore_and_final_attribution_share_the_complete_comparison(self):
+        src = [c for c in notebook_cells() if 'class GpuMemorySampler' in c][0]
+
+        def body(name):
+            i = src.index(f'    def {name}(')
+            j = src.find('\n    def ', i + 1)
+            return src[i:j if j > 0 else None]
+        self.assertIn('binding_errors(', body('_check'))
+        self.assertIn('binding_errors(', body('_final_evidence'))
+        self.assertNotIn("b.get('record_sha256')", src)               # no partial comparison left anywhere
+
+    def test_finalization_order(self):
+        src = [c for c in notebook_cells() if 'class GpuMemorySampler' in c][0]
+        i = src.index('    def _final_evidence(')
+        f = src[i:]
+        seal, listing = f.index('self._seal_and_upload_journal()'), f.index("self._list_objects('')")
+        self.assertLess(seal, listing)                                 # the final journal precedes the final listing
+        self.assertNotIn('flush_journal', f)                           # nothing is written after the seal
+        self.assertNotIn('_read_back(', f[seal:])                      # read-back retries happen before the seal
+
+
 @needs_image
 class NotebookAttempts(unittest.TestCase):
     """Each test runs one or more notebook attempts of one run (same run_id, same checkpoint prefix)."""
@@ -420,18 +530,170 @@ class NotebookAttempts(unittest.TestCase):
         self.assertEqual(self.unit_ev(r)['state'], 'computed')
         self.assertEqual(self.unit_ev(r, unit='auxiliary')['state'], 'recomputed')
 
-    def test_stale_primary_binding_rejected(self):
-        self.complete_run()
-
-        def stale(d):
+    # ---------------------------------------------------------------------------- binding (I3.1: all four fields)
+    def rebind(self, change):
+        """Rewrite the auxiliary unit consistently (a new archive and record, valid in every other respect) with
+        change(primary_unit) applied to its binding."""
+        def mutate(d):
             rec = json.loads((d / 'checkpoint_unit.json').read_text())
-            rec['primary_unit']['record_sha256'] = '0' * 64
+            rec['primary_unit'] = change(rec['primary_unit'])
             (d / 'checkpoint_unit.json').write_text(json.dumps(rec))
-        self.rewrite_unit(stale, unit='auxiliary')
+        self.rewrite_unit(mutate, unit='auxiliary')
+
+    def assert_aux_rejected_primary_kept(self, r, reason, p_gen):
+        self.assertIn('uncertainty checkpoint REJECTED (not restored)', r['log'])
+        self.assertIn(reason, r['log'])
+        self.assertEqual(self.kinds(r), ['uncertainty'])              # only the auxiliary work is redone
+        pe, ae = self.unit_ev(r), self.unit_ev(r, unit='auxiliary')
+        a_prev = sorted(self.ledger(), key=lambda x: x['start_epoch'])[0]['id']
+        me = r['prov']['checkpoint_evidence']['attempt']['id']
+        # The accepted primary unit is unaffected: kept, not uploaded again, still attributed to its producer.
+        self.assertEqual((pe['state'], pe['stored_by'], pe['attribution']['producer_attempt_id']),
+                         ('restored_validated', 'earlier_attempt', a_prev))
+        self.assertEqual(self.head()['generation'], p_gen)
+        self.assertEqual(r['units_stats']['units_uploaded'], 1)
+        self.assertEqual((ae['state'], ae['attribution']['producer_attempt_id']), ('recomputed', me))
+        self.assertEqual(ae['record']['primary_unit'], {'record_sha256': pe['record_sha256'],
+                                                       'payload_sha256': pe['record']['payload_sha256'],
+                                                       'generation': p_gen, 'producer_attempt_id': a_prev})
+        self.assertTrue(any(reason in x for x in ae['record']['supersedes']['rejected_reasons']))
+
+    def binding_field_case(self, field, value):
+        self.complete_run()
+        p_gen = self.head()['generation']
+        self.rebind(lambda b: dict(b, **{field: value(b[field])}))
         r = self.ok(self.attempt())
-        self.assertIn('stale binding: bound to another primary unit', r['log'])
-        self.assertEqual(self.kinds(r), ['uncertainty'])
-        self.assertEqual(self.unit_ev(r)['state'], 'restored_validated')
+        self.assert_aux_rejected_primary_kept(
+            r, f'stale binding: bound to another primary unit (primary_unit.{field} ', p_gen)
+
+    def test_binding_record_sha256_contradiction_rejected(self):
+        self.binding_field_case('record_sha256', lambda v: '0' * 64)
+
+    def test_binding_payload_sha256_contradiction_rejected(self):
+        self.binding_field_case('payload_sha256', lambda v: 'f' * 64)
+
+    def test_binding_generation_contradiction_rejected(self):
+        self.binding_field_case('generation', lambda v: v + 1)
+
+    def test_binding_producer_attempt_id_contradiction_rejected(self):
+        # Archive and record consistently rewritten; only the primary producer id contradicts the accepted primary.
+        self.binding_field_case('producer_attempt_id', lambda v: 'wrong_attempt')
+
+    def test_binding_missing_and_malformed_rejected(self):
+        self.complete_run()
+        p_gen = self.head()['generation']
+        cases = [('missing field', lambda b: {k: v for k, v in b.items() if k != 'generation'},
+                  'binding missing: primary_unit.generation'),
+                 ('not an object', lambda b: None, 'binding missing or malformed: primary_unit is NoneType'),
+                 ('generation as text', lambda b: dict(b, generation=str(b['generation'])),
+                  'binding malformed: primary_unit.generation'),
+                 ('malformed hash', lambda b: dict(b, record_sha256='XYZ'), 'binding malformed: primary_unit.record_sha256'),
+                 ('extra field', lambda b: dict(b, note='x'), "unexpected primary_unit field(s) ['note']")]
+        for what, change, reason in cases:          # each attempt recomputes and stores a valid auxiliary unit again
+            with self.subTest(case=what):
+                self.rebind(change)
+                self.assert_aux_rejected_primary_kept(self.ok(self.attempt()), reason, p_gen)
+
+    # ------------------------------------------------------------------------- finalization (I3.1: one snapshot)
+    def journal_name(self, r):
+        return f"{ROOT}/evidence/impact_seg/{r['prov']['checkpoint_evidence']['attempt']['id']}.json"
+
+    def assert_consistent_snapshot(self, r):
+        """A successful finalization: the final journal is the live object at the generation the listing shows, its
+        bytes are the embedded text, and the final listing is the live state after the notebook ended."""
+        import hashlib
+        ev = r['prov']['checkpoint_evidence']
+        fin, fj = ev['finalization'], ev['finalization']['final_journal']
+        self.assertEqual((fin['status'], fin['problems']), ('complete', []))
+        live = self.store.head(self.journal_name(r))
+        self.assertEqual((fj['uploaded'], fj['generation'], fj['listed_generation']),
+                         (True, live['generation'], live['generation']))
+        self.assertTrue(fj['readback']['ok'])
+        self.assertEqual(fj['readback']['generation'], fj['generation'])
+        data = self.store.get(self.journal_name(r))
+        self.assertEqual(hashlib.sha256(ev['final_journal_text'].encode('utf-8')).hexdigest(), fj['sha256'])
+        self.assertEqual(hashlib.sha256(data).hexdigest(), fj['sha256'])
+        self.assertEqual(json.loads(data), ev['journal'])
+        self.assertTrue(ev['journal']['final'])
+        self.assertEqual(ev['journal']['previous_journal_generation'], fj['expected_generation'])
+        self.assertNotEqual(fj['expected_generation'], fj['generation'])
+        listed = {o['name']: o['generation'] for o in ev['listing_final']}
+        stored = {n[len(ROOT) + 1:]: self.store.head(n)['generation'] for n in self.store.names(f'{ROOT}/')}
+        self.assertEqual(listed, stored)                     # nothing was written after the final listing
+        for u in ev['units'].values():
+            for unit in u.values():
+                if 'generation' in unit:
+                    self.assertEqual(unit['generation_listed'], unit['generation'])
+        me = ev['attempt']['id']
+        self.assertTrue(fin['ledger'][me]['equals_record_at_seal'])
+        self.assertEqual(fin['ledger'][me]['record'], ev['journal']['attempt_ledger_at_seal'])
+        self.assertEqual(ev['diagnostics_after_snapshot'], [])
+        self.assertIn('[unit] evidence finalization complete: final journal generation', r['log'])
+        return ev
+
+    def test_finalization_snapshot_consistent_single_attempt(self):
+        ev = self.assert_consistent_snapshot(self.complete_run())
+        self.assertEqual(ev['attempt_journals'], {})
+        self.assertTrue(all(u['attribution']['attributed'] for u in ev['units'][UID].values()))
+
+    def test_finalization_snapshot_consistent_across_attempts(self):
+        self.assertEqual(self.attempt(inject={'uncertainty': 'interrupt'})['status'], 'preempted')
+        a1 = self.ledger()[0]['id']
+        r = self.ok(self.attempt())
+        ev = self.assert_consistent_snapshot(r)
+        j1 = ev['attempt_journals'][f'evidence/impact_seg/{a1}.json']
+        self.assertEqual(j1['generation'], self.store.head(f'{ROOT}/evidence/impact_seg/{a1}.json')['generation'])
+        self.assertFalse(j1['journal']['final'])             # A1 was preempted before any finalization
+        self.assertTrue(ev['finalization']['ledger'][a1]['equals_record_read_at_restore'])
+
+    def final_fault_case(self, faults, code):
+        r = self.ok(self.attempt(faults=faults))
+        ev = r['prov']['checkpoint_evidence']
+        fin = ev['finalization']
+        self.assertEqual(fin['status'], 'incomplete')
+        self.assertIn(code, [p['code'] for p in fin['problems']])
+        self.assertIn(f'[unit] WARNING checkpoint evidence finalization: {code}', r['log'])
+        self.assertEqual(r['prov']['uncertainty']['states']['complete'], [UID])   # delivery unaffected
+        return r, ev
+
+    def test_final_journal_upload_failure(self):
+        r, ev = self.final_fault_case([{'op': 'upload', 'match': 'evidence/impact_seg/', 'content': '"final": true',
+                                        'action': 'error'}], 'journal_upload_failed')
+        fj = ev['finalization']['final_journal']
+        self.assertEqual((fj['uploaded'], fj['generation']), (False, None))
+        self.assertFalse(json.loads(self.store.get(self.journal_name(r)))['final'])   # the stored one is intermediate
+        self.assertTrue(ev['journal']['final'])                                     # the evidence holds the sealed one
+        self.assertTrue(all(u['attribution']['attributed'] for u in ev['units'][UID].values()))
+
+    def test_final_journal_readback_failure(self):
+        r, ev = self.final_fault_case([{'op': 'download', 'match': 'evidence/impact_seg/', 'action': 'corrupt'}],
+                                      'journal_readback_failed')
+        self.assertFalse(ev['finalization']['final_journal']['readback']['ok'])
+
+    def test_final_listing_failure(self):
+        r, ev = self.final_fault_case([{'op': 'list', 'match': f'{ROOT}/', 'exact': True, 'action': 'error'}],
+                                      'final_listing_failed')
+        self.assertIsNone(ev['listing_final'])
+        for u in ev['units'][UID].values():
+            self.assertFalse(u['attribution']['attributed'])
+            self.assertIn('no final listing: the live generation is unverified', u['attribution']['errors'])
+
+    def test_final_journal_generation_changed_after_upload(self):
+        r, ev = self.final_fault_case([{'op': 'upload', 'match': 'evidence/impact_seg/', 'content': '"final": true',
+                                        'action': 'overwrite_after'}], 'journal_generation_changed')
+        fj = ev['finalization']['final_journal']
+        self.assertNotEqual(fj['listed_generation'], fj['generation'])
+
+    def test_ledger_changed_or_unknown_after_restore(self):
+        self.assertEqual(self.attempt(inject={'uncertainty': 'interrupt'})['status'], 'preempted')
+        a1 = self.ledger()[0]
+        writes = [{'name': f'{ROOT}/attempts/inference/{a1["id"]}.json', 'data': json.dumps(dict(a1, phase='x'))},
+                  {'name': f'{ROOT}/attempts/inference/1.json', 'data': json.dumps({'id': '1', 'kind': 'inference'})}]
+        r, ev = self.final_fault_case([{'op': 'upload', 'match': 'impact_seg_uncertainty', 'action': 'also_write',
+                                        'writes': writes}], 'ledger_record_changed')
+        codes = [p['code'] for p in ev['finalization']['problems']]
+        self.assertIn('ledger_record_unknown', codes)
+        self.assertFalse(ev['finalization']['ledger'][a1['id']]['equals_record_read_at_restore'])
 
     def test_incomplete_unit_rejected_even_when_consistently_rehashed(self):
         self.complete_run()

@@ -89,21 +89,31 @@ restore unchanged:
 
 Each unit carries `checkpoint_unit.json` (schema `cloudsegmentator.impact_seg.checkpoint_unit/1`) written by its
 producer: the ledger attempt id and start, the execution record of the engine calls that produced it, the identities,
-the exact inventory and file hashes and, for the auxiliary unit, the primary unit it is bound to (record SHA-256,
-payload, generation). The notebook (not the image) does this; the shared checkpoint helper is used unchanged.
+the exact inventory and file hashes and, for the auxiliary unit, the primary unit it is bound to (`primary_unit`:
+`record_sha256`, `payload_sha256`, `generation`, `producer_attempt_id`). The notebook (not the image) does this; the shared checkpoint helper is used unchanged.
 
 - **Restore**: a unit is merged only after its archive (the listed generation, size, MD5, CRC32C), member paths, record,
   inventory, payload hashes, identities, producer (an earlier attempt with a ledger record; object and save times
-  consistent with it) and binding verify. Anything else, including objects of another series or name, is isolated (not
-  merged, recorded) and recomputed.
+  consistent with it) and binding verify. An auxiliary unit's binding must name the accepted primary unit exactly: all
+  four fields present, well formed and equal, and no other field. Anything else, including objects of another series or
+  name, is isolated (not merged, recorded) and recomputed; a rejected auxiliary unit leaves the accepted primary unit
+  accepted.
 - **Save**: a unit is uploaded only when this attempt's recorded engine calls produced it (`if_generation_match` on the
   generation this attempt knows), then read back by that generation (archive, record and payload). A restored,
   unchanged unit is never uploaded again, so its producer stays its own. Hash equality never counts as computation.
 - **Evidence**: every save, read-back, rejection and failure is journalled per attempt
   (`<run_id>/evidence/impact_seg/<attempt id>.json`). The final attempt copies the listing with generations, the unit
   records, the read-backs, every journal and an attribution per unit into `engine_provenance.json`
-  (`checkpoint_evidence`). A unit whose generation, read-back, payload or producer does not check out is
+  (`checkpoint_evidence`). A unit whose generation, read-back, payload, producer or binding does not check out is
   `attributed: false`.
+- **Finalization** (once, in that order): failed read-backs of this attempt's units are retried; the journal is sealed
+  and uploaded (`if_generation_match` on its last generation) and read back at the generation the upload created; then
+  the final listing is taken, so it shows that generation. Attribution, the inference ledger check and the earlier
+  journals are read from that listing. `checkpoint_evidence` holds the exact uploaded journal text
+  (`final_journal_text`, its SHA-256 and generation in `finalization.final_journal`), `finalization.status`
+  (`complete`, or `incomplete` with problem codes such as `journal_upload_failed`, `journal_readback_failed`,
+  `final_listing_failed`, `journal_generation_changed`, `ledger_record_changed`) and, apart from the snapshot, anything
+  recorded after the seal (`diagnostics_after_snapshot`). nb2 writes nothing to the checkpoint prefix after the seal.
 - Log lines per series: `  [unit] <uid> impact_seg primary computed|rejected_recomputed|restored_validated …` and
   `  [unit] <uid> impact_seg uncertainty computed|recomputed|restored_validated|disabled|failed …`; a fully restored
   series also prints `  restored from checkpoint (validated); uncertainty <state>`, a series whose primary was
@@ -114,7 +124,8 @@ payload, generation). The notebook (not the image) does this; the shared checkpo
   failed polls and the sampled peak. It is a device-level sampled peak, not the PyTorch allocator peak.
 
 Tests: `tests/test_impact_seg_nb2_checkpoint_units.py` runs whole notebook attempts in the built image against a local
-GCS stand-in (`tests/nb_harness.py`, `tests/fake_gcs.py`), with no model, GPU or network.
+GCS stand-in (`tests/nb_harness.py`, `tests/fake_gcs.py`), with no model, GPU or network; its `Sampler` and `Binding`
+classes run anywhere.
 
 Primary and auxiliary outputs are validated separately (`validate_primary`, `validate_auxiliary`):
 

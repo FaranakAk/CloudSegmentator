@@ -5,7 +5,9 @@ every write creates a new generation and replaces the live one; a download pinne
 live raises NotFound; if_generation_match=0 means "must not exist". Listings carry generation, metageneration, size,
 md5_hash and crc32c (base64) and time_created. Faults are read from <root>/faults.json:
     [{"op": "upload" | "download" | "list", "match": "<substring of the object name>", "times": 1,
-      "action": "error" | "preempt" | "preempt_after" | "overwrite_after" | "corrupt" | "drop_generation"}]
+      "exact": false (match the whole name / prefix), "content": "<substring of the uploaded data>",
+      "action": "error" | "preempt" | "preempt_after" | "overwrite_after" | "corrupt" | "drop_generation" |
+                "also_write", "writes": [{"name": "<object>", "data": "<text>"}]   (also_write: another writer)}]
 """
 from __future__ import annotations
 
@@ -53,13 +55,16 @@ class Store:
     def _save(self, m):
         self.meta_path.write_text(json.dumps(m, indent=1, sort_keys=True))
 
-    def fault(self, op, name):
+    def fault(self, op, name, data=None):
         p = self.root / 'faults.json'
         if not p.exists():
             return None
         faults = json.loads(p.read_text())
         for f in faults:
-            if f['op'] == op and f.get('match', '') in name and f.get('times', 1) > 0:
+            hit = (name == f.get('match', '')) if f.get('exact') else (f.get('match', '') in name)
+            if f.get('content') is not None:
+                hit = hit and data is not None and f['content'].encode() in data
+            if f['op'] == op and hit and f.get('times', 1) > 0:
                 f['times'] = f.get('times', 1) - 1
                 p.write_text(json.dumps(faults, indent=1))
                 (self.root / 'faults_fired.jsonl').open('a').write(json.dumps({'op': op, 'name': name, **f}) + '\n')
@@ -67,7 +72,7 @@ class Store:
         return None
 
     def put(self, name, data, if_generation_match=None):
-        f = self.fault('upload', name)
+        f = self.fault('upload', name, data)
         if f and f['action'] == 'error':
             raise RuntimeError(f'injected upload failure for {name}')
         if f and f['action'] == 'preempt':
@@ -79,6 +84,9 @@ class Store:
         rec = self._write(m, name, data)
         if f and f['action'] == 'overwrite_after':           # another writer replaces the object right after
             self._write(m, name, data, writer='other')
+        if f and f['action'] == 'also_write':               # another writer changes other objects meanwhile
+            for w in f.get('writes', []):
+                self._write(m, w['name'], w['data'].encode(), writer='other')
         self._save(m)
         if f and f['action'] == 'preempt_after':
             raise _preempted(f'VM preempted right after uploading {name}')
